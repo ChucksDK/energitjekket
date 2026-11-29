@@ -2393,3 +2393,87 @@ CONTACTS["fredericia"] = {
   "sol": [("Fredericia Kommune, byggeri og BBR", "72 10 70 00 · kommunen@fredericia.dk", "frc_for")],
   "vp": [("Fredericia Fjernvarme", "76 20 28 00 · mail@fredericia-fjv.dk", "ff_om")],
 }
+# ---------- daglig by-rutine 29. nov. 2026: Brøndby (DK2, Brøndby Kommune, vp_page True) ----------
+S.update({
+ "bro_sol": ("Brøndby Kommune: Opsætning af solceller (læst 29/11 2026)", "https://www.brondby.dk/borger/bolig-byggeri-og-planer/byggeri-og-byggetilladelser/opsaetning-af-solceller"),
+ "bro_gebyr": ("Brøndby Kommune: Sagsbehandling og gebyr (læst 29/11 2026)", "https://www.brondby.dk/borger/bolig-byggeri-og-planer/byggeri-og-byggetilladelser/sagsbehandling-og-gebyr"),
+ "bfjv_pris": ("Brøndby Fjernvarme: Priser Brøndby (læst 29/11 2026)", "https://brondbyfjernvarme.dk/oekonomi/broendby-fjernvarme/priser-broendby"),
+ "bfjv_takst": ("Brøndby Fjernvarme: Takstblad 2026 inkl. moms (PDF, læst 29/11 2026)", "https://brondbyfjernvarme.dk/p/Br%C3%B8ndby%20Fjernvarme/Prisliste-BF.pdf"),
+ "bfjv_tilslut": ("Brøndby Fjernvarme: Priser for tilslutning (læst 29/11 2026)", "https://brondbyfjernvarme.dk/oekonomi/broendby-fjernvarme/priser-for-tilslutning"),
+ "bfjv_tilslut_pdf": ("Brøndby Fjernvarme: Priser på fjernvarmetilslutning 1.1–31.12.2026, ekskl. moms (PDF)", "https://brondbyfjernvarme.dk/p/Br%C3%B8ndby%20Fjernvarme/2026_priser_fjernvarmetilslutning---Br%C3%B8ndby--4-.pdf"),
+ "bfjv_strand": ("Brøndby Fjernvarme: Information – Brøndby Strand syd for banen (læst 29/11 2026)", "https://brondbyfjernvarme.dk/faa-fjernvarme/broendby-strand-syd-for-banen/information"),
+ "veks_bfjv": ("VEKS: Fjernvarmedeklaration 2025 for Brøndby Fjernvarme, gældende for 2026 (PDF)", "https://www.veks.dk/-/media/veks/files/lokale-miljoedeklarationer/lokale-fjernvarmedeklarationer-2025/fjernvarmedeklaration-2025-for-brndby-fjernvarme-10.pdf"),
+ "ft_aug26": ("Forsyningstilsynet: Statistik om fjernvarmepriser, august 2026 (læst 29/11 2026)", "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"),
+})
+CITIES["broendby"] = {
+  "name": "Brøndby", "kommune": "Brøndby Kommune", "updated": ("29. november 2026", "2026-11-29"),
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Brøndby: på enfamilie- og rækkehuse kræver solceller som udgangspunkt ikke byggetilladelse, men erhvervs- og etagebyggeri gør, og næsten hvert tredje tag er fibercement. Her er reglerne, gebyret og vejen til tilbud.",
+  "sol_facts": [
+    ("Opsætning af solcelle- eller solfangeranlæg kræver <strong>som udgangspunkt ikke byggetilladelse</strong>, med undtagelse af opsætning på erhvervs- og etagebyggeri. Anlægget skal overholde bygningsreglementet og den gældende lokalplan, også højde- og afstandskravene mod skel.", ["bro_sol"]),
+    ("Hvis bygningsreglementets afstands- og højdekrav ikke er overholdt, eller anlægget strider mod lokalplan, byplanvedtægt, deklaration eller bevaringsbestemmelser, skal du søge tilladelse via Byg og Miljø eller dispensation hos Byplanteamet på tmf-byplan@brondby.dk. Solcellerne må ikke give generende reflekser for naboer.", ["bro_sol"]),
+    ("Når en solcellesag alligevel skal behandles, er gebyret timebaseret: <strong>769 kr. pr. time</strong> (satser pr. 1. oktober 2024). Første forhåndsdialog på 30 minutter er gratis. Servicemålet for byggetilladelser er 8 uger efter fuldt oplyst materiale.", ["bro_gebyr"]),
+    ("Når anlægget er sat op og ikke kræver tilladelse, skal størrelse (antal og m²) og ydelse (kW) indberettes i selvbetjeningen Ret BBR.", ["bro_sol"]),
+  ],
+  "sol_faq": [
+    ("Skal man søge byggetilladelse til solceller i Brøndby?", "Som udgangspunkt nej, hvis anlægget sidder på et enfamilie- eller rækkehus og overholder bygningsreglement og lokalplan. Ja, hvis det sættes på erhvervs- eller etagebyggeri, hvis højde- og afstandskravene ikke er overholdt, eller hvis lokalplan, deklaration eller bevaring kræver dispensation. Søges der, sker det via Byg og Miljø.", ["bro_sol"]),
+    ("Hvad koster en byggesag om solceller i Brøndby?", "Solceller på bygninger eller terræn er i kommunens gebyrtabel en timebaseret sag til 769 kr. pr. time. Den første forhåndsdialog på 30 minutter er gratis. Behandlingstiden for byggetilladelser er 8 uger, når materialet er fuldt oplyst.", ["bro_gebyr"]),
+  ],
+  "vp_intro": "Varmepumpe i Brøndby: 65 % af parcel- og rækkehusene i kommunen har allerede fjernvarme, mens 25 % stadig fyrer med naturgas. Brøndby Fjernvarme udvider blandt andet i Brøndby Strand syd for banen. Her er status, priser og regler.",
+  "vp_facts": [
+    ("<strong>Fjernvarme er mest udbredt:</strong> ifølge Danmarks Statistik har 65 % af de beboede parcel- og rækkehuse i Brøndby Kommune fjernvarme, mens 25 % bruger naturgas og 6 % har varmepumpe. Tallene gælder hele kommunen, som i statistikken udgør ét byområde.", ["dst_bol102"]),
+    ("<strong>Udbygning i Brøndby Strand:</strong> Brøndby Fjernvarme skriver, at over 50 % af ejendommene syd for banen har tilmeldt sig, og at gravearbejdet er i gang. Tilmelding er stadig mulig på info@b-fjv.dk eller 43 45 20 60.", ["bfjv_strand"]),
+    ("<strong>Tilslutning for nye kunder:</strong> nye kunder betaler et grønt omstillingsbidrag, enten kontant eller fordelt over 30 år, og kan få fjernvarmeunit på abonnement. I det eksisterende net er grundafgiften 3.000 kr. ekskl. moms (10.000 kr. fra 10 m³-målere) plus 60 kr. pr. m³ opmålt rumfang og anboring 4.000 kr.", ["bfjv_strand", "bfjv_tilslut_pdf"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Brøndby?", "Det afhænger af adressen. En stor del af kommunen er allerede fjernvarmeforsynet af Brøndby Fjernvarme, og i Brøndby Strand syd for banen er udbygningen i gang, efter at over halvdelen af ejendommene har tilmeldt sig. Kontakt selskabet på 43 45 20 60 eller info@b-fjv.dk og hør, om din adresse er med.", ["bfjv_strand", "bfjv_pris"]),
+    ("Må jeg få en varmepumpe i Brøndby, hvis jeg kan få fjernvarme?", "En varmepumpe kan stadig være relevant, især hvis din adresse endnu ikke er tilsluttet. Tjek først med Brøndby Fjernvarme, om nettet er eller bliver ført frem, og sammenlign den årlige fjernvarmepris med en varmepumpe, før du beslutter dig.", ["bfjv_strand"]),
+  ],
+}
+CONTACTS["broendby"] = {
+  "sol": [("Brøndby Kommune, Byggesagsteamet", "43 28 24 37 · tmf-byggesag@brondby.dk", "bro_gebyr")],
+  "vp": [("Brøndby Fjernvarme", "43 45 20 60 · info@b-fjv.dk", "bfjv_pris")],
+}
+# ---------- daglig by-rutine 29. nov. 2026: Taastrup (DK2, Høje-Taastrup Kommune, vp_page True) ----------
+S.update({
+ "htk_sol": ("Høje-Taastrup Kommune: Når du skal opsætte solcelleanlæg (læst 29/11 2026)", "https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/naar-du-skal-opsaette-solcelleanlaeg"),
+ "htk_bygg": ("Høje-Taastrup Kommune: Byggetilladelse (læst 29/11 2026)", "https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/byggetilladelse"),
+ "htk_takst": ("Høje-Taastrup Kommune: Takster – byggesagsgebyr 2026 og 2027 (læst 29/11 2026)", "https://www.htk.dk/om-kommunen/info-om-kommunen/takster"),
+ "htf_takst": ("Høje Taastrup Fjernvarme: Gældende priser (læst 29/11 2026)", "https://htf.dk/kunde/gaeldende-takster/"),
+ "htf_prisblad": ("Høje Taastrup Fjernvarme: Prisblad 2026 (PDF, læst 29/11 2026)", "https://htf.dk/wp-content/uploads/2025/12/Prisblad-2026.pdf"),
+ "htf_pixi": ("Høje Taastrup Fjernvarme: Årsrapport 2025 – pixiudgave, 13. april 2026 (PDF)", "https://htf.dk/wp-content/uploads/2026/05/Pixi-udgave.pdf"),
+ "veks_htf": ("VEKS: Fjernvarmedeklaration 2025 for Høje Taastrup Fjernvarme, gældende for 2026 (PDF)", "https://www.veks.dk/-/media/veks/files/lokale-miljoedeklarationer/lokale-fjernvarmedeklarationer-2025/fjernvarmedeklaration-2025-for-hje-taastrup-fjernvarme-10.pdf"),
+ "htk_lp184": ("Høje-Taastrup Kommune: Lokalplan 1.84 for Selsmoseområdet (februar 2023)", "https://www.htk.dk/p/Dokumenter%20Htk.dk/BMC/Lokalplaner/Taastrup/184.pdf"),
+ "htk_lp2308": ("Høje-Taastrup Kommune: Lokalplan 2.30.8 for boliger i Høje Taastrup C (september 2021)", "https://www.htk.dk/p/Dokumenter%20Htk.dk/BMC/Lokalplaner/LP-2308.pdf"),
+})
+CITIES["taastrup"] = {
+  "name": "Taastrup", "kommune": "Høje-Taastrup Kommune", "updated": ("29. november 2026", "2026-11-29"),
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Taastrup: på taget af et enfamilie- eller rækkehus kræver anlægget som udgangspunkt ikke byggetilladelse, men mange lokalplaner forbyder blanke tagmaterialer, og over hvert tredje tag i kommunen er fibercement. Her er reglerne og vejen til tilbud.",
+  "sol_facts": [
+    ("Opsætning af solceller på taget af et enfamiliehus eller rækkehus kræver <strong>som udgangspunkt ikke byggetilladelse</strong>, men bygningsreglementet og bestemmelser i lokalplan, byplanvedtægt og tinglyst deklaration skal overholdes. Kommunen minder også om, at taget skal kunne bære anlægget.", ["htk_sol"]),
+    ("Mange af kommunens lokalplaner og byplanvedtægter siger, at der ikke må opsættes <strong>blanke eller reflekterende tagmaterialer</strong>. De fleste solceller fås i dag refleksfrie, og kommunen anbefaler, at anlægget følger tagets hældning, sættes i én rektangulær flade og har mindst en halv meters afstand til kip og kanter.", ["htk_sol"]),
+    ("Du skal søge byggetilladelse, hvis anlægget bryder byggeretten i bygningsreglementets kapitel 8 – for eksempel hvis det sættes på en carport tættere end 2,5 meter på skel og derved bliver højere end 2,5 meter – eller typisk ved etage-, erhvervs- eller driftsbygning og ved anlæg på terræn. I landzone skal landzonetilladelse være på plads først. Skriv til bmc@htk.dk.", ["htk_sol"]),
+    ("Kommunens takstkatalog 2026 nævner et timegebyr på <strong>750 kr.</strong> for byggesager om industri-, lager-, etage- og andet erhvervsbyggeri. En typisk tagmontering på et enfamiliehus, der ikke kræver tilladelse, er derfor uden gebyr. Kommunen skriver, at sagsbehandlingstiden tager udgangspunkt i KL's servicemål, men at der for tiden kan være længere ventetid end normalt. Når anlægget er sat op uden tilladelse, skal du selv melde m² og kW til bbr@htk.dk.", ["htk_takst", "htk_bygg", "htk_sol"]),
+  ],
+  "sol_faq": [
+    ("Skal man søge byggetilladelse til solceller i Taastrup?", "Som udgangspunkt nej, når anlægget ligger på taget af et enfamilie- eller rækkehus og overholder bygningsreglement, lokalplan og deklaration. Ja, hvis byggeretten overskrides, eller der er tale om etage-, erhvervs- eller terrænanlæg. I landzone skal du have landzonetilladelse, før du kan søge byggetilladelse. Dispensation fra en lokalplan sendes til bmc@htk.dk.", ["htk_sol"]),
+    ("Hvad koster en byggesag i Høje-Taastrup Kommune?", "I takstkataloget for 2026 og 2027 er der anført 750 kr. pr. time for industri-, lager-, etage- og øvrigt erhvervsbyggeri. Kommunen lister ikke et særskilt gebyr for enfamiliehuse, og en almindelig tagmontering, der ikke kræver tilladelse, er derfor uden kommunalt gebyr.", ["htk_takst"]),
+  ],
+  "vp_intro": "Varmepumpe i Taastrup: i hele Høje-Taastrup Kommune har 76 % af parcel- og rækkehusene fjernvarme, mens 10 % stadig fyrer med naturgas. Tallene er kommunetal; indbyggertallet 38.328 og solindstrålingen gælder selve Taastrup. Her er status for nettet og priserne i 2026.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> 76 % af de beboede parcel- og rækkehuse i Høje-Taastrup Kommune har fjernvarme, 10 % naturgas og 6 % varmepumpe (Danmarks Statistik 2026). I kommunen ligger også Hedehusene, Sengeløse, Reerslev og Vridsløsemagle, så andelen er ikke kun for Taastrup by.", ["dst_bol102", "dst_by3"]),
+    ("<strong>Nettet udbygges, men ikke overalt:</strong> Høje Taastrup Fjernvarme tilslutter nye boliger i blandt andet Nærheden, Selsmosen, Rådhusgrunden og Høje Taastrup C og forventer de næste 2–3 år fortsat tilslutning i gasforsynede områder som Hedehusene, Fløng og Sengeløse. Projektet til Reerslev, Stærkende og Tune er opgivet, fordi tilslutningen landede på 46 % mod et krav på mindst 60 %.", ["htf_pixi"]),
+    ("<strong>Tilslutningspligt varierer:</strong> i Høje Taastrup C er der ifølge lokalplan 2.30.8 tilslutningspligt for både eksisterende og ny bebyggelse, mens ny bebyggelse i Selsmoseområdet tilsluttes fjernvarme uden tilslutningspligt.", ["htk_lp2308", "htk_lp184"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Taastrup?", "En stor del af Taastrup og de øvrige byer i Høje-Taastrup Kommune er allerede forsynet af Høje Taastrup Fjernvarme, som stadig tilslutter nye boliger og gasområder. I Reerslev og Stærkende er projektet opgivet. Spørg selskabet på 43 55 30 10 eller htf@htf.dk, om din adresse kan tilsluttes.", ["htf_pixi", "htf_takst"]),
+    ("Hvad koster fjernvarme i Taastrup i 2026?", "Ifølge prisbladet er den variable afgift 692,50 kr. pr. MWh inkl. moms. For boliger under 500 m² er målerabonnementet 1.567,50 kr. om året og effektafgiften 36,52 kr. pr. m². Forsyningstilsynets statistik for august 2026 opgør standardhuset (130 m², 18,1 MWh) til 18.850 kr. om året.", ["htf_prisblad", "ft_aug26"]),
+  ],
+}
+CITIES["taastrup"]["reg_title"] = "Solceller Høje-Taastrup: regler og byggetilladelse | Energitjekket"
+CONTACTS["taastrup"] = {
+  "sol": [("Høje-Taastrup Kommune, Plan og byg", "43 59 12 02 · bmc@htk.dk", "htk_bygg")],
+  "vp": [("Høje Taastrup Fjernvarme", "43 55 30 10 · htf@htf.dk", "htf_takst")],
+}
+

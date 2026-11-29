@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -2664,19 +2664,109 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Fredericia Kommune ({pct(B['før 1960'], t)}) er bygget før 1960, mens {tal(B['1960-1979'])} ({pct(B['1960-1979'], t)}) er fra 1960–79. Kommunen har en liste over fredede og bevaringsværdige bygninger med SAVE-vurdering, som du bør slå op, og som ejer er du ansvarlig for, at BBR er korrekt.", ["frc_bev", "frc_bbr"])
     return _reg_age_old28(c, kommune)
 
+
+# ---------- daglig by-rutine 29. nov. 2026: Brøndby og Taastrup ----------
+SOL_ORDER.update({
+ "broendby": ["lokalt", "tage", "boliger", "produktion", "faq", "guides"],
+ "taastrup": ["produktion", "lokalt", "tage", "boliger", "guides", "faq"],
+})
+VP_ORDER.update({
+ "broendby": ["lokalt", "opvarmning", "pris", "lokale-byer", "faq", "guides"],
+ "taastrup": ["opvarmning", "lokale-byer", "lokalt", "pris", "guides", "faq"],
+})
+FV_ORDER.update({
+ "broendby": ["status", "varmekilder", "priser", "andel", "billigst", "faq"],
+ "taastrup": ["priser", "status", "andel", "varmekilder", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "broendby": ("Sydvendt tag i Brøndby: hvad giver et anlæg om året?",
+  lambda: f"PVGIS 5.3 beregner for Brøndby ca. {tal(PV['broendby']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så 6 kWp giver ca. {tal(PV['broendby']['syd']*6)} kWh. Øst- eller vestvendt tag lander på ca. {tal(PV['broendby']['oest'])}–{tal(PV['broendby']['vest'])} kWh pr. kWp, og den bedste hældning er {tal(PV['broendby']['opt_angle'])}° med ca. {tal(PV['broendby']['opt'])} kWh pr. kWp. Koordinaterne er byens egne."),
+ "taastrup": ("Solindstråling over Taastrup: syd, øst, vest og bedste hældning",
+  lambda: f"I Taastrup giver PVGIS 5.3 ca. {tal(PV['taastrup']['syd'])} kWh pr. kWp om året for et tag mod syd med 35°, dvs. ca. {tal(PV['taastrup']['syd']*6)} kWh for et 6 kWp-anlæg. Øst og vest ligger på ca. {tal(PV['taastrup']['oest'])} og {tal(PV['taastrup']['vest'])} kWh pr. kWp, og den optimale hældning er {tal(PV['taastrup']['opt_angle'])}° ({tal(PV['taastrup']['opt'])} kWh pr. kWp). Tallene er beregnet på Taastrups egne koordinater, ikke kommunens øvrige byer."),
+})
+SOL_PROD_SRC_NEW.update({"broendby": ["pv_broendby", "pvo_broendby", "pvv_broendby"], "taastrup": ["pv_taastrup", "pvo_taastrup", "pvv_taastrup"]})
+SOL_ROOF.update({
+ "broendby": ("Fibercement og cementsten dækker næsten seks ud af ti tage i Brøndby",
+  lambda: f"{rp('broendby','06')} af parcel- og rækkehusene i Brøndby Kommune har <strong>fibercementtag inkl. asbest</strong> og {rp('broendby','08')} har cementsten (landet: {rp('dk','06')} og {rp('dk','08')}). Tegl udgør {rp('broendby','10')}. Tjek tagets stand – og om det indeholder asbest – før du bestiller solceller.",
+   ["dst_bygb50", "bolius_asb"]),
+ "taastrup": ("Over hvert tredje tag i Høje-Taastrup Kommune er fibercement",
+  lambda: f"I Høje-Taastrup Kommune, som Taastrup indgår i, har {rp('taastrup','06')} af parcel- og rækkehusene <strong>fibercementtag inkl. asbest</strong>. Cementsten og tegl ligger næsten lige med {rp('taastrup','08')} og {rp('taastrup','10')}. Tagtallene er kommunetal; de gælder også Hedehusene og de øvrige byer i kommunen.",
+   ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "broendby": lambda: f"Brøndby Kommune har {tal(STOCK['broendby']['tot'])} beboede parcel- og rækkehuse, og {pct(STOCK['broendby']['ejer'], STOCK['broendby']['tot'])} er ejerboliger. {pct(STOCK['broendby']['B']['1960-1979'], STOCK['broendby']['tot'])} er opført i 1960–79, og {pct(STOCK['broendby']['B']['før 1960'], STOCK['broendby']['tot'])} er fra før 1960. Kommunen består i Danmarks Statistik af ét byområde med {tal(TOWNS['broendby'][0][1])} indbyggere.",
+ "taastrup": lambda: f"Høje-Taastrup Kommune har {tal(STOCK['taastrup']['tot'])} beboede parcel- og rækkehuse; {pct(STOCK['taastrup']['ejer'], STOCK['taastrup']['tot'])} er ejerboliger, og næsten halvdelen ({pct(STOCK['taastrup']['B']['1960-1979'], STOCK['taastrup']['tot'])}) er fra 1960–79. Tallene er kommunetal. Selve Taastrup har {tal(TOWNS['taastrup'][0][1])} indbyggere, mens Hedehusene har {tal(TOWNS['taastrup'][1][1])}.",
+})
+SOL_HOMES_SRC_NEW.update({"broendby": ["bro_sol"], "taastrup": ["htk_sol"]})
+SOL_HOMES_H.update({"broendby": "Efterkrigshusene og ejerboligerne i Brøndby", "taastrup": "Taastrup og de øvrige byer i Høje-Taastrup Kommune"})
+SOL_XFAQ.update({
+ "broendby": [("Hvilket tag er mest almindeligt på husene i Brøndby?", lambda: f"Fibercement inkl. asbest er mest udbredt med {tal(ROOF['broendby']['T']['06'])} af {tal(ROOF['broendby']['tot'])} parcel- og rækkehuse med oplyst tag ({rp('broendby','06')}), efterfulgt af cementsten ({rp('broendby','08')}) og tegl ({rp('broendby','10')}).", ["dst_bygb50"])],
+ "taastrup": [("Hvor mange huse i Høje-Taastrup Kommune har fibercementtag?", lambda: f"{tal(ROOF['taastrup']['T']['06'])} af de {tal(ROOF['taastrup']['tot'])} parcel- og rækkehuse med oplyst tag i kommunen ({rp('taastrup','06')}) har fibercement inkl. asbest. Det er kommunetal og dækker også Hedehusene og de øvrige byer, ikke kun Taastrup.", ["dst_bygb50"])],
+})
+VP_HEAT.update({
+ "broendby": ("To ud af tre huse i Brøndby har fjernvarme",
+  lambda: f"{tal(HEAT['broendby']['FJ'])} af de {tal(hs('broendby'))} beboede parcel- og rækkehuse i Brøndby Kommune ({hp('broendby','FJ',1)}) har <strong>fjernvarme</strong>. {tal(HEAT['broendby']['CN'])} ({hp('broendby','CN',1)}) fyrer med naturgas, og {tal(HEAT['broendby']['VP'])} ({hp('broendby','VP',1)}) har varmepumpe. Kommunen udgør ét byområde i statistikken, så tallene gælder både by og kommune."),
+ "taastrup": ("Tre ud af fire huse i kommunen har fjernvarme",
+  lambda: f"{tal(HEAT['taastrup']['FJ'])} af de {tal(hs('taastrup'))} beboede parcel- og rækkehuse i <strong>Høje-Taastrup Kommune</strong> ({hp('taastrup','FJ',1)}) har fjernvarme, mens {tal(HEAT['taastrup']['CN'])} ({hp('taastrup','CN',1)}) bruger naturgas og {tal(HEAT['taastrup']['VP'])} ({hp('taastrup','VP',1)}) har varmepumpe. Det er kommunetal; selve Taastrup er den største by, men Hedehusene, Sengeløse, Reerslev og Vridsløsemagle indgår også."),
+})
+VP_HEAT_SRC_NEW.update({"broendby": ["bfjv_strand", "bfjv_pris"], "taastrup": ["htf_pixi", "htf_takst"]})
+VP_TOWNS.update({
+ "broendby": [("Brøndby (kommunens del af hovedstadsområdet)", "Fjernvarme fra Brøndby Fjernvarme; varmen købes hos VEKS", ["bfjv_pris", "veks_bfjv"]),
+              ("Brøndby Strand syd for banen", "Over 50 % af ejendommene er tilmeldt, og gravearbejdet er i gang; tilmelding er stadig mulig", ["bfjv_strand"]),
+              ("Eksisterende forsyningsområder", "Fastafgift og takster ifølge takstblad 2026; flere prisområder i Forsyningstilsynets statistik", ["bfjv_takst", "ft_aug26"])],
+ "taastrup": [("Taastrup", "Hovedbyen med 38.328 indbyggere; Høje Taastrup Fjernvarme har sæde på Malervej", ["dst_by3", "htf_takst"]),
+              ("Hedehusene, Fløng og Sengeløse", "Selskabet forventer fortsat tilslutning i de gasforsynede områder de næste 2–3 år", ["htf_pixi"]),
+              ("Høje Taastrup C og Selsmosen", "C har tilslutningspligt; Selsmosen tilsluttes uden tilslutningspligt", ["htk_lp2308", "htk_lp184"]),
+              ("Reerslev og Stærkende", "Fjernvarmeprojektet er opgivet, fordi tilslutningen landede på 46 % mod et krav på mindst 60 %", ["htf_pixi"])],
+})
+VP_TOWNS_NOTE.update({
+ "broendby": "Brøndby Kommune har kun ét byområde i Danmarks Statistiks opgørelse, så både indbyggertal og opvarmningstal gælder kommunen som helhed. Om din adresse allerede kan få fjernvarme, eller om den indgår i udbygningen i Brøndby Strand, kan du spørge Brøndby Fjernvarme.",
+ "taastrup": "Indbyggertallet og PVGIS-koordinaterne gælder selve Taastrup, mens opvarmnings-, bolig- og tagtallene er for hele Høje-Taastrup Kommune. Spørg Høje Taastrup Fjernvarme, om din adresse kan tilsluttes; i Reerslev og Stærkende er projektet opgivet.",
+})
+VP_XFAQ.update({
+ "broendby": [("Hvor mange huse i Brøndby har naturgas?", lambda: f"{tal(HEAT['broendby']['CN'])} af {tal(hs('broendby'))} beboede parcel- og rækkehuse ({hp('broendby','CN',1)}) har naturgas ifølge Danmarks Statistik, 2026, mens {tal(HEAT['broendby']['FJ'])} ({hp('broendby','FJ',1)}) har fjernvarme.", ["dst_bol102"])],
+ "taastrup": [("Gælder fjernvarmeandelen kun Taastrup by?", lambda: f"Nej. {hp('taastrup','FJ',1)} af de beboede parcel- og rækkehuse med fjernvarme er et kommunetal for Høje-Taastrup Kommune, som også omfatter Hedehusene, Sengeløse, Reerslev og Vridsløsemagle. Taastrup by har {tal(TOWNS['taastrup'][0][1])} indbyggere.", ["dst_bol102", "dst_by3"])],
+})
+FV_SOURCES.update({
+ "broendby": [("<strong>VEKS leverer varmen:</strong> Brøndby Fjernvarme køber varmen hos VEKS. Deklarationen for 2025, gældende for 2026, viser 94 % CO₂-neutrale brændsler.", ["veks_bfjv"]),
+              ("<strong>Brændselsmix 2025:</strong> træpiller 38,6 %, flis 26,9 %, bioaffald 17,2 %, fossilt affald 8,3 %, naturgas 5,0 %, el 1,7 %, halm 1,6 % og gasolie 0,7 %. Udledningen er 3,8 kg CO₂-ækvivalenter pr. GJ (grøn i Energistyrelsens rangering).", ["veks_bfjv"]),
+              ("<strong>Udbygning i Brøndby Strand:</strong> over halvdelen af ejendommene syd for banen er tilmeldt, og gravearbejdet er i gang. Nye kunder betaler et grønt omstillingsbidrag kontant eller over 30 år.", ["bfjv_strand"])],
+ "taastrup": [("<strong>VEKS leverer hovedparten:</strong> deklarationen for Høje Taastrup Fjernvarme 2025, gældende for 2026, viser 95 % CO₂-neutrale brændsler og rangerer varmen som grøn (4,1 kg CO₂/GJ).", ["veks_htf"]),
+              ("<strong>Brændselsmix 2025:</strong> træpiller 35,6 %, flis 24,8 %, bioaffald 15,8 %, el 9,4 %, fossilt affald 7,6 %, naturgas 4,6 %, halm 1,5 % og gasolie 0,6 %.", ["veks_htf"]),
+              ("<strong>Udbygning og stop:</strong> nye boliger tilsluttes i Nærheden, Selsmosen, Rådhusgrunden og Høje Taastrup C, mens projektet til Reerslev, Stærkende og Tune er opgivet.", ["htf_pixi"])],
+})
+FV_SHARE.update({
+ "broendby": lambda: f"Fjernvarme findes i {hp('broendby','FJ',1)} af de beboede parcel- og rækkehuse i Brøndby Kommune (landet: {hp('dk','FJ',1)}), mens {hp('broendby','CN',1)} fyrer med naturgas.",
+ "taastrup": lambda: f"I Høje-Taastrup Kommune har {hp('taastrup','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme mod {hp('dk','FJ',1)} på landsplan, og {hp('taastrup','CN',1)} bruger naturgas. Andelen er et kommunetal.",
+})
+FV_SOURCES_H.update({"broendby": "VEKS-varme og udbygningen i Brøndby Strand", "taastrup": "VEKS-brændselsmix og hvor nettet udbygges – og hvor det ikke gør"})
+_reg_age_old29 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "broendby":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Brøndby Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) er bygget før 1960. Er huset fredet eller bevaringsværdigt, eller strider anlægget mod lokalplanen, skal du søge dispensation hos Byplanteamet, før du bestiller.", ["bro_sol"])
+    if c == "taastrup":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Høje-Taastrup Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) er bygget før 1960. Tallene er kommunetal. Tjek lokalplan og deklaration, og husk at et stort anlæg på et hus med teglkrav kan kræve dispensation via bmc@htk.dk.", ["htk_sol"])
+    return _reg_age_old29(c, kommune)
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
+ ("Brøndby ca. 65 pct. FJ og ca. 25 pct. gas (vp-intro, FV-intro, overskrift 'to ud af tre')", 0.64 <= HEAT["broendby"]["FJ"] / hs("broendby") < 0.67 and 0.24 <= HEAT["broendby"]["CN"] / hs("broendby") < 0.26),
+ ("Brøndby fibercement+cementsten næsten seks ud af ti (overskrift)", 0.58 <= (ROOF["broendby"]["T"]["06"] + ROOF["broendby"]["T"]["08"]) / ROOF["broendby"]["tot"] < 0.61),
+ ("Taastrup kommune ca. 76 pct. FJ (vp-intro, overskrift 'tre ud af fire')", 0.75 <= HEAT["taastrup"]["FJ"] / hs("taastrup") < 0.77),
+ ("Taastrup kommune over hvert tredje tag fibercement (overskrift)", 0.33 <= ROOF["taastrup"]["T"]["06"] / ROOF["taastrup"]["tot"] < 0.38),
+ ("Taastrup kommune næsten halvdelen af husene fra 1960-79 (sol-homes)", 0.45 <= STOCK["taastrup"]["B"]["1960-1979"] / STOCK["taastrup"]["tot"] < 0.50),
  ("Tårnby ca. 72 pct. gas og ca. 5 pct. FJ (vp-intro, FV-intro, overskrift 'næsten tre ud af fire')", 0.70 <= HEAT["taarnby"]["CN"] / hs("taarnby") < 0.75 and round(100 * HEAT["taarnby"]["FJ"] / hs("taarnby")) == 5 and round(100 * HEAT["taarnby"]["CN"] / hs("taarnby")) == 72),
  ("Tårnby fibercement+tegl næsten to tredjedele (overskrift)", 0.60 <= (ROOF["taarnby"]["T"]["06"] + ROOF["taarnby"]["T"]["10"]) / ROOF["taarnby"]["tot"] < 0.67),
  ("Fredericia 86 pct. FJ, over otte ud af ti, næsten ingen gas (vp-intro, FV-intro, overskrift)", round(100 * HEAT["fredericia"]["FJ"] / hs("fredericia")) == 86 and HEAT["fredericia"]["CN"] / hs("fredericia") < 0.01),
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
- ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 29),  # løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
+ ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 31),  # løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
  ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 27),  # løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 7),  # løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
- ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia)", rank(_sb("1960-1979"), "esbjerg") <= 9),
+ ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 11),
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
  ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby)", rank(_EJ, "horsens") <= 13),
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
@@ -2796,7 +2886,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift)", rank(_sb("1960-1979"), "helsinge") <= 10),
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 13),
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),

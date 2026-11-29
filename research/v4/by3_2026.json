@@ -5044,5 +5044,33 @@
    "607-10846 Trelde",
    0
   ]
+ ],
+ "broendby": [
+  [
+   "153-01100 Brøndby (del af Hovedstadsområdet)",
+   40788
+  ]
+ ],
+ "taastrup": [
+  [
+   "169-10203 Taastrup",
+   38328
+  ],
+  [
+   "169-10201 Hedehusene",
+   17953
+  ],
+  [
+   "169-18394 Sengeløse",
+   1488
+  ],
+  [
+   "169-10202 Reerslev",
+   721
+  ],
+  [
+   "169-18395 Vridsløsemagle",
+   287
+  ]
  ]
 }
