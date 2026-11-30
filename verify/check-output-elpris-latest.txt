@@ -1,12 +1,12 @@
-Sider: 274 | interne links tjekket: 214535 (276 unikke URL) | brudte: 0
-JSON-LD blokke OK: 274 | fejl: 0 []
-Schema-typer: {'Organization': 274, 'WebPage': 272, 'WebSite': 274, 'BreadcrumbList': 273, 'CollectionPage': 2, 'FAQPage': 268, 'Service': 249, 'WebApplication': 1, 'Dataset': 1}
-Eksterne kildelinks (unikke): 764
+Sider: 282 | interne links tjekket: 227011 (284 unikke URL) | brudte: 0
+JSON-LD blokke OK: 282 | fejl: 0 []
+Schema-typer: {'Organization': 282, 'WebPage': 280, 'WebSite': 282, 'BreadcrumbList': 281, 'CollectionPage': 2, 'FAQPage': 276, 'Service': 257, 'WebApplication': 1, 'Dataset': 1}
+Eksterne kildelinks (unikke): 784
 On-page issues: [('/404.html', 'description 18 tegn'), ('/tak/', 'description 32 tegn')]
-Interlink-krav opfyldt (123 bysider, 126 lokale undersider, 16 guides, 2 hubs)
+Interlink-krav opfyldt (127 bysider, 130 lokale undersider, 16 guides, 2 hubs)
 og:image+twitter+dato på alle sider: ja | billedstørrelser: {(1200, 630)} | byer uden diagrammer: ingen
-Sider uden indgående links: ingen | min. indgående for undersider: 273
-Sitemap: 272 URL | mangler: ingen
+Sider uden indgående links: ingen | min. indgående for undersider: 281
+Sitemap: 280 URL | mangler: ingen
 Lighed, GAMMEL metode (hele siden minus header/footer/form/links)
   Bysider solceller: lighed gns 46%, maks 61% | ord 1187-1518
   Undersider regler-og-byggetilladelse: lighed gns 35%, maks 58% | ord 487-1052
@@ -15,15 +15,15 @@ Lighed, GAMMEL metode (hele siden minus header/footer/form/links)
   Guides (4 nationale): lighed gns 23%, maks 30% | ord 743-1163
   Alle guides og tilbudssider (16): lighed gns 20%, maks 52% | ord 697-1442
   Byside vs egen underside: gns 14%, maks 37%
-  Nye sider (broendby, taastrup) mod de eksisterende sider af samme type:
-    /solceller/broendby/: gns 47%, maks 55% (/solceller/haderslev/) | 1286 ord
-    /solceller/taastrup/: gns 42%, maks 49% (/solceller/horsens/) | 1442 ord
-    /solceller/broendby/regler-og-byggetilladelse/: gns 38%, maks 46% (/solceller/taastrup/regler-og-byggetilladelse/) | 550 ord
-    /solceller/taastrup/regler-og-byggetilladelse/: gns 36%, maks 45% (/solceller/broendby/regler-og-byggetilladelse/) | 599 ord
-    /varmepumpe/broendby/: gns 43%, maks 51% (/varmepumpe/taarnby/) | 1211 ord
-    /varmepumpe/taastrup/: gns 41%, maks 48% (/varmepumpe/herning/) | 1268 ord
-    /varmepumpe/broendby/fjernvarme-eller-varmepumpe/: gns 35%, maks 44% (/varmepumpe/gentofte/fjernvarme-eller-varmepumpe/) | 1072 ord
-    /varmepumpe/taastrup/fjernvarme-eller-varmepumpe/: gns 34%, maks 42% (/varmepumpe/broendby/fjernvarme-eller-varmepumpe/) | 983 ord
+  Nye sider (hilleroed, herlev) mod de eksisterende sider af samme type:
+    /solceller/hilleroed/: gns 43%, maks 53% (/solceller/stenloese/) | 1450 ord
+    /solceller/herlev/: gns 46%, maks 55% (/solceller/fredericia/) | 1290 ord
+    /solceller/hilleroed/regler-og-byggetilladelse/: gns 35%, maks 43% (/solceller/herlev/regler-og-byggetilladelse/) | 679 ord
+    /solceller/herlev/regler-og-byggetilladelse/: gns 35%, maks 43% (/solceller/hilleroed/regler-og-byggetilladelse/) | 662 ord
+    /varmepumpe/hilleroed/: gns 42%, maks 50% (/varmepumpe/taastrup/) | 1232 ord
+    /varmepumpe/herlev/: gns 44%, maks 51% (/varmepumpe/hvidovre/) | 1232 ord
+    /varmepumpe/hilleroed/fjernvarme-eller-varmepumpe/: gns 35%, maks 41% (/varmepumpe/roedovre/fjernvarme-eller-varmepumpe/) | 1138 ord
+    /varmepumpe/herlev/fjernvarme-eller-varmepumpe/: gns 34%, maks 50% (/varmepumpe/ballerup/fjernvarme-eller-varmepumpe/) | 1079 ord
 Lighed, NY metode (kun hovedindhold; uden nav, TOC, side-CTA, trust-linje, hero-knapper, formular, linkblok, CTA-boks, footer)
   Bysider solceller: lighed gns 30%, maks 48% | ord 868-1198
   Undersider regler-og-byggetilladelse: lighed gns 21%, maks 45% | ord 347-903
@@ -32,15 +32,15 @@ Lighed, NY metode (kun hovedindhold; uden nav, TOC, side-CTA, trust-linje, hero-
   Guides (4 nationale): lighed gns 13%, maks 18% | ord 599-1003
   Alle guides og tilbudssider (16): lighed gns 12%, maks 33% | ord 476-1295
   Byside vs egen underside: gns 9%, maks 32%
-  Nye sider (broendby, taastrup) mod de eksisterende sider af samme type:
-    /solceller/broendby/: gns 31%, maks 42% (/solceller/taarnby/) | 966 ord
-    /solceller/taastrup/: gns 26%, maks 35% (/solceller/varde/) | 1122 ord
-    /solceller/broendby/regler-og-byggetilladelse/: gns 22%, maks 32% (/solceller/taastrup/regler-og-byggetilladelse/) | 409 ord
-    /solceller/taastrup/regler-og-byggetilladelse/: gns 21%, maks 32% (/solceller/broendby/regler-og-byggetilladelse/) | 450 ord
-    /varmepumpe/broendby/: gns 27%, maks 37% (/varmepumpe/taarnby/) | 915 ord
-    /varmepumpe/taastrup/: gns 24%, maks 32% (/varmepumpe/herning/) | 972 ord
-    /varmepumpe/broendby/fjernvarme-eller-varmepumpe/: gns 25%, maks 35% (/varmepumpe/gentofte/fjernvarme-eller-varmepumpe/) | 924 ord
-    /varmepumpe/taastrup/fjernvarme-eller-varmepumpe/: gns 24%, maks 33% (/varmepumpe/broendby/fjernvarme-eller-varmepumpe/) | 835 ord
+  Nye sider (hilleroed, herlev) mod de eksisterende sider af samme type:
+    /solceller/hilleroed/: gns 28%, maks 39% (/solceller/stenloese/) | 1130 ord
+    /solceller/herlev/: gns 30%, maks 43% (/solceller/fredericia/) | 970 ord
+    /solceller/hilleroed/regler-og-byggetilladelse/: gns 21%, maks 30% (/solceller/herlev/regler-og-byggetilladelse/) | 540 ord
+    /solceller/herlev/regler-og-byggetilladelse/: gns 21%, maks 29% (/solceller/hilleroed/regler-og-byggetilladelse/) | 522 ord
+    /varmepumpe/hilleroed/: gns 26%, maks 36% (/varmepumpe/taastrup/) | 936 ord
+    /varmepumpe/herlev/: gns 28%, maks 36% (/varmepumpe/hvidovre/) | 936 ord
+    /varmepumpe/hilleroed/fjernvarme-eller-varmepumpe/: gns 24%, maks 33% (/varmepumpe/roedovre/fjernvarme-eller-varmepumpe/) | 990 ord
+    /varmepumpe/herlev/fjernvarme-eller-varmepumpe/: gns 25%, maks 43% (/varmepumpe/ballerup/fjernvarme-eller-varmepumpe/) | 931 ord
 Elpris: side, links og bokse på alle bysider: ok
 Google-verifikationsfil: OK
 GATE: OK
