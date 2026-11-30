@@ -68,7 +68,7 @@ VP_ORDER = {
  "vejle":   ["lokalt", "lokale-byer", "opvarmning", "pris", "faq", "guides"],
  "esbjerg": ["opvarmning", "lokalt", "pris", "lokale-byer", "guides", "faq"],
  "odense":  ["opvarmning", "lokalt", "lokale-byer", "pris", "faq", "guides"],
- "aalborg": ["lokalt", "pris", "opvarmning", "lokale-byer", "guides", "faq"],
+ "aalborg": ["opvarmning", "lokalt", "guides", "faq"],
  "randers": ["lokale-byer", "lokalt", "opvarmning", "pris", "faq", "guides"],
  "horsens": ["pris", "opvarmning", "lokalt", "lokale-byer", "guides", "faq"],
 }

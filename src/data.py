@@ -157,10 +157,10 @@ CITIES = {
  },
  "odense": {
   "name": "Odense", "kommune": "Odense Kommune",
-  "sol_intro": "Solceller i Odense: Odense Kommune har en enkel tommelfingerregel for parcel- og rækkehuse. Her får du reglerne, priserne for 2026, og hvordan du sammenligner tilbud.",
+  "sol_title": "Solceller Odense 2026: pris og tilbud fra lokale installatører | Energitjekket",
+  "sol_h1": "Solceller i Odense: pris og tilbud",
+  "sol_intro": 'Solceller i Odense: her kan du få pris og tilbud fra lokale installatører. Odense Kommune har en enkel tommelfingerregel for enfamiliehuse og rækkehuse: ligger panelerne plant på taget uden stativ, kræver det som udgangspunkt ikke byggetilladelse. Dog skal du søge tilladelse eller dispensation, hvis en lokalplan, byplanvedtægt eller servitut regulerer solceller eller tagets udseende. Se alle <a href="/solceller/odense/regler-og-byggetilladelse/">regler og byggetilladelse for solceller i Odense Kommune</a>.',
   "sol_facts": [
-    ("Bor du i et enfamiliehus eller rækkehus, skal du <strong>ikke søge byggetilladelse</strong>, hvis solcellerne ligger plant på taget uden stativ.", ["ode_sol"]),
-    ("Du skal dog søge tilladelse eller dispensation, hvis en lokalplan, byplanvedtægt eller tinglyst servitut siger noget om solceller eller tagets udseende, eller hvis huset er udpeget som bevaringsværdigt i kategori 4 eller lavere.", ["ode_sol"]),
     ("Kommunen anbefaler, at du orienterer de naboer, der kan blive generet af genskin. Anlægget skal registreres i BBR.", ["ode_sol"]),
   ],
   "sol_faq": [
@@ -190,11 +190,10 @@ CITIES = {
     ("Hvor hurtigt kan jeg få tilladelse i Aalborg, hvis mit anlæg kræver det?", "Med Aalborg Kommunes STRAKS-ansøgning giver kommunen tilladelse senest 3 uger efter, at sagen er oprettet, hvis ansøgningen er fyldestgørende og overholder reglerne.", ["aal_byg"]),
     ("Kan solceller betale sig i Aalborg?", "Det afhænger mest af, hvor meget af strømmen du selv bruger. SparEnergi angiver en samlet besparelse på typisk 2.500-7.000 kr. om året. Antallet af soltimer varierer mellem landsdelene. Ifølge DMI har Kattegat-regionen flest og det midterste Jylland færrest, men skygge og tagets retning betyder meget for dit konkrete tag.", ["se_sol", "dmi"]),
   ],
-  "vp_intro": "Luft til vand-varmepumpe i Aalborg: Aalborg Kommune har meldt klart ud om, hvor fjernvarmen ikke kommer. Bor du uden for fjernvarmen, er en varmepumpe det oplagte næste skridt. Her er tilskud, priser og tilbud.",
+  "vp_h1": "Varmepumpe i Aalborg: pris, tilskud og tilbud",
+  "vp_intro": 'Varmepumpe i Aalborg: Aalborg Kommune har meldt klart ud om, hvor fjernvarmen ikke kommer. Bor du uden for fjernvarmen, er en luft til vand-varmepumpe det oplagte næste skridt. I varmeplanen fra 2022 blev 21 områder screenet, men kun Ajstrup gennemføres. Kommunen skriver, at der ikke er mulighed for yderligere udbygning lige nu. Se <a href="/varmepumpe/aalborg/fjernvarme-eller-varmepumpe/">fjernvarme eller varmepumpe i Aalborg – hvad er billigst?</a>, og se <a href="/varmepumpe/pris/">luft til vand-varmepumpe pris</a> inkl. montering, tilskud og drift.',
   "vp_facts": [
-    ("I varmeplanen fra 2022 blev <strong>21 områder</strong> screenet for fjernvarme. Fire havde potentiale (Ajstrup, Hostrup, St. Restrup og Nr. Kongerslev), men ved udgangen af 2025 gennemføres kun konverteringen af Ajstrup.", ["aal_fv"]),
-    ("Kommunen skriver, at der på nuværende tidspunkt ikke er mulighed for yderligere udbygning med fjernvarme, og at borgere i områderne bør overveje andre grønne opvarmningsformer, fx varmepumper.", ["aal_fv"]),
-    ("Står du uden for fjernvarmen med olie, gas eller elvarme, kan du søge 27.000 kr. fra Varmepumpepuljen, så længe der er midler, dog senest 30. november 2026.", ["vpp_faq", "vpp_ens"]),
+    ("Står du uden for fjernvarmen med olie, gas eller elvarme, kan du søge 27.000 kr. fra Varmepumpepuljen, så længe der er midler, dog senest 30. november 2026.", ["vpp_faq", "vpp_ens", "aal_fv"]),
   ],
   "vp_faq": [
     ("Kommer der fjernvarme til Hostrup, St. Restrup eller Nr. Kongerslev?", "Ifølge Aalborg Kommunes varmeplan (opdateret december 2025) gennemføres kun konverteringen af Ajstrup, og der vurderes ikke at være mulighed for yderligere udbygning lige nu.", ["aal_fv"]),
@@ -253,12 +252,11 @@ CITIES = {
   "name": "Aarhus", "kommune": "Aarhus Kommune", "updated": ("26. oktober 2026", "2026-10-26"),
   # Over 90 % af husene har fjernvarme: ingen selvstændig varmepumpe-byside. Varmepumpe-indholdet ligger på fjernvarme-eller-varmepumpe-siden.
   "vp_page": False,
-  "sol_intro": "Solceller på dit hus i Aarhus: Aarhus Kommunes vejledning har konkrete grænser, fx 1 meter over flade tage og 1,8 meter for anlæg på jorden i byzone. Her er reglerne, priserne og vejen til et uforpligtende tilbud.",
+  "sol_title": "Solceller Aarhus 2026: pris og tilbud fra lokale installatører | Energitjekket",
+  "sol_h1": "Solceller i Aarhus: pris og tilbud",
+  "sol_intro": 'Solceller i Aarhus: her kan du få pris og tilbud fra lokale installatører. Aarhus Kommunes vejledning har konkrete grænser, fx 1 meter over flade tage og 1,8 meter for anlæg på jorden i byzone. Solcelleanlæg må ikke sidde på bygninger tættere end 2,5 meter på skel, og anlæg på flade tage mere end 1 meter over tagfladen kræver byggetilladelse. Se alle <a href="/solceller/aarhus/regler-og-byggetilladelse/">regler og byggetilladelse for solceller i Aarhus Kommune</a>.',
   "sol_facts": [
-    ("Solcelleanlæg må ikke sidde på bygninger, der står <strong>tættere end 2,5 meter på skel</strong> (5 meter i sommerhusområder ved nabo- og stiskel). Vil du tættere på, skal du søge byggetilladelse.", ["aar_sol"]),
-    ("På flade tage vurderer Aarhus Kommune anlæg, der står <strong>mere end 1 meter over tagfladen</strong>, som en bygningslignende konstruktion, der kræver byggetilladelse.", ["aar_sol"]),
-    ("Kommunen betragter ikke solceller som reflekterende materialer. Står der i lokalplanen, at solenergianlæg skal indgå i tagfladen, må panelerne på eksisterende huse sidde parallelt med taget og højst 15 cm over det.", ["aar_sol"]),
-    ("Er huset optaget i kommuneplanen med <strong>bevaringsværdi 1-4</strong>, kan du ikke forvente tilladelse. Anlægget skal altid anmeldes til BBR med areal og samlet effekt i kW.", ["aar_sol"]),
+    ("Kommunen betragter ikke solceller som reflekterende materialer, og anlægget skal altid anmeldes til BBR med areal og samlet effekt i kW.", ["aar_sol"]),
   ],
   "sol_faq": [
     ("Kræver solceller på et parcelhus i Aarhus byggetilladelse?", "Som regel ikke, hvis huset står mindst 2,5 meter fra skel, højdekravene i bygningsreglementet overholdes, og hverken lokalplan, servitut eller bevaringsværdi siger andet. På flade tage kræver anlæg mere end 1 meter over tagfladen dog tilladelse.", ["aar_sol"]),

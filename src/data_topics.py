@@ -353,9 +353,9 @@ UPD2 = ("31. oktober 2026", "2026-10-31")
 T["/varmepumpe/luft-til-luft/"] = {
   "svc": "varmepumpe", "crumb": "Luft til luft", "updated": UPD2,
   "kw": "luft til luft varmepumpe (14.800/md., DataForSEO 31/10 2026)",
-  "title": "Luft til luft varmepumpe: pris, besparelse og tilbud",
-  "desc": "Hvad er en luft til luft varmepumpe, hvad koster den med montering, og hvor meget sparer du? Se forskellen til luft til vand, støjkrav og håndværkerfradrag.",
-  "h1": "Luft til luft varmepumpe – pris og hvad du sparer",
+  "title": "Luft til luft varmepumpe: hvad den kan og hvad du sparer | Energitjekket",
+  "desc": "Luft til luft varmepumpe: hvad den kan, og hvad du sparer. Se forskellen til luft til vand, støjkrav og håndværkerfradrag.",
+  "h1": "Luft til luft varmepumpe – hvad den kan, og hvad du sparer",
   "intro": "En luft til luft varmepumpe henter varme fra udeluften og blæser den ind i huset som varm luft. Den er hurtig at sætte op og koster en brøkdel af en luft til vand-varmepumpe, men den kan ikke lave varmt vand og når sjældent hele huset. Her er hvad den er, hvad den koster, hvad du kan spare, og hvornår du hellere skal vælge luft til vand.",
   "sections": [
    ("Hvad er en luft til luft varmepumpe?", [
@@ -366,7 +366,7 @@ T["/varmepumpe/luft-til-luft/"] = {
    ]),
    ("Hvad koster den inkl. montering?", [
      ("p", "Kilderne giver forskellige spænd: SparEnergi skriver 15.000-30.000 kr. på sin side om luft til luft og typisk 30.000-40.000 kr. i sin sammenligning af varmepumpetyper. Energisparer.dk angiver ca. 12.000-25.000 kr. Forskellen skyldes især antallet af indedele (multisplit).", ["se_l2l", "se_vp", "es_vp"]),
-     ("p", "Til sammenligning koster en luft til vand-varmepumpe typisk 90.000-150.000 kr. Se alle tal og krav til energimærke i <a href=\"/varmepumpe/luft-til-luft-pris/\">prisguiden til luft til luft-varmepumper</a>.", ["es_vp"]),
+     ("p", "Til sammenligning kan du se den typiske <a href=\"/varmepumpe/pris/\">luft til vand-varmepumpe pris</a> inkl. montering, tilskud og drift.", ["se_vp", "es_vp"]),
      ("note", "Luft til luft giver ikke tilskud fra Varmepumpepuljen. Til gengæld står luft til luft-varmepumper på Skattestyrelsens liste over håndværkerfradrag: du kan trække arbejdslønnen for installation, service og reparation fra, op til 9.000 kr. pr. person i 2026. Fradraget er værd ca. 26 %.", ["se_vpp", "hvfradrag"]),
    ]),
    ("Hvor meget sparer du på varmen?", [

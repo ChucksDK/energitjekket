@@ -72,8 +72,11 @@ def city_label(svc, c):
 
 
 def crumb_name(n, p):
-    """31/10 2026: forsiden hedder brandnavnet i brødkrummen, så ankerteksten til / er "Energitjekket" (brand-SEO)."""
-    return BRAND if p == "/" and n == "Forside" else n
+    """31/10 2026: forsiden hedder brandnavnet i brødkrummen, så ankerteksten til / er "Energitjekket" (brand-SEO).
+    30/11 2026: /varmepumpe/ hedder "Varmepumpe" i brødkrummen (brief 1d), men "Luft til vand-varmepumpe" ellers."""
+    if p == "/" and n == "Forside": return BRAND
+    if p == "/varmepumpe/" and n == "Luft til vand-varmepumpe": return "Varmepumpe"
+    return n
 def ld_breadcrumbs(items):
     return {"@type": "BreadcrumbList", "@id": url(items[-1][1]) + "#breadcrumbs",
             "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": crumb_name(n, p), "item": url(p)} for i, (n, p) in enumerate(items)]}
@@ -578,7 +581,7 @@ def city_page(svc, c):
     if svc == "solceller":
         title = d.get("sol_title") or f"Solceller {n} 2026: regler, pris og tilbud | {BRAND}"  # sol_title: kun når bynavnet gør titlen > 68 tegn
         desc = f"Solceller i {n}: hvad {d['kommune']} kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører."
-        h1 = f"Solceller i {n}"
+        h1 = d.get("sol_h1") or f"Solceller i {n}"
         intro, facts = d["sol_intro"], d["sol_facts"]
         xf = [(q, a(), k) for q, a, k in L.SOL_XFAQ.get(c, [])]
         lfaq = d["sol_faq"] + xf + [SOL_REG[c]["faq"][SOL_BORROW[c]]]
@@ -587,7 +590,7 @@ def city_page(svc, c):
     else:
         title = d.get("vp_title") or f"Varmepumpe {n}: luft til vand, tilskud og pris | {BRAND}"  # vp_title: kun når bynavnet gør titlen > 68 tegn
         desc = f"Luft til vand-varmepumpe i {n}: fjernvarmestatus i {d['kommune']}, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud."
-        h1 = f"Luft til vand-varmepumpe i {n}"
+        h1 = d.get("vp_h1") or f"Luft til vand-varmepumpe i {n}"
         intro, facts = d["vp_intro"], d["vp_facts"]
         xf = [(q, a(), k) for q, a, k in L.VP_XFAQ.get(c, [])]
         lfaq = d["vp_faq"] + xf + ([FV_PAGE[c]["faq"][VP_BORROW[c]]] if VP_BORROW[c] is not None else [])
@@ -618,7 +621,7 @@ def city_page(svc, c):
     tocs = [(k, blocks[k][1]) for k in order] + [("saadan-virker-det", "Sådan får du tilbud"), ("mere", "Andre byer og guides")]
     body = f"""{head(title, desc, path, graph, section=svc, cta=("#lead-form", "Få tilbud"))}
 <main id="main">
-{hero(crumbs, h1, esc(intro), svc, c, eyebrow=f"{'Solceller' if svc == 'solceller' else 'Varmepumpe'} · {d['kommune']}", jump=("lokalt", f"Se hvad der gælder i {n}"), upd=page_upd(c=c))}
+{hero(crumbs, h1, intro, svc, c, eyebrow=f"{'Solceller' if svc == 'solceller' else 'Varmepumpe'} · {d['kommune']}", jump=("lokalt", f"Se hvad der gælder i {n}"), upd=page_upd(c=c))}
 {layout(tocs, inner, svc, c)}
 </main>
 {footer(("#lead-form", f"Få gratis tilbud i {n}"))}"""
