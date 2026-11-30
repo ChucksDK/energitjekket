@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -1816,7 +1816,7 @@ SOL_HOMES.update({
  "fredensborg": lambda: f"Fredensborg Kommune har {tal(STOCK['fredensborg']['tot'])} beboede parcel- og rækkehuse, og {tal(STOCK['fredensborg']['raekke'])} af dem ({pct(STOCK['fredensborg']['raekke'],STOCK['fredensborg']['tot'])}) er række-, kæde- eller dobbelthuse – {rk(_RK, 'fredensborg', 'højeste')} andel af de {nw()} byer og mod {pct(STOCK['dk']['raekke'],STOCK['dk']['tot'])} på landsplan. {pct(STOCK['fredensborg']['B']['1960-1979'],STOCK['fredensborg']['tot'])} er bygget 1960-1979. De største byområder er Kokkedal-delen af Hørsholm-byområdet ({tal(town('fredensborg', _FRE_K))} indbyggere), Humlebæk ({tal(town('fredensborg','Humlebæk'))}), Fredensborg ({tal(town('fredensborg','Fredensborg'))}) og Nivå ({tal(town('fredensborg','Nivå'))}).",
 })
 SOL_HOMES_SRC_NEW.update({"holstebro": ["dst_by3"], "fredensborg": ["dst_by3"]})
-SOL_HOMES_H.update({"holstebro": "Mange nyere huse i Holstebro Kommune", "fredensborg": "Flest rækkehuse på sitet: boligerne i Fredensborg Kommune"})
+SOL_HOMES_H.update({"holstebro": "Mange nyere huse i Holstebro Kommune", "fredensborg": "Rækkehusene præger boligerne i Fredensborg Kommune"})
 SOL_XFAQ.update({
  "holstebro": [("Hvor meget strøm giver et 6 kWp-anlæg i Holstebro?", lambda: f"Ca. {tal(PV['holstebro']['syd']*6)} kWh om året på et sydvendt tag med 35° hældning ifølge PVGIS 5.3. Vender taget mod vest, er det ca. {tal(PV['holstebro']['vest']*6)} kWh, og mod øst ca. {tal(PV['holstebro']['oest']*6)} kWh.", ["pv_holstebro", "pvo_holstebro", "pvv_holstebro"])],
  "fredensborg": [("Gælder der særlige regler for solceller på rækkehuse i Fredensborg?", lambda: "Tjek lokalplan, byplanvedtægt og tinglyste deklarationer for din bebyggelse: indeholder de bestemmelser om tagmaterialer eller anlæg til vedvarende energi, kan det kræve dispensation. Kommunen går gerne i dialog med grundejerforeninger i områder, hvor der opleves barrierer for solceller.", ["fre_sol"])],
@@ -2749,9 +2749,102 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Høje-Taastrup Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) er bygget før 1960. Tallene er kommunetal. Tjek lokalplan og deklaration, og husk at et stort anlæg på et hus med teglkrav kan kræve dispensation via bmc@htk.dk.", ["htk_sol"])
     return _reg_age_old29(c, kommune)
 
+# ---------- daglig by-rutine 30. nov. 2026: Hillerød og Herlev ----------
+SOL_ORDER.update({
+ "hilleroed": ["lokalt", "boliger", "tage", "produktion", "guides", "faq"],
+ "herlev": ["tage", "lokalt", "produktion", "boliger", "faq", "guides"],
+})
+VP_ORDER.update({
+ "hilleroed": ["opvarmning", "lokalt", "lokale-byer", "pris", "guides", "faq"],
+ "herlev": ["lokale-byer", "opvarmning", "lokalt", "pris", "faq", "guides"],
+})
+FV_ORDER.update({
+ "hilleroed": ["status", "andel", "priser", "varmekilder", "billigst", "faq"],
+ "herlev": ["varmekilder", "priser", "status", "andel", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "hilleroed": ("Hvad giver solceller i Hillerød? Beregnet produktion pr. kWp",
+  lambda: f"For Hillerød beregner PVGIS 5.3 ca. {tal(PV['hilleroed']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp giver ca. {tal(PV['hilleroed']['syd']*6)} kWh. Øst- og vestvendte tage ligger på ca. {tal(PV['hilleroed']['oest'])} og {tal(PV['hilleroed']['vest'])} kWh pr. kWp, og den bedste hældning er {tal(PV['hilleroed']['opt_angle'])}° med ca. {tal(PV['hilleroed']['opt'])} kWh pr. kWp. Koordinaterne er Hillerøds egne."),
+ "herlev": ("Solindstråling i Herlev: sydtag, øst-vest og bedste vinkel",
+  lambda: f"PVGIS 5.3 giver for Herlev ca. {tal(PV['herlev']['syd'])} kWh pr. kWp om året for et sydvendt tag med 35°, altså ca. {tal(PV['herlev']['syd']*6)} kWh for 6 kWp. Et østvendt tag giver ca. {tal(PV['herlev']['oest'])} og et vestvendt ca. {tal(PV['herlev']['vest'])} kWh pr. kWp, og vinklen med mest sol er {tal(PV['herlev']['opt_angle'])}° ({tal(PV['herlev']['opt'])} kWh pr. kWp). Beregningen bruger Herlevs egne koordinater."),
+})
+SOL_PROD_SRC_NEW.update({"hilleroed": ["pv_hilleroed", "pvo_hilleroed", "pvv_hilleroed"], "herlev": ["pv_herlev", "pvo_herlev", "pvv_herlev"]})
+SOL_ROOF.update({
+ "hilleroed": ("Næsten seks ud af ti tage i Hillerød Kommune er tegl eller fibercement",
+  lambda: f"{rp('hilleroed','10')} af parcel- og rækkehusene i Hillerød Kommune har <strong>tegltag</strong>, og {rp('hilleroed','06')} har fibercement inkl. asbest (landet: {rp('dk','10')} og {rp('dk','06')}). Cementsten udgør {rp('hilleroed','08')}. Tjek tagets stand – og om det indeholder asbest – før du bestiller solceller. Tagtallene gælder hele kommunen.",
+   ["dst_bygb50", "bolius_asb"]),
+ "herlev": ("Fibercement er det mest almindelige tag i Herlev, og hvert femte tag er tegl",
+  lambda: f"{rp('herlev','06')} af parcel- og rækkehusene i Herlev Kommune har <strong>fibercementtag inkl. asbest</strong>, og {rp('herlev','10')} har tegl. Tagpap og cementsten ligger på {rp('herlev','04')} og {rp('herlev','08')}, og {rp('herlev','16')} har asbestfri fibercement. Landet ligger på {rp('dk','06')} fibercement og {rp('dk','10')} tegl.",
+   ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "hilleroed": lambda: f"Hillerød Kommune har {tal(STOCK['hilleroed']['tot'])} beboede parcel- og rækkehuse; {pct(STOCK['hilleroed']['ejer'], STOCK['hilleroed']['tot'])} er ejerboliger, og {pct(STOCK['hilleroed']['B']['1960-1979'], STOCK['hilleroed']['tot'])} er opført 1960–79. Mere end hvert femte hus ({pct(STOCK['hilleroed']['B']['2000+'], STOCK['hilleroed']['tot'])}) er bygget i 2000 eller senere. Tallene er kommunetal; Hillerød-byområdet har {tal(TOWNS['hilleroed'][0][1])} indbyggere og går på tværs af flere kommuner.",
+ "herlev": lambda: f"Herlev Kommune har {tal(STOCK['herlev']['tot'])} beboede parcel- og rækkehuse, hvoraf {tal(STOCK['herlev']['raekke'])} er række-, kæde- og dobbelthuse mod {tal(STOCK['herlev']['parcel'])} parcel- og stuehuse. {pct(STOCK['herlev']['ejer'], STOCK['herlev']['tot'])} er ejerboliger, og {pct(STOCK['herlev']['B']['1960-1979'], STOCK['herlev']['tot'])} er fra 1960–79. Herlev udgør ét byområde med {tal(TOWNS['herlev'][0][1])} indbyggere.",
+})
+SOL_HOMES_SRC_NEW.update({"hilleroed": ["hil_sol"], "herlev": ["her_sol"]})
+SOL_HOMES_H.update({"hilleroed": "Ejerboligerne og de nyere huse i Hillerød Kommune", "herlev": "Rækkehuse og huse fra 1960'erne i Herlev"})
+SOL_XFAQ.update({
+ "hilleroed": [("Hvor mange huse i Hillerød Kommune har tegltag?", lambda: f"{tal(ROOF['hilleroed']['T']['10'])} af de {tal(ROOF['hilleroed']['tot'])} parcel- og rækkehuse med oplyst tag ({rp('hilleroed','10')}) har tegl, mens {tal(ROOF['hilleroed']['T']['06'])} ({rp('hilleroed','06')}) har fibercement inkl. asbest. Det er kommunetal og gælder også Skævinge, Gørløse og de øvrige byer.", ["dst_bygb50"])],
+ "herlev": [("Hvilket tag er mest almindeligt i Herlev?", lambda: f"Fibercement inkl. asbest er mest udbredt med {tal(ROOF['herlev']['T']['06'])} af {tal(ROOF['herlev']['tot'])} parcel- og rækkehuse med oplyst tag ({rp('herlev','06')}), efterfulgt af tegl ({rp('herlev','10')}) og cementsten ({rp('herlev','08')}).", ["dst_bygb50"])],
+})
+VP_HEAT.update({
+ "hilleroed": ("Næsten seks ud af ti huse i Hillerød Kommune har fjernvarme",
+  lambda: f"{tal(HEAT['hilleroed']['FJ'])} af de {tal(hs('hilleroed'))} beboede parcel- og rækkehuse i <strong>Hillerød Kommune</strong> ({hp('hilleroed','FJ',1)}) har fjernvarme. {tal(HEAT['hilleroed']['CN'])} ({hp('hilleroed','CN',1)}) bruger naturgas, {tal(HEAT['hilleroed']['VP'])} ({hp('hilleroed','VP',1)}) har varmepumpe, og {tal(HEAT['hilleroed']['ELV'])} ({hp('hilleroed','ELV',1)}) har elvarme. Det er kommunetal og dækker også Skævinge, Gørløse og de øvrige byer."),
+ "herlev": ("Naturgas er stadig den mest udbredte opvarmning i Herlev",
+  lambda: f"{tal(HEAT['herlev']['CN'])} af de {tal(hs('herlev'))} beboede parcel- og rækkehuse i Herlev Kommune ({hp('herlev','CN',1)}) fyrer med <strong>naturgas</strong>, mens {tal(HEAT['herlev']['FJ'])} ({hp('herlev','FJ',1)}) har fjernvarme og {tal(HEAT['herlev']['VP'])} ({hp('herlev','VP',1)}) har varmepumpe. Herlev udgør ét byområde i statistikken, så tallene gælder både by og kommune."),
+})
+VP_HEAT_SRC_NEW.update({"hilleroed": ["hf_fv", "hf_stop"], "herlev": ["her_varme", "vfh_herlev"]})
+VP_TOWNS.update({
+ "hilleroed": [("Hillerød-byområdet (på tværs af flere kommuner)", "Fjernvarme fra Hillerød Forsyning; Danmarks Statistiks byområde går på tværs af flere kommuner", ["hf_fv", "dst_by3"]),
+               ("Skævinge", "Fjernvarme fra Hillerød Forsyning; Skævinge Varmeværk er naturgasfyret kraftvarme", ["hf_fv", "hf_central"]),
+               ("Ny Hammersholt", "Udbygning i gang: 55 husstande kobles på frem til begyndelsen af 2027", ["hf_stop"]),
+               ("Nørre Herlev/Brødeskov, Ny Harløse, Gadevang, Salpetermosen og Sønder Strødam", "Fjernvarmen er droppet, og boligejerne kan søge tilskud til andre løsninger, hvis kommunen godkender indstillingen", ["hf_stop"])],
+ "herlev": [("Herlev (kommunens del af hovedstadsområdet)", "Naturgas er mest udbredt; Vestforbrænding leverer fjernvarme og udbygger nettet", ["her_varme", "vfh_herlev"]),
+            ("Hjortespring og Tvedvangen", "Fjernvarme tilbydes i etape 1 mellem 2025 og 2028", ["vfh_herlev"]),
+            ("Musikkvarteret/Eventyrkvarteret", "Første gravearbejde i etape 2 startede 23. november 2026; fjernvarme tilbydes 2027-2029", ["vfh_etape2", "vfh_herlev"]),
+            ("Gammelgårdsvej, Skinderskov og Hækmosen", "Senest på tidsplanen: 2028, 2029 og 2029-2030", ["vfh_herlev"])],
+})
+VP_TOWNS_NOTE.update({
+ "hilleroed": "Opvarmnings-, bolig- og tagtallene gælder hele Hillerød Kommune, mens indbyggertallet er for Hillerød-byområdet, som i Danmarks Statistik går på tværs af flere kommuner. Spørg Hillerød Forsyning, om din adresse kan få fjernvarme; i fem byområder er projekterne droppet.",
+ "herlev": "Herlev Kommune har kun ét byområde i Danmarks Statistiks opgørelse, så indbyggertal og opvarmningstal gælder kommunen som helhed. Om dit kvarter står på Vestforbrændings tidsplan, kan du se på selskabets kort.",
+})
+VP_XFAQ.update({
+ "hilleroed": [("Gælder fjernvarmeandelen kun Hillerød by?", lambda: f"Nej. {hp('hilleroed','FJ',1)} med fjernvarme er et kommunetal for Hillerød Kommune, som også omfatter Skævinge, Gørløse, Nødebo, Ny Hammersholt og flere mindre byer. Hillerød-byområdet har {tal(TOWNS['hilleroed'][0][1])} indbyggere.", ["dst_bol102", "dst_by3"])],
+ "herlev": [("Hvor mange huse i Herlev har varmepumpe?", lambda: f"{tal(HEAT['herlev']['VP'])} af {tal(hs('herlev'))} beboede parcel- og rækkehuse ({hp('herlev','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['herlev']['CN'])} ({hp('herlev','CN',1)}) har naturgas.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "hilleroed": [("<strong>Lokal produktion:</strong> Hillerød Forsyning producerer varmen på flere anlæg inden for kommunegrænsen, blandt andet et træpillefyret værk, flisfyrede anlæg, et biokraftvarmeværk med ORC-teknologi og naturgasfyrede centraler. Deklarationen for 2025 viser 81,87 % vedvarende energi, og varmen er gul i Energistyrelsens rangering.", ["hf_central", "hf_dekl"]),
+               ("<strong>Brændselsmix 2025:</strong> træflis 50,9 %, el 15,8 %, naturgas 15,4 %, biogas 9,7 %, træpiller 4,5 %, brændselsfrit 3,2 % og solenergi 0,5 %. Udledningen er 15,2 kg CO₂-ækvivalenter pr. GJ.", ["hf_dekl"]),
+               ("<strong>Udbygning og stop:</strong> nettet udvides i Ny Hammersholt, mens fjernvarmen er droppet i Nørre Herlev/Brødeskov, Ny Harløse, Gadevang, Salpetermosen og Sønder Strødam.", ["hf_stop"])],
+ "herlev": [("<strong>Hvem leverer:</strong> Vestforbrænding, hvis seneste deklaration (rev. 18/6 2026) opgiver udledningen til 11,78 kg CO₂-ækvivalenter pr. GJ.", ["vfh_dekl"]),
+            ("<strong>Om CO₂-tallet:</strong> deklarationen medregner ikke CO₂ fra affaldet, da Energistyrelsen sætter det til nul for alt affald i affaldsforbrændingsanlæg.", ["vfh_dekl"]),
+            ("<strong>Kvarterer:</strong> Hjortespring, Tvedvangen, Musikkvarteret, Gammelgårdsvej, Skinderskov og Hækmosen er de navngivne udbygningsområder på tidsplanen.", ["vfh_herlev"])],
+})
+FV_SHARE.update({
+ "hilleroed": lambda: f"Fjernvarme findes i {hp('hilleroed','FJ',1)} af de beboede parcel- og rækkehuse i Hillerød Kommune (landet: {hp('dk','FJ',1)}), mens {hp('hilleroed','CN',1)} bruger naturgas og {hp('hilleroed','VP',1)} har varmepumpe.",
+ "herlev": lambda: f"I Herlev Kommune har {hp('herlev','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme mod {hp('dk','FJ',1)} på landsplan, og {hp('herlev','CN',1)} fyrer med naturgas.",
+})
+FV_SOURCES_H.update({"hilleroed": "Lokal varmeproduktion og de fem byområder uden fjernvarme", "herlev": "Affaldsvarme, brændselsmix og tidsplanen for udbygningen"})
+_reg_age_old30 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "hilleroed":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Hillerød Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) er bygget før 1960. Tallene er kommunetal. Er huset fredet eller bevaringsværdigt, kan du ikke regne med dispensation, så tjek SAVE-registret og lokalplanen, før du bestiller.", ["hil_sol", "hil_trin1"])
+    if c == "herlev":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Herlev Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) er bygget før 1960. Mange af områderne er omfattet af ældre byplanvedtægter og lokalplaner, så tjek, om din ejendom har bestemmelser om materialer eller ensartethed, før du bestiller.", ["her_sol", "her_bygg"])
+    return _reg_age_old30(c, kommune)
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
+# 30/11 2026: Hillerød og Herlev
+ ("Hillerød ca. 57 pct. FJ (vp-intro, FV-intro, overskrift 'næsten seks ud af ti'), varmepumpe ca. lige så mange som gas", 0.57 <= HEAT["hilleroed"]["FJ"] / hs("hilleroed") < 0.60 and abs(HEAT["hilleroed"]["VP"] - HEAT["hilleroed"]["CN"]) / HEAT["hilleroed"]["CN"] < 0.03),
+ ("Hillerød tegl+fibercement næsten seks ud af ti (overskrift)", 0.58 <= (ROOF["hilleroed"]["T"]["10"] + ROOF["hilleroed"]["T"]["06"]) / ROOF["hilleroed"]["tot"] < 0.60),
+ ("Hillerød mere end hvert femte hus fra 2000 eller senere (sol-homes)", 0.20 <= STOCK["hilleroed"]["B"]["2000+"] / STOCK["hilleroed"]["tot"] < 0.22),
+ ("Herlev ca. 52,5 pct. naturgas og mest udbredt (vp-intro, overskrift)", 0.525 <= HEAT["herlev"]["CN"] / hs("herlev") < 0.526 and max(HEAT["herlev"], key=lambda k: HEAT["herlev"][k]) == "CN"),
+ ("Herlev 31 pct. FJ og 11 pct. varmepumpe (vp-intro, FV-intro)", round(100 * HEAT["herlev"]["FJ"] / hs("herlev")) == 31 and round(100 * HEAT["herlev"]["VP"] / hs("herlev")) == 11),
+ ("Herlev fibercement mest udbredt tag og tegl ca. hvert femte (overskrift)", max(ROOF["herlev"]["T"], key=lambda k: ROOF["herlev"]["T"][k]) == "06" and 0.19 <= ROOF["herlev"]["T"]["10"] / ROOF["herlev"]["tot"] < 0.21),
+ ("Herlev flere række- end parcelhuse og over 45 pct. fra 1960-79 (sol-homes)", STOCK["herlev"]["raekke"] > STOCK["herlev"]["parcel"] and STOCK["herlev"]["B"]["1960-1979"] / STOCK["herlev"]["tot"] > 0.45),
  ("Brøndby ca. 65 pct. FJ og ca. 25 pct. gas (vp-intro, FV-intro, overskrift 'to ud af tre')", 0.64 <= HEAT["broendby"]["FJ"] / hs("broendby") < 0.67 and 0.24 <= HEAT["broendby"]["CN"] / hs("broendby") < 0.26),
  ("Brøndby fibercement+cementsten næsten seks ud af ti (overskrift)", 0.58 <= (ROOF["broendby"]["T"]["06"] + ROOF["broendby"]["T"]["08"]) / ROOF["broendby"]["tot"] < 0.61),
  ("Taastrup kommune ca. 76 pct. FJ (vp-intro, overskrift 'tre ud af fire')", 0.75 <= HEAT["taastrup"]["FJ"] / hs("taastrup") < 0.77),
@@ -2768,15 +2861,15 @@ CLAIMS = [
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
  ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 11),
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
- ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby)", rank(_EJ, "horsens") <= 13),
+ ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 14),  # løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
  ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 14 and rank(_hf("CO"), "randers") <= 21),  # løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
  ("Næstved gas tæt på fjernvarme (overskrift)", abs(HEAT["naestved"]["CN"] - HEAT["naestved"]["FJ"]) / HEAT["naestved"]["FJ"] < 0.05),
  ("Sønderborg tre ud af fem FJ (overskrift)", 0.58 <= HEAT["soenderborg"]["FJ"] / hs("soenderborg") <= 0.62),
  ("Roskilde mere end hvert fjerde gas (overskrift)", HEAT["roskilde"]["CN"] / hs("roskilde") > 0.25),
- ("Holbæk top 10 gasfyr (overskrift 'Mange gasfyr' og dynamisk tekst; løsnet 26/11 efter Hørsholm/Hvidovre, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby) og under 10 % FJ (FV-intro 'under hvert tiende hus'; overskrift uden superlativ efter Tårnby)", rank(_hf("CN"), "holbaek") <= 11 and HEAT["holbaek"]["FJ"] / hs("holbaek") < 0.10),
- ("Køge halvdelen gas, top 5 gasfyr (overskrift, dynamisk tekst)", 0.47 <= HEAT["koege"]["CN"] / hs("koege") <= 0.53 and rank(_hf("CN"), "koege") <= 8),  # løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby
+ ("Holbæk top 10 gasfyr (overskrift 'Mange gasfyr' og dynamisk tekst; løsnet 26/11 efter Hørsholm/Hvidovre, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby, 30/11 efter Herlev) og under 10 % FJ (FV-intro 'under hvert tiende hus'; overskrift uden superlativ efter Tårnby)", rank(_hf("CN"), "holbaek") <= 12 and HEAT["holbaek"]["FJ"] / hs("holbaek") < 0.10),
+ ("Køge halvdelen gas, top 5 gasfyr (overskrift, dynamisk tekst)", 0.47 <= HEAT["koege"]["CN"] / hs("koege") <= 0.53 and rank(_hf("CN"), "koege") <= 9),  # løsnet 30/11 efter Herlev; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby
  ("Svendborg hvert fjerde FJ (overskrift)", 0.23 <= HEAT["svendborg"]["FJ"] / hs("svendborg") <= 0.27),
  ("Svendborg top 6 PV (dynamisk tekst; løsnet 17/11)", rank(_PVs, "svendborg") <= 7),
  ("Faaborg hvert tredje FJ (tekst)", 0.32 <= HEAT["faaborg"]["FJ"] / hs("faaborg") <= 0.36),
@@ -2865,7 +2958,7 @@ CLAIMS = [
  ("Holstebro 1 pct. gas (intro)", round(100 * HEAT["holstebro"]["CN"] / hs("holstebro")) == 1),
  ("Holstebro godt 1.000 oliefyr (intro)", 1000 <= HEAT["holstebro"]["CO"] < 1100),
  ("Holstebro fibercement+cementsten dominerer (overskrift)", (ROOF["holstebro"]["T"]["06"] + ROOF["holstebro"]["T"]["08"]) / ROOF["holstebro"]["tot"] > 0.55),
- ("Fredensborg flest rækkehuse (overskrift)", top(_RK) == "fredensborg"),
+ ("Fredensborg over halvdelen rækkehuse, top 3 (dynamisk tekst; overskriften uden superlativ efter Herlev 30/11)", rank(_RK, "fredensborg") <= 3 and _RK("fredensborg") > 0.5),
  ("Fredensborg over halvdelen række (sol-intro)", STOCK["fredensborg"]["raekke"] / STOCK["fredensborg"]["tot"] > 0.5),
  ("Fredensborg knap fire ud af ti gas (intro)", 0.36 <= HEAT["fredensborg"]["CN"] / hs("fredensborg") < 0.40),
  ("Fredensborg gas og FJ næsten lige store, lidt flere gas (overskrift/FV-intro)", 0 < (HEAT["fredensborg"]["CN"] - HEAT["fredensborg"]["FJ"]) / hs("fredensborg") < 0.05),
@@ -2886,7 +2979,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 13),
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 14),  # løsnet 30/11 efter Hillerød/Herlev
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),

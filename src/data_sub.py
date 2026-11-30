@@ -3249,3 +3249,95 @@ FV_PAGE["taastrup"] = {
   ],
 }
 
+# ---------- daglig by-rutine 30. nov. 2026: Hillerød og Herlev ----------
+# Forsyningstilsynet, prisstatistik jan. 2026 (standardhus 130 m², 18,1 MWh), samme grundlag som FV_AVG. Hillerød Varme A/S: 670 kr./MWh inkl. moms (takstblad 2026) + abonnement min. 3.744 kr. Herlev: Vestforbrænding (tilsynets post: I/S Vestforbrænding Glostrup), taksten 329,20 + 526,19 kr./MWh giver 15.482 kr.
+FV_PRICES["hilleroed"] = [("Hillerød Varme A/S", "3400", "15.871", "670")]
+SOL_REG["hilleroed"] = {
+  "kw": "solceller hillerød / byggetilladelse solceller hillerød kommune / lokalplan solceller hillerød",
+  "evidence": "Hillerød Kommunes sider om nye energiløsninger, trin 1 før byggetilladelse og gebyr for byggesagsbehandling og sagsbehandlingstid (tjekket 30/11 2026).",
+  "intro": "I Hillerød Kommune kræver solceller på taget af et enfamiliehus ikke byggetilladelse, hvis nogle få betingelser er opfyldt, men lokalplan, fredning og bevaring kan sætte grænser. Her er hvad du skal tjekke, hvad en byggesag koster, og hvor lang tid den tager.",
+  "sections": [
+    ("Hvornår kan du undgå byggetilladelse?", [
+      ("ul", [
+        ("<strong>Tag på enfamiliehus, sommerhus, udhus eller carport:</strong> ingen byggetilladelse, hvis anlægget ligger parallelt med tagfladen og overholder byggeretten.", ["hil_sol"]),
+        ("<strong>Lokalplanens krav:</strong> anlægget må ikke stride mod lokalplanens bestemmelser om glansgrad, refleksioner og materialer.", ["hil_sol"]),
+        ("<strong>Anlæg på andre bygninger:</strong> kræver byggetilladelse, hvis det står frit på terræn, ikke overholder byggeretten, sidder på en landbrugs- eller erhvervsbygning og ændrer statikken, eller øger lasten på taget med mere end 5 %.", ["hil_sol"]),
+      ]),
+    ]),
+    ("Plan, fredning og landzone", [
+      ("p", "Du skal altid undersøge de planmæssige forhold i kommunens lokalplanportal. Kommunen skriver, at du ikke kan forvente dispensation til solceller på en fredet eller bevaringsværdig bygning eller hvor en lokalplan forbyder dem. Solceller på terræn kræver landzonetilladelse, og kommunen oplyser, at landzone- og dispensationsansøgninger tager omkring seks måneder.", ["hil_sol", "hil_gebyr"]),
+    ]),
+    ("Gebyr og sagsbehandlingstid", [
+      ("p", "Kommunen opkræver 1.024 kr. pr. time for tiden brugt på en byggesag efter BR18 og byggeloven, fordelt på forhåndsdialog, journalisering, sagsbehandling og afslutning. Det første forhåndsdialogmøde er uden gebyr, og der sendes to fakturaer: efter tilladelsen og ved afslutningen. I sager søgt efter 31. december 2025 opkræves også gebyr, hvis der gives afslag. Den aktuelle gennemsnitlige sagsbehandlingstid for enfamiliehuse, rækkehuse og dobbelthuse er minimum 80 dage.", ["hil_gebyr", "hil_trin1"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvem kontakter jeg om byggesag i Hillerød?", "By og Miljø på Trollesmindealle 27 kan kontaktes på 72 32 21 29 eller byg@hillerod.dk. Telefontiden er mandag og tirsdag kl. 10-14, torsdag kl. 10-17 og fredag kl. 10-12; onsdag er lukket.", ["hil_sol"]),
+    ("Må jeg sætte solceller på et bevaringsværdigt hus i Hillerød?", "Kommunen skriver, at du ikke kan forvente dispensation, hvis bygningen er fredet eller bevaringsværdig, eller hvis lokalplanen forbyder solceller. Tjek derfor både lokalplanportalen og SAVE-registret, før du bestiller.", ["hil_sol", "hil_trin1"]),
+    ("Hvor lang tid tager en byggesag i Hillerød?", "For enfamiliehuse, rækkehuse og dobbelthuse oplyser kommunen en aktuel gennemsnitlig sagsbehandlingstid på minimum 80 dage. Landzone- og dispensationsansøgninger tager omkring seks måneder.", ["hil_gebyr"]),
+  ],
+}
+FV_PAGE["hilleroed"] = {
+  "kw": "fjernvarme hillerød / hillerød varme pris 2026 / varmepumpe hillerød",
+  "evidence": "Hillerød Forsynings takstblad 2026, prisnyhed og nyhed om de fem byområder, siden om fjernvarme og varmecentraler, fjernvarmedeklaration 2025 samt Forsyningstilsynets prisstatistik jan. 2026 (tjekket 30/11 2026).",
+  "intro": "57 % af de beboede parcel- og rækkehuse i Hillerød Kommune har fjernvarme. Hillerød Forsyning leverer varmen til mere end 8.400 kunder og har sænket prisen i 2026, men har droppet udbygningen i fem byområder. Her er taksten, tilslutningspriserne og sammenligningen med en varmepumpe.",
+  "status": [
+    ("<strong>Takst 2026 (inkl. moms):</strong> 670 kr. pr. MWh for forbrugt varme og et årligt abonnement på minimum 3.744 kr. For et standardhus på 130 m² med 18,1 MWh giver det 15.871 kr. om året i Forsyningstilsynets statistik for januar 2026. Takstbladet gælder kun det nuværende fjernvarmeområde.", ["hf_takst", "ft_pris"]),
+    ("<strong>Prisfald i 2026:</strong> prisen for den forbrugte varme blev sænket fra 750 til 670 kr. pr. MWh, mens abonnementet blev fastholdt. Forsyningen oplyser, at den variable del blev sænket med 11 % og standardhuset blev otte procent billigere.", ["hf_pris"]),
+    ("<strong>Tilslutning 2026 (inkl. moms):</strong> i Ny Hammersholt tilbydes en kampagnepris på 40.000 kr., og kunderne betaler et årligt tilslutningstillæg (4 kr. pr. liter/time, minimum 1.200 kr.). I andre områder er investeringsbidraget 25.000 kr., og stikledningsbidraget er 60.000 kr. fast plus 1.500 kr. pr. meter op til 24 m og 2.000 kr. pr. meter derudover.", ["hf_takst"]),
+    ("<strong>Varmekilder:</strong> deklarationen for 2025 viser 81,87 % vedvarende energi: træflis 50,9 %, el 15,8 %, naturgas 15,4 %, biogas 9,7 %, træpiller 4,5 %, brændselsfrit 3,2 % og solenergi 0,5 %. Udledningen er 15,2 kg CO₂-ækvivalenter pr. GJ, og varmen er gul i Energistyrelsens rangering (mindre CO₂ end et gasfyr).", ["hf_dekl", "hf_central"]),
+    ("<strong>Nettet i dag og i morgen:</strong> forsyningen leverer til Hillerød by, Skævinge, Gørløse, Meløse, St. Lyngby og dele af Ny Hammersholt gennem ca. 374 km ledningsnet. I Ny Hammersholt kobles 55 husstande på frem til begyndelsen af 2027, men Nørre Herlev/Brødeskov, Ny Harløse, Gadevang, Salpetermosen og Sønder Strødam er droppet, fordi tilslutning og økonomi ikke længere holder.", ["hf_fv", "hf_stop"]),
+  ],
+  "local_take": "Hillerød Varmes pris giver 15.871 kr. for standardhuset i Forsyningstilsynets januarstatistik – 1.082 kr. under landsgennemsnittet på 16.953 kr. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Bor du i et af de fem byområder, hvor fjernvarmen er droppet, eller uden for nettet, er varmepumpen det oplagte alternativ til gas, olie og elvarme, mens du i Ny Hammersholt bør spørge forsyningen om kampagnen.",
+  "contact": ("Hillerød Forsyning, kundeservice", "48 23 10 00 · kundeservice@hfors.dk", "hf_fv"),
+  "faq": [
+    ("Hvad koster fjernvarme i Hillerød i 2026?", "Hillerød Forsyning opkræver 670 kr. pr. MWh inkl. moms plus et årligt abonnement på minimum 3.744 kr. For et standardhus på 130 m² med 18,1 MWh er årsprisen 15.871 kr. ifølge Forsyningstilsynets statistik for januar 2026.", ["hf_takst", "ft_pris"]),
+    ("Hvorfor er fjernvarmen droppet i fem byområder?", "Bestyrelsen i Hillerød Forsynings varmeselskaber skriver, at borgernes opbakning er vigende, og at anlægsprisen er steget markant. Oprindeligt regnede forsyningen med 60 % tilslutning, men opdaterede beregninger viser, at økonomien ikke hænger sammen, selv med 90 % tilslutning.", ["hf_stop"]),
+    ("Hvor kommer varmen fra i Hillerød?", "Fjernvarmen produceres lokalt på flere anlæg. I 2025 kom 50,9 % fra træflis, 15,8 % fra el, 15,4 % fra naturgas og 9,7 % fra biogas, og 81,87 % var vedvarende energi ifølge fjernvarmedeklarationen.", ["hf_dekl", "hf_fv"]),
+  ],
+}
+FV_PRICES["herlev"] = [("Vestforbrænding (Forsyningstilsynets post: I/S Vestforbrænding Glostrup)", "2600", "15.482", "526")]
+SOL_REG["herlev"] = {
+  "kw": "solceller herlev / byggetilladelse solceller herlev kommune / lokalplan solceller herlev",
+  "evidence": "Herlev Kommunes sider om regler for solfangere og solceller og om byggeri, gebyrer og sagsbehandlingstid (tjekket 30/11 2026).",
+  "intro": "I Herlev Kommune kan solceller på almindelige villaer som regel sættes op uden byggetilladelse og uden anmeldelse. Her er hvornår du alligevel skal søge, hvad lokalplaner kan kræve, og hvad en byggesag koster.",
+  "sections": [
+    ("Hvornår skal du søge byggetilladelse?", [
+      ("ul", [
+        ("<strong>Almindelige villaer:</strong> solfangere og solceller kan normalt opsættes uden byggetilladelse, og etableringen skal ikke anmeldes til kommunen.", ["her_sol"]),
+        ("<strong>Konstruktion, højde og afstand:</strong> byggetilladelse er kun aktuel, hvis anlægget påvirker bygningens konstruktive forhold eller ændrer højden og afstandsforholdene.", ["her_sol"]),
+        ("<strong>Jord, etageboliger og institutioner:</strong> anlæg på jorden eller på etageboliger og institutioner kræver byggetilladelse.", ["her_sol"]),
+      ]),
+    ]),
+    ("Lokalplan, deklaration og naboer", [
+      ("p", "Selv uden byggetilladelse kan lokalplanen eller byplanvedtægten regulere udseendet eller forhindre solceller. Nogle planer har bestemmelser om blanke, reflekterende eller genskinnelige materialer, og så skal du bruge refleksfri paneler med matte kanter; i enkelte områder kræver solcelleanlæg dispensation, og der kan være krav om ensartethed. Din ejendom kan også være omfattet af en servitut eller deklaration, som du finder på tinglysning.dk. Kommunen anbefaler at orientere grundejerforening og naboer, så klager undgås.", ["her_sol"]),
+    ]),
+    ("Gebyr og sagsbehandlingstid", [
+      ("p", "Gebyr for byggesager opkræves efter medgået tid til en timepris på 1.047 kr. i 2026. Kommunen oplyser, at sagsbehandlingstiden lige nu er omkring 12-14 uger fra alt relevant materiale er modtaget, og at den tager udgangspunkt i servicemål, hvor familiehuse har 40 dage. Dispensation fra en lokalplan sendes til byg@herlev.dk og sendes som hovedregel i naboorientering, hvilket ofte forlænger sagsbehandlingen.", ["her_bygg"]),
+    ]),
+  ],
+  "faq": [
+    ("Skal solceller anmeldes til kommunen i Herlev?", "Nej. Kommunen skriver, at etableringen af solfangere eller solceller på almindelige villaer ikke skal anmeldes. Du skal dog sørge for, at BBR er korrekt, når du fx udskifter tagmateriale eller bygger nyt.", ["her_sol", "her_bygg"]),
+    ("Hvordan søger jeg dispensation fra en lokalplan i Herlev?", "Hvis du alene har brug for en dispensation, sender du en mail med en begrundet ansøgning til byg@herlev.dk. En dispensation skal som hovedregel i naboorientering, før der kan træffes afgørelse, og det forlænger ofte sagsbehandlingen.", ["her_bygg"]),
+    ("Hvordan kommer jeg i kontakt med Team Byg?", "Team Byg på Herlev Hovedgade 110 kan kontaktes på 44 52 64 57 eller byg@herlev.dk. Der er kun åbent for personligt fremmøde efter aftale, og åbningstiderne er mandag, tirsdag og fredag kl. 9-14.", ["her_bygg"]),
+  ],
+}
+FV_PAGE["herlev"] = {
+  "kw": "fjernvarme herlev / vestforbrænding fjernvarme herlev pris 2026 / varmepumpe herlev",
+  "evidence": "Vestforbrændings takstblad 2026, siden om fjernvarme i Herlev, nyheden om anden etape og fjernvarmedeklaration 2025, Herlev Kommunes varmeplan samt Forsyningstilsynets prisstatistik jan. 2026 (tjekket 30/11 2026).",
+  "intro": "Naturgas er stadig den største varmekilde i Herlev Kommune (52,5 %), mens 31 % af de beboede parcel- og rækkehuse har fjernvarme. Nettet kommer fra Vestforbrænding, som graver sig gennem otte kvarterer frem mod 2030; sidst nyt er anden etape fra november 2026. Siden samler priser, kvarterer og regnestykket mod en varmepumpe.",
+  "status": [
+    ("<strong>Hvad regningen består af:</strong> en fast del på 329,20 kr. pr. MWh op til 799 MWh, som Vestforbrænding beregner ud fra en forbrugsprognose, og en variabel del på 526,19 kr. pr. MWh med affaldsvarmeafgiften indregnet. Alle takster er med moms og gælder 2026. Et standardhus på 18,1 MWh lander på cirka 15.482 kr. årligt.", ["vfh_pris", "ft_pris"]),
+    ("<strong>Hvis du vil kobles på:</strong> kampagnepris på stikledningen er 15.000 kr. i dag mod listeprisen på 45.000 kr. (op til 50 m fra skel, 2.500 kr. pr. ekstra meter, inkl. moms). Prisen stiger til 65.000 kr. fra nytår 2027. Unitten kan lejes som abonnement.", ["vfh_pris"]),
+    ("<strong>Tidsplan pr. område:</strong> Hjortespring Øst (2025-2026), Hjortespring Vest (2026-2027), Tvedvangen Syd (2026-2028), Tvedvangen Nord (2027-2028), Musikkvarteret (2027-2029), Gammelgårdsvej (2028), Skinderskov (2029) og Hækmosen (2029-2030).", ["vfh_herlev"]),
+    ("<strong>Nyt i november:</strong> mandag den 23. november 2026 gik Vestforbrænding og entreprenøren NCC i gang med etape 2. Her skal 1.700 kunder have et tilbud, og de første gravemaskiner kommer til Musikkvarteret/Eventyrkvarteret. Etape 1 er ifølge planen færdig i 2028.", ["vfh_etape2"]),
+    ("<strong>Varmekilder:</strong> i den reviderede deklaration for 2025 udgør bioaffald 40,4 % og fossilt affald 35,9 % af energien, resten er naturgas (14,7 %), el (7,0 %) og gasolie (2,1 %). Vedvarende andel: 83,2 %. Energistyrelsen placerer varmen i gul kategori.", ["vfh_dekl"]),
+  ],
+  "local_take": "Med 15.482 kr. for standardhuset ligger Herlev 1.471 kr. under landsgennemsnittet på 16.953 kr. i Forsyningstilsynets januartal. Sidder der fjernvarme i huset, er der sjældent økonomi i at skifte. Fyrer du med gas, er første skridt at se, om din vej står på Vestforbrændings liste over kvarterer: gør den det, så vent med at bestille og få fjernvarmetilbuddet med i sammenligningen; gør den ikke, er en varmepumpe det oplagte næste valg.",
+  "contact": ("Vestforbrænding", "44 85 70 00 · vestfor@vestfor.dk", "vfh_dekl"),
+  "faq": [
+    ("Hvad koster fjernvarme i Herlev i 2026?", "Cirka 15.482 kr. om året for et standardhus (130 m², 18,1 MWh) efter Forsyningstilsynets januartal. Det dækker en fast pris på 329,20 kr. og en variabel pris på 526,19 kr. pr. MWh med moms.", ["vfh_pris", "ft_pris"]),
+    ("Hvornår kan jeg få fjernvarme i Herlev?", "Det afgøres af kvarteret. Otte områder er sat på en tidsplan mellem 2025 og 2030, og i anden etape får 1.700 kunder tilbuddet. Find din adresse på Vestforbrændings kort, og meld interesse, hvis den er med.", ["vfh_herlev", "vfh_etape2"]),
+    ("Hvad koster det at blive tilsluttet fjernvarme i Herlev?", "Stikledningen er sat til 15.000 kr. i kampagneperioden (ellers 45.000 kr. for de første 50 meter fra skel), og fra 2027 stiger prisen til 65.000 kr. Er afstanden længere, koster hver ekstra meter 2.500 kr. Selve unitten kommer oveni.", ["vfh_pris"]),
+  ],
+}

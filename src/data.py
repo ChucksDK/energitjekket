@@ -2477,3 +2477,80 @@ CONTACTS["taastrup"] = {
   "vp": [("Høje Taastrup Fjernvarme", "43 55 30 10 · htf@htf.dk", "htf_takst")],
 }
 
+# ---------- daglig by-rutine 30. nov. 2026: Hillerød (DK2, Hillerød Kommune, vp_page True) og Herlev (DK2, Herlev Kommune, vp_page True) ----------
+S.update({
+ "hil_sol": ("Hillerød Kommune: Nye energiløsninger – sol, vind og jordvarme (læst 30/11 2026)", "https://www.hillerod.dk/service-og-selvbetjening/byggeri/sog-byggetilladelse/nye-energilosninger-sol-vind-og-jordvarme/"),
+ "hil_trin1": ("Hillerød Kommune: Trin 1 – inden du søger byggetilladelse (læst 30/11 2026)", "https://www.hillerod.dk/service-og-selvbetjening/byggeri/sog-byggetilladelse/trin-1-for-du-soger-byggetilladelse/"),
+ "hil_gebyr": ("Hillerød Kommune: Gebyr for byggesagsbehandling og sagsbehandlingstid (læst 30/11 2026)", "https://www.hillerod.dk/service-og-selvbetjening/byggeri/gebyr-for-byggesagsbehandling-sagsbehandlingstid/"),
+ "hf_takst": ("Hillerød Forsyning: Priser og takster 2026 (læst 30/11 2026)", "https://hfors.dk/selvbetjening/priser-takster-2026"),
+ "hf_pris": ("Hillerød Forsyning: Hillerød Forsyning sænker prisen på fjernvarme (11/12 2025)", "https://hfors.dk/nyheder/hilleroed-forsyning-saenker-prisen-paa-fjernvarme"),
+ "hf_fv": ("Hillerød Forsyning: Fjernvarme i Hillerød (læst 30/11 2026)", "https://hfors.dk/varme/fjernvarme-hilleroed"),
+ "hf_central": ("Hillerød Forsyning: Varmecentraler i Hillerød (læst 30/11 2026)", "https://hfors.dk/varme/fjernvarme-hilleroed/varmecentraler-hilleroed"),
+ "hf_dekl": ("Hillerød Varme A/S: Fjernvarmedeklaration 2025 (PDF, læst 30/11 2026)", "https://hfors.dk/files/media/document/Fjernvarmedeklaration%202025%20-%20Hiller%C3%B8d%20Varme%20A_S.pdf"),
+ "hf_stop": ("Hillerød Forsyning: Går ikke videre med fjernvarme i fem byområder (19/10 2026)", "https://hfors.dk/nyheder/hilleroed-forsyning-gaar-ikke-videre-med-fjernvarme-fem-byomraader"),
+ "her_sol": ("Herlev Kommune: Regler for solfangere og solceller (læst 30/11 2026)", "https://herlev.dk/borger/bolig-og-byggeri/regler-for-solfangere-og-solceller"),
+ "her_bygg": ("Herlev Kommune: Byggeri – byggetilladelse, gebyrer og sagsbehandlingstid (læst 30/11 2026)", "https://herlev.dk/borger/bolig-og-byggeri/byggeri"),
+ "her_varme": ("Herlev Kommune: Varmeplan (læst 30/11 2026)", "https://herlev.dk/borger/natur-klima-og-miljoe/klima-og-energi/varmeplan"),
+ "vfh_herlev": ("Vestforbrænding: Fjernvarme i Herlev – udbygning i de kommende år (læst 30/11 2026)", "https://vestfor.dk/privat/fjernvarme/fjernvarme-herlev-kommune"),
+ "vfh_pris": ("Vestforbrænding: Priser og gebyrer – takstblad 2026 (læst 30/11 2026)", "https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer"),
+ "vfh_etape2": ("Vestforbrænding: Nu starter anden etape af varmeplan 2030 i Herlev (23/11 2026)", "https://vestfor.dk/bliv-klogere/nyheder/nyhedsoverblik/anden-etape-varmeplan-2030-herlev"),
+ "vfh_dekl": ("Vestforbrænding: Fjernvarmedeklaration 2025 – fjernvarme til eget net (rev. 18/6 2026, PDF, læst 30/11 2026)", "https://cms.vestfor.dk/media/zuvl5jy2/vestforbraending-fjernvarmedeklaration-eget-net-2025.pdf"),
+})
+CITIES["hilleroed"] = {
+  "name": "Hillerød", "kommune": "Hillerød Kommune", "updated": ("30. november 2026", "2026-11-30"),
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Hillerød: på taget af et enfamiliehus kræver anlægget ikke byggetilladelse, hvis det ligger parallelt med tagfladen og overholder lokalplanen, men en byggesag koster 1.024 kr. i timen og tager mindst 80 dage. Her er reglerne, tallene for husene og vejen til tilbud.",
+  "sol_facts": [
+    ("Du skal <strong>ikke have byggetilladelse</strong> til solceller på taget af dit enfamiliehus, sommerhus, udhus eller din carport, hvis anlægget ligger parallelt med tagfladen, overholder byggeretten og ikke strider mod lokalplanens krav til glansgrad, refleksioner og materialer.", ["hil_sol"]),
+    ("Du skal søge byggetilladelse, hvis anlægget står frit på terræn, ikke overholder byggeretten, sidder på en landbrugs- eller erhvervsbygning og ændrer statikken, eller hvis lasten på taget øges med mere end 5 % i forhold til den godkendte konstruktion. Solceller på terræn kræver desuden landzonetilladelse.", ["hil_sol"]),
+    ("Kommunen skriver, at du ikke kan forvente dispensation, hvis bygningen er <strong>fredet eller bevaringsværdig</strong>, eller hvis lokalplanen forbyder solceller. Slå din adresse op i kommunens lokalplanportal, før du bestiller.", ["hil_sol"]),
+    ("Når en byggesag er nødvendig, opkræver kommunen <strong>1.024 kr. pr. time</strong> i 2026, i to omgange: efter tilladelsen og ved afslutningen. Den aktuelle gennemsnitlige sagsbehandlingstid for enfamiliehuse, rækkehuse og dobbelthuse er minimum 80 dage, og den første forhåndsdialog er uden gebyr.", ["hil_gebyr", "hil_trin1"]),
+  ],
+  "sol_faq": [
+    ("Skal man søge byggetilladelse til solceller i Hillerød?", "Ikke på taget af et enfamiliehus, sommerhus, udhus eller en carport, hvis anlægget ligger parallelt med taget, overholder byggeretten og ikke strider mod lokalplanen. Byggetilladelse kræves til anlæg på terræn, anlæg der ikke overholder byggeretten, og visse anlæg på erhvervs- og landbrugsbygninger; terrænanlæg kræver også landzonetilladelse.", ["hil_sol"]),
+    ("Hvad koster en byggesag i Hillerød Kommune?", "Kommunen opkræver 1.024 kr. pr. time for sagsbehandlingen i 2026, fordelt på to fakturaer. Det første forhåndsdialogmøde er gratis. Sagsbehandlingstiden for enfamiliehuse er minimum 80 dage.", ["hil_gebyr", "hil_trin1"]),
+  ],
+  "vp_intro": "Varmepumpe i Hillerød: 57 % af parcel- og rækkehusene i Hillerød Kommune har fjernvarme, og næsten lige så mange har varmepumpe som naturgas. Hillerød Forsyning har droppet fjernvarmen i fem byområder, så andre varmeløsninger er igen relevante dér. Her er status, priser og regler.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 57 % af de beboede parcel- og rækkehuse i Hillerød Kommune fjernvarme, 14 % naturgas og 14 % varmepumpe, mens 8 % har elvarme. Tallene gælder hele kommunen, ikke kun selve Hillerød.", ["dst_bol102"]),
+    ("<strong>Fem områder uden fjernvarme:</strong> Hillerød Forsyning har besluttet ikke at gå videre med fjernvarme i Nørre Herlev/Brødeskov, Ny Harløse, Gadevang, Salpetermosen og Sønder Strødam og indstiller, at projektforslagene ophæves. Boligejerne kan så igen søge tilskud til fx en varmepumpe, hvis kommunen godkender indstillingen.", ["hf_stop"]),
+    ("<strong>Udbygning i Ny Hammersholt:</strong> fra april og frem til begyndelsen af 2027 kobles 55 husstande på nettet, og yderligere to veje med 19 tilmeldte husstande følger i foråret 2027.", ["hf_stop"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Hillerød Kommune?", "I Hillerød by, Skævinge, Gørløse, Meløse, St. Lyngby og dele af Ny Hammersholt leverer Hillerød Forsyning fjernvarme, og udbygningen fortsætter i Ny Hammersholt. I Nørre Herlev/Brødeskov, Ny Harløse, Gadevang, Salpetermosen og Sønder Strødam går forsyningen ikke videre. Spørg kundeservice på 48 23 10 00, om din adresse kan tilsluttes.", ["hf_fv", "hf_stop"]),
+    ("Kan jeg få tilskud til varmepumpe, hvis fjernvarmen er droppet?", "Ifølge Hillerød Forsyning kan boligejerne i de fem byområder igen søge tilskud til andre varmeløsninger som en varmepumpe, hvis Hillerød Kommune godkender, at projektforslagene ophæves. Tjek status hos kommunen, før du bestiller.", ["hf_stop"]),
+  ],
+}
+CITIES["hilleroed"]["reg_title"] = "Solceller Hillerød: regler og byggetilladelse | Energitjekket"
+CONTACTS["hilleroed"] = {
+  "sol": [("Hillerød Kommune, By og Miljø (Byg)", "72 32 21 29 · byg@hillerod.dk", "hil_sol")],
+  "vp": [("Hillerød Forsyning", "48 23 10 00 · kundeservice@hfors.dk", "hf_fv")],
+}
+CITIES["herlev"] = {
+  "name": "Herlev", "kommune": "Herlev Kommune", "updated": ("30. november 2026", "2026-11-30"),
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Herlev: på almindelige villaer kan anlægget som regel sættes op uden byggetilladelse og uden anmeldelse, men lokalplaner kan kræve refleksfri paneler, og over halvdelen af husene er rækkehuse. Her er reglerne, gebyret og vejen til tilbud.",
+  "sol_facts": [
+    ("<strong>Ingen byggetilladelse på almindelige villaer:</strong> solfangere og solceller kan normalt sættes op uden tilladelse og skal ikke anmeldes til kommunen. Byggetilladelse er kun aktuel, hvis anlægget påvirker konstruktionen eller ændrer højde og afstandsforhold, eller hvis det står på jorden eller på etageboliger og institutioner.", ["her_sol"]),
+    ("<strong>Lokalplan og deklaration:</strong> nogle lokalplaner indeholder bestemmelser om blanke, reflekterende eller genskinnelige materialer, og så skal du bruge refleksfri paneler med matte kanter. Inden for nogle områder kræver solcelleanlæg dispensation, som du søger ved at sende en mail med en illustration af placeringen. Spørgsmål om planbestemmelser kan sendes til byplan@herlev.dk.", ["her_sol"]),
+    ("<strong>Gebyr og tid:</strong> hvis en sag alligevel kræver behandling, opkræves gebyret efter medgået tid til en timepris på 1.047 kr. i 2026. Kommunen oplyser en sagsbehandlingstid på omkring 12-14 uger lige nu, og servicemålet for familiehuse er 40 dage.", ["her_bygg"]),
+  ],
+  "sol_faq": [
+    ("Skal man søge byggetilladelse til solceller i Herlev?", "På almindelige villaer normalt ikke, og anlægget skal heller ikke anmeldes til kommunen. Du skal søge, hvis anlægget påvirker konstruktionen eller ændrer højde og afstandsforhold, og til anlæg på jorden eller på etageboliger og institutioner. Tjek altid lokalplan og tinglyste deklarationer.", ["her_sol"]),
+    ("Hvad koster en byggesag i Herlev Kommune?", "Gebyret opkræves efter medgået tid til 1.047 kr. i timen i 2026. Kommunen oplyser en nuværende sagsbehandlingstid på omkring 12-14 uger fra alt relevant materiale er modtaget.", ["her_bygg"]),
+  ],
+  "vp_intro": "Varmepumpe i Herlev: 52,5 % af parcel- og rækkehusene i Herlev Kommune fyrer med naturgas, mens 31 % har fjernvarme og 11 % varmepumpe. Vestforbrænding udbygger fjernvarmen i flere kvarterer frem mod 2030. Her er status, priser og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik bruger 52,5 % af de beboede parcel- og rækkehuse i Herlev Kommune naturgas, 31 % har fjernvarme og 11 % varmepumpe. Herlev udgør ét byområde i statistikken, så tallene gælder både by og kommune.", ["dst_bol102", "dst_by3"]),
+    ("<strong>Fjernvarme på vej:</strong> kommunens varmeplan peger på kollektive løsninger som fjernvarme som første prioritet og på konvertering fra naturgas til fjernvarme. Varmepumper er kommunens tredje prioritet, og den advarer om elnet og støj i tæt bebyggelse, hvis mange individuelle anlæg kommer på én gang.", ["her_varme"]),
+    ("<strong>Etape 2 i gang:</strong> Vestforbrænding og NCC startede den 23. november 2026 anden etape i Herlev, hvor 1.700 husstande får tilbud om fjernvarme frem mod 2030. Første etape har kørt siden 2024 og ventes afsluttet i 2028.", ["vfh_etape2"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Herlev?", "Det afhænger af dit kvarter. Vestforbrændings oversigt viser Hjortespring Øst (2025-2026), Hjortespring Vest (2026-2027), Tvedvangen Syd (2026-2028), Tvedvangen Nord (2027-2028), Musikkvarteret (2027-2029), Gammelgårdsvej (2028), Skinderskov (2029) og Hækmosen (2029-2030). Slå din adresse op på kortet hos Vestforbrænding.", ["vfh_herlev"]),
+    ("Er en varmepumpe en god idé i Herlev, hvis fjernvarmen kommer?", "Det kommer an på, hvornår dit kvarter er med i udbygningen. Står dit område på Vestforbrændings tidsplan, bør du sammenligne fjernvarmeprisen med en varmepumpe, før du investerer. Står det ikke på planen, er en varmepumpe stadig et reelt alternativ til naturgas.", ["vfh_herlev", "her_varme"]),
+  ],
+}
+CONTACTS["herlev"] = {
+  "sol": [("Herlev Kommune, Team Byg", "44 52 64 57 · byg@herlev.dk", "her_bygg")],
+  "vp": [("Vestforbrænding", "44 85 70 00 · vestfor@vestfor.dk", "vfh_dekl")],
+}
