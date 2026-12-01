@@ -56,6 +56,16 @@
       "source": "/varmepumpe/frederiksberg/",
       "destination": "/varmepumpe/frederiksberg/fjernvarme-eller-varmepumpe/",
       "permanent": false
+    },
+    {
+      "source": "/varmepumpe/albertslund",
+      "destination": "/varmepumpe/albertslund/fjernvarme-eller-varmepumpe/",
+      "permanent": false
+    },
+    {
+      "source": "/varmepumpe/albertslund/",
+      "destination": "/varmepumpe/albertslund/fjernvarme-eller-varmepumpe/",
+      "permanent": false
     }
   ],
   "headers": [

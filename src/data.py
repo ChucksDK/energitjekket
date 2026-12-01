@@ -2554,3 +2554,87 @@ CONTACTS["herlev"] = {
   "sol": [("Herlev Kommune, Team Byg", "44 52 64 57 · byg@herlev.dk", "her_bygg")],
   "vp": [("Vestforbrænding", "44 85 70 00 · vestfor@vestfor.dk", "vfh_dekl")],
 }
+
+# ---------- daglig by-rutine 1. dec. 2026: Albertslund (DK2, Albertslund Kommune, vp_page False) og Glostrup (DK2, Glostrup Kommune, vp_page True) ----------
+S.update({
+ "bge_sol": ("Byggeri og energi: Guide til solcelleanlæg i 5 trin (sidst opdateret oktober 2026, læst 1/12 2026)", "https://byggeriogenergi.dk/materialer/guide-solcelleanlaeg-fra-z"),
+ "alb_bygg": ("Albertslund Kommune: Skal du bygge? – byggetilladelse, gebyr og sagsbehandlingstid (læst 1/12 2026)", "https://albertslund.dk/by-og-bolig/byggeri/skal-du-bygge"),
+ "alb_bbr": ("Albertslund Kommune: Bygnings- og boligregistret (BBR) (læst 1/12 2026)", "https://albertslund.dk/by-og-bolig/byggeri/bygnings-og-boligregistret-bbr"),
+ "alb_lp410": ("Albertslund Kommune: Lokalplan 4.10 Rækkehuse i Albertslund Syd (PDF, læst 1/12 2026)", "http://xn--va4rkke-pxa.dk/wp-content/uploads/2025/11/lokalplan-for-raekkehusene-i-Syd.pdf"),
+ "alb_di": ("DI Byggeri: Store forskelle i kommunernes byggesagsbehandlingstider (6/3 2026)", "https://via.ritzau.dk/pressemeddelelse/14823616/store-forskelle-i-kommunernes-byggesagsbehandlingstider?lang=da&publisherId=13560661"),
+ "alb_fv26": ("Albertslund Forsyning: Fjernvarmetakster 2026 (PDF, læst 1/12 2026)", "https://forsyning.albertslund.dk/media/tz1igz2x/fjernvarmetakster-2026_v2.pdf"),
+ "alb_fv27": ("Albertslund Forsyning: Fjernvarmetakster 2027 (PDF, læst 1/12 2026)", "https://forsyning.albertslund.dk/media/2lojeotl/fjernvarmetakster-2027_v1.pdf"),
+ "alb_dekl": ("Albertslund Forsyning: Fjernvarmedeklaration 2025 (PDF, læst 1/12 2026)", "https://forsyning.albertslund.dk/media/4wzfaf0v/fjernvarmedeklaration-2025-for-albertslund-forsyning-11.pdf"),
+ "alb_lt": ("Albertslund Forsyning: Lavtemperaturfjernvarme (læst 1/12 2026)", "https://forsyning.albertslund.dk/fjernvarme/lavtemperaturfjernvarme"),
+ "alb_vp": ("Albertslund Kommune: Varmeplan 2022 (PDF, læst 1/12 2026)", "https://albertslund.dk/media/g45l2pba/varmeplan-2022-for-albertslund-kommune_endelig-version.pdf"),
+ "alb_fv": ("Albertslund Forsyning: Takster og bestemmelser – kontakt (læst 1/12 2026)", "https://forsyning.albertslund.dk/fjernvarme/takster-og-bestemmelser"),
+ "glo_sol": ("Glostrup Kommune: Solenergianlæg – byggeri (læst 1/12 2026)", "https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/solenergianlaeg"),
+ "glo_sol2": ("Glostrup Kommune: Solenergi – retningslinjer og anbefalinger (læst 1/12 2026)", "https://www.glostrup.dk/borger/miljoe-energi-og-affald/varme-og-energi/solenergi-"),
+ "glo_gebyr": ("Glostrup Kommune: Byggesagsbehandling og gebyr (læst 1/12 2026)", "https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/byggesagsbehandling-og-gebyr"),
+ "glo_fv_pris": ("Glostrup Forsyning: Fjernvarmepris 2026 – prisen holder sig stabil (26/11 2025)", "https://glostrupforsyning.dk/nyheder/fjernvarmepris-2026-prisen-holder-sig-stabil"),
+ "glo_fv_tid": ("Glostrup Forsyning: Tidsplan og kort – udbygning af fjernvarmen (læst 1/12 2026)", "https://glostrupforsyning.dk/varme/faa-fjernvarme-glostrup/tidsplan-kort-se-her-hvornaar-vi-kommer-til-dit-omraade"),
+ "glo_fv_status": ("Glostrup Forsyning: Status på tilmeldinger (læst 1/12 2026)", "https://glostrupforsyning.dk/varme/faa-fjernvarme-glostrup/status-paa-tilmeldinger"),
+ "glo_fv_plus": ("Glostrup Forsyning: PLUS og BASIS (læst 1/12 2026)", "https://glostrupforsyning.dk/varme/faa-fjernvarme-glostrup/plus-basis"),
+ "glo_dekl": ("Glostrup Forsyning: Fjernvarmedeklaration 2025 (PDF, læst 1/12 2026)", "https://glostrupforsyning.dk/files/media/document/Fjernvarmedeklaration%202025%20for%20Glostrup%20Forsyning%201.0.pdf"),
+ "glo_veks": ("Glostrup Forsyning: Fjernvarmedeklaration og grønne omstillingsplaner – VEKS leverer (læst 1/12 2026)", "https://glostrupforsyning.dk/varme/fjernvarmedeklaration-groenne-omstillingsplaner"),
+})
+CITIES["albertslund"] = {
+  "name": "Albertslund", "kommune": "Albertslund Kommune", "updated": ("1. december 2026", "2026-12-01"),
+  "vp_page": False, "price_area": "DK2",
+  "reg_title": "Solceller Albertslund: regler og byggetilladelse | Energitjekket",
+  "fv_title": "Fjernvarme eller varmepumpe i Albertslund? 2026 | Energitjekket",
+  "sol_intro": "Solceller i Albertslund: næsten otte ud af ti parcel- og rækkehuse er rækkehuse, og tre ud af fire er fra 1960'erne og 70'erne, så lokalplan og grundejerforening betyder ofte mere end byggeloven. Her er reglerne, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Hovedreglen:</strong> man behøver som udgangspunkt ikke byggetilladelse til solceller på et tag, men der er undtagelser, fx anlæg på stativ, anlæg der ændrer tagkonstruktionen, anlæg på jord og anlæg på etageboliger og erhvervsbygninger. Albertslund Kommunes byggeside nævner ikke solceller særskilt, men kræver, at du overholder lokalplanen og bygningsreglementet.", ["bge_sol", "alb_bygg"]),
+    ("<strong>Albertslund Syd:</strong> lokalplan 4.10 for rækkehusene i området siger, at der kan etableres solcelle- og solfangeranlæg på alle tage, og at tagene kun må dækkes med sort, plant tagmateriale som tagpap eller med begrønnede tage. Slå din egen adresse op i kommunens lokalplansøger, for andre områder har andre planer.", ["alb_lp410"]),
+    ("<strong>Gebyr:</strong> byggesager afregnes efter medgået tid til 600 kr. i timen, med ét gebyr ved tilladelsen og ét ved afslutningen. Første forhåndsdialog er gratis.", ["alb_bygg"]),
+    ("<strong>Tid:</strong> kommunen sigter mod at begynde sagsbehandlingen inden for 9 uger og afgøre sagen typisk inden for 4 uger efter, at materialet er komplet. En dispensation kan forlænge forløbet med op til 4 måneder, og DI Byggeri opgjorde den gennemsnitlige byggesagstid til 145 dage i 2025 mod 69 dage året før.", ["alb_bygg", "alb_di"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Albertslund?", "Som udgangspunkt ikke til solceller, der ligger på tagfladen, men du skal altid overholde lokalplanen og bygningsreglementet. Byggetilladelse kræves bl.a. til anlæg på stativ, på terræn eller med ændring af tagkonstruktionen, og det bliver typisk en sag, hvis anlægget ikke overholder byggeretten.", ["bge_sol", "alb_bygg"]),
+    ("Hvad koster en byggesag i Albertslund Kommune?", "Kommunen afregner efter medgået tid til 600 kr. pr. time og opkræver gebyr både ved byggetilladelsen og ved sagens afslutning. Det er derfor ikke muligt at oplyse det samlede gebyr, før sagen er afsluttet.", ["alb_bygg"]),
+    ("Skal solceller registreres i BBR i Albertslund?", "Ja, som ejer har du pligt til at rette BBR-oplysningerne, når du ændrer på bygningerne. Kommunen henviser til selvbetjeningsløsningen til BBR-rettelser.", ["alb_bbr"]),
+  ],
+  "vp_intro": "Varmepumpe i Albertslund: 98 % af parcel- og rækkehusene i Albertslund Kommune har fjernvarme, og kun 48 huse har varmepumpe. Her er priserne, varmekilderne og regnestykket for de få, der står uden fjernvarme.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 98 % af de beboede parcel- og rækkehuse i Albertslund Kommune fjernvarme. Kun 10 huse bruger naturgas, og 48 har varmepumpe.", ["dst_bol102"]),
+    ("<strong>Varmeplanen:</strong> kommunen skriver, at den ikke kan pålægge tilslutningspligt til nye fjernvarmeområder, og at den i områder uden fjernvarme anbefaler en grøn individuel løsning som en varmepumpe.", ["alb_vp"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få varmepumpe i stedet for fjernvarme i Albertslund?", "Det kan lade sig gøre, men har du fjernvarmestik, betaler du de faste takster, selv om du ikke aftager varme, og udtræden kræver 18 måneders varsel ifølge Albertslund Forsynings takstblad for 2027. Regn derfor på hele økonomien, før du beslutter dig.", ["alb_fv27"]),
+  ],
+}
+CONTACTS["albertslund"] = {
+  "sol": [("Albertslund Kommune, byggesag", "43 68 68 68 · byggesag@albertslund.dk", "alb_bygg")],
+  "vp": [("Albertslund Forsyning", "43 68 68 88 · forsyning@albertslund.dk", "alb_fv")],
+}
+CITIES["glostrup"] = {
+  "name": "Glostrup", "kommune": "Glostrup Kommune", "updated": ("1. december 2026", "2026-12-01"),
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Glostrup: på enfamiliehuse, dobbelthuse og rækkehuse kræver anlægget som udgangspunkt ikke byggetilladelse, men det skal indberettes til BBR, holde 2,5 meter til skel og overholde lokalplanen. Her er reglerne, gebyret og vejen til tilbud.",
+  "sol_facts": [
+    ("<strong>Som udgangspunkt ingen byggetilladelse</strong> til solceller, solpaneler og solfangere på enfamiliehuse, dobbelthuse og rækkehuse. Du skal søge, hvis anlægget står på terræn, belaster de bærende konstruktioner, påvirker brandsikkerheden eller overskrider byggeretten.", ["glo_sol", "glo_sol2"]),
+    ("<strong>Afstand og BBR:</strong> anlægget skal altid stå mindst 2,5 meter fra skel, og uanset om du skal have tilladelse, skal du indberette effekt i kW, areal, fabrikat, opførelsesår og en situationsplan til BBR på bbr@glostrup.dk eller bbr.dk/ret.", ["glo_sol"]),
+    ("<strong>Lokalplan og retningslinjer:</strong> kommunen har retningslinjer for solanlæg, som er skrevet ind i visse lokalplaner og dér gælder som regler. Kommunen anbefaler antirefleksbehandling og lægger i en dispensationssag vægt på, at anlægget ikke generer naboer.", ["glo_sol", "glo_sol2"]),
+    ("<strong>Gebyr og tid:</strong> en byggetilladelse til fx et enfamiliehus koster et fast gebyr på 1.210 kr., som opkræves ved afgørelsen. Kommunen oplyser ca. 5-6 uger for byggetilladelser og 6-12 uger for dispensationer, regnet fra komplet materiale.", ["glo_gebyr"]),
+  ],
+  "sol_faq": [
+    ("Skal man søge byggetilladelse til solceller i Glostrup?", "Som udgangspunkt ikke på enfamiliehuse, dobbelthuse og rækkehuse. Du skal søge til anlæg på terræn, anlæg der belaster de bærende konstruktioner eller påvirker brandsikkerheden, og anlæg der overskrider byggeretten. Anlægget skal under alle omstændigheder indberettes til BBR.", ["glo_sol", "glo_sol2"]),
+    ("Hvad koster en byggesag i Glostrup Kommune?", "Kommunen opkræver et fast gebyr på 1.210 kr. pr. byggetilladelse til bl.a. enfamiliehuse og rækkehuse, og gebyret opkræves, når afgørelsen udstedes. Der opkræves ét gebyr pr. sag.", ["glo_gebyr"]),
+    ("Hvordan søger jeg dispensation fra en lokalplan i Glostrup?", "Du søger via Byg og Miljø og vælger ansøgningstypen 'Planmæssig forespørgsel'. Kommunen kan ikke på forhånd sige, om der gives dispensation, og oplyser ca. 6-12 ugers sagsbehandling.", ["glo_sol", "glo_gebyr"]),
+  ],
+  "vp_intro": "Varmepumpe i Glostrup: 45 % af parcel- og rækkehusene i Glostrup Kommune fyrer med naturgas, 40 % har fjernvarme, og kun 8 % har varmepumpe. Glostrup Forsyning udbygger fjernvarmen til 2.700 ejendomme frem mod 2027. Her er status, priser og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik bruger 45 % af de beboede parcel- og rækkehuse i Glostrup Kommune naturgas, 40 % har fjernvarme og 8 % varmepumpe, mens 4 % har elvarme og 3 % oliefyr.", ["dst_bol102"]),
+    ("<strong>Fjernvarme på vej:</strong> udvidelsen af fjernvarmeområdet omfatter 2.700 ejendomme i Glostrup, de første fik fjernvarme i 2022, og projektet løber frem mod 2027. I hvert udbygningsområde skal mindst 40 % have underskrevet en kundeaftale, før arbejdet går i gang.", ["glo_fv_tid", "glo_fv_status"]),
+    ("<strong>Syd for jernbanen</strong> kan du få fjernvarme fra Brøndby Fjernvarme, som du skal henvende dig til direkte.", ["glo_fv_tid"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Glostrup?", "Det afhænger af din adresse. Glostrup Forsyning udbygger fjernvarmen til de dele af kommunen, der ikke har rør i jorden, frem til og med 2027, og du kan tilmelde dig, hvis din bolig ligger i et udvidelsesområde. Syd for jernbanen skal du kontakte Brøndby Fjernvarme.", ["glo_fv_tid"]),
+    ("Er en varmepumpe en god idé i Glostrup, hvis fjernvarmen er på vej?", "Det kommer an på, hvornår dit område står for tur. Ligger din adresse i et udvidelsesområde, bør du sammenligne fjernvarmetilbuddet med en varmepumpe, før du bestiller. Ligger den uden for planen, er en varmepumpe et reelt alternativ til naturgas.", ["glo_fv_tid", "glo_fv_plus"]),
+  ],
+}
+CONTACTS["glostrup"] = {
+  "sol": [("Glostrup Kommune, Byg", "43 23 61 71 · byg@glostrup.dk", "glo_sol")],
+  "vp": [("Glostrup Forsyning", "43 20 80 20 · forsyning@glostrupforsyning.dk", "glo_fv_pris")],
+}

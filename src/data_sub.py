@@ -3341,3 +3341,95 @@ FV_PAGE["herlev"] = {
     ("Hvad koster det at blive tilsluttet fjernvarme i Herlev?", "Stikledningen er sat til 15.000 kr. i kampagneperioden (ellers 45.000 kr. for de første 50 meter fra skel), og fra 2027 stiger prisen til 65.000 kr. Er afstanden længere, koster hver ekstra meter 2.500 kr. Selve unitten kommer oveni.", ["vfh_pris"]),
   ],
 }
+
+FV_PRICES["albertslund"] = [("Albertslund Varmeværk", "2620", "21.986", "914")]
+SOL_REG["albertslund"] = {
+  "kw": "solceller albertslund / byggetilladelse solceller albertslund kommune / lokalplan solceller albertslund",
+  "evidence": "Albertslund Kommunes sider om byggeri, gebyr og sagsbehandlingstid og om BBR, lokalplan 4.10 for rækkehusene i Albertslund Syd, DI Byggeris opgørelse af sagsbehandlingstider samt Byggeri og energis guide til solcelleanlæg (tjekket 1/12 2026).",
+  "intro": "Albertslund Kommune har ingen særskilt solcelleside, så reglerne bygger på bygningsreglementet og din lokalplan. Her er hvornår du skal søge, hvad lokalplan 4.10 siger om rækkehusene i Albertslund Syd, og hvad en byggesag koster.",
+  "sections": [
+    ("Hvornår kræves byggetilladelse?", [
+      ("ul", [
+        ("<strong>Udgangspunkt:</strong> solceller på tagfladen kræver som regel ikke byggetilladelse, men ejeren har ansvaret for, at bygningsreglementets krav til brand, sikkerhed og afstand til skel (mindst 2,5 meter for boliger) overholdes.", ["bge_sol"]),
+        ("<strong>Fem situationer med krav om tilladelse:</strong> anlæg på stativ på taget, anlæg der kræver ændring af tagkonstruktionen, anlæg på jorden, fritstående anlæg på jorden i sommerhusområder, der ikke overholder afstandskravet, og anlæg på bygninger som erhvervsbygninger, skoler og etageboliger.", ["bge_sol"]),
+        ("<strong>BBR:</strong> ændrer du på bygningerne, har du som ejer pligt til at rette dine BBR-oplysninger.", ["alb_bbr"]),
+      ]),
+    ]),
+    ("Lokalplan og rækkehuse", [
+      ("p", "Kommunen minder om, at en lokalplan kan indeholde andre regler end bygningsreglementet, og du kan finde den gældende plan for din adresse i kommunens lokalplansøger. For rækkehusene i Albertslund Syd angiver lokalplan 4.10, at der kan etableres solcelle- og solfangeranlæg på alle tage, at tagene kun må dækkes med sort, plant tagmateriale som tagpap eller begrønnede tage, og at tage på carporte og affaldsskure kan bestå af solfangerpaneler eller være begrønnede. Bor du i en anden bebyggelse, skal du læse den lokalplan eller deklaration, der gælder dér.", ["alb_bygg", "alb_lp410", "bge_sol"]),
+    ]),
+    ("Gebyr og sagsbehandlingstid", [
+      ("p", "Byggesagsgebyret udregnes efter medgået tid til 600 kr. i timen, og der opkræves ét gebyr ved byggetilladelsen og ét ved sagens afslutning. Kommunen bestræber sig på at begynde sagsbehandlingen inden for 9 uger og træffe afgørelse typisk inden for 4 uger efter, at den har det nødvendige materiale, og en dispensation kan forlænge behandlingen med op til 4 måneder. DI Byggeri opgjorde den gennemsnitlige byggesagstid i Albertslund til 145 dage i 2025 mod 69 dage året før.", ["alb_bygg", "alb_di"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvem kontakter jeg om byggesag i Albertslund?", "Henvendelser om byggesager og den gratis forhåndsdialog sendes til byggesag@albertslund.dk. Kommunens hovednummer er 43 68 68 68.", ["alb_bygg"]),
+    ("Må jeg sætte solceller på mit rækkehus i Albertslund Syd?", "Lokalplan 4.10 for rækkehusene i Albertslund Syd siger, at der kan etableres solcelle- og solfangeranlæg på alle tage. Tjek alligevel din grundejerforening og din egen adresse i lokalplansøgeren, før du bestiller.", ["alb_lp410", "alb_bygg"]),
+    ("Hvor lang tid tager en byggesag i Albertslund?", "Kommunen sigter mod at begynde sagsbehandlingen inden for 9 uger og afgøre sagen inden for 4 uger efter komplet materiale. Dispensation kan give op til 4 måneders forlængelse, og DI Byggeri opgjorde gennemsnittet til 145 dage i 2025.", ["alb_bygg", "alb_di"]),
+  ],
+}
+FV_PAGE["albertslund"] = {
+  "kw": "fjernvarme albertslund / albertslund forsyning fjernvarme pris 2026 / varmepumpe albertslund",
+  "evidence": "Albertslund Forsynings takstblade for 2026 og 2027, fjernvarmedeklaration 2025, siden om lavtemperaturfjernvarme, Albertslund Kommunes varmeplan 2022 samt Forsyningstilsynets prisstatistik jan. 2026 (tjekket 1/12 2026).",
+  "intro": "98 % af parcel- og rækkehusene i Albertslund Kommune har fjernvarme, men Albertslund Varmeværk lå i Forsyningstilsynets januarstatistik på 21.986 kr. for standardhuset, 5.033 kr. over landsgennemsnittet. Her er taksterne for 2026 og 2027, varmekilderne og hvad det betyder, hvis du overvejer en varmepumpe.",
+  "status": [
+    ("<strong>Pris i januar 2026:</strong> Forsyningstilsynet opgør standardhuset (130 m², 18,1 MWh) til 21.986 kr. om året inkl. moms og varmeprisen til 914 kr. pr. MWh. Prisen er 1.501 kr. (7,3 %) højere end i januar 2025 og 6.521 kr. (42,2 %) højere end i januar 2023.", ["ft_pris"]),
+    ("<strong>Takst 2026 (inkl. moms):</strong> en kW-takst på 2.469,60 kr. pr. kW om året, en målertakst på 328,93 kr. om året og en variabel varmepris, som skifter fra måned til måned, fra 1.014,26 kr. pr. MWh i januar til 716,05 kr. i juli.", ["alb_fv26"]),
+    ("<strong>Takst 2027 (inkl. moms):</strong> kW-taksten stiger til 2.521,50 kr. pr. kW, mens målertaksten falder til 260,80 kr. Varmeprisen går fra 988,28 kr. pr. MWh i januar til 638,83 kr. i august.", ["alb_fv27"]),
+    ("<strong>Varmekilder:</strong> deklarationen for 2025 viser træpiller 38,1 %, flis 26,5 %, bioaffald 17,0 %, fossilt affald 8,2 %, naturgas 4,9 %, el 2,9 %, halm 1,6 % og gasolie 0,7 %. 94 % er CO₂-neutrale brændsler, udledningen er 4,0 kg CO₂-ækvivalenter pr. GJ (11,1 med affaldets emissioner), og varmen er grøn i Energistyrelsens rangering.", ["alb_dekl"]),
+    ("<strong>Lavtemperatur:</strong> i Albertslund bliver lavtemperaturfjernvarmen 60 grader mod typisk 80 grader eller mere i traditionelle net. Forsyningen peger på, at det giver mindre energitab i rørene og passer bedst til velisolerede bygninger.", ["alb_lt"]),
+    ("<strong>Tilslutning og anlæg:</strong> nye tilslutninger betaler 42,83 kr. pr. m² nyt opvarmet areal inkl. moms, og ledningsarbejde på egen grund afregnes efter faktiske udgifter. Forsyningen tilbyder desuden en serviceordning (TAO), hvor den installerer og vedligeholder dit fjernvarmeanlæg; for private koster den 2.377,37 kr. om året plus 61,27 kr. pr. MWh i 2026.", ["alb_fv26", "alb_fv27"]),
+  ],
+  "local_take": "Fjernvarmen er næsten enerådende i Albertslund, og med 21.986 kr. er standardhuset dyrere end landsgennemsnittet på 16.953 kr. Har du allerede fjernvarmestik, betaler du de faste takster, selv om du ikke aftager varme, og udtræden kræver 18 måneders varsel ifølge 2027-takstbladet. Regn derfor hele økonomien igennem, før du overvejer en varmepumpe. For de få huse uden fjernvarme er en varmepumpe det naturlige valg, og kommunen anbefaler selv en grøn individuel løsning dér.",
+  "contact": ("Albertslund Forsyning", "43 68 68 88 · forsyning@albertslund.dk", "alb_fv"),
+  "faq": [
+    ("Hvad koster fjernvarme i Albertslund i 2026?", "Forsyningstilsynet opgør et standardhus på 130 m² med 18,1 MWh til 21.986 kr. om året inkl. moms i januar 2026. Taksten består af en kW-takst, en målertakst og en varmepris, der skifter fra måned til måned.", ["ft_pris", "alb_fv26"]),
+    ("Kan jeg melde mig ud af fjernvarmen i Albertslund?", "Takstbladet for 2027 oplyser, at udtræden af varmeforsyningen kræver 18 måneders varsel, og at ejendomme med etableret fjernvarmestik betaler de faste takster, selv om der ikke aftages fjernvarme.", ["alb_fv27"]),
+    ("Hvor kommer fjernvarmen i Albertslund fra?", "Albertslund Forsyning har købt varmen hos VEKS siden 1987, og deklarationen for 2025 viser, at træpiller (38,1 %) og flis (26,5 %) er de største kilder, efterfulgt af bioaffald (17,0 %).", ["alb_vp", "alb_dekl"]),
+  ],
+}
+FV_PRICES["glostrup"] = [("Glostrup Varme A/S", "2600", "20.998", "433")]
+SOL_REG["glostrup"] = {
+  "kw": "solceller glostrup / byggetilladelse solceller glostrup kommune / lokalplan solceller glostrup",
+  "evidence": "Glostrup Kommunes sider om solenergianlæg, solenergi og retningslinjer samt byggesagsbehandling og gebyr (tjekket 1/12 2026).",
+  "intro": "I Glostrup Kommune kræver solceller på enfamiliehuse, dobbelthuse og rækkehuse som udgangspunkt ikke byggetilladelse, men anlægget skal indberettes til BBR, overholde bygningsreglementet og lokalplanen og holde mindst 2,5 meter til skel. Her er hvad du skal tjekke, og hvad en byggesag koster.",
+  "sections": [
+    ("Hvornår skal du søge byggetilladelse?", [
+      ("ul", [
+        ("<strong>Terræn:</strong> solanlæg, der står på jorden, kræver altid byggetilladelse.", ["glo_sol", "glo_sol2"]),
+        ("<strong>Konstruktion og brand:</strong> du skal søge, hvis anlægget belaster de bærende konstruktioner (en ændring af lastvirkningen på under 5 % med uændret statik regnes ikke som en ændring) eller påvirker brandsikkerheden.", ["glo_sol", "glo_sol2"]),
+        ("<strong>Byggeret:</strong> overskrider anlægget byggeretten i BR18 kapitel 8, fx højde og byggelinjer, kræves der også tilladelse. Ansøgningen sendes via Byg og Miljø.", ["glo_sol"]),
+      ]),
+    ]),
+    ("Lokalplan, retningslinjer og BBR", [
+      ("p", "Er din ejendom omfattet af en lokalplan, byplanvedtægt eller servitut, skal anlægget leve op til kravene dér, fx om tagmaterialer, blanke og reflekterende overflader, byggelinjer og højder. Glostrup Kommune har retningslinjer for opsætning af solanlæg, som er skrevet ind i visse lokalplaner og dér er gældende regler. Kommunens anbefalinger kan læses på siden om solenergi. Kommunen anbefaler antirefleksbehandling for at undgå nabogener, og uanset om der kræves tilladelse, skal det indberettes til BBR med effekt, areal, fabrikat, opførelsesår og situationsplan.", ["glo_sol", "glo_sol2"]),
+    ]),
+    ("Gebyr og sagsbehandlingstid", [
+      ("p", "En byggetilladelse til bl.a. enfamiliehuse, dobbelthuse og rækkehuse koster et fast gebyr på 1.210 kr., som opkræves, når afgørelsen udstedes, og kommunen opkræver ét gebyr pr. sag. Kommunen oplyser ca. 5-6 uger for byggetilladelser, ca. 6-8 uger for plansager og ca. 6-12 uger for dispensationer, regnet fra et fuldt oplyst ansøgningsmateriale. Sagsbehandlingstiden øges, hvis sagen kræver dispensation eller partshøring.", ["glo_gebyr"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvem kontakter jeg om byggesag i Glostrup?", "Team Byg kan kontaktes på byg@glostrup.dk eller 43 23 61 71. Telefontiden er mandag til fredag kl. 10-12, og BBR-oplysninger sendes til bbr@glostrup.dk.", ["glo_sol", "glo_gebyr"]),
+    ("Hvad skal jeg oplyse til BBR om mit solanlæg i Glostrup?", "Effekt i kW, anlæggets areal, fabrikat, opførelsesår og en situationsplan med placeringen. Du kan indberette via bbr.dk/ret eller på mail til bbr@glostrup.dk.", ["glo_sol", "glo_sol2"]),
+    ("Hvor lang tid tager en byggesag i Glostrup?", "Kommunen oplyser ca. 5-6 uger for byggetilladelser og ca. 6-12 uger for dispensationer, regnet fra komplet materiale. Tiden kan variere henover året, og i sommerferien eller det tidlige forår kan den blive forlænget.", ["glo_gebyr"]),
+  ],
+}
+FV_PAGE["glostrup"] = {
+  "kw": "fjernvarme glostrup / glostrup forsyning fjernvarme pris 2026 / varmepumpe glostrup",
+  "evidence": "Glostrup Forsynings prisnyhed for 2026, sider om tidsplan, tilmeldinger og PLUS og BASIS, fjernvarmedeklaration 2025 samt Forsyningstilsynets prisstatistik jan. 2026 (tjekket 1/12 2026).",
+  "intro": "Gas og fjernvarme fylder tilsammen 85 % af opvarmningen i Glostrup Kommune, og fjernvarmen er på vej ud til resten af kommunen frem mod 2027. Her er priserne, de to tilslutningsmodeller PLUS og BASIS, varmekilderne og sammenligningen med en varmepumpe.",
+  "status": [
+    ("<strong>Pris i januar 2026:</strong> Forsyningstilsynet opgør standardhuset (130 m², 18,1 MWh) hos Glostrup Varme til 20.998 kr. om året inkl. moms og varmeprisen til 433 kr. pr. MWh. Forsyningen oplyser selv, at en PLUS-kunde betaler 23.638 kr. i 2026 mod 23.731 kr. i 2025. De to tal er opgjort hver for sig.", ["ft_pris", "glo_fv_pris"]),
+    ("<strong>Takst 2026 (inkl. moms):</strong> forbrugsbidraget er 120,50 kr. pr. GJ, administrationsbidraget 1.053,50 kr. om året og det faste bidrag 930,25 kr. pr. kW. PLUS-kunder betaler desuden 375 kr. pr. måned i abonnementsbidrag.", ["glo_fv_pris"]),
+    ("<strong>PLUS eller BASIS:</strong> som PLUS-kunde kan du blive tilsluttet for 0 kr., og forsyningen ejer og vedligeholder fjernvarmeanlægget; som BASIS-kunde køber og ejer du selv anlægget. Begge modeller har 13 meter stikledning inkluderet, de næste 10 meter koster 2.762 kr. pr. meter (maksimalt 27.620 kr.), og kampagneperioden giver 25.000 kr. i rabat.", ["glo_fv_plus"]),
+    ("<strong>Udbygningen:</strong> udvidelsen omfatter 2.700 ejendomme, de første fik fjernvarme i 2022, og projektet løber frem mod 2027. I hvert udbygningsområde skal mindst 40 % have underskrevet en kundeaftale, før arbejdet går i gang, og syd for jernbanen er det Brøndby Fjernvarme, du skal kontakte.", ["glo_fv_tid", "glo_fv_status"]),
+    ("<strong>Varmekilder:</strong> VEKS leverer fjernvarmen, og deklarationen for 2025 viser træpiller 37,8 %, flis 26,3 %, bioaffald 16,8 %, fossilt affald 8,1 %, naturgas 4,9 %, el 3,6 %, halm 1,6 % og gasolie 0,7 %. 94 % er CO₂-neutrale brændsler, udledningen er 3,6 kg CO₂-ækvivalenter pr. GJ (10,0 med affaldets emissioner), og varmen er grøn i Energistyrelsens rangering.", ["glo_dekl", "glo_veks"]),
+  ],
+  "local_take": "Glostrup Varmes pris er 20.998 kr. for standardhuset i Forsyningstilsynets januarstatistik, 4.045 kr. over landsgennemsnittet på 16.953 kr. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Fyrer du med gas, så find først ud af, om din adresse ligger i et udbygningsområde, og få PLUS- eller BASIS-tilbuddet med i sammenligningen; ligger den uden for planen, er en varmepumpe det naturlige alternativ til gasfyret.",
+  "contact": ("Glostrup Forsyning", "43 20 80 20 · forsyning@glostrupforsyning.dk", "glo_fv_pris"),
+  "faq": [
+    ("Hvad koster fjernvarme i Glostrup i 2026?", "Forsyningstilsynet opgør standardhuset hos Glostrup Varme til 20.998 kr. om året i januar 2026. Taksten består af et forbrugsbidrag på 120,50 kr. pr. GJ, et administrationsbidrag på 1.053,50 kr. og et fast bidrag på 930,25 kr. pr. kW, alt inkl. moms.", ["ft_pris", "glo_fv_pris"]),
+    ("Hvad er forskellen på PLUS og BASIS i Glostrup?", "Som PLUS-kunde ejer og servicerer forsyningen anlægget i dit hus, og du betaler et abonnementsbidrag. Som BASIS-kunde køber og ejer du selv anlægget og står for vedligeholdelsen. I begge tilfælde er de første 13 meter stikledning inkluderet.", ["glo_fv_plus"]),
+    ("Hvornår kan jeg få fjernvarme i Glostrup?", "Det afhænger af dit udbygningsområde: udvidelsen af fjernvarmen løber frem til og med 2027, og arbejdet går i gang, når mindst 40 % i området har underskrevet en kundeaftale. Slå din adresse op på forsyningens kort.", ["glo_fv_tid", "glo_fv_status"]),
+  ],
+}

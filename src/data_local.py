@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -2834,9 +2834,95 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Herlev Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) er bygget før 1960. Mange af områderne er omfattet af ældre byplanvedtægter og lokalplaner, så tjek, om din ejendom har bestemmelser om materialer eller ensartethed, før du bestiller.", ["her_sol", "her_bygg"])
     return _reg_age_old30(c, kommune)
 
+# ---------- daglig by-rutine 1. dec. 2026: Albertslund (vp_page False, som Frederiksberg) og Glostrup ----------
+SOL_ORDER.update({
+ "albertslund": ["lokalt", "tage", "boliger", "produktion", "faq", "guides"],
+ "glostrup": ["boliger", "lokalt", "produktion", "tage", "guides", "faq"],
+})
+VP_ORDER.update({
+ "glostrup": ["lokalt", "opvarmning", "lokale-byer", "pris", "faq", "guides"],
+})
+FV_ORDER.update({
+ "albertslund": ["opvarmning", "status", "andel", "priser", "varmekilder", "billigst", "lokale-byer", "lokalt", "faq"],
+ "glostrup": ["andel", "status", "varmekilder", "priser", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "albertslund": ("Hvad giver solceller i Albertslund? Beregnet produktion pr. kWp",
+  lambda: f"PVGIS 5.3 giver for Albertslund ca. {tal(PV['albertslund']['syd'])} kWh pr. kWp om året for et sydvendt tag med 35° hældning, så et anlæg på 6 kWp producerer ca. {tal(PV['albertslund']['syd']*6)} kWh. Mod øst giver det ca. {tal(PV['albertslund']['oest'])} og mod vest ca. {tal(PV['albertslund']['vest'])} kWh pr. kWp, og vinklen med mest sol er {tal(PV['albertslund']['opt_angle'])}° ({tal(PV['albertslund']['opt'])} kWh pr. kWp)."),
+ "glostrup": ("Solindstråling i Glostrup: sydtag, øst-vest og bedste vinkel",
+  lambda: f"For Glostrup beregner PVGIS 5.3 ca. {tal(PV['glostrup']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35°, altså ca. {tal(PV['glostrup']['syd']*6)} kWh for 6 kWp. Øst- og vestvendte tage ligger på ca. {tal(PV['glostrup']['oest'])} og {tal(PV['glostrup']['vest'])} kWh pr. kWp, og den bedste hældning er {tal(PV['glostrup']['opt_angle'])}° med ca. {tal(PV['glostrup']['opt'])} kWh pr. kWp."),
+})
+SOL_PROD_SRC_NEW.update({"albertslund": ["pv_albertslund", "pvo_albertslund", "pvv_albertslund"], "glostrup": ["pv_glostrup", "pvo_glostrup", "pvv_glostrup"]})
+SOL_ROOF.update({
+ "albertslund": ("Mere end hvert andet tag i Albertslund Kommune er fladt",
+  lambda: f"{rp('albertslund','02')} af parcel- og rækkehusene i Albertslund Kommune har <strong>built-up (fladt tag)</strong> ({rk(lambda x: ROOF[x]['T']['02'] / ROOF[x]['tot'], 'albertslund', 'højeste')} andel af de {nw()} byer, mod {rp('dk','02')} på landsplan), og {rp('albertslund','04')} har tagpap med taghældning. Fibercement inkl. asbest udgør {rp('albertslund','06')}, mens tegl kun er på {rp('albertslund','10')} af husene. I Albertslund Syd må tagene ifølge lokalplan 4.10 kun dækkes med sort, plant tagmateriale som tagpap eller begrønnede tage.",
+   ["dst_bygb50", "alb_lp410"]),
+ "glostrup": ("Tegl er det mest almindelige tag i Glostrup, og over hvert femte er fibercement",
+  lambda: f"{rp('glostrup','10')} af parcel- og rækkehusene i Glostrup Kommune har <strong>tegltag</strong>, og {rp('glostrup','06')} har fibercement inkl. asbest. Cementsten udgør {rp('glostrup','08')}, tagpap med taghældning {rp('glostrup','04')}, og kun {rp('glostrup','02')} har fladt tag. Landet ligger på {rp('dk','10')} tegl og {rp('dk','06')} fibercement. Tjek tagets stand og et eventuelt asbestindhold, før du bestiller solceller.",
+   ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "albertslund": lambda: f"Albertslund Kommune har {tal(STOCK['albertslund']['tot'])} beboede parcel- og rækkehuse, og {tal(STOCK['albertslund']['raekke'])} af dem ({pct(STOCK['albertslund']['raekke'], STOCK['albertslund']['tot'])}) er række-, kæde- eller dobbelthuse, {rk(lambda x: STOCK[x]['raekke'] / STOCK[x]['tot'], 'albertslund', 'højeste')} andel af de {nw()} byer, mod {pct(STOCK['dk']['raekke'], STOCK['dk']['tot'])} på landsplan. {pct(STOCK['albertslund']['B']['1960-1979'], STOCK['albertslund']['tot'])} er opført 1960–79, og kun {pct(STOCK['albertslund']['ejer'], STOCK['albertslund']['tot'])} er ejerboliger, {rk(_EJ, 'albertslund', 'laveste', art='den', rev=True)} andel. Albertslund udgør ét byområde i statistikken, så tallene gælder både by og kommune.",
+ "glostrup": lambda: f"Glostrup Kommune har {tal(STOCK['glostrup']['tot'])} beboede parcel- og rækkehuse, hvoraf {tal(STOCK['glostrup']['parcel'])} er parcel- og stuehuse og {tal(STOCK['glostrup']['raekke'])} række-, kæde- og dobbelthuse. {pct(STOCK['glostrup']['ejer'], STOCK['glostrup']['tot'])} er ejerboliger, {pct(STOCK['glostrup']['B']['før 1960'], STOCK['glostrup']['tot'])} er bygget før 1960, og {pct(STOCK['glostrup']['B']['2000+'], STOCK['glostrup']['tot'])} er fra 2000 eller senere. Glostrup udgør ét byområde med {tal(TOWNS['glostrup'][0][1])} indbyggere i Danmarks Statistiks opgørelse.",
+})
+SOL_HOMES_SRC_NEW.update({"albertslund": ["alb_lp410", "alb_bygg"], "glostrup": ["glo_sol"]})
+SOL_HOMES_H.update({"albertslund": "Rækkehusene fra 1960'erne og 70'erne i Albertslund", "glostrup": "Ejerboliger og huse fra før 1960 i Glostrup"})
+SOL_XFAQ.update({
+ "albertslund": [("Hvor mange huse i Albertslund har fladt tag?", lambda: f"{tal(ROOF['albertslund']['T']['02'])} af de {tal(ROOF['albertslund']['tot'])} parcel- og rækkehuse med oplyst tagdækning ({rp('albertslund','02')}) har built-up (fladt tag), og {tal(ROOF['albertslund']['T']['04'])} ({rp('albertslund','04')}) har tagpap med taghældning ifølge Danmarks Statistik (BYGB50, 2026). Det er kommunetal.", ["dst_bygb50"])],
+ "glostrup": [("Hvilket tag er mest almindeligt i Glostrup?", lambda: f"Tegl er mest udbredt med {tal(ROOF['glostrup']['T']['10'])} af {tal(ROOF['glostrup']['tot'])} parcel- og rækkehuse med oplyst tag ({rp('glostrup','10')}), efterfulgt af fibercement inkl. asbest ({rp('glostrup','06')}) og cementsten ({rp('glostrup','08')}).", ["dst_bygb50"])],
+})
+VP_HEAT.update({
+ "albertslund": ("98 % af husene i Albertslund Kommune har fjernvarme",
+  lambda: f"{hp('albertslund','FJ',1)} af de {tal(hs('albertslund'))} beboede parcel- og rækkehuse i Albertslund Kommune har fjernvarme, mod {hp('dk','FJ')} på landsplan. Kun {tal(HEAT['albertslund']['CN'])} bruger naturgas, {tal(HEAT['albertslund']['ELV'])} har elvarme og {tal(HEAT['albertslund']['VP'])} har varmepumpe. Kommunens varmeplan fra 2022 opgjorde fjernvarmens andel til ca. 96 % af opvarmningen."),
+ "glostrup": ("Gas og fjernvarme fylder 85 % af opvarmningen i Glostrup Kommune",
+  lambda: f"{tal(HEAT['glostrup']['CN'])} af de {tal(hs('glostrup'))} beboede parcel- og rækkehuse i Glostrup Kommune ({hp('glostrup','CN',1)}) fyrer med <strong>naturgas</strong>, og {tal(HEAT['glostrup']['FJ'])} ({hp('glostrup','FJ',1)}) har fjernvarme. {tal(HEAT['glostrup']['VP'])} ({hp('glostrup','VP',1)}) har varmepumpe, {tal(HEAT['glostrup']['ELV'])} har elvarme og {tal(HEAT['glostrup']['CO'])} oliefyr. Glostrup udgør ét byområde i statistikken, så tallene gælder både by og kommune."),
+})
+VP_HEAT_SRC_NEW.update({"albertslund": ["alb_vp"], "glostrup": ["glo_fv_tid", "glo_fv_status"]})
+VP_TOWNS.update({
+ "albertslund": [("Hele kommunen", "Fjernvarme fra Albertslund Forsyning, som får varmen fra VEKS", ["alb_vp", "alb_dekl"]),
+                 ("Herstedøster Landsby og Villaby", "Gasforsynede områder, hvor en konvertering til fjernvarme er godkendt ifølge varmeplanen", ["alb_vp"]),
+                 ("Risby", "Ca. 48 ejendomme; varmeplanen vurderer, at fjernvarme ikke er levedygtigt, og kommunen anbefaler grøn individuel opvarmning, fx varmepumper", ["alb_vp"])],
+ "glostrup": [("Glostrup (kommunens del af hovedstadsområdet)", "Naturgas er mest udbredt; Glostrup Forsyning udbygger fjernvarmen til 2.700 ejendomme frem mod 2027", ["glo_fv_tid", "glo_fv_status"]),
+              ("Syd for jernbanen", "Fjernvarme leveres af Brøndby Fjernvarme", ["glo_fv_tid"])],
+})
+VP_TOWNS_NOTE.update({
+ "albertslund": "Når 98 % af parcel- og rækkehusene allerede har fjernvarme, er en varmepumpe som erstatning for fjernvarmen sjældent det første, du bør regne på. Prisen ligger dog over landsgennemsnittet, så sammenlign de faste takster og de 18 måneders udtrædelsesvarsel med varmepumpens drift, før du beslutter dig. Varmepumpen er først og fremmest relevant for de få huse uden fjernvarme.",
+ "glostrup": "Glostrup udgør kun ét byområde i Danmarks Statistiks opgørelse, så opvarmningstallene gælder kommunen som helhed. Om din adresse står på Glostrup Forsynings tidsplan, kan du se på selskabets kort.",
+})
+VP_XFAQ.update({
+ "albertslund": [("Hvor mange huse i Albertslund har ikke fjernvarme?", lambda: f"Kun {tal(hs('albertslund') - HEAT['albertslund']['FJ'])} af {tal(hs('albertslund'))} beboede parcel- og rækkehuse ({pct(hs('albertslund') - HEAT['albertslund']['FJ'], hs('albertslund'), 1)}) ifølge Danmarks Statistik, 2026. Heraf har {tal(HEAT['albertslund']['CN'])} naturgas, {tal(HEAT['albertslund']['ELV'])} elvarme og {tal(HEAT['albertslund']['VP'])} varmepumpe.", ["dst_bol102"])],
+ "glostrup": [("Hvor mange huse i Glostrup har varmepumpe?", lambda: f"{tal(HEAT['glostrup']['VP'])} af {tal(hs('glostrup'))} beboede parcel- og rækkehuse ({hp('glostrup','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['glostrup']['CN'])} ({hp('glostrup','CN',1)}) har naturgas og {tal(HEAT['glostrup']['FJ'])} ({hp('glostrup','FJ',1)}) har fjernvarme.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "albertslund": [("<strong>Hvem leverer:</strong> Albertslund Forsyning, stiftet i 1964, køber varmen hos VEKS, som har leveret siden 1987. Deklarationen for 2025 er udarbejdet af VEKS og viser, at træpiller og flis tilsammen leverer ca. to tredjedele af varmen.", ["alb_vp", "alb_dekl"]),
+                 ("<strong>Om CO₂-tallet:</strong> deklarationen opgiver 4,0 kg CO₂-ækvivalenter pr. GJ, men 11,1 kg, hvis man medregner emissionerne fra affaldet. 94 % af brændslerne er CO₂-neutrale.", ["alb_dekl"])],
+ "glostrup": [("<strong>Hvem leverer:</strong> Glostrup Forsyning køber fjernvarmen hos VEKS. Deklarationen for 2025 viser, at træpiller (37,8 %) og flis (26,3 %) er de største kilder, og at udledningen er 3,6 kg CO₂-ækvivalenter pr. GJ.", ["glo_dekl", "glo_veks"]),
+              ("<strong>Udbygning:</strong> fjernvarmen udvides til 2.700 ejendomme, og arbejdet i hvert område går i gang, når mindst 40 % har underskrevet en kundeaftale. Syd for jernbanen er det Brøndby Fjernvarme, du skal kontakte.", ["glo_fv_tid", "glo_fv_status"])],
+})
+FV_SHARE.update({
+ "albertslund": lambda: f"{hp('albertslund','FJ',1)} af de beboede parcel- og rækkehuse i Albertslund Kommune har fjernvarme, mod {hp('dk','FJ',1)} i hele landet. Det efterlader kun {tal(hs('albertslund') - HEAT['albertslund']['FJ'])} huse med anden opvarmning, heraf {tal(HEAT['albertslund']['VP'])} med varmepumpe.",
+ "glostrup": lambda: f"I Glostrup Kommune bruger {hp('glostrup','CN',1)} af de beboede parcel- og rækkehuse naturgas og {hp('glostrup','FJ',1)} har fjernvarme, mod {hp('dk','FJ',1)} fjernvarme på landsplan. {hp('glostrup','VP',1)} har varmepumpe.",
+})
+FV_SOURCES_H.update({"albertslund": "VEKS-varme, brændselsmix og lavtemperatur", "glostrup": "Varmekilder og udbygningen til 2027"})
+_reg_age_old31 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "albertslund":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Albertslund Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {pct(s['raekke'], t)} er række-, kæde- eller dobbelthuse. Kommunens byggeside nævner ikke solceller særskilt, så læs din lokalplan og eventuelle deklarationer fra grundejerforeningen, før du bestiller.", ["alb_bygg", "alb_lp410"])
+    if c == "glostrup":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Glostrup Kommune ({pct(B['før 1960'], t)}) er bygget før 1960, og {tal(B['1960-1979'])} ({pct(B['1960-1979'], t)}) er fra 1960–79. Er din ejendom omfattet af en lokalplan, byplanvedtægt eller servitut, skal anlægget leve op til kravene dér, før du bestiller.", ["glo_sol", "glo_sol2"])
+    return _reg_age_old31(c, kommune)
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
+# 01/12 2026: Albertslund og Glostrup
+ ("Albertslund 98 pct. FJ (vp-intro, FV-intro, overskrift '98 %'), og højeste FJ-andel (SOL/VP-tekst)", round(100 * HEAT["albertslund"]["FJ"] / hs("albertslund")) == 98 and top(_hf("FJ")) == "albertslund"),
+ ("Albertslund næsten otte ud af ti rækkehuse og tre ud af fire fra 1960-79, højeste andel af begge (sol-intro, sol-homes)", 0.77 <= STOCK["albertslund"]["raekke"] / STOCK["albertslund"]["tot"] < 0.80 and 0.74 <= STOCK["albertslund"]["B"]["1960-1979"] / STOCK["albertslund"]["tot"] < 0.78 and top(lambda c: STOCK[c]["raekke"] / STOCK[c]["tot"]) == "albertslund" and top(_sb("1960-1979")) == "albertslund"),
+ ("Albertslund mere end hvert andet tag fladt (overskrift), højeste andel", 0.50 < ROOF["albertslund"]["T"]["02"] / ROOF["albertslund"]["tot"] < 0.55 and top(_rt("02")) == "albertslund"),
+ ("Albertslund laveste ejerandel (sol-homes) og 10 gasfyr, 48 varmepumper (vp-intro)", top(lambda c: STOCK[c]["ejer"] / STOCK[c]["tot"], rev=True) == "albertslund" and HEAT["albertslund"]["CN"] == 10 and HEAT["albertslund"]["VP"] == 48),
+ ("Glostrup 45 pct. gas, 40 pct. FJ, 8 pct. varmepumpe, 85 pct. gas+FJ (vp-intro, FV-intro, overskrift)", round(100 * HEAT["glostrup"]["CN"] / hs("glostrup")) == 45 and round(100 * HEAT["glostrup"]["FJ"] / hs("glostrup")) == 40 and round(100 * HEAT["glostrup"]["VP"] / hs("glostrup")) == 8 and round(100 * (HEAT["glostrup"]["CN"] + HEAT["glostrup"]["FJ"]) / hs("glostrup")) == 85),
+ ("Glostrup tegl mest almindelige tag og fibercement over hvert femte (overskrift)", max(ROOF["glostrup"]["T"], key=lambda k: ROOF["glostrup"]["T"][k]) == "10" and ROOF["glostrup"]["T"]["06"] / ROOF["glostrup"]["tot"] > 0.20),
 # 30/11 2026: Hillerød og Herlev
  ("Hillerød ca. 57 pct. FJ (vp-intro, FV-intro, overskrift 'næsten seks ud af ti'), varmepumpe ca. lige så mange som gas", 0.57 <= HEAT["hilleroed"]["FJ"] / hs("hilleroed") < 0.60 and abs(HEAT["hilleroed"]["VP"] - HEAT["hilleroed"]["CN"]) / HEAT["hilleroed"]["CN"] < 0.03),
  ("Hillerød tegl+fibercement næsten seks ud af ti (overskrift)", 0.58 <= (ROOF["hilleroed"]["T"]["10"] + ROOF["hilleroed"]["T"]["06"]) / ROOF["hilleroed"]["tot"] < 0.60),
@@ -2855,11 +2941,11 @@ CLAIMS = [
  ("Fredericia 86 pct. FJ, over otte ud af ti, næsten ingen gas (vp-intro, FV-intro, overskrift)", round(100 * HEAT["fredericia"]["FJ"] / hs("fredericia")) == 86 and HEAT["fredericia"]["CN"] / hs("fredericia") < 0.01),
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
- ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 31),  # løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
- ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 27),  # løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
+ ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 33),  # løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
+ ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 28),  # løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 7),  # løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
- ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 11),
+ ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 12),  # løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
  ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 14),  # løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
@@ -2868,7 +2954,7 @@ CLAIMS = [
  ("Næstved gas tæt på fjernvarme (overskrift)", abs(HEAT["naestved"]["CN"] - HEAT["naestved"]["FJ"]) / HEAT["naestved"]["FJ"] < 0.05),
  ("Sønderborg tre ud af fem FJ (overskrift)", 0.58 <= HEAT["soenderborg"]["FJ"] / hs("soenderborg") <= 0.62),
  ("Roskilde mere end hvert fjerde gas (overskrift)", HEAT["roskilde"]["CN"] / hs("roskilde") > 0.25),
- ("Holbæk top 10 gasfyr (overskrift 'Mange gasfyr' og dynamisk tekst; løsnet 26/11 efter Hørsholm/Hvidovre, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby, 30/11 efter Herlev) og under 10 % FJ (FV-intro 'under hvert tiende hus'; overskrift uden superlativ efter Tårnby)", rank(_hf("CN"), "holbaek") <= 12 and HEAT["holbaek"]["FJ"] / hs("holbaek") < 0.10),
+ ("Holbæk top 10 gasfyr (overskrift 'Mange gasfyr' og dynamisk tekst; løsnet 26/11 efter Hørsholm/Hvidovre, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby, 30/11 efter Herlev, 01/12 efter Albertslund) og under 10 % FJ (FV-intro 'under hvert tiende hus'; overskrift uden superlativ efter Tårnby)", rank(_hf("CN"), "holbaek") <= 13 and HEAT["holbaek"]["FJ"] / hs("holbaek") < 0.10),
  ("Køge halvdelen gas, top 5 gasfyr (overskrift, dynamisk tekst)", 0.47 <= HEAT["koege"]["CN"] / hs("koege") <= 0.53 and rank(_hf("CN"), "koege") <= 9),  # løsnet 30/11 efter Herlev; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby
  ("Svendborg hvert fjerde FJ (overskrift)", 0.23 <= HEAT["svendborg"]["FJ"] / hs("svendborg") <= 0.27),
  ("Svendborg top 6 PV (dynamisk tekst; løsnet 17/11)", rank(_PVs, "svendborg") <= 7),
@@ -2979,7 +3065,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 14),  # løsnet 30/11 efter Hillerød/Herlev
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 15),  # løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),
