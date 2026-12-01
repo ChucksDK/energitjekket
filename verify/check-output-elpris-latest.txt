@@ -1,46 +1,44 @@
-Sider: 282 | interne links tjekket: 227011 (284 unikke URL) | brudte: 0
-JSON-LD blokke OK: 282 | fejl: 0 []
-Schema-typer: {'Organization': 282, 'WebPage': 280, 'WebSite': 282, 'BreadcrumbList': 281, 'CollectionPage': 2, 'FAQPage': 276, 'Service': 257, 'WebApplication': 1, 'Dataset': 1}
-Eksterne kildelinks (unikke): 784
+Sider: 289 | interne links tjekket: 238699 (291 unikke URL) | brudte: 0
+JSON-LD blokke OK: 289 | fejl: 0 []
+Schema-typer: {'Organization': 289, 'WebPage': 287, 'WebSite': 289, 'BreadcrumbList': 288, 'CollectionPage': 2, 'FAQPage': 283, 'Service': 264, 'WebApplication': 1, 'Dataset': 1}
+Eksterne kildelinks (unikke): 810
 On-page issues: [('/404.html', 'description 18 tegn'), ('/tak/', 'description 32 tegn')]
-Interlink-krav opfyldt (127 bysider, 130 lokale undersider, 16 guides, 2 hubs)
+Interlink-krav opfyldt (130 bysider, 134 lokale undersider, 16 guides, 2 hubs)
 og:image+twitter+dato på alle sider: ja | billedstørrelser: {(1200, 630)} | byer uden diagrammer: ingen
-Sider uden indgående links: ingen | min. indgående for undersider: 281
-Sitemap: 280 URL | mangler: ingen
+Sider uden indgående links: ingen | min. indgående for undersider: 288
+Sitemap: 287 URL | mangler: ingen
 Lighed, GAMMEL metode (hele siden minus header/footer/form/links)
-  Bysider solceller: lighed gns 46%, maks 61% | ord 1187-1518
+  Bysider solceller: lighed gns 45%, maks 61% | ord 1187-1525
   Undersider regler-og-byggetilladelse: lighed gns 35%, maks 58% | ord 487-1052
-  Bysider varmepumpe: lighed gns 42%, maks 56% | ord 1015-1666
-  Undersider fjernvarme-eller-varmepumpe: lighed gns 37%, maks 53% | ord 751-1933
+  Bysider varmepumpe: lighed gns 43%, maks 56% | ord 1015-1666
+  Undersider fjernvarme-eller-varmepumpe: lighed gns 36%, maks 53% | ord 751-1934
   Guides (4 nationale): lighed gns 23%, maks 30% | ord 743-1163
   Alle guides og tilbudssider (16): lighed gns 20%, maks 52% | ord 697-1442
   Byside vs egen underside: gns 14%, maks 37%
-  Nye sider (hilleroed, herlev) mod de eksisterende sider af samme type:
-    /solceller/hilleroed/: gns 43%, maks 53% (/solceller/stenloese/) | 1450 ord
-    /solceller/herlev/: gns 46%, maks 55% (/solceller/fredericia/) | 1290 ord
-    /solceller/hilleroed/regler-og-byggetilladelse/: gns 35%, maks 43% (/solceller/herlev/regler-og-byggetilladelse/) | 679 ord
-    /solceller/herlev/regler-og-byggetilladelse/: gns 35%, maks 43% (/solceller/hilleroed/regler-og-byggetilladelse/) | 662 ord
-    /varmepumpe/hilleroed/: gns 42%, maks 50% (/varmepumpe/taastrup/) | 1232 ord
-    /varmepumpe/herlev/: gns 44%, maks 51% (/varmepumpe/hvidovre/) | 1232 ord
-    /varmepumpe/hilleroed/fjernvarme-eller-varmepumpe/: gns 35%, maks 41% (/varmepumpe/roedovre/fjernvarme-eller-varmepumpe/) | 1138 ord
-    /varmepumpe/herlev/fjernvarme-eller-varmepumpe/: gns 34%, maks 50% (/varmepumpe/ballerup/fjernvarme-eller-varmepumpe/) | 1079 ord
+  Nye sider (albertslund, glostrup) mod de eksisterende sider af samme type:
+    /solceller/albertslund/: gns 42%, maks 53% (/solceller/broendby/) | 1525 ord
+    /solceller/glostrup/: gns 43%, maks 49% (/solceller/skanderborg/) | 1393 ord
+    /solceller/albertslund/regler-og-byggetilladelse/: gns 31%, maks 40% (/solceller/glostrup/regler-og-byggetilladelse/) | 770 ord
+    /solceller/glostrup/regler-og-byggetilladelse/: gns 34%, maks 41% (/solceller/broendby/regler-og-byggetilladelse/) | 689 ord
+    /varmepumpe/glostrup/: gns 45%, maks 54% (/varmepumpe/broendby/) | 1145 ord
+    /varmepumpe/albertslund/fjernvarme-eller-varmepumpe/: gns 27%, maks 37% (/varmepumpe/frederiksberg/fjernvarme-eller-varmepumpe/) | 1765 ord
+    /varmepumpe/glostrup/fjernvarme-eller-varmepumpe/: gns 33%, maks 41% (/varmepumpe/kongens-lyngby/fjernvarme-eller-varmepumpe/) | 1115 ord
 Lighed, NY metode (kun hovedindhold; uden nav, TOC, side-CTA, trust-linje, hero-knapper, formular, linkblok, CTA-boks, footer)
-  Bysider solceller: lighed gns 30%, maks 48% | ord 868-1198
+  Bysider solceller: lighed gns 30%, maks 48% | ord 868-1205
   Undersider regler-og-byggetilladelse: lighed gns 21%, maks 45% | ord 347-903
   Bysider varmepumpe: lighed gns 26%, maks 44% | ord 720-1371
-  Undersider fjernvarme-eller-varmepumpe: lighed gns 27%, maks 44% | ord 603-1651
+  Undersider fjernvarme-eller-varmepumpe: lighed gns 27%, maks 44% | ord 603-1652
   Guides (4 nationale): lighed gns 13%, maks 18% | ord 599-1003
   Alle guides og tilbudssider (16): lighed gns 12%, maks 33% | ord 476-1295
   Byside vs egen underside: gns 9%, maks 32%
-  Nye sider (hilleroed, herlev) mod de eksisterende sider af samme type:
-    /solceller/hilleroed/: gns 28%, maks 39% (/solceller/stenloese/) | 1130 ord
-    /solceller/herlev/: gns 30%, maks 43% (/solceller/fredericia/) | 970 ord
-    /solceller/hilleroed/regler-og-byggetilladelse/: gns 21%, maks 30% (/solceller/herlev/regler-og-byggetilladelse/) | 540 ord
-    /solceller/herlev/regler-og-byggetilladelse/: gns 21%, maks 29% (/solceller/hilleroed/regler-og-byggetilladelse/) | 522 ord
-    /varmepumpe/hilleroed/: gns 26%, maks 36% (/varmepumpe/taastrup/) | 936 ord
-    /varmepumpe/herlev/: gns 28%, maks 36% (/varmepumpe/hvidovre/) | 936 ord
-    /varmepumpe/hilleroed/fjernvarme-eller-varmepumpe/: gns 24%, maks 33% (/varmepumpe/roedovre/fjernvarme-eller-varmepumpe/) | 990 ord
-    /varmepumpe/herlev/fjernvarme-eller-varmepumpe/: gns 25%, maks 43% (/varmepumpe/ballerup/fjernvarme-eller-varmepumpe/) | 931 ord
+  Nye sider (albertslund, glostrup) mod de eksisterende sider af samme type:
+    /solceller/albertslund/: gns 27%, maks 40% (/solceller/broendby/) | 1205 ord
+    /solceller/glostrup/: gns 28%, maks 36% (/solceller/skanderborg/) | 1073 ord
+    /solceller/albertslund/regler-og-byggetilladelse/: gns 18%, maks 27% (/solceller/glostrup/regler-og-byggetilladelse/) | 634 ord
+    /solceller/glostrup/regler-og-byggetilladelse/: gns 20%, maks 28% (/solceller/albertslund/regler-og-byggetilladelse/) | 549 ord
+    /varmepumpe/glostrup/: gns 28%, maks 40% (/varmepumpe/broendby/) | 849 ord
+    /varmepumpe/albertslund/fjernvarme-eller-varmepumpe/: gns 20%, maks 31% (/varmepumpe/glostrup/fjernvarme-eller-varmepumpe/) | 1483 ord
+    /varmepumpe/glostrup/fjernvarme-eller-varmepumpe/: gns 24%, maks 31% (/varmepumpe/kongens-lyngby/fjernvarme-eller-varmepumpe/) | 967 ord
 Elpris: side, links og bokse på alle bysider: ok
 Google-verifikationsfil: OK
 GATE: OK
