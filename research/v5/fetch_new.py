@@ -16,7 +16,13 @@ def pvgis_get(u,tries=6):
             except Exception: time.sleep(3)
     raise SystemExit("PVGIS fejlede efter "+str(tries)+" forsøg: "+u)
 args=[a.split(":") for a in sys.argv[1:]]
-K=[a[0] for a in args]; SL={a[0]:a[1] for a in args}
+K=[]
+SL={}  # kommunekode -> list of slugs (1:mange, 2/12 2026)
+for a in args:
+    kk, slug = a[0], a[1]
+    if kk not in K: K.append(kk)
+    SL.setdefault(kk, [])
+    if slug not in SL[kk]: SL[kk].append(slug)
 # BOL102 (merge into dataset: rebuild full file with all codes)
 old=json.load(open(f"{V4}/bol102_2026.json"))["dataset"]["dimension"]["AMT"]["category"]["index"]
 allk=list(old)+[k for k in K if k not in old]
@@ -62,8 +68,11 @@ d=q("BY3",[{"code":"BYER","values":ids_},{"code":"FOLKARTAET","values":["FOLKETA
 ds=d["dataset"]; lab=ds["dimension"]["BYER"]["category"]["label"]; idx=ds["dimension"]["BYER"]["category"]["index"]; vals=ds["value"]
 t=json.load(open(f"{V4}/by3_2026.json"))
 new={}
-for i,k in enumerate(idx): new.setdefault(SL[k[:3]],[]).append((lab[k],vals[i]))
-for c in new: new[c].sort(key=lambda x:-(x[1] or 0)); t[c]=new[c]; print(c,new[c][:12])
+for i,k in enumerate(idx):
+    for slug in SL.get(k[:3], []):
+        new.setdefault(slug,[]).append((lab[k],vals[i]))
+for c in new:
+    new[c].sort(key=lambda x:-(x[1] or 0)); t[c]=new[c]; print(c,new[c][:12])
 json.dump(t,open(f"{V4}/by3_2026.json","w"),ensure_ascii=False,indent=1)
 # PVGIS
 pv=json.load(open(f"{V4}/pvgis.json"))

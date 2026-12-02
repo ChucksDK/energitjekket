@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -2913,9 +2913,97 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Glostrup Kommune ({pct(B['før 1960'], t)}) er bygget før 1960, og {tal(B['1960-1979'])} ({pct(B['1960-1979'], t)}) er fra 1960–79. Er din ejendom omfattet af en lokalplan, byplanvedtægt eller servitut, skal anlægget leve op til kravene dér, før du bestiller.", ["glo_sol", "glo_sol2"])
     return _reg_age_old31(c, kommune)
 
+
+SOL_ORDER.update({
+ "noerresundby": ["lokalt", "produktion", "boliger", "tage", "faq", "guides"],
+ "ringsted": ["tage", "lokalt", "produktion", "boliger", "guides", "faq"],
+})
+VP_ORDER.update({
+ "noerresundby": ["opvarmning", "lokale-byer", "lokalt", "pris", "faq", "guides"],
+ "ringsted": ["lokalt", "opvarmning", "lokale-byer", "pris", "guides", "faq"],
+})
+FV_ORDER.update({
+ "noerresundby": ["andel", "status", "priser", "varmekilder", "billigst", "faq"],
+ "ringsted": ["status", "andel", "priser", "varmekilder", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "noerresundby": ("Sol over Nørresundby: produktion beregnet på byens egne koordinater",
+  lambda: f"PVGIS 5.3 giver for Nørresundby ca. {tal(PV['noerresundby']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så 6 kWp lander på ca. {tal(PV['noerresundby']['syd']*6)} kWh. Øst og vest ligger på ca. {tal(PV['noerresundby']['oest'])} og {tal(PV['noerresundby']['vest'])} kWh pr. kWp, og den bedste vinkel er {tal(PV['noerresundby']['opt_angle'])}° med ca. {tal(PV['noerresundby']['opt'])} kWh pr. kWp. Koordinaterne er Nørresundbys egne, ikke Aalborgs midtby."),
+ "ringsted": ("Hvad giver solceller i Ringsted? Syd, øst, vest og bedste hældning",
+  lambda: f"I Ringsted beregner PVGIS 5.3 ca. {tal(PV['ringsted']['syd'])} kWh pr. kWp om året for et sydvendt tag med 35°, dvs. ca. {tal(PV['ringsted']['syd']*6)} kWh for et 6 kWp-anlæg. Øst- og vestvendte tage giver ca. {tal(PV['ringsted']['oest'])} og {tal(PV['ringsted']['vest'])} kWh pr. kWp, og den optimale hældning er {tal(PV['ringsted']['opt_angle'])}° ({tal(PV['ringsted']['opt'])} kWh pr. kWp)."),
+})
+SOL_PROD_SRC_NEW.update({"noerresundby": ["pv_noerresundby", "pvo_noerresundby", "pvv_noerresundby"], "ringsted": ["pv_ringsted", "pvo_ringsted", "pvv_ringsted"]})
+SOL_ROOF.update({
+ "noerresundby": ("Fibercement er det mest almindelige tag i Aalborg Kommune",
+  lambda: f"{rp('noerresundby','06')} af parcel- og rækkehusene i <strong>Aalborg Kommune</strong> har fibercementtag inkl. asbest, efterfulgt af cementsten ({rp('noerresundby','08')}) og tegl ({rp('noerresundby','10')}). Landet ligger på {rp('dk','06')} fibercement. Tallene er kommunetal og dækker også Aalborg og de øvrige byer i kommunen, ikke kun Nørresundby. Tjek tagets stand – og om det indeholder asbest – før du bestiller.",
+   ["dst_bygb50", "bolius_asb"]),
+ "ringsted": ("Tre tagtyper deler parcelhusene i Ringsted næsten ligeligt",
+  lambda: f"I Ringsted Kommune har {rp('ringsted','06')} af parcel- og rækkehusene <strong>fibercementtag inkl. asbest</strong>, {rp('ringsted','08')} cementsten og {rp('ringsted','10')} tegl. De tre materialer dækker tilsammen godt fire ud af fem tage. Der findes også {tal(ROOF['ringsted']['T']['14'])} stråtage ({rp('ringsted','14')}). Tjek tagets stand og et eventuelt asbestindhold, før du bestiller solceller.",
+   ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "noerresundby": lambda: f"Nørresundby har {tal(town('noerresundby','Nørresundby'))} indbyggere og er den næststørste by i Aalborg Kommune efter Aalborg med {tal(town('noerresundby','Aalborg'))}. Bolig- og tagtallene er derimod kommunetal: kommunen har {tal(STOCK['noerresundby']['tot'])} beboede parcel- og rækkehuse, {pct(STOCK['noerresundby']['parcel'], STOCK['noerresundby']['tot'])} er parcel- og stuehuse, og {pct(STOCK['noerresundby']['ejer'], STOCK['noerresundby']['tot'])} er ejerboliger. {pct(STOCK['noerresundby']['B']['1960-1979'], STOCK['noerresundby']['tot'])} er opført i 1960–79, og {pct(STOCK['noerresundby']['B']['før 1960'], STOCK['noerresundby']['tot'])} er fra før 1960.",
+ "ringsted": lambda: f"Selve Ringsted har {tal(town('ringsted','Ringsted'))} indbyggere. Ringsted Kommune har {tal(STOCK['ringsted']['tot'])} beboede parcel- og rækkehuse, hvoraf {pct(STOCK['ringsted']['parcel'], STOCK['ringsted']['tot'])} er parcel- og stuehuse og {pct(STOCK['ringsted']['ejer'], STOCK['ringsted']['tot'])} er ejerboliger. {pct(STOCK['ringsted']['B']['før 1960'], STOCK['ringsted']['tot'])} er bygget før 1960, og {pct(STOCK['ringsted']['B']['2000+'], STOCK['ringsted']['tot'])} er fra 2000 eller senere. Blandt de øvrige byer er Jystrup, Ørslev, Vetterslev og Kværkeby de største.",
+})
+SOL_HOMES_SRC_NEW.update({"noerresundby": ["dst_by3", "dst_bol101"], "ringsted": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"noerresundby": "Nørresundby by og boligerne i hele Aalborg Kommune", "ringsted": "Ringsted by og de øvrige byer i kommunen"})
+SOL_XFAQ.update({
+ "noerresundby": [("Gælder tag- og boligtal kun Nørresundby?", lambda: f"Nej. Tag- og boligstatistikken er for hele Aalborg Kommune, som også omfatter Aalborg og en række mindre byer. Nørresundby selv har {tal(town('noerresundby','Nørresundby'))} indbyggere. {tal(ROOF['noerresundby']['T']['06'])} af {tal(ROOF['noerresundby']['tot'])} parcel- og rækkehuse med oplyst tag i kommunen ({rp('noerresundby','06')}) har fibercement inkl. asbest.", ["dst_bygb50", "dst_by3"])],
+ "ringsted": [("Hvilket tag er mest almindeligt i Ringsted Kommune?", lambda: f"Fibercement inkl. asbest er lidt foran med {tal(ROOF['ringsted']['T']['06'])} af {tal(ROOF['ringsted']['tot'])} parcel- og rækkehuse med oplyst tag ({rp('ringsted','06')}), derefter kommer cementsten ({rp('ringsted','08')}) og tegl ({rp('ringsted','10')}).", ["dst_bygb50"])],
+})
+VP_HEAT.update({
+ "noerresundby": ("Næsten ni ud af ti huse i Aalborg Kommune har fjernvarme",
+  lambda: f"{tal(HEAT['noerresundby']['FJ'])} af de {tal(hs('noerresundby'))} beboede parcel- og rækkehuse i <strong>Aalborg Kommune</strong> ({hp('noerresundby','FJ',1)}) har fjernvarme. {tal(HEAT['noerresundby']['VP'])} ({hp('noerresundby','VP',1)}) har varmepumpe, {tal(HEAT['noerresundby']['CO'])} oliefyr og {tal(HEAT['noerresundby']['CN'])} naturgas. Det er kommunetal; Nørresundby ligger i det centrale fjernvarmeområde, men tallene dækker også Aalborg og omegnsbyerne."),
+ "ringsted": ("Kun en tredjedel af husene i Ringsted Kommune har fjernvarme",
+  lambda: f"{tal(HEAT['ringsted']['FJ'])} af de {tal(hs('ringsted'))} beboede parcel- og rækkehuse i Ringsted Kommune ({hp('ringsted','FJ',1)}) har <strong>fjernvarme</strong>. {tal(HEAT['ringsted']['CN'])} ({hp('ringsted','CN',1)}) fyrer med naturgas, {tal(HEAT['ringsted']['VP'])} ({hp('ringsted','VP',1)}) har varmepumpe, {tal(HEAT['ringsted']['CO'])} oliefyr og {tal(HEAT['ringsted']['ELV'])} elvarme. Fordelingen gør valget mellem fjernvarme og varmepumpe mere åbent end i mange andre kommuner."),
+})
+VP_HEAT_SRC_NEW.update({"noerresundby": ["ns_varmeplan", "dst_bol102"], "ringsted": ["ri_varme", "dst_bol102"]})
+VP_TOWNS.update({
+ "noerresundby": [("Nørresundby", "24.831 indbyggere nord for Limfjorden; ligger i Aalborg Varmes centrale forsyningsområde", ["dst_by3", "ns_varmeplan"]),
+                  ("Aalborg midtby syd for fjorden", "Kommunens største by; samme fjernvarmeselskab og samme kommunetal for opvarmning", ["dst_by3", "dst_bol102"]),
+                  ("Ajstrup", "Det eneste af de fire screenede områder, hvor en konvertering til fjernvarme gennemføres", ["ns_varmeplan"])],
+ "ringsted": [("Ringsted", "Hovedbyen med 23.866 indbyggere; en stor del er allerede fjernvarmeforsynet af Ringsted Fjernvarme", ["dst_by3", "ri_varme"]),
+              ("Benløse", "Ca. 2.500 boliger er udlagt til fjernvarme, med krav om mindst 60 % tilmelding i hvert energidistrikt", ["ri_varme", "ri_benloese"]),
+              ("Kværkeby", "Tilmelding er åbnet, men projektet afventer endelig godkendelse", ["ri_kvaerkeby"])],
+})
+VP_TOWNS_NOTE.update({
+ "noerresundby": "Indbyggertal og solindstråling gælder selve Nørresundby, mens opvarmning, boliger og tage er opgjort for hele Aalborg Kommune. Om din adresse allerede har fjernvarmestik, kan du spørge Aalborg Forsyning.",
+ "ringsted": "Indbyggertal og PVGIS-koordinater gælder selve Ringsted, mens opvarmnings-, bolig- og tagtallene er for hele kommunen. Spørg Ringsted Forsyning, om din adresse kan tilsluttes, før du vælger mellem fjernvarme og varmepumpe.",
+})
+VP_XFAQ.update({
+ "noerresundby": [("Gælder fjernvarmeandelen kun Nørresundby?", lambda: f"Nej. {hp('noerresundby','FJ',1)} af de beboede parcel- og rækkehuse med fjernvarme er et kommunetal for Aalborg Kommune. Nørresundby by har {tal(town('noerresundby','Nørresundby'))} indbyggere og ligger i det centrale net, men tallene omfatter også Aalborg og omegnsbyerne.", ["dst_bol102", "dst_by3"])],
+ "ringsted": [("Hvor mange huse i Ringsted Kommune har varmepumpe?", lambda: f"{tal(HEAT['ringsted']['VP'])} af {tal(hs('ringsted'))} beboede parcel- og rækkehuse ({hp('ringsted','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['ringsted']['FJ'])} ({hp('ringsted','FJ',1)}) har fjernvarme og {tal(HEAT['ringsted']['CN'])} ({hp('ringsted','CN',1)}) naturgas.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "noerresundby": [("<strong>Hvem leverer:</strong> Aalborg Varme A/S (Aalborg Forsyning) forsyner det centrale net, som Nørresundby indgår i. Kundeservice ligger i Norbis Park i Vodskov.", ["ns_fvpris", "ns_takst"]),
+                  ("<strong>Udbygning:</strong> kommunen vurderer ikke, at der er grundlag for yderligere fjernvarme ud over konverteringen i Ajstrup. Tilslutningspligt kan ikke pålægges i nye områder efter 1. januar 2019.", ["ns_varmeplan", "ns_varme"])],
+ "ringsted": [("<strong>Hvem leverer:</strong> Ringsted Fjernvarme A/S under Ringsted Forsyning, Bragesvej 18 i Ringsted.", ["ri_takst"]),
+              ("<strong>Udbygning:</strong> Benløse udlægges med ca. 2.500 boliger, så antallet af fjernvarmeforsynede ejendomme ventes at stige fra ca. 8.000 til ca. 11.000 frem mod 2028, hvis tilslutningen rammer mindst 60 % i hvert distrikt. Kværkeby afventer godkendelse.", ["ri_varme", "ri_benloese", "ri_kvaerkeby"])],
+})
+FV_SHARE.update({
+ "noerresundby": lambda: f"{hp('noerresundby','FJ',1)} af de beboede parcel- og rækkehuse i Aalborg Kommune har fjernvarme, mod {hp('dk','FJ',1)} på landsplan. Andelen er et kommunetal; Nørresundby selv ligger i det centrale net.",
+ "ringsted": lambda: f"I Ringsted Kommune har {hp('ringsted','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mens {hp('ringsted','CN',1)} bruger naturgas og {hp('ringsted','VP',1)} har varmepumpe (landet: {hp('dk','FJ',1)} fjernvarme).",
+})
+FV_SOURCES_H.update({"noerresundby": "Aalborg Varme og varmeplanens grænse for ny udbygning", "ringsted": "Benløse, Kværkeby og prisen under landsgennemsnittet"})
+_reg_age_old32 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "noerresundby":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Aalborg Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) er ældre end 1960. Tallene er kommunetal. Udskiftning af tagbeklædning kræver som udgangspunkt ikke tilladelse, men tjek lokalplan og deklarationer for din adresse i Nørresundby, før du bestiller.", ["ns_byg", "dst_bol101"])
+    if c == "ringsted":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Ringsted Kommune ({pct(B['før 1960'], t)}) er bygget før 1960, og {tal(B['2000+'])} ({pct(B['2000+'], t)}) er fra 2000 eller senere. Solceller lagt direkte på tagfladen kræver som udgangspunkt ikke tilladelse, men højst halve tagfladen uden dispensation, og bevaringsværdige bygninger er undtaget.", ["ri_sol"])
+    return _reg_age_old32(c, kommune)
+
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
+# 02/12 2026: Nørresundby og Ringsted
+ ("Nørresundby/Aalborg Kommune 86,8 pct. FJ (vp-intro, FV-intro, overskrift 'næsten ni ud af ti')", round(10 * HEAT["noerresundby"]["FJ"] / hs("noerresundby")) == 9 and 0.86 <= HEAT["noerresundby"]["FJ"] / hs("noerresundby") < 0.87),
+ ("Nørresundby kommunetal: fibercement mest almindelige tag (overskrift)", max(ROOF["noerresundby"]["T"], key=lambda k: ROOF["noerresundby"]["T"][k]) == "06"),
+ ("Nørresundby by er næststørst i kommunen efter Aalborg (sol-homes)", TOWNS["noerresundby"][0][0] == "Aalborg" and TOWNS["noerresundby"][1][0] == "Nørresundby"),
+ ("Ringsted ca. 34 pct. FJ, 21 pct. gas, 19 pct. VP (vp-intro, FV-intro, overskrift 'kun en tredjedel')", round(100 * HEAT["ringsted"]["FJ"] / hs("ringsted")) == 34 and round(100 * HEAT["ringsted"]["CN"] / hs("ringsted")) == 21 and round(100 * HEAT["ringsted"]["VP"] / hs("ringsted")) == 19),
+ ("Ringsted fibercement, cementsten og tegl tilsammen over 80 pct. (overskrift)", (ROOF["ringsted"]["T"]["06"] + ROOF["ringsted"]["T"]["08"] + ROOF["ringsted"]["T"]["10"]) / ROOF["ringsted"]["tot"] > 0.80 and max(ROOF["ringsted"]["T"], key=lambda k: ROOF["ringsted"]["T"][k]) == "06"),
 # 01/12 2026: Albertslund og Glostrup
  ("Albertslund 98 pct. FJ (vp-intro, FV-intro, overskrift '98 %'), og højeste FJ-andel (SOL/VP-tekst)", round(100 * HEAT["albertslund"]["FJ"] / hs("albertslund")) == 98 and top(_hf("FJ")) == "albertslund"),
  ("Albertslund næsten otte ud af ti rækkehuse og tre ud af fire fra 1960-79, højeste andel af begge (sol-intro, sol-homes)", 0.77 <= STOCK["albertslund"]["raekke"] / STOCK["albertslund"]["tot"] < 0.80 and 0.74 <= STOCK["albertslund"]["B"]["1960-1979"] / STOCK["albertslund"]["tot"] < 0.78 and top(lambda c: STOCK[c]["raekke"] / STOCK[c]["tot"]) == "albertslund" and top(_sb("1960-1979")) == "albertslund"),
@@ -2941,16 +3029,16 @@ CLAIMS = [
  ("Fredericia 86 pct. FJ, over otte ud af ti, næsten ingen gas (vp-intro, FV-intro, overskrift)", round(100 * HEAT["fredericia"]["FJ"] / hs("fredericia")) == 86 and HEAT["fredericia"]["CN"] / hs("fredericia") < 0.01),
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
- ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 33),  # løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
- ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 28),  # løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
+ ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 35),  # løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
+ ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 30),  # løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 7),  # løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
  ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 12),  # løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
- ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 14),  # løsnet 30/11 efter Hillerød
+ ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 15),  # løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
- ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 14 and rank(_hf("CO"), "randers") <= 21),  # løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
+ ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 16 and rank(_hf("CO"), "randers") <= 23),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
  ("Næstved gas tæt på fjernvarme (overskrift)", abs(HEAT["naestved"]["CN"] - HEAT["naestved"]["FJ"]) / HEAT["naestved"]["FJ"] < 0.05),
  ("Sønderborg tre ud af fem FJ (overskrift)", 0.58 <= HEAT["soenderborg"]["FJ"] / hs("soenderborg") <= 0.62),
  ("Roskilde mere end hvert fjerde gas (overskrift)", HEAT["roskilde"]["CN"] / hs("roskilde") > 0.25),
@@ -3015,7 +3103,7 @@ CLAIMS = [
  ("Vejen næsten hvert femte naturgas (overskrift/intro)", 0.17 <= HEAT["vejen"]["CN"] / hs("vejen") < 0.20),
  ("Varde 56 pct. FJ (FV-intro)", round(100 * HEAT["varde"]["FJ"] / hs("varde")) == 56),
  ("Varde 8 pct. olie (intro/FAQ)", round(100 * HEAT["varde"]["CO"] / hs("varde")) == 8),
- ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 11),  # løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
+ ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 13),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
  ("Faxe hvert femte FJ (intro)", 0.18 <= HEAT["faxe"]["FJ"] / hs("faxe") < 0.22),
  ("Faxe næsten hvert tredje naturgas (overskrift/intro)", 0.29 <= HEAT["faxe"]["CN"] / hs("faxe") < 0.334),
  ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 2),

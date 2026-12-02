@@ -2577,6 +2577,18 @@ S.update({
  "glo_fv_plus": ("Glostrup Forsyning: PLUS og BASIS (læst 1/12 2026)", "https://glostrupforsyning.dk/varme/faa-fjernvarme-glostrup/plus-basis"),
  "glo_dekl": ("Glostrup Forsyning: Fjernvarmedeklaration 2025 (PDF, læst 1/12 2026)", "https://glostrupforsyning.dk/files/media/document/Fjernvarmedeklaration%202025%20for%20Glostrup%20Forsyning%201.0.pdf"),
  "glo_veks": ("Glostrup Forsyning: Fjernvarmedeklaration og grønne omstillingsplaner – VEKS leverer (læst 1/12 2026)", "https://glostrupforsyning.dk/varme/fjernvarmedeklaration-groenne-omstillingsplaner"),
+ "ns_byg": ("Aalborg Kommune: Vejledning til ansøgning om byggetilladelse (senest opdateret 12/11 2026, læst 2/12 2026)", "https://www.aalborg.dk/mit-liv/min-bolig/byggeri/vejledning-til-ansoegning-om-byggetilladelse/"),
+ "ns_gebyr": ("Aalborg Kommune: Byggesagsgebyr (senest opdateret 26/1 2026, læst 2/12 2026)", "https://www.aalborg.dk/mit-liv/min-bolig/byggeri/byggesagsgebyr/"),
+ "ns_varmeplan": ("Aalborg Kommune: Varmeplan (senest opdateret 11/11 2026, læst 2/12 2026)", "https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/"),
+ "ns_varme": ("Aalborg Kommune: Varmeforsyning – tilslutningspligt, elvarme og jordvarme (senest opdateret 25/11 2025, læst 2/12 2026)", "https://www.aalborg.dk/mit-liv/min-bolig/ejerbolig/indeklima-og-varme/varmeforsyning/"),
+ "ns_takst": ("Aalborg Forsyning: Takstblad – varme, privat, 1. marts 2026 (PDF, læst 2/12 2026)", "https://aalborgforsyning.dk/media/mdyeonne/takstblad-varme-privat-1-marts.pdf"),
+ "ns_fvpris": ("Aalborg Forsyning: Fjernvarmepriser (læst 2/12 2026)", "https://www.aalborgforsyning.dk/tilslutning/varme/fjernvarmepriser/"),
+ "ri_gebyr": ("Ringsted Kommune: Sagsbehandlingstider og bygningsgebyr (læst 2/12 2026)", "https://www.ringsted.dk/da/borger/bolig-byggeri/sagsbehandlingstider-og-bygningsgebyr"),
+ "ri_sol": ("Ringsted Kommuneplan 2021-2033: 6.11 Solenergianlæg (læst 2/12 2026)", "https://ringsted.cowiplan.dk/kommuneplan/kommuneplan-2021-2033/hovedstruktur-retningslinjer-og-redegoerelser/6-klimatilpasning-miljoe-og-tekniske-anlaeg/611-solenergianlaeg/"),
+ "ri_varme": ("Ringsted Kommuneplan 2026-2038: 6.1 Varmeforsyning (læst 2/12 2026)", "https://ringsted.cowiplan.dk/kommuneplan/ringsted-kommuneplan-2026-2038/kommuneplanens-temaer/6-energiplan/61-varmeforsyning/"),
+ "ri_takst": ("Ringsted Forsyning: Takster fjernvarme (læst 2/12 2026)", "https://ringstedforsyning.dk/privat/varme/takster-fjernvarme"),
+ "ri_benloese": ("Ringsted Forsyning: Tilmelding til fjernvarme (Benløse, 24/11 2023, læst 2/12 2026)", "https://ringstedforsyning.dk/nyheder/tilmelding-til-fjernvarme"),
+ "ri_kvaerkeby": ("Ringsted Forsyning: Varme – tilmelding fjernvarme Kværkeby (læst 2/12 2026)", "https://ringstedforsyning.dk/privat/varme"),
 })
 CITIES["albertslund"] = {
   "name": "Albertslund", "kommune": "Albertslund Kommune", "updated": ("1. december 2026", "2026-12-01"),
@@ -2637,4 +2649,70 @@ CITIES["glostrup"] = {
 CONTACTS["glostrup"] = {
   "sol": [("Glostrup Kommune, Byg", "43 23 61 71 · byg@glostrup.dk", "glo_sol")],
   "vp": [("Glostrup Forsyning", "43 20 80 20 · forsyning@glostrupforsyning.dk", "glo_fv_pris")],
+}
+
+CITIES["noerresundby"] = {
+  "name": "Nørresundby", "kommune": "Aalborg Kommune", "updated": ("2. december 2026", "2026-12-02"),
+  "vp_page": True, "price_area": "DK1",
+  "vp_title": "Varmepumpe Nørresundby: luft til vand og tilskud | Energitjekket",
+  "fv_title": "Fjernvarme eller varmepumpe i Nørresundby? 2026 | Energitjekket",
+  "sol_intro": "Solceller i Nørresundby: byen nord for Limfjorden har 24.831 indbyggere, og kommunens Teknik og Miljø sidder på Stigsborg Brygge midt i byen. Byggereglerne er Aalborg Kommunes, og udskiftning af tagbeklædning kræver som udgangspunkt ikke tilladelse. Her er gebyret, undtagelserne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Som udgangspunkt ingen byggetilladelse</strong> til at skifte tagbeklædning, døre, vinduer eller facade. Kommunen understreger, at nogle lokalplaner, byplanvedtægter eller tinglyste deklarationer alligevel kræver ansøgning eller bestemmer materialet, så slå din adresse op, før du bestiller.", ["ns_byg"]),
+    ("<strong>Byggetilladelse kræves</strong> blandt andet til nye enfamiliehuse, tilbygninger, kviste der udvider etagearealet, og hvis anlægget ikke overholder lokalplan, deklaration eller bygningsreglement. Alt byggeri skal overholde reglerne, også når det ikke kræver tilladelse.", ["ns_byg"]),
+    ("<strong>Gebyr:</strong> Aalborg Kommune afregner byggesager efter medgået tid til 710 kr. i timen i 2026, eller som et fast gebyr på 710 kr. for visse mindre sekundære bygninger, der overholder byggeretten. Første time i en forhåndsdialog faktureres ikke.", ["ns_gebyr"]),
+    ("<strong>Tal for hele kommunen:</strong> tag- og boligtal nedenfor gælder Aalborg Kommune, som Nørresundby deler med Aalborg og en række mindre byer. Indbyggertallet 24.831 og solindstrålingen er derimod Nørresundbys egne.", ["dst_bygb50", "dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Nørresundby?", "Som udgangspunkt ikke, hvis anlægget indgår i en almindelig udskiftning af tagbeklædningen. Du skal stadig overholde lokalplan, deklarationer og bygningsreglementet, og du skal søge, hvis anlægget ikke overholder dem, eller hvis arbejdet tæller som en tilbygning eller ændrer husets etageareal.", ["ns_byg"]),
+    ("Hvad koster en byggesag i Aalborg Kommune i 2026?", "Timeprisen er 710 kr., og det faste gebyr for visse mindre sekundære bygninger, der overholder byggeretten, er også 710 kr. Gebyret opkræves typisk i to rater: ved afgørelsen og når sagen afsluttes. Den første time i en forhåndsdialog er gratis.", ["ns_gebyr"]),
+    ("Hvor henvender jeg mig om en byggesag i Nørresundby?", "Byggesag hører under Aalborg Kommune, Teknik og Miljø, som har adresse på Stigsborg Brygge 105, 9400 Nørresundby. Skriv til teknik.miljoe@aalborg.dk, eller brug Byggeris telefon 99 82 82 00 og byggeri@aalborg.dk.", ["ns_byg", "ns_varmeplan"]),
+  ],
+  "vp_intro": "Varmepumpe i Nørresundby: næsten ni ud af ti parcel- og rækkehuse i Aalborg Kommune har fjernvarme, og Nørresundby ligger i det centrale forsyningsområde. Opvarmningstallene er kommunetal. Her er priserne, varmeplanen og hvornår en varmepumpe alligevel kan komme på tale.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 86,8 % af de beboede parcel- og rækkehuse i Aalborg Kommune fjernvarme. 4,7 % har varmepumpe, 3,0 % oliefyr og 1,7 % naturgas. Tallene dækker hele kommunen, ikke kun Nørresundby.", ["dst_bol102"]),
+    ("<strong>Varmeplanen 2022:</strong> en stor del af kommunen er allerede fjernvarmeforsynet. Af 21 screenede områder vurderede kommunen potentiale i fire, men ved udgangen af 2025 var det kun konverteringen i Ajstrup, der gennemføres. Der vurderes ikke at være mulighed for yderligere udbygning på nuværende tidspunkt.", ["ns_varmeplan"]),
+    ("<strong>Tilslutningspligt og jordvarme:</strong> ny tilslutningspligt kan ikke pålægges efter 1. januar 2019, men ældre pålæg kan stadig gælde. Jordvarme kræver tilladelse hos Teknik og Miljø, blandt andet på grund af afstand til vandindvinding.", ["ns_varme"]),
+  ],
+  "vp_faq": [
+    ("Har Nørresundby fjernvarme?", "Byen ligger i det centrale fjernvarmeområde og forsynes af Aalborg Varme (Aalborg Forsyning). Om netop din adresse kan tilsluttes, skal du tjekke hos forsyningen. Uden for de eksisterende områder peger kommunens varmeplan på individuelle løsninger som varmepumper.", ["ns_varmeplan", "ns_fvpris"]),
+    ("Hvad koster fjernvarme i Nørresundby i 2026?", "Forsyningstilsynet opgør et standardhus på 130 m² og 18,1 MWh hos Aalborg Varme A/S til 20.348 kr. om året inkl. moms i januar 2026, og MWh-prisen til 956 kr. Takstbladet fra 1. marts 2026 sætter energiprisen til 0,956 kr. pr. kWh inkl. moms, abonnementet til 1.220 kr. om året for typiske boliger og effektbidraget til 14 kr. pr. m².", ["ft_pris", "ns_takst"]),
+  ],
+}
+
+CITIES["ringsted"] = {
+  "name": "Ringsted", "kommune": "Ringsted Kommune", "updated": ("2. december 2026", "2026-12-02"),
+  "vp_page": True, "price_area": "DK2",
+  "reg_title": "Solceller Ringsted Kommune: regler og tilladelse | Energitjekket",
+  "sol_intro": "Solceller i Ringsted: anlæg lagt direkte på tagfladen kræver som udgangspunkt ikke tilladelse, også selv om lokalplanen styrer tagmaterialet – men skråtstillede anlæg, bevaringsværdige huse og mere end halve tagflader er en anden sag. Byggesagsgebyret er afskaffet. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>På tagfladen:</strong> kommuneplanen siger, at solcellepaneler og solfangere som udgangspunkt kan sættes op uden tilladelse, selv om en lokalplan har bestemmelser om tagmaterialer. Der må maksimalt dækkes svarende til halvdelen af en tagflade uden dispensation. Tilladelse kræves, hvis anlægget sættes skråtstillet på tagfladen.", ["ri_sol"]),
+    ("<strong>Bevaringsværdige og fredede bygninger:</strong> der må ikke opsættes solcellepaneler eller solfangere på bevaringsværdige eller fredede bygninger. Anlæg på terræn i byzone er som udgangspunkt ikke tilladt, og i landzone kræver anlæg, der betjener én ejendom, typisk landzonetilladelse.", ["ri_sol"]),
+    ("<strong>Gebyr og tid:</strong> byggesagsgebyret er afskaffet i Ringsted Kommune for sager, der er begyndt efter 31. december 2016. Kommunen sigter mod op til 35 dage for simpelt byggeri og enfamiliehuse og 49 dage for etage- og erhvervsbyggeri, regnet fra sagen er fuldt oplyst.", ["ri_gebyr"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Ringsted?", "Som udgangspunkt ikke, når panelerne lægges direkte på tagfladen og dækker højst halvdelen af fladen. Du skal søge, hvis anlægget sættes skråtstillet på taget, hvis du har brug for dispensation, eller hvis bygningen er bevaringsværdig eller fredet. Anlæg på terræn i byzone er som udgangspunkt ikke tilladt.", ["ri_sol"]),
+    ("Hvad koster en byggesag i Ringsted Kommune?", "Ingenting i gebyr. Kommunen afskaffede byggesagsgebyret pr. 1. januar 2017, så ansøgninger, der er begyndt efter 31. december 2016, opkræves ikke gebyr.", ["ri_gebyr"]),
+    ("Hvor lang tid tager en byggesag i Ringsted?", "Servicemålet er op til 35 dage for simpelt byggeri og enfamiliehuse og 49 dage for industri-, lager- og etagebyggeri, regnet fra sagen er fuldt oplyst. Tiden er et gennemsnitligt mål.", ["ri_gebyr"]),
+  ],
+  "vp_intro": "Varmepumpe i Ringsted: kun en tredjedel af parcel- og rækkehusene i kommunen har fjernvarme, mens hvert femte har naturgas og næsten hvert femte allerede har varmepumpe. Fjernvarmen udbygges i Benløse frem mod 2028. Her er status, priser og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 34,4 % af de beboede parcel- og rækkehuse i Ringsted Kommune fjernvarme, 21,1 % naturgas, 19,0 % varmepumpe, 8,4 % oliefyr og 7,3 % elvarme.", ["dst_bol102"]),
+    ("<strong>Udbygning i Benløse:</strong> varmeplanen fra 2022 udlagde ca. 2.500 boliger i Benløse til fjernvarme. Med den udbygning ventes antallet af fjernvarmeforsynede ejendomme at stige fra ca. 8.000 til ca. 11.000 frem mod 2028. I hvert energidistrikt skal mindst 60 % være tilmeldt, før der graves.", ["ri_varme", "ri_benloese"]),
+    ("<strong>Kværkeby og de åbne områder:</strong> tilmelding til fjernvarme i Kværkeby er åbnet, men projektet afventer stadig endelig godkendelse og tilstrækkeligt mange aftaler. Kommunen sigter mod, at fjernvarmen er 100 % baseret på vedvarende energi i 2030, og at boligopvarmning med naturgas ophører senest i 2035.", ["ri_kvaerkeby", "ri_varme"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Ringsted?", "Det afhænger af adressen. En stor del af Ringsted by er allerede forsynet, og Benløse udbygges frem mod 2028, hvis tilslutningen i dit energidistrikt rammer mindst 60 %. I Kværkeby er tilmelding åbnet, men projektet er ikke endeligt godkendt. Spørg Ringsted Forsyning, om din adresse indgår.", ["ri_varme", "ri_benloese", "ri_kvaerkeby"]),
+    ("Er en varmepumpe en god idé i Ringsted, hvis fjernvarmen er på vej?", "Ligger din adresse i et udbygningsområde, så sammenlign forsyningens tilbud med en varmepumpe, før du beslutter dig. Ligger den uden for planen, er en varmepumpe et reelt alternativ til gas eller olie; næsten hvert femte parcel- og rækkehus i kommunen har allerede en.", ["ri_varme", "dst_bol102"]),
+  ],
+}
+
+CONTACTS["noerresundby"] = {
+  "sol": [("Aalborg Kommune, Byggeri", "99 82 82 00 · byggeri@aalborg.dk", "ns_byg")],
+  "vp": [("Aalborg Forsyning (Aalborg Varme)", "99 82 82 99 · Norbis Park 100, 9310 Vodskov", "ns_fvpris")],
+}
+
+CONTACTS["ringsted"] = {
+  "sol": [("Ringsted Kommune, Center for Klima og Vækst – byggesag", "57 62 63 44 · byggesager@ringsted.dk", "ri_gebyr")],
+  "vp": [("Ringsted Forsyning (Ringsted Fjernvarme)", "69 89 80 00 · info@ringstedforsyning.dk", "ri_takst")],
 }

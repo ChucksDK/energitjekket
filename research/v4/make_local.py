@@ -1,6 +1,6 @@
 """Genererer src/data_local_gen.py ud fra rådata hentet 24/10 2026 (PVGIS 5.3 og Danmarks Statistik)."""
 import json, itertools, pprint
-CODE={"461":"odense","561":"esbjerg","621":"kolding","630":"vejle","615":"horsens","730":"randers","851":"aalborg","751":"aarhus","791":"viborg","370":"naestved","740":"silkeborg","316":"holbaek","330":"slagelse","265":"roskilde","540":"soenderborg","259":"koege","479":"svendborg","430":"faaborg","580":"aabenraa","657":"herning","253":"greve","860":"hjoerring","230":"holte","376":"nykoebing-falster","510":"haderslev","813":"frederikshavn","766":"hedensted","760":"ringkoebing","217":"helsingoer","240":"stenloese","250":"frederikssund","746":"skanderborg","390":"vordingborg","101":"koebenhavn","575":"vejen","573":"varde","320":"faxe","326":"kalundborg","779":"skive","159":"gladsaxe","173":"kongens-lyngby","661":"holstebro","210":"fredensborg","360":"nakskov","420":"assens","710":"hinnerup","270":"helsinge","410":"middelfart","550":"toender","400":"roenne","846":"hobro","706":"ebeltoft","787":"thisted","147":"frederiksberg","157":"gentofte","167":"hvidovre","223":"hoersholm","175":"roedovre","151":"ballerup","185":"taarnby","607":"fredericia","153":"broendby","169":"taastrup","219":"hilleroed","163":"herlev","000":"dk","165":"albertslund","161":"glostrup"}
+CODE={"461":"odense","561":"esbjerg","621":"kolding","630":"vejle","615":"horsens","730":"randers","851":["aalborg","noerresundby"],"751":"aarhus","791":"viborg","370":"naestved","740":"silkeborg","316":"holbaek","330":"slagelse","265":"roskilde","540":"soenderborg","259":"koege","479":"svendborg","430":"faaborg","580":"aabenraa","657":"herning","253":"greve","860":"hjoerring","230":"holte","376":"nykoebing-falster","510":"haderslev","813":"frederikshavn","766":"hedensted","760":"ringkoebing","217":"helsingoer","240":"stenloese","250":"frederikssund","746":"skanderborg","390":"vordingborg","101":"koebenhavn","575":"vejen","573":"varde","320":"faxe","326":"kalundborg","779":"skive","159":"gladsaxe","173":"kongens-lyngby","661":"holstebro","210":"fredensborg","360":"nakskov","420":"assens","710":"hinnerup","270":"helsinge","410":"middelfart","550":"toender","400":"roenne","846":"hobro","706":"ebeltoft","787":"thisted","147":"frederiksberg","157":"gentofte","167":"hvidovre","223":"hoersholm","175":"roedovre","151":"ballerup","185":"taarnby","607":"fredericia","153":"broendby","169":"taastrup","219":"hilleroed","163":"herlev","329":"ringsted","000":"dk","165":"albertslund","161":"glostrup"}
 pv=json.load(open("pvgis.json"))
 PV={c:{"syd":round(v["syd35"]["E_y"]),"oest":round(v["oest_vest"]["E_y"]),"vest":round(v["vest"]["E_y"]),
        "opt":round(v["opt"]["E_y"]),"opt_angle":v["opt"]["angle"],"months":[round(m) for m in v["syd35"]["months"]],
@@ -9,18 +9,30 @@ PV={c:{"syd":round(v["syd35"]["E_y"]),"oest":round(v["oest_vest"]["E_y"]),"vest"
 d=json.load(open("bol102_2026.json"))["dataset"]; dm=d["dimension"]; ids=dm["id"]
 cats=[list(dm[i]["category"]["index"]) for i in ids]
 res={combo:(d["value"][n] or 0) for n,combo in enumerate(itertools.product(*cats))}
+def slugs(code):
+    v=CODE[code]
+    return v if isinstance(v,list) else [v]
 HEAT={}
 for a in cats[0]:
     H={}
     for combo,val in res.items():
         if combo[0]==a: H[combo[3]]=H.get(combo[3],0)+val
-    HEAT[CODE[a]]=H
+    for s in slugs(a):
+        HEAT[s]=H
 # BOL101: bestand
 b=json.load(open("bol101_summary.json"))
-STOCK={CODE[a]:{"tot":v["tot"],"parcel":v["P"]["125"],"raekke":v["P"]["130"],"ejer":v["ej"],"B":v["B"]} for a,v in b.items()}
+STOCK={}
+for a,v in b.items():
+    rec={"tot":v["tot"],"parcel":v["P"]["125"],"raekke":v["P"]["130"],"ejer":v["ej"],"B":v["B"]}
+    for s in slugs(a):
+        STOCK[s]=rec
 # BYGB50: tag
 r=json.load(open("bygb50_2026.json")); tl=r["labels"]
-ROOF={CODE[a]:{"tot":v["tot"],"T":v["T"]} for a,v in r["data"].items()}
+ROOF={}
+for a,v in r["data"].items():
+    rec={"tot":v["tot"],"T":v["T"]}
+    for s in slugs(a):
+        ROOF[s]=rec
 # BY3: byer
 t=json.load(open("by3_2026.json"))
 TOWNS={c:[(n.split(" ",1)[1].replace(" (del af flere kommuner)",""),p) for n,p in lst if p] for c,lst in t.items()}

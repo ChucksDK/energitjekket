@@ -3433,3 +3433,85 @@ FV_PAGE["glostrup"] = {
     ("Hvornår kan jeg få fjernvarme i Glostrup?", "Det afhænger af dit udbygningsområde: udvidelsen af fjernvarmen løber frem til og med 2027, og arbejdet går i gang, når mindst 40 % i området har underskrevet en kundeaftale. Slå din adresse op på forsyningens kort.", ["glo_fv_tid", "glo_fv_status"]),
   ],
 }
+
+FV_PRICES["noerresundby"] = [("Aalborg Varme A/S (januar 2026)", "9000", "20.348", "956")]
+SOL_REG["noerresundby"] = {
+  "kw": "solceller nørresundby / byggetilladelse solceller aalborg kommune / solceller stigsborg",
+  "evidence": "Aalborg Kommunes vejledning til byggetilladelse og gebyrside samt BBR-tal for kommunen (tjekket 2/12 2026).",
+  "intro": "I Nørresundby gælder Aalborg Kommunes byggeregler. Udskiftning af tagbeklædning kræver som udgangspunkt ikke byggetilladelse, men lokalplan og deklarationer kan alligevel stille krav, og timeprisen er 710 kr., hvis der opstår en byggesag. Her er det, du skal tjekke, før du bestiller.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Som udgangspunkt ikke</strong> ved udskiftning af tagbeklædning, døre, vinduer og facade, så længe arbejdet overholder bygningsreglement, lokalplan og tinglyste deklarationer.", ["ns_byg"]),
+        ("<strong>Søg tilladelse</strong> til nye huse, tilbygninger, kviste der udvider etagearealet, og når anlægget ikke overholder lokalplan, deklaration eller bygningsreglementet.", ["ns_byg"]),
+        ("<strong>Tjek lokalplanen først:</strong> nogle planer og servitutter kræver ansøgning eller bestemmer materialet, også når byggeloven ikke gør det.", ["ns_byg"]),
+      ]),
+    ]),
+    ("Gebyr og kontakt", [
+      ("p", "Byggesager afregnes i 2026 efter medgået tid til 710 kr. i timen, eller som et fast gebyr på 710 kr. for visse mindre sekundære bygninger, der overholder byggeretten. Gebyret opkræves typisk i to rater, og den første time i en forhåndsdialog faktureres ikke. Teknik og Miljø har adresse på Stigsborg Brygge 105 i Nørresundby.", ["ns_gebyr", "ns_varmeplan"]),
+    ]),
+  ],
+  "faq": [
+    ("Kræver solceller på taget i Nørresundby byggetilladelse?", "Som udgangspunkt ikke, når der er tale om udskiftning af tagbeklædning. Du skal stadig overholde lokalplan og bygningsreglement, og du skal søge, hvis anlægget afviger fra dem, eller hvis arbejdet tæller som tilbygning.", ["ns_byg"]),
+    ("Hvad koster byggesagsbehandling i Aalborg Kommune?", "710 kr. i timen i 2026, og 710 kr. i fast gebyr for visse mindre sekundære bygninger, der overholder byggeretten. Første time i en forhåndsdialog er gratis.", ["ns_gebyr"]),
+    ("Hvor ligger byggesagsafdelingen?", "Teknik og Miljø holder til på Stigsborg Brygge 105, 9400 Nørresundby. Byggeri træffes på 99 82 82 00 og byggeri@aalborg.dk.", ["ns_byg", "ns_varmeplan"]),
+  ],
+}
+FV_PAGE["noerresundby"] = {
+  "kw": "fjernvarme nørresundby / aalborg varme pris 2026 / varmepumpe nørresundby",
+  "evidence": "Aalborg Kommunes varmeplan og varmeforsyningsside, Aalborg Forsynings takstblad 1. marts 2026 og Forsyningstilsynets prisstatistik januar 2026 (tjekket 2/12 2026).",
+  "intro": "Nørresundby ligger i det centrale fjernvarmeområde hos Aalborg Varme, og næsten ni ud af ti parcel- og rækkehuse i kommunen har allerede fjernvarme. Her er prisen, taksterne og hvad varmeplanen siger om yderligere udbygning.",
+  "status": [
+    ("<strong>Pris i januar 2026:</strong> Forsyningstilsynet opgør standardhuset (130 m², 18,1 MWh) hos Aalborg Varme A/S til 20.348 kr. om året inkl. moms og varmeprisen til 956 kr. pr. MWh, mod 16.953 kr. for et standardhus på landsplan.", ["ft_pris"]),
+    ("<strong>Takst fra 1. marts 2026 (inkl. moms):</strong> energiprisen er 0,956 kr. pr. kWh, abonnementet 1.220 kr. om året for typiske boliger (610 kr. for boliger på højst 50 m²) og effektbidraget 14 kr. pr. m² beregningsareal. Tilslutning af et enfamiliehus med op til 15 m stik og højst 500 m² koster 29.500 kr. ifølge takstbladet.", ["ns_takst"]),
+    ("<strong>Udbygning:</strong> kommunen vurderer ikke, at der er grundlag for yderligere fjernvarmeudbygning på nuværende tidspunkt, ud over konverteringen i Ajstrup. Nørresundby er allerede en del af det centrale net.", ["ns_varmeplan"]),
+    ("<strong>Tilslutningspligt:</strong> kommuner kan ikke pålægge ny tilslutningspligt efter 1. januar 2019, men ældre pålæg kan stadig gælde på den enkelte ejendom. Jordvarme kræver tilladelse.", ["ns_varme"]),
+  ],
+  "local_take": "Aalborg Varmes standardhus koster 20.348 kr. om året i januarstatistikken, cirka 3.400 kr. over landsgennemsnittet. Har du allerede stik i Nørresundby, er en varmepumpe som erstatning sjældent det første, du bør regne på. Ligger din adresse uden for nettet, peger kommunen selv på en individuel løsning som en varmepumpe.",
+  "contact": ("Aalborg Forsyning (Aalborg Varme)", "99 82 82 99 · Norbis Park 100, 9310 Vodskov", "ns_fvpris"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Aalborg Varme i 2026?", "Forsyningstilsynet opgør standardhuset til 20.348 kr. om året inkl. moms i januar 2026. Takstbladet fra 1. marts sætter energiprisen til 0,956 kr. pr. kWh inkl. moms plus abonnement og effektbidrag.", ["ft_pris", "ns_takst"]),
+    ("Udbygges fjernvarmen til flere områder omkring Nørresundby?", "Kommunen skriver, at der ved udgangen af 2025 kun gennemføres konverteringen i Ajstrup blandt de områder, der blev screenet, og at der ikke vurderes at være mulighed for yderligere udbygning lige nu.", ["ns_varmeplan"]),
+  ],
+}
+
+FV_PRICES["ringsted"] = [("RINGSTED FJERNVARME A/S (januar 2026)", "4100", "14.064", "570")]
+SOL_REG["ringsted"] = {
+  "kw": "solceller ringsted / byggetilladelse solceller ringsted kommune / solceller tag ringsted",
+  "evidence": "Ringsted Kommuneplan 2021-2033 retningslinje 6.11 om solenergianlæg samt kommunens side om sagsbehandlingstider og bygningsgebyr (tjekket 2/12 2026).",
+  "intro": "I Ringsted Kommune kan solceller lagt direkte på tagfladen som udgangspunkt sættes op uden tilladelse, også når lokalplanen styrer tagmaterialet. Gebyret er afskaffet. Her er undtagelserne og sagsbehandlingstiden, hvis du alligevel skal søge.",
+  "sections": [
+    ("Reglerne på taget", [
+      ("ul", [
+        ("<strong>Direkte på tagfladen:</strong> som udgangspunkt ingen tilladelse, selv om lokalplanen har bestemmelser om tagmaterialer. Der må dækkes svarende til højst halvdelen af en tagflade uden dispensation.", ["ri_sol"]),
+        ("<strong>Skråtstillet på tagfladen:</strong> her kræves tilladelse.", ["ri_sol"]),
+        ("<strong>Bevaringsværdige og fredede bygninger:</strong> solcellepaneler og solfangere må ikke opsættes.", ["ri_sol"]),
+        ("<strong>På terræn:</strong> ikke i byzone. Ved en enkelt ejendom i landzone kræves som udgangspunkt landzonetilladelse, typisk med krav om afskærmende beplantning.", ["ri_sol"]),
+      ]),
+    ]),
+    ("Gebyr og tid", [
+      ("p", "Byggesagsgebyret blev afskaffet pr. 1. januar 2017. Servicemålet er op til 35 dage for simpelt byggeri og enfamiliehuse og 49 dage for etage- og erhvervsbyggeri, fra sagen er fuldt oplyst. Byggesag træffes hos Center for Klima og Vækst, Rønnedevej 9, på byggesager@ringsted.dk eller 57 62 63 44.", ["ri_gebyr"]),
+    ]),
+  ],
+  "faq": [
+    ("Må jeg lægge solceller på taget uden tilladelse i Ringsted?", "Ja, som udgangspunkt, når anlægget ligger direkte på tagfladen og dækker højst halvdelen af fladen. Skråtstillede anlæg kræver tilladelse, og bevaringsværdige eller fredede bygninger er undtaget.", ["ri_sol"]),
+    ("Koster en byggesag noget i Ringsted?", "Nej. Gebyret er afskaffet for sager, kommunen er begyndt at behandle efter 31. december 2016.", ["ri_gebyr"]),
+  ],
+}
+FV_PAGE["ringsted"] = {
+  "kw": "fjernvarme ringsted / ringsted forsyning pris 2026 / varmepumpe ringsted",
+  "evidence": "Ringsted Kommuneplan 2026-2038 om varmeforsyning, Ringsted Forsynings takst- og tilmeldingssider samt Forsyningstilsynets prisstatistik januar 2026 (tjekket 2/12 2026).",
+  "intro": "Kun en tredjedel af parcel- og rækkehusene i Ringsted Kommune har fjernvarme, men nettet udbygges i Benløse frem mod 2028, og Kværkeby er i dialog. Her er prisen, tilslutningskravet og hvornår en varmepumpe er det rigtige spor.",
+  "status": [
+    ("<strong>Pris i januar 2026:</strong> Forsyningstilsynet opgør standardhuset (130 m², 18,1 MWh) hos RINGSTED FJERNVARME A/S til 14.064 kr. om året inkl. moms og varmeprisen til 570 kr. pr. MWh – under landsgennemsnittet på 16.953 kr.", ["ft_pris"]),
+    ("<strong>Benløse:</strong> ca. 2.500 boliger er udlagt til fjernvarme, og antallet af fjernvarmeforsynede ejendomme ventes at stige fra ca. 8.000 til ca. 11.000 frem mod 2028. I hvert energidistrikt skal mindst 60 % være tilmeldt, før der graves.", ["ri_varme", "ri_benloese"]),
+    ("<strong>Kværkeby:</strong> tilmelding er åbnet, men projektet afventer endelig godkendelse og et tilstrækkeligt antal aftaler.", ["ri_kvaerkeby"]),
+    ("<strong>Mål i kommuneplanen:</strong> fjernvarmen skal være 100 % baseret på vedvarende energi i 2030, og boligopvarmning med naturgas skal ophøre senest i 2035.", ["ri_varme"]),
+  ],
+  "local_take": "Ringsted Fjernvarmes standardhus koster 14.064 kr. om året i januarstatistikken, under landsgennemsnittet. Har du allerede stik, er en varmepumpe sjældent det første valg. Fyrer du med gas i Benløse eller Kværkeby, så spørg forsyningen, om din adresse indgår i udbygningen, før du bestiller en varmepumpe; ligger du uden for planen, er varmepumpen et reelt alternativ.",
+  "contact": ("Ringsted Forsyning (Ringsted Fjernvarme)", "69 89 80 00 · info@ringstedforsyning.dk", "ri_takst"),
+  "faq": [
+    ("Hvad koster fjernvarme i Ringsted i 2026?", "Forsyningstilsynet opgør standardhuset hos Ringsted Fjernvarme til 14.064 kr. om året inkl. moms i januar 2026, og MWh-prisen til 570 kr.", ["ft_pris"]),
+    ("Hvornår kommer fjernvarmen til Benløse og Kværkeby?", "Benløse udbygges etapedelt frem mod 2028, hvis mindst 60 % i energidistriktet tilmelder sig. I Kværkeby er tilmelding åbnet, men projektet er ikke endeligt godkendt.", ["ri_benloese", "ri_kvaerkeby", "ri_varme"]),
+  ],
+}
