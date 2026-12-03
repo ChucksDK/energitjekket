@@ -3515,3 +3515,99 @@ FV_PAGE["ringsted"] = {
     ("Hvornår kommer fjernvarmen til Benløse og Kværkeby?", "Benløse udbygges etapedelt frem mod 2028, hvis mindst 60 % i energidistriktet tilmelder sig. I Kværkeby er tilmelding åbnet, men projektet er ikke endeligt godkendt.", ["ri_benloese", "ri_kvaerkeby", "ri_varme"]),
   ],
 }
+
+FV_PRICES["ishoej"] = [("Ishøj Varmeværk", "2635", "21.161", "750")]
+FV_PRICES["smoerumnedre"] = [("Smørum Kraftvarme", "2765", "7.226", "273")]
+SOL_REG["ishoej"] = {
+  "kw": "solceller ishøj / byggetilladelse solceller ishøj kommune / lokalplan solceller ishøj",
+  "evidence": "Ishøj Kommunes sider om byggeri og solceller samt takstblad for byggesagsbehandling 2026 (tjekket 3/12 2026).",
+  "intro": "Ishøj Kommune beder dig undersøge lokalplan, deklarationer og husets udseende, før du sætter solceller op, og kræver byggetilladelse til anlæg på jorden, på bygninger som etageboliger og til anlæg uden for byggeretten. Her er reglerne, gebyret og hvem du kontakter.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Ingen tilladelse:</strong> anlægget sidder på og parallelt med tagfladen på enfamiliehuse, rækkehuse, udhuse m.m. og overholder byggeretten, eller det står på stativ på et fladt tag på enfamiliehuse, sommerhuse, rækkehuse og udhuse inden for byggeretten og uden at være væsentligt i størrelse og omfang i forhold til omgivelserne.", ["ish_sol"]),
+        ("<strong>Tilladelse:</strong> anlæg på jorden, anlæg på erhvervsbygninger, skoler, ridehaller og etageboliger, og anlæg uden for byggeretten, fx på et carporttag, der er eller bliver højere end 2,5 meter inden for 2,5 meter fra skel.", ["ish_sol"]),
+        ("<strong>BBR:</strong> når solcelleanlægget er installeret, skal du altid meddele det til BBR.", ["ish_sol"]),
+      ]),
+    ]),
+    ("Det anbefaler kommunen", [
+      ("p", "Kommunen anbefaler, at panelerne ligger parallelt med eller er integreret i tagfladen, at de er antirefleksbehandlede eller har en mat overflade, og at rammerne er sorte. Den foreslår også, at du tænker på tagvinduer og skorstene, så anlægget får et harmonisk udtryk. Husk, at det er dit ansvar at overholde lokalplaner, tinglyste deklarationer og fredninger, også selv om anlægget ikke kræver tilladelse.", ["ish_sol"]),
+    ]),
+    ("Ansøgning og sagsbehandlingstid", [
+      ("p", "Kommunen beder om en ansøgning med farve på rammerne, placering af panelerne på tagfladen (gerne på et luftfoto), oplysning om anlæggets størrelse og refleksion, og fuldmagt fra alle ejere, hvis du ikke selv er ejer. En tilladelse vil have som betingelse, at panelerne ikke reflekterer, og at rammerne er sorte. En tilladelse efter planloven, herunder lokalplaner, er gratis. Før en dispensation skal der normalt holdes naboorientering. Kommunen oplyser en aktuel sagsbehandlingstid på op til 6 uger fra sagen er tilstrækkeligt oplyst, og ved dispensation tilkommer yderligere 14 dage.", ["ish_sol"]),
+    ]),
+    ("Gebyr og forhåndsdialog", [
+      ("p", "Solenergianlæg hører under øvrigt byggeri i kommunens takstblad for 2026, der tager 700 kr. i timen. Gebyret faktureres, når afgørelsen meddeles, og igen, når sagen afsluttes. Den første forhåndsdialog med kommunen er gratis, og ansøgningen kan sendes på mail til byg@ishoj.dk eller med post til kommunen.", ["ish_gebyr", "ish_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvor lang tid tager en byggesag i Ishøj?", "Kommunen oplyser en aktuel sagsbehandlingstid på op til 6 uger, regnet fra sagen er tilstrækkeligt oplyst, og 14 dage ekstra ved dispensation. Byg i Ishøj Kommune kan kontaktes på 43 57 75 10 eller byg@ishoj.dk. Du kan sende ansøgningen på mail til byg@ishoj.dk eller med post til Ishøj Store Torv 20, 2635 Ishøj.", ["ish_sol"]),
+    ("Hvad skal jeg tjekke, før jeg bestiller solceller i Ishøj?", "Lokalplan og tinglyste deklarationer, regler om husets udseende, om huset er fredet eller bevaringsværdigt, højden mod skel, risikoen for genskin hos naboerne og om taget kan klare den øgede belastning.", ["ish_sol"]),
+    ("Kan jeg sætte solceller på stativ på mit flade tag i Ishøj?", "Ja, uden byggetilladelse på enfamiliehuse, rækkehuse og udhuse, hvis anlægget overholder byggeretten og ikke er væsentligt i størrelse og omfang i forhold til omgivelserne.", ["ish_sol"]),
+  ],
+}
+FV_PAGE["ishoej"] = {
+  "kw": "fjernvarme ishøj / ishøj forsyning fjernvarme pris 2026 / varmepumpe ishøj",
+  "evidence": "Ishøj Varmeværks takstblad 2026, Ishøj Forsynings sider om udbygning og tilmelding, VEKS' fjernvarmedeklaration 2025 samt Forsyningstilsynets prisstatistik jan. 2026 (tjekket 3/12 2026).",
+  "intro": "Naturgas er stadig den mest udbredte opvarmning i Ishøj Kommune, og fjernvarmen fra Ishøj Varmeværk lå i Forsyningstilsynets januarstatistik på 21.161 kr. for standardhuset, 4.208 kr. over landsgennemsnittet. Her er taksten, tilslutningsprisen, varmekilderne og hvad det betyder for en varmepumpe.",
+  "status": [
+    ("<strong>Pris i januar 2026:</strong> Forsyningstilsynet opgør standardhuset (130 m², 18,1 MWh) til 21.161 kr. om året inkl. moms og varmeprisen til 750 kr. pr. MWh, nr. 309 af 374 værker. Prisen er 5.135 kr. (32,0 %) højere end i januar 2025.", ["ft_pris"]),
+    ("<strong>Takst 2026 (inkl. moms):</strong> varmen koster 750 kr. pr. MWh, det faste ledningsbidrag er 5.937,50 kr. om året for små kunder, og administrationsbidraget er 1.648,75 kr. Vælger du unitordningen, hvor forsyningen ejer og servicerer anlægget, koster den 3.435 kr. om året.", ["ish_fv_takst"]),
+    ("<strong>Tilslutning:</strong> i udpegede fjernvarmeområder betaler små kunder et stikledningsbidrag på 5.750 kr. om året i 10 år eller 57.500 kr. kontant, begge inkl. moms. Takstbladets eksempel for første år lyder på 16.771,25 kr. i faste bidrag og afdrag med abonnement (model A) og 13.336,25 kr. uden (model B), uden varmeforbrug.", ["ish_fv_takst"]),
+    ("<strong>Udbygningen:</strong> forsyningen udvider nettet i etaper og har åbent for tilmelding i bl.a. Ørnekærs og Vibeholms Vænge, Pilegårds Vænge, Jægerbuen og Vejlebrovej, Ishøj Landsby, Vestervang, Torslunde og flere villakvarterer. Området ved stranden står som område 5.", ["ish_fv_omr"]),
+    ("<strong>Varmekilder:</strong> VEKS leverer varmen, og deklarationen for 2025 viser træpiller 38,6 %, flis 26,9 %, bioaffald 17,2 %, fossilt affald 8,3 %, naturgas 5,0 %, el 1,7 %, halm 1,6 % og gasolie 0,7 %. 94 % er CO₂-neutrale brændsler, udledningen er 3,5 kg CO₂-ækvivalenter pr. GJ (9,5 med affaldets emissioner), og varmen er grøn i Energistyrelsens rangering.", ["ish_dekl"]),
+    ("<strong>Opsigelse:</strong> ønsker du at stoppe, koster nedtagning af forsyningens unit 5.000 kr. og afbrydelse af stikledningen i vej 37.500 kr., plus eventuelt resterende stikledningsbidrag.", ["ish_fv_takst"]),
+  ],
+  "local_take": "Ishøj Varmeværks pris er 21.161 kr. for standardhuset i Forsyningstilsynets januarstatistik, 4.208 kr. over landsgennemsnittet på 16.953 kr. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Fyrer du med gas, så find først ud af, om din adresse ligger i et område, der er åbent for tilmelding, og læg stikledningsbidraget og de faste takster ind i sammenligningen; ligger den uden for planen, er en varmepumpe det naturlige alternativ til gasfyret.",
+  "contact": ("Ishøj Forsyning", "43 53 26 35 · info@ishojforsyning.dk", "ish_fv_omr"),
+  "faq": [
+    ("Hvad koster fjernvarme i Ishøj i 2026?", "Forsyningstilsynet opgør et standardhus på 130 m² til 21.161 kr. om året inkl. moms i januar 2026. Taksten består af varmeprisen på 750 kr. pr. MWh, et fast ledningsbidrag på 5.937,50 kr. og et administrationsbidrag på 1.648,75 kr.", ["ft_pris", "ish_fv_takst"]),
+    ("Hvad er forskellen på model A og B i Ishøj?", "I model A har du abonnement, så Ishøj Forsyning ejer og servicerer fjernvarmeanlægget, og abonnementet koster 3.435 kr. om året. I model B har du ikke abonnement, og du er selv ansvarlig for de indvendige installationer.", ["ish_fv_takst", "ish_fv_tilmeld"]),
+    ("Hvad koster det at få fjernvarme i Ishøj?", "I udpegede områder betaler små kunder 5.750 kr. om året i 10 år eller 57.500 kr. kontant i stikledningsbidrag inkl. moms. I områder, hvor nettet allerede er udbygget, kontakter du forsyningen for et tilbud beregnet efter de forventede faktiske omkostninger.", ["ish_fv_takst"]),
+  ],
+}
+SOL_REG["smoerumnedre"] = {
+  "kw": "solceller smørum / solceller smørumnedre / byggetilladelse solceller egedal kommune",
+  "evidence": "Egedal Kommunes sider om solceller og byggesagsgebyr samt Danmarks Statistiks BY3-tal for Smørumnedre (tjekket 3/12 2026).",
+  "intro": "Smørumnedre ligger i tre kommuner, så start med at finde ud af, hvor din adresse ligger. I Egedal Kommune er det dit ansvar at overholde lokalplan og bygningsreglement, og kommunen tager 805 kr. i timen for en byggesag. Her er reglerne og hvem du kontakter.",
+  "sections": [
+    ("Hvilken kommune bor du i?", [
+      ("p", "Smørumnedre-byområdet har i alt 21.918 indbyggere, hvoraf 10.835 bor i Egedal Kommune, 8.663 i Ballerup Kommune og 2.420 i Furesø Kommune. Reglerne nedenfor gælder Egedal Kommune. Bor du i den del af byområdet, der ligger i Ballerup eller Furesø, er det den kommunes byggesag, du skal kontakte.", ["dst_by3"]),
+    ]),
+    ("Dit ansvar og dispensation i Egedal", [
+      ("ul", [
+        ("Du skal selv sikre, at anlægget overholder gældende lokalplaner, bygningsreglement og tinglyste deklarationer, også når der ikke er behov for en tilladelse.", ["ege_sol"]),
+        ("Står der i en deklaration eller lokalplan, hvilken tagbelægning der må bruges, eller at den ikke må være reflekterende, skal du søge dispensation.", ["ege_sol"]),
+        ("Placerer du anlægget på terræn, kræver det byggetilladelse.", ["ege_sol"]),
+      ]),
+    ]),
+    ("Ansøgning, nabohøring og gebyr", [
+      ("p", "Kommunen vil have en ansøgning med begrundelse, fuldmagt hvis du ikke er ejer, facadetegning og tagplan med anlægget indtegnet, anlæggets areal og kWh, oplysninger om glans, refleksion og farve på rammer og et datablad for solcellerne. Ansøgningen sendes normalt i nabohøring. Gebyret afregnes efter anvendt tid til 805 kr. i timen fra 1. januar 2026 i to rater, og det første formøde med kommunen koster ikke noget.", ["ege_sol", "ege_gebyr"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvor lang tid tager nabohøringen i Egedal?", "Kommunens solcelleside oplyser ingen frist, men skriver, at den normalt skal sende ansøgningen i nabohøring, før den kan behandles. Spørg byggesagsafdelingen, hvis du er i tvivl.", ["ege_sol"]),
+    ("Hvad skal en solcelleansøgning indeholde i Egedal?", "Ansøgning med begrundelse, fuldmagt hvis du ikke er ejer, facadetegning og tagplan med anlægget, areal og kWh, størrelse og placering, glans og refleksion, farve på rammerne og datablad for solcellerne.", ["ege_sol"]),
+    ("Hvem kontakter jeg om solceller i den del af Smørumnedre, der ligger i Egedal?", "Byggesag i Egedal Kommune på 72 59 72 60, Dronning Dagmars Vej 200, 3650 Ølstykke, eller via digital post til kommunen.", ["ege_sol"]),
+  ],
+}
+FV_PAGE["smoerumnedre"] = {
+  "kw": "fjernvarme smørum / smørum kraftvarme pris 2026 / varmepumpe smørumnedre",
+  "evidence": "Smørum Kraftvarmes sider om priser 2026, takstblad og om os, Egedal Kommunes side om varme, Dansk Fjernvarmes artikel fra 2024 samt Forsyningstilsynets prisstatistik jan. 2026 (tjekket 3/12 2026).",
+  "intro": "Smørum Kraftvarme er nr. 3 af 374 værker i Forsyningstilsynets januarstatistik med 7.226 kr. for standardhuset, 9.727 kr. under landsgennemsnittet. Værket er forbrugerejet og forsyner ca. to tredjedele af bebyggelsen i Smørumnedre, men har droppet udvidelsen til de gasopvarmede områder. Her er priserne, varmekilderne og hvad det betyder for en varmepumpe.",
+  "status": [
+    ("<strong>Pris i januar 2026:</strong> Forsyningstilsynet opgør standardhuset (130 m², 18,1 MWh) til 7.226 kr. om året inkl. moms og varmeprisen til 273 kr. pr. MWh. Prisen er 1.914 kr. (20,9 %) lavere end i januar 2025.", ["ft_pris"]),
+    ("<strong>Værkets egne takster 2026:</strong> den variable pris er 250 kr. pr. MWh inkl. moms fra 1. januar, 273,75 kr. fra 1. april og 300 kr. fra 1. oktober. Den faste afgift for private op til 100 m² stiger fra 18,06 over 19,75 til 21,63 kr. pr. m², og for arealet over 100 m² fra 9,03 over 9,88 til 10,81 kr. pr. m².", ["smk_pris"]),
+    ("<strong>Nedsat pris for 2025:</strong> bestyrelsen besluttede samtidig ekstraordinært at nedsætte den variable pris for hele 2025 fra 250 til 125 kr. pr. MWh. Nedsættelsen sker på årsopgørelsen for 2025, som blev afregnet sammen med første aconto-rate for 2026.", ["smk_pris"]),
+    ("<strong>Betaling og motivationstarif:</strong> der opkræves fire aconto-rater om året, 1. marts, 1. juni, 1. september og 1. november. Motivationstariffen giver et fradrag på 1,0 % af det målte energiforbrug for hver grad, den årlige returtemperatur er lavere end forventet, og et tillæg på 1,0 % for hver grad, den er højere, begge maksimalt 20 %. For 2027 er satsen 1,5 % pr. grad og loftet 50 %.", ["smk_takst"]),
+    ("<strong>Varmekilder:</strong> siden 2021 er værkets produktion ifølge værket frivilligt baseret på sol, el fra vindmøller via en 5 MW varmepumpe og lidt naturgas til nødsituationer. Solpanelparken er på ca. 12.000 m², og værket arbejder på at udfase naturgas helt. I en artikel fra 2024 oplyste Dansk Fjernvarme, at gas udgjorde cirka 15 % af varmeproduktionen, og at ca. 75 % kom fra vedvarende energi ifølge deklarationen.", ["smk_om", "smk_dfj"]),
+    ("<strong>Ejerskab og net:</strong> værket startede i 1967 og er et nonprofit, 100 % forbrugerejet selskab med ca. 2.800 andelshavere og 42 km fjernvarmenet. Nye forbrugere kan optages, når det giver økonomisk og produktionsmæssigt mening.", ["smk_om"]),
+  ],
+  "local_take": "Smørum Kraftvarmes pris er 7.226 kr. for standardhuset, og værket er blandt de billigste i landet, så har du adgang til fjernvarmen, er en varmepumpe sjældent økonomisk oplagt. Bor du i et gasopvarmet område uden for forsyningsområdet, fx i den del af centrale Smørum eller Frugtvangen og Hindbærvangen, hvor udvidelsen er droppet, er en luft til vand-varmepumpe det naturlige alternativ til gasfyret.",
+  "contact": ("Smørum Kraftvarme", "44 65 08 71 · admin@smkv.dk", "smk_om"),
+  "faq": [
+    ("Hvad koster fjernvarme hos Smørum Kraftvarme i 2026?", "Forsyningstilsynet opgør et standardhus på 130 m² til 7.226 kr. om året inkl. moms i januar 2026. Værkets egne takster for 2026 har en variabel pris på 250 kr. pr. MWh fra 1. januar, 273,75 kr. fra 1. april og 300 kr. fra 1. oktober, plus faste afgifter pr. m².", ["ft_pris", "smk_pris"]),
+    ("Hvorfor er fjernvarmen så billig i Smørum?", "Det vides ikke ud fra de kilder, vi har læst, men værket er forbrugerejet og nonprofit, og siden 2021 har det baseret produktionen på sol, vindstrøm via en 5 MW varmepumpe og kun lidt naturgas. I 2025 nedsatte bestyrelsen desuden den variable pris fra 250 til 125 kr. pr. MWh for hele året.", ["smk_om", "smk_pris"]),
+    ("Kan jeg få fjernvarme fra Smørum Kraftvarme, hvis jeg har gasfyr?", "Kun hvis din adresse ligger i det eksisterende forsyningsområde. Udvidelserne til de gasopvarmede områder i centrale Smørum, Frugtvangen og Hindbærvangen er droppet eller anbefalet annulleret.", ["smk_udv", "smk_ann", "smk_flod"]),
+  ],
+}

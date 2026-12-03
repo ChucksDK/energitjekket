@@ -2716,3 +2716,85 @@ CONTACTS["ringsted"] = {
   "sol": [("Ringsted Kommune, Center for Klima og Vækst – byggesag", "57 62 63 44 · byggesager@ringsted.dk", "ri_gebyr")],
   "vp": [("Ringsted Forsyning (Ringsted Fjernvarme)", "69 89 80 00 · info@ringstedforsyning.dk", "ri_takst")],
 }
+
+# ---------- daglig by-rutine 3. dec. 2026: Ishøj (DK2, Ishøj Kommune) og Smørumnedre (DK2, Egedal Kommune; deler kommunetal med Stenløse, 1:mange) ----------
+S.update({
+ "ish_sol": ("Ishøj Kommune: Byggeri – opsætning af solcellepaneler og solfangere (læst 3/12 2026)", "https://ishoj.dk/borger/bolig/byggeri/nar-du-vil-bygge-nyt-ombygge-eller-nedrive/"),
+ "ish_sol2": ("Ishøj Kommune: Overvejer du solceller på taget af dit hus? (læst 3/12 2026)", "https://ishoj.dk/borger/klima-natur-og-miljo/klimaindsatser/overvejer-du-solceller-pa-taget-af-dit-hus/"),
+ "ish_gebyr": ("Ishøj Kommune: Takstblad for byggesagsbehandling 1. januar 2026 (PDF, læst 3/12 2026)", "https://ishoj.dk/media/isybor1p/takstblad-for-byggesagsbehandling-1-januar-2026.pdf"),
+ "ish_fv_takst": ("Ishøj Forsyning: Takstblad for Ishøj Varmeværk 1. januar 2026 (PDF, læst 3/12 2026)", "https://ishojforsyning.dk/files/media/document/Takstblad%20for%20Ish%C3%B8j%20Varmev%C3%A6rk%2001-01-2026_0.pdf"),
+ "ish_fv_omr": ("Ishøj Forsyning: Se, om du kan få fjernvarme (læst 3/12 2026)", "https://ishojforsyning.dk/se-om-du-kan-faa-fjernvarme"),
+ "ish_fv_tilmeld": ("Ishøj Forsyning: Tilmeld dig fjernvarme – model A og B (læst 3/12 2026)", "https://ishojforsyning.dk/varme/tilmeld-dig-fjernvarme"),
+ "ish_dekl": ("VEKS: Fjernvarmedeklaration 2025 for Ishøj Varmeværk (PDF, læst 3/12 2026)", "https://www.veks.dk/-/media/veks/files/lokale-miljoedeklarationer/lokale-fjernvarmedeklarationer-2025/fjernvarmedeklaration-2025-for-ishj-varmevrk-10.pdf"),
+ "ege_gebyr": ("Egedal Kommune: Byggesagsgebyr – timepris fra 1. januar 2026 (læst 3/12 2026)", "https://egedalkommune.dk/mit-liv/byggeri/carport-garage-og-udhus"),
+ "smk_om": ("Smørum Kraftvarme: Om os (læst 3/12 2026)", "https://smoerumkraftvarme.dk/profil/om-os"),
+ "smk_pris": ("Smørum Kraftvarme: Varmepriser 2026 (læst 3/12 2026)", "https://smoerumkraftvarme.dk/nyheder/varmepriser-2026"),
+ "smk_takst": ("Smørum Kraftvarme: Priser og takstblad – aconto og motivationstarif 2026 (læst 3/12 2026)", "https://smoerumkraftvarme.dk/oekonomi/priser-og-takstblad"),
+ "smk_dfj": ("Dansk Fjernvarme: Smørum – snart kan det ikke betale sig at understøtte elsystemet (4/3 2024)", "https://danskfjernvarme.dk/aktuelt/nyheder/2024/snart-kan-det-ikke-betale-sig-at-understoette-elsystemet"),
+ "smk_udv": ("Smørum Kraftvarme: Projektforslag om annullering af udvidelse af forsyningsområde i Smørum (PDF, 5/1 2024)", "https://egedalkommune.dk/HearingMedia/projektforslag_for_annullering_af_udvidelse_inkl._bilag_0MPb.pdf"),
+ "smk_ann": ("Egedal Kommune: Annullering af projektforslag for konvertering fra naturgas til fjernvarme i Smørum (20/5 2025)", "https://egedalkommune.dk/HearingMedia/annullering_af_projektforslag_for_konvertering_fra_naturg~_mdCF.pdf"),
+ "smk_flod": ("Egedal Kommune: Annullering af projektforslag ved Flodvej i Smørum – udvalgsbehandling januar 2026", "https://monrad.app/agenda_items/66070"),
+ "ege_varme": ("Egedal Kommune: Varme og energibesparelser (læst 3/12 2026)", "https://www.egedalkommune.dk/mit-liv/bolig/varme-og-energibesparelser"),
+})
+CITIES["ishoej"] = {
+  "name": "Ishøj", "kommune": "Ishøj Kommune", "updated": ("3. december 2026", "2026-12-03"),
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Ishøj: på enfamiliehuse og rækkehuse kræver et anlæg, der ligger parallelt med tagfladen og holder sig inden for byggeretten, ikke byggetilladelse, og over halvdelen af husene her er rækkehuse. Kommunen tager 700 kr. i timen for de sager, der kræver tilladelse. Her er reglerne, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Ingen byggetilladelse</strong> til anlæg, der sidder på og parallelt med tagfladen på enfamiliehuse, rækkehuse og udhuse inden for byggeretten, eller som står på stativ på et fladt tag, hvis byggeretten overholdes, og anlægget ikke er væsentligt i størrelse og omfang i forhold til omgivelserne.", ["ish_sol"]),
+    ("<strong>Byggetilladelse kræves</strong>, når anlægget står på jorden, sidder på bygninger som erhvervsbygninger, skoler, ridehaller og etageboliger, eller falder uden for byggeretten, fx på et carporttag, der er eller bliver højere end 2,5 meter inden for 2,5 meter fra skel.", ["ish_sol"]),
+    ("<strong>Tjekliste:</strong> kommunen beder dig undersøge lokalplan og deklarationer, regler om husets udseende, om huset er fredet eller bevaringsværdigt, højden mod skel, risikoen for genskin hos naboerne og tagets bæreevne. Anlægget skal meddeles til BBR, når det er installeret.", ["ish_sol"]),
+    ("<strong>Gebyr:</strong> solenergianlæg står i byggesagstakstbladet for 2026 som øvrigt byggeri med et timebaseret gebyr på 700 kr. i timen, opkrævet i to rater (ved afgørelsen og ved afslutningen). Den første forhåndsdialog er gratis.", ["ish_gebyr"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Ishøj?", "Ikke til solceller på og parallelt med tagfladen på enfamiliehuse, rækkehuse og udhuse, hvis anlægget holder sig inden for byggeretten. Byggetilladelse kræves til anlæg på jorden, på bygninger som etageboliger og erhverv og til anlæg uden for byggeretten.", ["ish_sol"]),
+    ("Hvad koster en byggesag i Ishøj Kommune?", "Kommunen tager 700 kr. i timen for byggesagsbehandling, også for solenergianlæg, og fakturerer ved afgørelsen og igen, når sagen afsluttes. Den første forhåndsdialog er gratis.", ["ish_gebyr"]),
+    ("Kan jeg få en gratis vurdering af solceller på mit tag i Ishøj?", "Ja, som en del af klimaplanen har kommunen sammen med en leverandør gjort et gratis og uforpligtende digitalt solcelleværktøj tilgængeligt for borgerne. Du indtaster din adresse og dit elforbrug og tegner de tagflader, du overvejer, og får en beregning af anlægsstørrelse, pris, besparelse og tilbagebetalingstid.", ["ish_sol2"]),
+  ],
+  "vp_intro": "Varmepumpe i Ishøj: 43 % af parcel- og rækkehusene i Ishøj Kommune fyrer stadig med naturgas, mens 38 % har fjernvarme. Ishøj Forsyning udvider fjernvarmenettet i etaper, men prisen lå i januar 2026 over landsgennemsnittet. Her er status, priserne og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik fyrer 43 % af de beboede parcel- og rækkehuse i Ishøj Kommune med naturgas, 38 % har fjernvarme og 10 % varmepumpe, mens 6 % har elvarme og 2 % oliefyr.", ["dst_bol102"]),
+    ("<strong>Fjernvarme på vej:</strong> Ishøj Forsyning skriver, at målet er at skifte varmen fra gas og olie ud med andre grønne opvarmningsformer i kommunen de kommende år, og at nettet udvides i etaper. Der er åbent for tilmelding i flere områder, bl.a. Ørnekærs og Vibeholms Vænge, Pilegårds Vænge, Jægerbuen og Vejlebrovej, Ishøj Landsby, Vestervang og Torslunde samt Landlyst Vænge, Bredekærs Vænge, Vildtbane Parken og Tranebakken, Tranehøj og Tranedalen.", ["ish_fv_omr"]),
+    ("<strong>To tilslutningsmodeller:</strong> du vælger enten model A (husstande med abonnement) eller model B (husstande uden abonnement), når du tilmelder dig.", ["ish_fv_tilmeld"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Ishøj?", "Det afhænger af din adresse. Ishøj Forsyning har åbent for tilmelding i flere områder, og du kan slå din adresse op hos forsyningen. Ligger din bolig i et område, hvor nettet endnu ikke er udbygget, kan du se forsyningens oversigt over, hvornår de forventer at komme forbi.", ["ish_fv_omr", "ish_fv_tilmeld"]),
+    ("Er en varmepumpe en god idé i Ishøj, hvis fjernvarmen er på vej?", "Det kommer an på, hvornår dit område står for tur. Ligger din adresse i et område, der er åbent for tilmelding, så sammenlign fjernvarmetilbuddet, herunder stikledningsbidraget og de faste takster, med en varmepumpe, før du bestiller.", ["ish_fv_omr", "ish_fv_takst"]),
+  ],
+}
+CONTACTS["ishoej"] = {
+  "sol": [("Ishøj Kommune, Byg", "43 57 75 10 · byg@ishoj.dk", "ish_sol")],
+  "vp": [("Ishøj Forsyning", "43 53 26 35 · info@ishojforsyning.dk", "ish_fv_omr")],
+}
+CITIES["smoerumnedre"] = {
+  "name": "Smørumnedre", "kommune": "Egedal Kommune", "updated": ("3. december 2026", "2026-12-03"),
+  "vp_title": "Varmepumpe Smørumnedre: luft til vand og pris | Energitjekket",
+  "fv_title": "Fjernvarme eller varmepumpe i Smørumnedre? Pris 2026 | Energitjekket",
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Smørumnedre: byområdet ligger i både Egedal, Ballerup og Furesø Kommune, så det er din adresse, der afgør, hvilken kommunes regler du følger. I Egedal skal du selv sikre, at anlægget følger lokalplan og bygningsreglement, og byggesager koster 805 kr. i timen. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Tre kommuner:</strong> Danmarks Statistiks Smørumnedre-byområde har i alt 21.918 indbyggere, fordelt med 10.835 i Egedal Kommune, 8.663 i Ballerup Kommune og 2.420 i Furesø Kommune. Siden her bygger på Egedals regler og de kommunetal, der gælder Egedal Kommune.", ["dst_by3"]),
+    ("<strong>Dit ansvar i Egedal:</strong> kommunen skriver, at du selv skal sikre, at anlægget overholder lokalplan, bygningsreglement og tinglyste deklarationer, også når der ikke kræves tilladelse. Står der i en lokalplan eller deklaration noget om tagbelægning eller ikke-reflekterende tage, skal du søge dispensation, og anlæg på terræn kræver byggetilladelse.", ["ege_sol"]),
+    ("<strong>Ansøgning:</strong> sagen sendes digitalt via Byg og Miljø som «Faste konstruktioner, som ikke er bygning», og kommunen skal normalt sende den i nabohøring, før den kan behandles.", ["ege_sol"]),
+    ("<strong>Gebyr:</strong> byggesagsgebyret afregnes efter anvendt tid til 805 kr. i timen fra 1. januar 2026 og opkræves i to rater, ved byggetilladelsen og ved færdigmelding. Byrådet har besluttet ikke at opkræve gebyr for det første formøde.", ["ege_gebyr"]),
+  ],
+  "sol_faq": [
+    ("Hvilken kommunes regler gælder for solceller i Smørumnedre?", "Smørumnedre-byområdet ligger i Egedal, Ballerup og Furesø Kommune, og reglerne følger kommunegrænsen. Bor du i Egedal Kommune, er det Egedals byggesag, du skal kontakte; bor du i den del, der ligger i Ballerup eller Furesø, er det den kommunes.", ["dst_by3", "ege_sol"]),
+    ("Hvad koster en byggesag i Egedal Kommune?", "Gebyret afregnes efter anvendt tid til 805 kr. i timen og opkræves i to rater: samtidig med byggetilladelsen og ved færdigmelding og ibrugtagning. Det første formøde er gratis.", ["ege_gebyr"]),
+  ],
+  "vp_intro": "Varmepumpe i Smørumnedre: Smørum Kraftvarme forsyner ca. to tredjedele af bebyggelsen i Smørumnedre, men fjernvarmen er ikke på vej til de gasopvarmede områder, hvor udvidelsen er droppet. I hele Egedal Kommune har 39 % af husene naturgas, 35 % fjernvarme og 15 % varmepumpe. Her er status, priserne og tilskudsreglerne.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik fyrer 39 % af de beboede parcel- og rækkehuse i Egedal Kommune med naturgas, 35 % har fjernvarme og 15 % varmepumpe. Tallene gælder hele kommunen, ikke kun Smørumnedre.", ["dst_bol102"]),
+    ("<strong>Smørum Kraftvarme:</strong> det forbrugerejede værk har ca. 2.800 andelshavere og forsyner ca. to tredjedele af al bebyggelse i Smørumnedre gennem et 42 km langt net.", ["smk_om", "ege_varme"]),
+    ("<strong>Udvidelsen i centrale Smørum er droppet:</strong> værket kunne ikke få tilstrækkelig opbakning i det gasopvarmede område, hvor 512 af 595 ejendomme fyrer fossilt. Der var kun interesse fra 133 ejendomme (26 % af de gasopvarmede), mens projektet forudsatte 364 tilsluttede over fem år, og udvalgene anbefalede i januar 2026 at annullere projektet.", ["smk_udv", "smk_flod"]),
+    ("<strong>Frugtvangen og Hindbærvangen:</strong> Egedal Kommune godkendte den 20. maj 2025, at fjernvarmeprojektet for et boligselskabs 120 boliger og 40 enkeltstående parcelhuse i den nordlige del af Smørumnedre annulleres, så området fortsat opvarmes med naturgas.", ["smk_ann"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Smørumnedre?", "Kun hvis din adresse ligger i Smørum Kraftvarmes eksisterende forsyningsområde. Værket har droppet udvidelsen til de gasopvarmede områder i centrale Smørum og i Frugtvangen og Hindbærvangen, og her bliver det ikke muligt at vælge fjernvarme.", ["smk_om", "smk_udv", "smk_ann"]),
+    ("Kan jeg få tilskud til varmepumpe i Smørumnedre?", "Projektforslaget om at annullere udvidelsen i centrale Smørum nævner, at det gør det muligt for borgerne i området at søge tilskud til en individuel varmepumpe. Tjek tilskudsreglerne for din adresse, før du bestiller.", ["smk_udv"]),
+  ],
+}
+CONTACTS["smoerumnedre"] = {
+  "sol": [("Egedal Kommune, Byggesag", "72 59 72 60", "ege_sol")],
+  "vp": [("Smørum Kraftvarme", "44 65 08 71 · admin@smkv.dk", "smk_om")],
+}

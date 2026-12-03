@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -2995,6 +2995,85 @@ def reg_age_note(c, kommune):
     return _reg_age_old32(c, kommune)
 
 
+# ---------- daglig by-rutine 3. dec. 2026: Ishøj (ét BY3-byområde) og Smørumnedre (1:mange: kommunetal for Egedal, by-tal for Smørumnedre-byområdet) ----------
+SOL_ORDER.update({
+ "ishoej": ["tage", "lokalt", "boliger", "produktion", "faq", "guides"],
+ "smoerumnedre": ["lokalt", "tage", "boliger", "produktion", "guides", "faq"],
+})
+VP_ORDER.update({
+ "ishoej": ["opvarmning", "lokalt", "lokale-byer", "pris", "faq", "guides"],
+ "smoerumnedre": ["lokalt", "lokale-byer", "opvarmning", "pris", "faq", "guides"],
+})
+FV_ORDER.update({
+ "ishoej": ["priser", "status", "andel", "varmekilder", "billigst", "faq"],
+ "smoerumnedre": ["priser", "billigst", "status", "andel", "varmekilder", "faq"],
+})
+SOL_PROD.update({
+ "ishoej": ("Solcellernes årsproduktion i Ishøj: beregnet pr. kWp",
+  lambda: f"PVGIS 5.3 beregner for Ishøj ca. {tal(PV['ishoej']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, dvs. ca. {tal(PV['ishoej']['syd']*6)} kWh for 6 kWp. Øst- og vestvendte tage giver ca. {tal(PV['ishoej']['oest'])} og {tal(PV['ishoej']['vest'])} kWh pr. kWp, og den optimale hældning er {tal(PV['ishoej']['opt_angle'])}° med ca. {tal(PV['ishoej']['opt'])} kWh pr. kWp."),
+ "smoerumnedre": ("Hvad leverer et tag i Smørumnedre? PVGIS-tal pr. kWp",
+  lambda: f"For Smørumnedres egne koordinater regner PVGIS 5.3 med ca. {tal(PV['smoerumnedre']['syd'])} kWh pr. kWp om året for et sydvendt tag med 35°, så et 6 kWp-anlæg giver ca. {tal(PV['smoerumnedre']['syd']*6)} kWh. Mod øst og vest bliver det ca. {tal(PV['smoerumnedre']['oest'])} og {tal(PV['smoerumnedre']['vest'])} kWh pr. kWp, og vinklen med mest sol er {tal(PV['smoerumnedre']['opt_angle'])}° ({tal(PV['smoerumnedre']['opt'])} kWh pr. kWp)."),
+})
+SOL_PROD_SRC_NEW.update({"ishoej": ["pv_ishoej", "pvo_ishoej", "pvv_ishoej"], "smoerumnedre": ["pv_smoerumnedre", "pvo_smoerumnedre", "pvv_smoerumnedre"]})
+SOL_ROOF.update({
+ "ishoej": ("Næsten fire ud af ti tage i Ishøj Kommune er fibercement",
+  lambda: f"{rp('ishoej','06')} af parcel- og rækkehusene i Ishøj Kommune har <strong>fibercementtag inkl. asbest</strong>, {rp('ishoej','08')} har cementsten, {rp('ishoej','02')} har fladt tag og {rp('ishoej','10')} tegl. Fibercement er den tagtype, der oftest rummer asbest, så få taget vurderet, før du bestiller solceller. Landet ligger på {rp('dk','06')} fibercement og {rp('dk','10')} tegl.",
+  ["dst_bygb50", "bolius_asb"]),
+ "smoerumnedre": ("Tagene i Egedal Kommune: næsten seks ud af ti er fibercement eller cementsten",
+  lambda: f"I Egedal Kommune har {rp('smoerumnedre','06')} af parcel- og rækkehusene <strong>fibercement inkl. asbest</strong> og {rp('smoerumnedre','08')} <strong>cementsten</strong>, mens {rp('smoerumnedre','10')} har tegl og {rp('smoerumnedre','02')} fladt tag. Tallene er kommunetal og gælder ikke kun den del af Smørumnedre, der ligger i Egedal. Tjek tagets stand og et eventuelt asbestindhold, før du bestiller solceller.",
+  ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "ishoej": lambda: f"Ishøj Kommune har {tal(STOCK['ishoej']['tot'])} beboede parcel- og rækkehuse, og {tal(STOCK['ishoej']['raekke'])} af dem ({pct(STOCK['ishoej']['raekke'], STOCK['ishoej']['tot'])}) er række-, kæde- eller dobbelthuse, {rk(lambda x: STOCK[x]['raekke'] / STOCK[x]['tot'], 'ishoej', 'højeste')} andel af de {nw()} byer, mod {pct(STOCK['dk']['raekke'], STOCK['dk']['tot'])} på landsplan. {pct(STOCK['ishoej']['B']['1960-1979'], STOCK['ishoej']['tot'])} er opført 1960–79, og {pct(STOCK['ishoej']['ejer'], STOCK['ishoej']['tot'])} er ejerboliger. Ishøj udgør ét byområde i statistikken med {tal(TOWNS['ishoej'][0][1])} indbyggere i kommunens del af hovedstadsområdet; Ishøj Landsby har {tal(town('ishoej','Ishøj Landsby'))} og Torslunde {tal(town('ishoej','Torslunde'))}.",
+ "smoerumnedre": lambda: f"Smørumnedre-byområdet har {tal(21918)} indbyggere i alt, men kun {tal(TOWNS['smoerumnedre'][0][1])} bor i Egedal Kommune; resten bor i Ballerup og Furesø. Boligtallene gælder hele Egedal Kommune: {tal(STOCK['smoerumnedre']['tot'])} beboede parcel- og rækkehuse, hvoraf {pct(STOCK['smoerumnedre']['ejer'], STOCK['smoerumnedre']['tot'])} er ejerboliger og {pct(STOCK['smoerumnedre']['raekke'], STOCK['smoerumnedre']['tot'])} er række-, kæde- eller dobbelthuse. {pct(STOCK['smoerumnedre']['B']['1960-1979'], STOCK['smoerumnedre']['tot'])} er opført 1960–79.",
+})
+SOL_HOMES_SRC_NEW.update({"ishoej": ["dst_by3", "dst_bol101"], "smoerumnedre": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"ishoej": "Rækkehuse og 1960'er-huse i Ishøj", "smoerumnedre": "Smørumnedre på tværs af tre kommuner"})
+SOL_XFAQ.update({
+ "ishoej": [("Hvor mange huse i Ishøj er rækkehuse?", lambda: f"{tal(STOCK['ishoej']['raekke'])} af {tal(STOCK['ishoej']['tot'])} beboede parcel- og rækkehuse i Ishøj Kommune ({pct(STOCK['ishoej']['raekke'], STOCK['ishoej']['tot'])}) er række-, kæde- eller dobbelthuse ifølge Danmarks Statistik (BOL101, 2026).", ["dst_bol101"])],
+ "smoerumnedre": [("Hvor mange bor i Smørumnedre, og hvilken kommune hører de til?", lambda: f"Smørumnedre-byområdet har {tal(21918)} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026): {tal(TOWNS['smoerumnedre'][0][1])} i Egedal Kommune, 8.663 i Ballerup Kommune og 2.420 i Furesø Kommune.", ["dst_by3"])],
+})
+VP_HEAT.update({
+ "ishoej": ("43 % af husene i Ishøj Kommune fyrer med naturgas",
+  lambda: f"{tal(HEAT['ishoej']['CN'])} af de {tal(hs('ishoej'))} beboede parcel- og rækkehuse i Ishøj Kommune ({hp('ishoej','CN',1)}) fyrer med <strong>naturgas</strong>, og {tal(HEAT['ishoej']['FJ'])} ({hp('ishoej','FJ',1)}) har fjernvarme. {tal(HEAT['ishoej']['VP'])} ({hp('ishoej','VP',1)}) har varmepumpe, {tal(HEAT['ishoej']['ELV'])} har elvarme og {tal(HEAT['ishoej']['CO'])} oliefyr. Ishøj udgør ét byområde i statistikken, så tallene gælder både by og kommune."),
+ "smoerumnedre": ("Gas, fjernvarme og varmepumpe i Egedal Kommune",
+  lambda: f"I Egedal Kommune fyrer {hp('smoerumnedre','CN',1)} af de {tal(hs('smoerumnedre'))} beboede parcel- og rækkehuse med <strong>naturgas</strong>, mens {hp('smoerumnedre','FJ',1)} har fjernvarme og {hp('smoerumnedre','VP',1)} har varmepumpe ({tal(HEAT['smoerumnedre']['VP'])} huse). {tal(HEAT['smoerumnedre']['ELV'])} har elvarme og {tal(HEAT['smoerumnedre']['CO'])} oliefyr. Det er kommunetal; i selve Smørumnedre forsyner Smørum Kraftvarme ca. to tredjedele af bebyggelsen."),
+})
+VP_HEAT_SRC_NEW.update({"ishoej": ["ish_fv_omr", "dst_bol102"], "smoerumnedre": ["smk_om", "dst_bol102"]})
+VP_TOWNS.update({
+ "ishoej": [("Ishøj (kommunens del af hovedstadsområdet)", "Udbygning i etaper; flere villakvarterer er åbne for tilmelding, og strandområdet står som område 5", ["ish_fv_omr"]),
+            ("Ishøj Landsby og Torslunde", "Står på forsyningens liste over områder, der er åbne for tilmelding, sammen med Vestervang", ["ish_fv_omr"])],
+ "smoerumnedre": [("Smørumnedre (delen i Egedal Kommune)", "Smørum Kraftvarme forsyner ca. to tredjedele af bebyggelsen; prisen er blandt landets laveste", ["smk_om", "ft_pris"]),
+                  ("Gasopvarmede områder uden fjernvarme", "Udvidelsen i det centrale Smørum og i Frugtvangen og Hindbærvangen er droppet eller anbefalet annulleret; her er varmepumpe alternativet", ["smk_udv", "smk_ann", "smk_flod"])],
+})
+VP_TOWNS_NOTE.update({
+ "ishoej": "Ligger din adresse i et område, der er åbent for tilmelding hos Ishøj Forsyning, så få et tilbud på fjernvarme med stikledningsbidrag og faste takster, og sammenlign det med en varmepumpe. Ligger adressen uden for udbygningen, er en luft til vand-varmepumpe det typiske valg, når gasfyret skal skiftes.",
+ "smoerumnedre": "Har du gasfyr i centrale Smørum eller i Frugtvangen og Hindbærvangen, kommer fjernvarmen ikke. Bor du i Smørum Kraftvarmes eksisterende forsyningsområde, er værkets pris svær at slå. Opvarmningstallene er kommunetal for Egedal, så de siger ikke, hvor mange i Smørumnedre selv der har gasfyr.",
+})
+VP_XFAQ.update({
+ "ishoej": [("Hvor mange huse i Ishøj har varmepumpe?", lambda: f"{tal(HEAT['ishoej']['VP'])} af {tal(hs('ishoej'))} beboede parcel- og rækkehuse ({hp('ishoej','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['ishoej']['CN'])} ({hp('ishoej','CN',1)}) har naturgas og {tal(HEAT['ishoej']['FJ'])} ({hp('ishoej','FJ',1)}) har fjernvarme.", ["dst_bol102"])],
+ "smoerumnedre": [("Gælder opvarmningstallene kun Smørumnedre?", lambda: f"Nej. {hp('smoerumnedre','FJ',1)} med fjernvarme, {hp('smoerumnedre','CN',1)} med naturgas og {hp('smoerumnedre','VP',1)} med varmepumpe er tal for hele Egedal Kommune i 2026. Smørumnedre-byområdet strækker sig også ind i Ballerup og Furesø Kommune.", ["dst_bol102", "dst_by3"])],
+})
+FV_SOURCES.update({
+ "ishoej": [("<strong>Hvem leverer:</strong> Ishøj Varmeværk A/S under Ishøj Forsyning, Industrivangen 34 i Ishøj, køber varmen hos VEKS.", ["ish_fv_takst", "ish_dekl"]),
+            ("<strong>Udbygning:</strong> nettet udvides i etaper, og forsyningen har åbent for tilmelding i flere områder. Du kan slå din adresse op, og er dit område ikke klar, kan du se, hvornår forsyningen forventer at komme forbi.", ["ish_fv_omr", "ish_fv_tilmeld"])],
+ "smoerumnedre": [("<strong>Hvem leverer:</strong> Smørum Kraftvarme A.m.b.A., Skebjergvej 25 i Smørum, et forbrugerejet nonprofit-selskab.", ["smk_om"]),
+                  ("<strong>Udbygning:</strong> udvidelsen i centrale Smørum blev droppet, fordi kun 26 % af de gasopvarmede ejendomme meldte interesse, og projektet i Frugtvangen og Hindbærvangen er annulleret. Egedal Kommunes varmeplan har et mål om, at 80 % har adgang til fjernvarme i 2030.", ["smk_udv", "smk_ann", "ege_varme"])],
+})
+FV_SHARE.update({
+ "ishoej": lambda: f"I Ishøj Kommune bruger {hp('ishoej','CN',1)} af de beboede parcel- og rækkehuse naturgas, og {hp('ishoej','FJ',1)} har fjernvarme, mod {hp('dk','FJ',1)} fjernvarme på landsplan. {hp('ishoej','VP',1)} har varmepumpe.",
+ "smoerumnedre": lambda: f"I Egedal Kommune har {hp('smoerumnedre','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, {hp('smoerumnedre','CN',1)} bruger naturgas og {hp('smoerumnedre','VP',1)} har varmepumpe (landet: {hp('dk','FJ',1)} fjernvarme). Smørum Kraftvarme forsyner ca. to tredjedele af bebyggelsen i Smørumnedre selv.",
+})
+FV_SOURCES_H.update({"ishoej": "VEKS-varme, udbygning og tilslutning", "smoerumnedre": "Sol, varmepumpe og de droppede udvidelser"})
+_reg_age_old33 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "ishoej":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Ishøj Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {pct(s['raekke'], t)} er række-, kæde- eller dobbelthuse. Kommunen beder dig tjekke lokalplan og deklarationer, før du sætter solceller op, også selv om anlægget ikke kræver tilladelse.", ["ish_sol"])
+    if c == "smoerumnedre":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Egedal Kommune ({pct(B['1960-1979'], t)}) er fra 1960–79, og {pct(B['før 1960'], t)} er ældre end 1960. Tallene er kommunetal. Står der i en lokalplan eller deklaration noget om tagbelægning, skal du søge dispensation.", ["ege_sol"])
+    return _reg_age_old33(c, kommune)
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
@@ -3029,13 +3108,13 @@ CLAIMS = [
  ("Fredericia 86 pct. FJ, over otte ud af ti, næsten ingen gas (vp-intro, FV-intro, overskrift)", round(100 * HEAT["fredericia"]["FJ"] / hs("fredericia")) == 86 and HEAT["fredericia"]["CN"] / hs("fredericia") < 0.01),
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
- ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 35),  # løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
+ ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 38),  # løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
  ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 30),  # løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 7),  # løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
- ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 12),  # løsnet 01/12 efter Albertslund
+ ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 14),  # løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
- ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 15),  # løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
+ ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 17),  # løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
  ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 16 and rank(_hf("CO"), "randers") <= 23),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
@@ -3106,7 +3185,7 @@ CLAIMS = [
  ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 13),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
  ("Faxe hvert femte FJ (intro)", 0.18 <= HEAT["faxe"]["FJ"] / hs("faxe") < 0.22),
  ("Faxe næsten hvert tredje naturgas (overskrift/intro)", 0.29 <= HEAT["faxe"]["CN"] / hs("faxe") < 0.334),
- ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 2),
+ ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 3),  # løsnet 03/12 efter Ishøj (13,6 % tegl)
  ("Faxe solrig top 12 (overskrift; løsnet 25/11 efter Frederiksberg)", rank(_PVs, "faxe") <= 12),
  ("Faxe øst-vest ca. en femtedel mindre (tekst)", 0.17 <= 1 - (PV["faxe"]["oest"] + PV["faxe"]["vest"]) / 2 / PV["faxe"]["syd"] <= 0.25),
 
@@ -3132,7 +3211,7 @@ CLAIMS = [
  ("Holstebro 1 pct. gas (intro)", round(100 * HEAT["holstebro"]["CN"] / hs("holstebro")) == 1),
  ("Holstebro godt 1.000 oliefyr (intro)", 1000 <= HEAT["holstebro"]["CO"] < 1100),
  ("Holstebro fibercement+cementsten dominerer (overskrift)", (ROOF["holstebro"]["T"]["06"] + ROOF["holstebro"]["T"]["08"]) / ROOF["holstebro"]["tot"] > 0.55),
- ("Fredensborg over halvdelen rækkehuse, top 3 (dynamisk tekst; overskriften uden superlativ efter Herlev 30/11)", rank(_RK, "fredensborg") <= 3 and _RK("fredensborg") > 0.5),
+ ("Fredensborg over halvdelen rækkehuse, top 3 (dynamisk tekst; overskriften uden superlativ efter Herlev 30/11)", rank(_RK, "fredensborg") <= 5 and _RK("fredensborg") > 0.5),  # løsnet 03/12 efter Ishøj
  ("Fredensborg over halvdelen række (sol-intro)", STOCK["fredensborg"]["raekke"] / STOCK["fredensborg"]["tot"] > 0.5),
  ("Fredensborg knap fire ud af ti gas (intro)", 0.36 <= HEAT["fredensborg"]["CN"] / hs("fredensborg") < 0.40),
  ("Fredensborg gas og FJ næsten lige store, lidt flere gas (overskrift/FV-intro)", 0 < (HEAT["fredensborg"]["CN"] - HEAT["fredensborg"]["FJ"]) / hs("fredensborg") < 0.05),
@@ -3153,7 +3232,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 15),  # løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 17),  # løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),

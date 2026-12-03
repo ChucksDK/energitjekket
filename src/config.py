@@ -72,4 +72,5 @@ CROSS_CITY_LINKS = {"hilleroed": "/ejendomsadministration/hilleroed/",  # 30/11 
                     "skanderborg": "/ejendomsadministration/skanderborg/",
                     "hjoerring": "/ejendomsadministration/hjoerring/",
                     "noerresundby": "/ejendomsadministration/aalborg/",  # 2/12 2026 (samme kommune som Aalborg; Ringsted-målsiden er ikke live endnu)
+                    "smoerumnedre": "/ejendomsadministration/egedal/",  # 3/12 2026 (samme kommune som Stenløse/Egedal)
 }
