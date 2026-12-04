@@ -5452,5 +5452,69 @@
    "240-10999 Ølstykke St.",
    0
   ]
+ ],
+ "farum": [
+  [
+   "190-10237 Farum",
+   20558
+  ],
+  [
+   "190-11048 Værløse",
+   13197
+  ],
+  [
+   "190-01100 Furesø (del af Hovedstadsområdet)",
+   3888
+  ],
+  [
+   "190-10223 Smørumnedre (del af flere kommuner)",
+   2420
+  ],
+  [
+   "190-10221 Kirke Værløse",
+   985
+  ],
+  [
+   "190-18839 Laanshøj",
+   972
+  ],
+  [
+   "190-10241 Birkerød (del af flere kommuner)",
+   4
+  ]
+ ],
+ "birkeroed": [
+  [
+   "230-10241 Birkerød (del af flere kommuner)",
+   21211
+  ],
+  [
+   "230-01100 Rudersdal (del af Hovedstadsområdet)",
+   20267
+  ],
+  [
+   "230-10303 Hørsholm (del af flere kommuner)",
+   13494
+  ],
+  [
+   "230-10287 Skodsborg",
+   1229
+  ],
+  [
+   "230-10301 Ravnsnæs",
+   584
+  ],
+  [
+   "230-10220 Høsterkøb",
+   315
+  ],
+  [
+   "230-10289 Trørød (del af flere kommuner)",
+   0
+  ],
+  [
+   "230-10302 Brådebæk",
+   0
+  ]
  ]
 }

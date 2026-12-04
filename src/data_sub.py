@@ -3611,3 +3611,100 @@ FV_PAGE["smoerumnedre"] = {
     ("Kan jeg få fjernvarme fra Smørum Kraftvarme, hvis jeg har gasfyr?", "Kun hvis din adresse ligger i det eksisterende forsyningsområde. Udvidelserne til de gasopvarmede områder i centrale Smørum, Frugtvangen og Hindbærvangen er droppet eller anbefalet annulleret.", ["smk_udv", "smk_ann", "smk_flod"]),
   ],
 }
+
+FV_PRICES["birkeroed"] = [("I/S Norfors - Norfors Fjernvarme", "2970", "25.084", "937")]
+FV_PRICES["farum"] = [("Værløse Varmeværk (aug. 2026)", "3500", "17.876", "526")]
+SOL_REG["birkeroed"] = {
+  "kw": "solceller birkerød / byggetilladelse solceller rudersdal / lokalplan 81 solceller",
+  "evidence": "Rudersdal Kommunes side om solceller og varmepumpe og kommunens side om sagsbehandlingstider og gebyrer (tjekket 4/12 2026).",
+  "intro": "Rudersdal Kommune, som Birkerød hører under, kræver ikke tilladelse til solceller, der overholder lokalplan, servitutter og bygningsreglement, men peger på ældre lokalplaner fra før 2000, herunder nr. 81 fra tidligere Birkerød, som kan kræve dispensation. Her er reglerne, gebyret og hvem du kontakter.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Tilladelse fra Byplan:</strong> huset er fredet eller bevaringsværdigt med værdi 1-3, ejendommen er omfattet af fredning, en bevarende lokalplan, værdifuld karakter eller ensartet bebyggelse, eller projektet overholder ikke lokalplan, servitutter eller bygningsreglement.", ["bir_sol"]),
+        ("<strong>Ingen tilladelse fra Byplan:</strong> bygningen er hverken fredet eller bevaringsværdig med værdi 1-3, ligger uden for fredning, og projektet overholder lokalplan eller byplanvedtægt, servitutter og bygningsreglement.", ["bir_sol"]),
+        ("<strong>BBR:</strong> opsætningen skal anmeldes til kommunens BBR-afdeling på bbr@rudersdal.dk.", ["bir_sol"]),
+      ]),
+    ]),
+    ("Lokalplan nr. 81 og de andre ældre planer", [
+      ("p", "Kommunen peger på lokalplan nr. 81 fra tidligere Birkerød og nr. 10, 31 og 49 fra tidligere Søllerød som ældre lokalplaner fra før 2000, der i flere tilfælde regulerer bygningernes ydre, fx krav til tagbelægning eller bestemmelser om solanlæg. I så fald skal du søge dispensation ved at sende en mail til byplan@rudersdal.dk med begrundelse, situationsplan, facadetegninger, datablad og en redegørelse for panelernes farve og refleksion.", ["bir_sol"]),
+    ]),
+    ("Byggeretten og byggetilladelse", [
+      ("p", "Byggeretten overskrides, hvis anlægget står for tæt på skel, for tæt på skel i forhold til sin højde (det skrå højdegrænseplan), eller får bygningshøjden til samlet at overstige 8,5 m, fx på stativ på taget. Så skal du søge byggetilladelse via Byg og Miljø med situationsplan, facadetegninger, datablad og en redegørelse for udseende og refleksion. Bor du i en boligforening, har kommunen sammen med rådgivere udarbejdet en miniguide til en indledende screening af solcellepotentialet.", ["bir_sol"]),
+    ]),
+    ("Gebyr, tid og forhåndsdialog", [
+      ("p", "Byggesagsgebyret beregnes efter den tid, Byplan bruger på sagen, og timeprisen er 963 kr. i 2026. Den første forhåndsdialog er gratis og varer 30 minutter. Servicemålene regnes fra den dag, sagen er fuldt oplyst, og er 40 dage for enfamiliehuse og simple konstruktioner (opdateret 13. maj 2026). Dispensationer og høringer giver længere tid. Byplan besvarer mails inden for 5 arbejdsdage som gennemsnit.", ["bir_gebyr"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvem kontakter jeg om solceller i Birkerød?", "Byplan i Rudersdal Kommune på byplan@rudersdal.dk eller telefon 46 11 25 00. Byplan har kun telefontid mandag-tirsdag 10-12, torsdag 13-15 og fredag 10-12, og kommunen lover at ringe tilbage inden for to arbejdsdage.", ["bir_gebyr"]),
+    ("Har kommunen principper for solceller på bevaringsværdige huse?", "Ja. Arkitektur- og Byplanudvalget vedtog i august 2024 principper for solceller på bevaringsværdige bygninger, ensartede bebyggelser og bygninger i landzone. Er huset bevaringsværdigt med værdi 1-3, skal du søge tilladelse hos Byplan.", ["bir_sol"]),
+    ("Hvor kan jeg se, om mit hus er bevaringsværdigt?", "Kommunen henviser til Rudersdal SAVE, hvor du kan slå ejendommen op. Får du bevaringsværdien -1, er ejendommen ikke registreret, og huse opført efter 31. december 2011 registreres ikke med bevaringsværdi.", ["bir_sol"]),
+  ],
+}
+FV_PAGE["birkeroed"] = {
+  "kw": "fjernvarme birkerød / norfors birkerød bistrup / varmepumpe birkerød",
+  "evidence": "Rudersdal Kommunes statusside og spørgsmål og svar om fjernvarme, kommunens høring om varmepumpeanlægget på Blokken, Norfors' takstblad 2026 og Forsyningstilsynets prisstatistik (tjekket 4/12 2026).",
+  "intro": "I Rudersdal Kommune har 60 % af husene naturgas og 15 % fjernvarme, og i Birkerød og Bistrup arbejder Norfors på at lægge fjernvarme til ca. 4.700 kunder, hvis mindst 70 % melder sig til. Norfors' pris lå i Forsyningstilsynets statistik på 25.084 kr. for standardhuset. Her er status, priserne og hvad det betyder for en varmepumpe.",
+  "status": [
+    ("<strong>Birkerød og Bistrup:</strong> Norfors fortsætter projektet, hvor både private og kommunale bygninger kan tilslutte sig. Projektet omfatter ca. 4.700 kunder og kræver en tilslutning på mindst 70 %.", ["bir_fjv", "bir_qa"]),
+    ("<strong>Anlægget:</strong> luft-til-vand-varmepumper med energioptagere og teknikhus på Blokken 47A og akkumuleringstanke på Blokken 48-60, med vejadgang over Hammerbakken 10. Støjberegningerne viser ifølge kommunen, at Miljøstyrelsens vejledende støjgrænser overholdes ved alle nabo-ejendomme.", ["bir_hoer"]),
+    ("<strong>Høring og plan:</strong> projekt, miljøkonsekvensrapport og udkast til § 25-tilladelse er i offentlig høring fra 20. oktober til 15. december 2026, samtidig med forslag til lokalplan 309 og kommuneplantillæg 2. Kommunalbestyrelsen forventes at behandle lokalplanen i foråret 2027, og byggetilladelse kan først komme derefter.", ["bir_hoer", "bir_fjv"]),
+    ("<strong>Norfors' takst 2026 (inkl. moms):</strong> varmen koster 937,58 kr. pr. MWh, den faste målerafgift er 1.269,35 kr. om året, og arealafgiften er 52,66 kr. pr. m² op til 800 m². Der er desuden en incitamentstarif på 3 % af energiafgiften for dårlig afkøling.", ["bir_nftakst"]),
+    ("<strong>Andre områder:</strong> projekterne for Holte, Øverød, Gl. Holte, Nærum, Søllerød, Trørød og Skodsborg er formelt aflyst, mens E.ON's projekt for ca. 530 kunder i Vedbæk er forsinket.", ["bir_fjv"]),
+  ],
+  "local_take": "Norfors ligger med 25.084 kr. for standardhuset i Forsyningstilsynets statistik blandt de dyreste værker i landet. Bor du i Birkerød eller Bistrup, kan fjernvarmen tidligst komme efter lokalplanen i foråret 2027 og kun ved mindst 70 % tilslutning, så er dit gasfyr ved at være slidt, er en varmepumpe det sikre valg i dag. Er fyret nyt, kan du vente på Norfors' konkrete tilbud og regne på tilslutningen, før du vælger.",
+  "contact": ("Norfors", "45 16 05 00 · norfors@norfors.dk", "bir_qa"),
+  "faq": [
+    ("Hvornår kan jeg få fjernvarme i Birkerød?", "Tidligst efter lokalplanen er vedtaget i foråret 2027 og byggetilladelsen er givet, og kun hvis mindst 70 % tilmelder sig. Hvis plangrundlaget er godkendt, vil Norfors fremlægge en proces og et tilbud til kunderne i Birkerød og Bistrup.", ["bir_fjv", "bir_qa"]),
+    ("Hvad koster fjernvarmen fra Norfors?", "Norfors opkræver 937,58 kr. pr. MWh inkl. moms i 2026, en fast målerafgift på 1.269,35 kr. og en arealafgift på 52,66 kr. pr. m² op til 800 m². Forsyningstilsynet opgør standardhuset hos Norfors til 25.084 kr. om året.", ["bir_nftakst", "ft_pris"]),
+    ("Kan jeg komme med i høringen om varmepumpeanlægget på Blokken?", "Ja. Du kan sende bemærkninger til byplan@rudersdal.dk eller med post til Byplan, Øverødvej 2, 2840 Holte, senest den 15. december 2026.", ["bir_hoer"]),
+  ],
+}
+SOL_REG["farum"] = {
+  "kw": "solceller farum / byggetilladelse solceller furesø kommune / dispensation solceller lokalplan furesø",
+  "evidence": "Furesø Kommunes side om solceller og andre faste konstruktioner og kommunens takstside for byggesagsgebyr (tjekket 4/12 2026).",
+  "intro": "Furesø Kommune, som Farum hører under, kræver normalt ikke byggetilladelse til solceller direkte på tagfladen og mindst 2,5 meter fra skel på enfamilie-, dobbelt- og rækkehuse, men en lokalplan kan kræve dispensation. Fritstående anlæg kræver tilladelse. Her er reglerne, gebyret og hvem du kontakter.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Normalt ingen byggetilladelse:</strong> solceller eller solfangere direkte på tagfladen og mindst 2,5 meter fra skel på enfamiliehuse, dobbelthuse, rækkehuse, sommerhuse og sekundære bygninger.", ["far_sol"]),
+        ("<strong>Byggetilladelse:</strong> fritstående solcelle- eller solfangeranlæg kræver normalt tilladelse, og det samme gælder andre konstruktioner omfattet af byggeloven.", ["far_sol"]),
+        ("<strong>Dispensation:</strong> kræves ofte, hvis en lokalplan, fredningsbestemmelse eller anden regel stiller krav til tagets hældning, blankhed eller lignende.", ["far_sol"]),
+      ]),
+    ]),
+    ("Dispensation og naboer", [
+      ("p", "Ansøgningen skal indeholde en produktbeskrivelse og oplysninger om de valgte solceller samt en facadetegning, der viser placering og omfang, gerne angivet i m². Fordi du søger om dispensation, skal sagen i naboorientering i mindst 14 dage, før kommunen kan træffe afgørelse. Kommunen foreslår, at du vedlægger billeder af eksempler på, hvordan solceller ser ud på et tag. Solcellerne må ikke give naboer og andre omkringboende generende refleksioner.", ["far_sol"]),
+    ]),
+    ("Gebyr", [
+      ("p", "Byggesagsgebyret beregnes efter medgået tid og opkræves i to rater: den første til og med byggetilladelsen, den anden fra tilladelsen til færdigmelding eller ibrugtagning. Takstsiden viser en timepris på 1.062 kr., opført som 2025-sats. Der opkræves ikke gebyr for forespørgsler uden byggeansøgning eller for afslag på en byggeansøgning.", ["far_gebyr"]),
+    ]),
+    ("Ansøg og kontakt", [
+      ("p", "Du søger om byggetilladelse og eller dispensation via Byg og Miljø. Plan og Byg i Furesø Kommune sidder på Stiager 2, 3500 Værløse, og kan kontaktes på telefon 72 35 40 00 eller via digital post.", ["far_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Må jeg sætte solceller på mit tag i Farum uden at søge?", "Normalt ja på enfamiliehuse, dobbelthuse, rækkehuse og sommerhuse, hvis panelerne ligger direkte på tagfladen og mindst 2,5 meter fra skel. Men en lokalplan kan kræve dispensation, så tjek den først.", ["far_sol"]),
+    ("Hvad skal en dispensationsansøgning indeholde?", "En produktbeskrivelse og oplysninger om solcellerne samt en facadetegning, der viser placering og omfang, gerne med m². Sagen skal i naboorientering i mindst 14 dage.", ["far_sol"]),
+    ("Skal jeg betale gebyr, hvis kommunen siger nej?", "Kommunens takstside oplyser, at der ikke opkræves gebyr for afslag på en byggeansøgning eller for forespørgsler uden byggeansøgning.", ["far_gebyr"]),
+  ],
+}
+FV_PAGE["farum"] = {
+  "kw": "fjernvarme farum / vestforbrænding farum fjernvarme / varmepumpe farum",
+  "evidence": "Furesø Kommunes side om fjernvarme i Farum og omegn, Vestforbrændings takstblad og nyhed om sammenlægningen med Farum Fjernvarme samt Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 4/12 2026).",
+  "intro": "Fjernvarmen i Farum leveres af Vestforbrænding, der har overtaget Farum Fjernvarme, og 36 % af husene i Furesø Kommune har fjernvarme. Vestforbrændings variable varmepris er 526,19 kr. pr. MWh inkl. moms, og udbygningen er fokuseret på Lillevang og Solvang. Her er status, taksterne og hvad det betyder for en varmepumpe.",
+  "status": [
+    ("<strong>Leverandør:</strong> Konkurrence- og Forbrugerstyrelsen godkendte i april 2024 sammenlægningen, hvor Farum Fjernvarmes aktiviteter blev overdraget til Vestforbrænding. Farum Fjernvarme står nu som «under nedlukning», og henvendelser går til Vestforbrænding.", ["far_vfnyt", "far_ffj"]),
+    ("<strong>Takst (inkl. moms):</strong> den variable varmepris er 526,19 kr. pr. MWh inkl. affaldsvarmeafgift, og den faste varmepris er 329,20 kr. pr. MWh af prognosen for de første 799 MWh, med rabat fra 800 MWh. Model A (abonnement) koster 3.500 kr. for kunder, der skrev kontrakt senest 30. november 2025, og 4.995 kr. for senere kontrakter.", ["far_vf"]),
+    ("<strong>Tilslutning:</strong> stikledningsbidraget for små kunder er 45.000 kr. op til 50 meter fra skel (65.000 kr. fra 1. januar 2027), med en kampagnepris på 15.000 kr., og merprisen er 2.500 kr. pr. meter ud over 50 meter. Priserne er inkl. moms.", ["far_vf"]),
+    ("<strong>Udbygning:</strong> Vestforbrænding genoptager de to politisk godkendte projekter i Lillevang og Solvang, hvor mindst 50 % af boligerne skal tilmelde sig. Der er ifølge kommunen ikke økonomi til de øvrige områder, som varmeplanen fra 2022 udpegede.", ["far_fjv"]),
+    ("<strong>Værløse Varmeværk:</strong> kommunens andet fjernvarmeværk i Værløse lå i Forsyningstilsynets statistik pr. 31. august 2026 på 17.876 kr. om året for standardhuset og 526 kr. pr. MWh.", ["ft_aug26"]),
+  ],
+  "local_take": "Priserne i tabellen er for Værløse Varmeværk, som er det værk i Furesø Kommune, Forsyningstilsynets statistik viser en standardhuspris for. Farum afregnes efter Vestforbrændings takstblad, hvor den variable varmepris er 526,19 kr. pr. MWh. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Fyrer du med gas, så find ud af, om din adresse ligger i Lillevang, Solvang eller et område med eksisterende net; ligger den uden for, er en varmepumpe det naturlige alternativ til gasfyret.",
+  "contact": ("Vestforbrænding, kundeservice", "70 25 70 60 · kundeservice@vestfor.dk", "far_ffj"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Vestforbrænding i Farum?", "Vestforbrændings takstblad har en variabel varmepris på 526,19 kr. pr. MWh inkl. moms og en fast varmepris på 329,20 kr. pr. MWh af prognosen for de første 799 MWh. Dertil kommer en tilslutningsafgift for nye kunder.", ["far_vf"]),
+    ("Hvad koster det at blive tilsluttet fjernvarme i Farum?", "Stikledningsbidraget er 45.000 kr. inkl. moms op til 50 meter fra skel, med en kampagnepris på 15.000 kr., og fra 1. januar 2027 stiger det til 65.000 kr. Hver meter ud over 50 meter koster 2.500 kr.", ["far_vf"]),
+    ("Hvornår kommer fjernvarmen til Lillevang og Solvang?", "Projekterne er genoptaget, men Furesø Kommune oplyser ingen dato. Mindst 50 % af boligerne i området skal tilmelde sig, før udbygningen kan gennemføres.", ["far_fjv"]),
+  ],
+}

@@ -2798,3 +2798,82 @@ CONTACTS["smoerumnedre"] = {
   "sol": [("Egedal Kommune, Byggesag", "72 59 72 60", "ege_sol")],
   "vp": [("Smørum Kraftvarme", "44 65 08 71 · admin@smkv.dk", "smk_om")],
 }
+
+# ---------- daglig by-rutine 4. dec. 2026: Birkerød (DK2, Rudersdal Kommune; deler kommunetal med Holte, 1:mange) og Farum (DK2, Furesø Kommune) ----------
+S.update({
+ "bir_sol": ("Rudersdal Kommune: Hvis du vil have solceller eller varmepumpe (læst 4/12 2026)", "https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/hvis-du-vil-have-solceller-eller-varmepumpe"),
+ "bir_gebyr": ("Rudersdal Kommune: Sagsbehandlingstider og gebyrer (læst 4/12 2026)", "https://rudersdal.dk/borger/bolig-og-byggeri/byggeri/sagsbehandlingstider-og-gebyrer"),
+ "bir_fjv": ("Rudersdal Kommune: Status på fjernvarme i Rudersdal (læst 4/12 2026)", "https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/status-paa-fjernvarme-i-rudersdal"),
+ "bir_qa": ("Rudersdal Kommune: Spørgsmål og svar til fjernvarmeprojekter (læst 4/12 2026)", "https://rudersdal.dk/spoergsmaal-og-svar-til-fjernvarmeprojekter"),
+ "bir_hoer": ("Rudersdal Kommune: Høring af projekt og miljøkonsekvensrapport for fjernvarmeproducerende anlæg på Blokken i Birkerød (20/10 2026, læst 4/12 2026)", "https://rudersdal.dk/politik-og-indflydelse/borgerdialog-og-hoeringer/hoeringer/hoering-af-projekt-og"),
+ "bir_nftakst": ("Norfors: Takstblad 1. januar 2026 (PDF, læst 4/12 2026)", "https://backend.norfors.dk/sites/default/files/2025-12/Norfors%20Takstblad%202026_0.pdf"),
+ "ft_aug26": ("Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)", "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"),
+ "far_sol": ("Furesø Kommune: Andre faste konstruktioner – herunder solceller (læst 4/12 2026)", "https://www.furesoe.dk/borger/byggeri-og-projekter/andre-faste-konstruktioner-herunder-solceller"),
+ "far_gebyr": ("Furesø Kommune: Takster i Furesø – byggesagsgebyr (læst 4/12 2026)", "https://www.furesoe.dk/borger/borgerservice/oekonomi/takster-i-furesoe"),
+ "far_fjv": ("Furesø Kommune: Farum og omegn – fjernvarme (læst 4/12 2026)", "https://www.furesoe.dk/borger/bolig/ejerbolig/varme-og-energi/fjernvarme/kan-jeg-faa-fjernvarme-i-mit-omraade/farum-og-omegn"),
+ "far_vf": ("Vestforbrænding: Priser og gebyrer – takstblad for fjernvarme (læst 4/12 2026)", "https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer"),
+ "far_vfnyt": ("Vestforbrænding: Sammenlægning med Farum Fjernvarme er godkendt (23/4 2024)", "https://vestfor.dk/bliv-klogere/nyheder/nyhedsoverblik/sammenlaegning-godkendt"),
+ "far_ffj": ("Farum Fjernvarme a.m.b.a.: forside, «under nedlukning» (læst 4/12 2026)", "https://www.farum-fjernvarme.dk/"),
+})
+CITIES["birkeroed"] = {
+  "name": "Birkerød", "kommune": "Rudersdal Kommune", "updated": ("4. december 2026", "2026-12-04"),
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Birkerød: kommunens Byplan kræver ikke tilladelse til anlæg, der overholder lokalplan, servitutter og bygningsreglement, men den ældre lokalplan nr. 81 fra tidligere Birkerød Kommune kan stille krav til tagbelægning eller solanlæg og kræve dispensation. Byggesager koster 963 kr. i timen. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Ingen tilladelse fra Byplan</strong>, når huset hverken er fredet eller bevaringsværdigt med værdi 1-3, ligger uden for fredning, og anlægget overholder lokalplan eller byplanvedtægt, servitutter og bygningsreglementet.", ["bir_sol"]),
+    ("<strong>Ældre lokalplaner:</strong> kommunen nævner lokalplan nr. 81 fra tidligere Birkerød og nr. 10, 31 og 49 fra tidligere Søllerød som lokalplaner fra før 2000, der kan regulere tagbelægning og solanlæg. Her skal du søge dispensation ved at skrive til byplan@rudersdal.dk.", ["bir_sol"]),
+    ("<strong>Byggeretten:</strong> du skal søge byggetilladelse via Byg og Miljø, hvis anlægget kommer for tæt på skel, overskrider det skrå højdegrænseplan eller får bygningshøjden over 8,5 m, fx på stativ på taget.", ["bir_sol"]),
+    ("<strong>Gebyr og tid:</strong> kommunens timepris for byggesager er 963 kr. i 2026, og den første forhåndsdialog er gratis. Servicemålet er 40 dage for enfamiliehuse og simple konstruktioner, regnet fra sagen er fuldt oplyst (opdateret 13. maj 2026).", ["bir_gebyr"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg have byggetilladelse til solceller i Birkerød?", "Ikke hvis anlægget overholder byggeretten, lokalplan, servitutter og bygningsreglement, og huset hverken er fredet eller bevaringsværdigt med værdi 1-3. Kommer anlægget for tæt på skel eller højere end byggeretten tillader, skal du søge byggetilladelse via Byg og Miljø.", ["bir_sol"]),
+    ("Hvad gælder for solceller i et område med lokalplan nr. 81?", "Lokalplan nr. 81 fra tidligere Birkerød Kommune er en af de ældre lokalplaner fra før 2000, som kommunen peger på, fordi de kan regulere tagbelægning og solanlæg. Kræver planen noget andet, end du har tænkt dig, skal du søge dispensation hos Byplan.", ["bir_sol"]),
+    ("Hvad koster en byggesag i Rudersdal Kommune?", "Timeprisen for byggesagsbehandling er 963 kr. i 2026, og gebyret beregnes efter den tid, Byplan bruger på sagen. Den første forhåndsdialog koster ikke noget og varer 30 minutter.", ["bir_gebyr"]),
+  ],
+  "vp_intro": "Varmepumpe i Birkerød: 60 % af parcel- og rækkehusene i Rudersdal Kommune fyrer med naturgas, mens 15 % har fjernvarme. Norfors arbejder videre med fjernvarme til ca. 4.700 kunder i Birkerød og Bistrup, men kun hvis mindst 70 % tilmelder sig, og planforslagene er i høring til 15. december 2026. Her er status og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 60 % af de beboede parcel- og rækkehuse i Rudersdal Kommune naturgas, 18 % varmepumpe og 15 % fjernvarme, mens 3 % har oliefyr og 3 % elvarme.", ["dst_bol102"]),
+    ("<strong>Projektet:</strong> Norfors fortsætter med fjernvarme i Birkerød og Bistrup for ca. 4.700 kunder, hvor både private og kommunale bygninger kan tilslutte sig. Det kræver en tilslutning på mindst 70 %.", ["bir_qa", "bir_fjv"]),
+    ("<strong>Varmekilden:</strong> luft-til-vand-varmepumper med energioptagere og teknikhus på Blokken 47A og akkumuleringstanke på Blokken 48-60 i Birkerød, fordi Norfors' varmekapacitet er fuldt udnyttet, og nye områder derfor kræver nye lokale anlæg.", ["bir_hoer", "bir_qa"]),
+    ("<strong>Tidsplan:</strong> kommunalbestyrelsen sendte den 23. september 2026 projekt, miljøkonsekvensrapport og udkast til tilladelse i otte ugers høring til den 15. december 2026, samtidig med lokalplan 309 og kommuneplantillæg 2. Kommunen forventer at behandle lokalplanen i foråret 2027.", ["bir_hoer", "bir_fjv"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Birkerød?", "Kun hvis Norfors' projekt for Birkerød og Bistrup bliver gennemført. Det forudsætter en vedtaget lokalplan, byggetilladelse til varmepumpeanlægget og en tilslutning på mindst 70 %. Norfors vil først fremlægge tilbud til kunderne, når plangrundlaget er godkendt.", ["bir_fjv", "bir_qa"]),
+    ("Skal jeg vente på fjernvarmen eller vælge varmepumpe i Birkerød?", "Det afhænger af, hvor din adresse ligger i forhold til projektområdet, og hvornår dit gasfyr skal skiftes. Kommunen oplyser, at du ikke udløser tilslutningspligt ved kun at skifte olie- eller gasfyret til en varmepumpe, så du kan sammenligne et konkret fjernvarmetilbud med en varmepumpe, når det foreligger.", ["bir_fjv"]),
+  ],
+}
+CONTACTS["birkeroed"] = {
+  "sol": [("Rudersdal Kommune, Byplan", "46 11 25 00 (telefontider) · byplan@rudersdal.dk", "bir_gebyr")],
+  "vp": [("Norfors", "45 16 05 00 · norfors@norfors.dk", "bir_qa")],
+}
+CITIES["farum"] = {
+  "name": "Farum", "kommune": "Furesø Kommune", "updated": ("4. december 2026", "2026-12-04"),
+  "vp_page": True, "price_area": "DK2",
+  "sol_intro": "Solceller i Farum: i Furesø Kommune kræver solceller direkte på tagfladen og mindst 2,5 meter fra skel normalt ikke byggetilladelse på enfamilie-, dobbelt- og rækkehuse, men ofte en dispensation fra lokalplanen. Byggesager koster 1.062 kr. i timen. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Normalt ingen byggetilladelse</strong> til solceller direkte på tagfladen og mindst 2,5 meter fra skel på enfamiliehuse, dobbelthuse, rækkehuse, sommerhuse og sekundære bygninger. Fritstående anlæg kræver normalt byggetilladelse.", ["far_sol"]),
+    ("<strong>Dispensation:</strong> lokalplaner, fredningsbestemmelser og andre forhold kan stille krav til tagets hældning og blankhed. Ansøgningen skal indeholde en produktbeskrivelse og en facadetegning, og sagen skal i naboorientering i mindst 14 dage, før kommunen kan afgøre den.", ["far_sol"]),
+    ("<strong>Genskin:</strong> solcellerne må ikke give naboer og andre omkringboende generende refleksioner, og kommunen foreslår at vedlægge billeder af, hvordan et tag med solceller ser ud.", ["far_sol"]),
+    ("<strong>Gebyr:</strong> byggesagsgebyret afregnes efter medgået tid til 1.062 kr. i timen ifølge kommunens takstside, hvor satsen er opført for 2025. Det opkræves i to rater, til og med byggetilladelsen og fra tilladelsen til færdigmelding, og der er ikke gebyr for forespørgsler uden ansøgning.", ["far_gebyr"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Farum?", "Normalt ikke til solceller direkte på tagfladen og mindst 2,5 meter fra skel på enfamilie-, dobbelt- og rækkehuse. Fritstående anlæg kræver normalt tilladelse, og en lokalplan kan kræve, at du søger dispensation.", ["far_sol"]),
+    ("Hvor lang tid tager en dispensation i Furesø Kommune?", "Kommunen oplyser ikke en fast tid for solceller, men sagen skal i naboorientering i mindst 14 dage, før den kan afgøres. Send produktbeskrivelse og facadetegning med, gerne med omfanget angivet i m².", ["far_sol"]),
+    ("Hvad koster en byggesag i Furesø Kommune?", "Kommunens takstside viser en timepris på 1.062 kr. for byggesagsbehandling, opført som 2025-sats. Gebyret afregnes efter medgået tid i to rater.", ["far_gebyr"]),
+  ],
+  "vp_intro": "Varmepumpe i Farum: 36 % af parcel- og rækkehusene i Furesø Kommune har fjernvarme, og 43 % fyrer stadig med naturgas. Vestforbrænding har overtaget Farum Fjernvarme og vil genoptage udbygningen i Lillevang og Solvang, men kun hvis mindst halvdelen af boligerne tilmelder sig. Her er status og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Furesø Kommune naturgas, 36 % fjernvarme og 15 % varmepumpe, mens 3 % har elvarme.", ["dst_bol102"]),
+    ("<strong>Ny leverandør:</strong> Farum bliver forsynet med fjernvarme fra Vestforbrænding, der har overtaget Farum Fjernvarme. Bor du i et område, der allerede har fjernvarme, kan du få tilslutning ved at kontakte Vestforbrænding.", ["far_fjv", "far_ffj"]),
+    ("<strong>Udbygning:</strong> arbejdet fokuserer på at genoptage de to politisk godkendte projekter i Lillevang og Solvang, og mindst 50 % af boligerne i området skal tilmelde sig.", ["far_fjv"]),
+    ("<strong>Øvrige områder:</strong> kommunen skriver, at der i øjeblikket ikke er økonomi til at udbygge fjernvarmen i de øvrige områder, som varmeplanen fra 2022 udpegede, bl.a. på grund af høje anlægsomkostninger og et net, der ikke kan levere nok varmt vand til flere nye områder uden større investeringer.", ["far_fjv"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Farum?", "Kun hvis din adresse allerede ligger i et område med fjernvarme, eller hvis den ligger i Lillevang eller Solvang, hvor projekterne genoptages og kræver mindst 50 % tilslutning. I de øvrige områder, som varmeplanen pegede på, er der pt. ikke økonomi til udbygning.", ["far_fjv"]),
+    ("Hvem leverer fjernvarme i Farum?", "Vestforbrænding har overtaget Farum Fjernvarme, som nu er under nedlukning. Henvendelser om fjernvarme i Farum skal rettes til Vestforbrænding.", ["far_ffj", "far_vfnyt"]),
+  ],
+}
+CONTACTS["farum"] = {
+  "sol": [("Furesø Kommune, Plan og Byg", "72 35 40 00", "far_sol")],
+  "vp": [("Vestforbrænding, kundeservice", "70 25 70 60 · kundeservice@vestfor.dk", "far_ffj")],
+}

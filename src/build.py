@@ -480,13 +480,17 @@ def ld_service(path, name, svc, c):
             "description": "Formidling af uforpligtende tilbud fra installatører. " + BRAND + " udfører ikke selv arbejdet."}
 
 
+def ft_key(c):
+    """Forsyningstilsynet-kilde: august-statistikken (4/12 2026), når et værks pris i FV_PRICES er mærket «aug. 2026», ellers januar 2026."""
+    return "ft_aug26" if any("aug. 2026" in v for v, *_ in FV_PRICES[c]) else "ft_pris"
+
 def local_snapshot(svc, c):
     n = CITIES[c]["name"]
     if svc == "solceller":
         return f"""<section id="pris"><h2>Pris på solceller i {esc(n)}</h2><p>Vi har ikke fundet kilder, der viser en særlig pris i {esc(n)}. Tag, anlægsstørrelse og installatør afgør prisen. Et 6 kWp-anlæg til et parcelhus koster typisk ca. 90.000-95.000 kr. inkl. montering. {src_links(["es_sol"])} Se priser pr. kWp og m², ekstraposter og tilbagebetaling i <a href="/solceller/pris/">guiden til solceller pris 2026</a>, og om et <a href="/solceller/med-batteri/">batteri</a> kan betale sig.</p></section>"""
     v, pn, pris, mwh = FV_PRICES[c][0]
     return f"""<section id="pris"><h2>Fjernvarmeprisen i {esc(n)} og prisen på en varmepumpe</h2>
-<p>Hos {esc(v)} koster fjernvarme til et standardhus på 130 m² <strong>{pris} kr. om året</strong> inkl. moms. Landsgennemsnittet er {FV_AVG} kr. {src_links(["ft_pris", "wg_pris"])}</p>
+<p>Hos {esc(v)} koster fjernvarme til et standardhus på 130 m² <strong>{pris} kr. om året</strong> inkl. moms. Landsgennemsnittet er {FV_AVG} kr. {src_links([ft_key(c), "wg_pris"])}</p>
 <p>Sammenlign med <a href="{p_fv(c)}">de andre værker omkring {esc(n)}</a>, <a href="/varmepumpe/pris/">prisen på en varmepumpe</a> og <a href="/varmepumpe/tilskud/">Varmepumpepuljen</a>.</p></section>"""
 
 
@@ -679,11 +683,11 @@ def fv_page(c):
         "andel": (f"""<section id="andel"><h2>Hvor mange huse har fjernvarme i {esc(d['kommune'])}?</h2><p>{L.FV_SHARE[c]()} {src_links(["dst_bol102"])}</p></section>""", "Andel med fjernvarme"),
         "priser": (f"""<section id="priser"><h2>Fjernvarmepriser i og omkring {esc(n)}</h2>
 <div class="tbl"><table><thead><tr><th>Værk</th><th>Postnr.</th><th>Årspris, standardhus inkl. moms</th><th>Pr. MWh</th><th>Forskel til varmepumpe</th></tr></thead><tbody>{rows}</tbody></table></div>
-{src_links(["ft_pris", "wg_pris"])}
+{src_links([ft_key(c), "wg_pris"])}
 <p class="small muted">Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). {src_links(["bolius_varme"])}</p></section>""", "Fjernvarmepriser"),
         "billigst": (f"""<section id="billigst"><h2>Fjernvarme eller varmepumpe i {esc(n)}: hvad er billigst?</h2>
 <div class="tbl"><table><thead><tr><th>Opvarmning, 130 m² hus</th><th>Årlig varmeudgift</th></tr></thead><tbody>{cmp_rows}</tbody></table></div>
-{src_links(["ft_pris", "bolius_varme"])}
+{src_links([ft_key(c), "bolius_varme"])}
 <div class="note"><strong>Vores vurdering (egen læsning af tallene):</strong> {esc(f['local_take'])}</div>
 <p class="small">Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. {src_links(["ean_udtr"])}</p></section>""", "Hvad er billigst?"),
         "faq": (f"""<section id="faq"><h2>Spørgsmål om fjernvarme og varmepumpe i {esc(n)}</h2>{faq_html(faqs)}</section>""", "Spørgsmål og svar"),
