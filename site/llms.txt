@@ -123,6 +123,7 @@ Hver påstand på siderne har et kildelink og en læst-dato. Kilder brugt på si
 - Plandata.dk: lokalplaner og kommuneplaner (kort.plandata.dk, 13 sider)
 - Skatteforvaltningen: skat og håndværkerfradrag (skat.dk, 9 sider)
 - Energistyrelsen: tilskud, regler og energidata (ens.dk, 7 sider)
+- Retsinformation: love og bekendtgørelser (retsinformation.dk, 4 sider)
 - CVR (Erhvervsstyrelsen): virksomhedsoplysninger (datacvr.virk.dk, 1 side)
 - Kommunernes og forsyningsselskabernes egne sider: byggesagsregler, gebyrer og fjernvarmepriser pr. by (se kildelinks på hver byside)
 

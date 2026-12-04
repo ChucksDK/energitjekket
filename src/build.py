@@ -1603,13 +1603,13 @@ ANALYTICS_HTML = (("<script>window.va = window.va || function () { (window.vaq =
 import agent_access as AA
 SOURCE_LABELS = {  # værtsnavn -> kort, forklarende navn (kun til llms.txt)
     "re.jrc.ec.europa.eu": "PVGIS (EU-Kommissionen): sol- og produktionsberegninger",
-    "www.dst.dk": "Danmarks Statistik: boliger, bygninger, opvarmning og indbyggertal",
+    "dst.dk": "Danmarks Statistik: boliger, bygninger, opvarmning og indbyggertal",
     "statistikbanken.dk": "Danmarks Statistik (Statistikbanken): boliger, bygninger, opvarmning og indbyggertal",
     "forsyningstilsynet.dk": "Forsyningstilsynet: fjernvarmepriser",
     "ens.dk": "Energistyrelsen: tilskud, regler og energidata",
     "energistyrelsen.dk": "Energistyrelsen: tilskud, regler og energidata",
     "skat.dk": "Skatteforvaltningen: skat og håndværkerfradrag",
-    "www.retsinformation.dk": "Retsinformation: love og bekendtgørelser",
+    "retsinformation.dk": "Retsinformation: love og bekendtgørelser",
     "kort.plandata.dk": "Plandata.dk: lokalplaner og kommuneplaner",
     "danskfjernvarme.dk": "Dansk Fjernvarme: oplysninger om fjernvarme",
     "datacvr.virk.dk": "CVR (Erhvervsstyrelsen): virksomhedsoplysninger",
