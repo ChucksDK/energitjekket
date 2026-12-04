@@ -1599,12 +1599,75 @@ ANALYTICS_HTML = (("<script>window.va = window.va || function () { (window.vaq =
                   + ("<script>window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };</script><script defer src=\"/_vercel/speed-insights/script.js\"></script>" if SPEED_INSIGHTS else "")
                   + (f"<script>{FP_JS}</script>" if FIRST_PARTY_ANALYTICS else ""))
 
+# ---------- agent-adgang: llms.txt, markdown-udgaver, api/sider.json (se agent_access.py) ----------
+import agent_access as AA
+SOURCE_LABELS = {  # værtsnavn -> kort, forklarende navn (kun til llms.txt)
+    "re.jrc.ec.europa.eu": "PVGIS (EU-Kommissionen): sol- og produktionsberegninger",
+    "dst.dk": "Danmarks Statistik: boliger, bygninger, opvarmning og indbyggertal",
+    "statistikbanken.dk": "Danmarks Statistik (Statistikbanken): boliger, bygninger, opvarmning og indbyggertal",
+    "forsyningstilsynet.dk": "Forsyningstilsynet: fjernvarmepriser",
+    "ens.dk": "Energistyrelsen: tilskud, regler og energidata",
+    "energistyrelsen.dk": "Energistyrelsen: tilskud, regler og energidata",
+    "skat.dk": "Skatteforvaltningen: skat og håndværkerfradrag",
+    "retsinformation.dk": "Retsinformation: love og bekendtgørelser",
+    "kort.plandata.dk": "Plandata.dk: lokalplaner og kommuneplaner",
+    "danskfjernvarme.dk": "Dansk Fjernvarme: oplysninger om fjernvarme",
+    "datacvr.virk.dk": "CVR (Erhvervsstyrelsen): virksomhedsoplysninger",
+}
+def agent_classify(p):
+    parts = p.strip("/").split("/")
+    if p == "/": return {"type": "forside"}
+    if len(parts) == 1 and parts[0] in SERVICES: return {"type": "hub", "ydelse": SERVICES[parts[0]]["name"]}
+    if len(parts) >= 2 and parts[0] in SERVICES and parts[1] in CITIES:
+        c = parts[1]
+        return {"type": "byside" if len(parts) == 2 else "lokal-underside", "ydelse": SERVICES[parts[0]]["name"], "by": CITIES[c]["name"], "kommune": CITIES[c]["kommune"], "by_slug": c, "svc": parts[0]}
+    if p in NATIONAL: return {"type": "guide", "ydelse": SERVICES[NATIONAL[p]["svc"]]["name"]}
+    if p in ("/beregner/", "/elpris/"): return {"type": "vaerktoej"}
+    return {"type": "info"}
+def agent_hub_items(p, recs):
+    parts = p.strip("/").split("/")
+    if len(parts) == 1 and parts[0] in SERVICES:
+        return [q for q, r in recs.items() if r.get("svc") == parts[0] and r["type"] == "byside"] + \
+               [q for q, r in recs.items() if r.get("svc") == parts[0] and r["type"] == "lokal-underside" and not has_vp(r["by_slug"]) and parts[0] == "varmepumpe"]
+    return []
+def agent_llms(A):
+    R = A.records
+    L = [f"# {BRAND}", "", f"> {BRAND_TAGLINE}. Lokale guides til solceller og luft til vand-varmepumper i {len(CITIES)} danske byer: byggetilladelse, fjernvarme, tilskud, priser og elpris. Alle tal har et kildelink. Siden er på dansk.", "",
+         f"{BRAND} er en formidlingstjeneste drevet af {COMPANY_NAME} (CVR {CVR}), ikke en installatør. Hver side findes også som ren markdown: læg index.md efter sidens adresse. "
+         f"Tal og regler er senest faktatjekket {LAST_CHECKED}; den enkelte side viser sin egen opdateringsdato. Alle sider og kilder som JSON: {SITE_URL}/api/sider.json", ""]
+    def line(r, label=None, desc=True):
+        d = (": " + r["description"]) if desc and r["description"] else ""
+        return f"- [{label or r['h1']}]({r['md_url']}){d}"
+    L += ["## Hovedsider", ""] + [line(R[p]) for p in ("/", "/solceller/", "/varmepumpe/", "/beregner/", "/elpris/", "/om-os/") if p in R] + [""]
+    for svc in SERVICES:
+        L += [f"## Guides: {SERVICES[svc]['name']}", ""] + [line(r) for r in R.values() if r["type"] == "guide" and r["path"].startswith(f"/{svc}/")] + [""]
+    L += [f"## Byer ({len(CITIES)})", "", "Pr. by: solceller, regler og byggetilladelse, varmepumpe og fjernvarme-eller-varmepumpe (byer med over 90 % fjernvarme har kun fjernvarmesiden).", ""]
+    for c, d in CITIES.items():
+        cr = {r["path"]: r for r in R.values() if r.get("by_slug") == c}
+        lab = {f"/solceller/{c}/": "Solceller", p_reg(c): "Regler og byggetilladelse", f"/varmepumpe/{c}/": "Varmepumpe", p_fv(c): "Fjernvarme eller varmepumpe"}
+        links = " · ".join(f"[{lab[p]}]({cr[p]['md_url']})" for p in lab if p in cr)
+        L.append(f"- {d['name']} ({d['kommune']}): {links}")
+    L += ["", "## Hvor tallene kommer fra", "",
+          "Hver påstand på siderne har et kildelink og en læst-dato. Kilder brugt på sitet (værter, antal sider hvor de bruges):", ""]
+    for h, e in sorted(A.source_hosts().items(), key=lambda kv: (-kv[1]["pages"], kv[0])):
+        if h not in SOURCE_LABELS: continue   # kun officielle/kendte kilder navngives her; resten står som kildelinks på hver side
+        L.append(f"- {SOURCE_LABELS.get(h, h)} ({h}, {e['pages']} {'side' if e['pages'] == 1 else 'sider'})")
+    L += ["- Kommunernes og forsyningsselskabernes egne sider: byggesagsregler, gebyrer og fjernvarmepriser pr. by (se kildelinks på hver byside)", "",
+          "## Optional", "", f"- [Alle sider som JSON]({SITE_URL}/api/sider.json): url, md-url, titel, by, kommune, type, opdateret og kildelinks",
+          f"- [Samlet indhold: hovedsider og guides]({SITE_URL}/llms-full.txt)", f"- [Sitemap]({SITE_URL}/sitemap.xml)",
+          f"- [Privatlivspolitik]({R['/privatlivspolitik/']['md_url']})" if "/privatlivspolitik/" in R else "", ""]
+    return "\n".join(L)
+AGENT = AA.AgentAccess({"site_url": SITE_URL, "brand": BRAND, "tagline": BRAND_TAGLINE, "classify": agent_classify, "llms": agent_llms,
+                        "hub_items": agent_hub_items, "full_filter": lambda r: r["type"] in ("forside", "hub", "guide", "vaerktoej", "info")})
+
 def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     pages = ([home()] + [hub_page(s) for s in SERVICES] + [city_page(s, c) for s in SERVICES for c in CITIES if s == "solceller" or has_vp(c)]
              + [reg_page(c) for c in CITIES] + [fv_page(c) for c in CITIES] + [national_page(p) for p in NATIONAL] + [calc_page(), elpris_page()] + pages_static())
+    pages = AGENT.prepare(pages)
     for p, b in pages: write(p, b)
+    AGENT.emit(OUT, write)
     write("/assets/style.css", re.sub(r"\n\s*", "\n", CSS.strip()))
     write("/assets/form.js", JS.replace("__SB_URL__", SUPABASE_URL).replace("__SB_KEY__", SUPABASE_PUBLISHABLE_KEY).replace("__CV__", CONSENT_VERSION).replace("__MAIL__", CONTACT_EMAIL))
     write("/favicon.svg", FAVICON)
@@ -1627,7 +1690,7 @@ def main():
     # Google Search Console-verifikation: skal ligge permanent i roden, ikke i sitemap
     write("/googleef0dc5cbecefbd94.html", "google-site-verification: googleef0dc5cbecefbd94.html")
     write("/robots.txt", f"User-agent: *\nAllow: /\nDisallow: /tak/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
-    vj = {"trailingSlash": True, "redirects": [{"source": "/(.*)", "has": [{"type": "host", "value": h}], "destination": "https://energitjekket.dk/$1", "permanent": True} for h in ("energitjekket-preview.vercel.app", "energitjekket-preview-chucksdks-projects.vercel.app")] + [{"source": src_, "destination": p_fv(c), "permanent": False} for c in CITIES if not has_vp(c) for src_ in (f"/varmepumpe/{c}", f"/varmepumpe/{c}/")], "headers": [{"source": "/assets/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}, {"source": "/og/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}]}
+    vj = {"trailingSlash": True, "redirects": [{"source": "/(.*)", "has": [{"type": "host", "value": h}], "destination": "https://energitjekket.dk/$1", "permanent": True} for h in ("energitjekket-preview.vercel.app", "energitjekket-preview-chucksdks-projects.vercel.app")] + [{"source": src_, "destination": p_fv(c), "permanent": False} for c in CITIES if not has_vp(c) for src_ in (f"/varmepumpe/{c}", f"/varmepumpe/{c}/")], "headers": [{"source": "/assets/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}, {"source": "/og/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}] + AA.AgentAccess.vercel_headers()}
     write("/vercel.json", json.dumps(vj, indent=2))
     # Git-deploy (GitHub ChucksDK/energitjekket -> Vercel): repo-roden får samme config + outputDirectory "site".
     # site/vercel.json bruges stadig ved fil-deploys (MCP), hvor site/ er roden.

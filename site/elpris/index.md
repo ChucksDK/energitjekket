@@ -1,0 +1,258 @@
+# Elprisen i dag og i morgen
+
+URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-02 · Sprog: dansk (da-DK)
+
+> Data fra Energinet (Energi Data Service), hentet 2. december 2026 kl. 13:43. Energitjekket drives af ANGU ApS · CVR 40086560 · Opdateret 2. december 2026.
+
+Spotprisen og den anslåede samlede pris pr. kWh i Vest- og Østdanmark, kvarter for kvarter. Torsdag 3. december 2026 er spotprisen i gennemsnit 4,13 kr. i DK1 og 4,14 kr. i DK2. Med nettarif, afgift og moms er det ca. 5,70 og 5,79 kr. pr. kWh.
+
+Priserne her er fra torsdag 3. december 2026. Nyere priser kommer, når siden opdateres.
+
+Vi kunne ikke hente nye priser. Tallene er fra torsdag 3. december 2026.
+
+## Elpriser pr. prisområde
+
+## Vestdanmark (DK1): Jylland og Fyn
+
+### Seneste data: torsdag 3. december 2026
+
+**Spotpris, gennemsnit**
+4,13 kr.pr. kWh ekskl. moms
+
+**Anslået samlet pris, gennemsnit**
+5,70 kr.pr. kWh inkl. moms (N1)
+
+**Billigste time**
+kl. 03-042,38 kr. samlet · spot 1,69 kr.
+
+**Dyreste time**
+kl. 18-199,78 kr. samlet · spot 6,91 kr.
+
+_Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh. Vores grafik ud fra Energi Data Service._
+
+### Se alle timer 3. december 2026
+
+| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (N1) |
+|---|---|---|---|
+| kl. 00-01 | 1,80 | 1,74 til 1,89 | **2,51** |
+| kl. 01-02 | 1,74 | 1,73 til 1,77 | **2,44** |
+| kl. 02-03 | 1,73 | 1,69 til 1,76 | **2,43** |
+| kl. 03-04 | 1,69 | 1,68 til 1,71 | **2,38** |
+| kl. 04-05 | 1,71 | 1,68 til 1,75 | **2,41** |
+| kl. 05-06 | 1,75 | 1,66 til 1,88 | **2,45** |
+| kl. 06-07 | 2,19 | 1,72 til 2,55 | **3,22** |
+| kl. 07-08 | 4,37 | 3,12 til 5,42 | **5,94** |
+| kl. 08-09 | 5,94 | 5,45 til 6,33 | **7,91** |
+| kl. 09-10 | 5,73 | 5,15 til 6,17 | **7,64** |
+| kl. 10-11 | 4,84 | 4,66 til 5,01 | **6,53** |
+| kl. 11-12 | 4,55 | 4,47 til 4,63 | **6,18** |
+| kl. 12-13 | 4,63 | 4,47 til 4,85 | **6,27** |
+| kl. 13-14 | 5,24 | 5,11 til 5,51 | **7,03** |
+| kl. 14-15 | 6,00 | 5,38 til 6,62 | **7,98** |
+| kl. 15-16 | 6,64 | 6,17 til 7,18 | **8,78** |
+| kl. 16-17 | 7,07 | 6,49 til 7,50 | **9,32** |
+| kl. 17-18 | 6,87 | 6,67 til 7,04 | **9,74** |
+| kl. 18-19 | 6,91 | 6,46 til 7,29 | **9,78** |
+| kl. 19-20 | 5,77 | 4,94 til 6,37 | **8,35** |
+| kl. 20-21 | 4,29 | 3,64 til 4,86 | **6,50** |
+| kl. 21-22 | 3,11 | 2,42 til 3,91 | **4,37** |
+| kl. 22-23 | 2,47 | 2,22 til 2,72 | **3,57** |
+| kl. 23-00 | 2,17 | 2,03 til 2,34 | **3,19** |
+
+## Østdanmark (DK2): Sjælland, øerne og Bornholm
+
+### Seneste data: torsdag 3. december 2026
+
+**Spotpris, gennemsnit**
+4,14 kr.pr. kWh ekskl. moms
+
+**Anslået samlet pris, gennemsnit**
+5,79 kr.pr. kWh inkl. moms (Radius)
+
+**Billigste time**
+kl. 03-042,38 kr. samlet · spot 1,68 kr.
+
+**Dyreste time**
+kl. 18-199,90 kr. samlet · spot 6,84 kr.
+
+_Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh. Vores grafik ud fra Energi Data Service._
+
+### Se alle timer 3. december 2026
+
+| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (Radius) |
+|---|---|---|---|
+| kl. 00-01 | 1,79 | 1,71 til 1,95 | **2,52** |
+| kl. 01-02 | 1,71 | 1,70 til 1,74 | **2,43** |
+| kl. 02-03 | 1,70 | 1,67 til 1,73 | **2,42** |
+| kl. 03-04 | 1,68 | 1,66 til 1,70 | **2,38** |
+| kl. 04-05 | 1,69 | 1,65 til 1,72 | **2,40** |
+| kl. 05-06 | 1,77 | 1,68 til 1,91 | **2,50** |
+| kl. 06-07 | 2,21 | 1,69 til 2,59 | **3,32** |
+| kl. 07-08 | 4,43 | 3,18 til 5,52 | **6,09** |
+| kl. 08-09 | 5,98 | 5,40 til 6,39 | **8,03** |
+| kl. 09-10 | 5,80 | 5,21 til 6,24 | **7,80** |
+| kl. 10-11 | 4,89 | 4,71 til 5,07 | **6,66** |
+| kl. 11-12 | 4,61 | 4,52 til 4,68 | **6,31** |
+| kl. 12-13 | 4,67 | 4,51 til 4,90 | **6,39** |
+| kl. 13-14 | 5,31 | 5,17 til 5,59 | **7,19** |
+| kl. 14-15 | 6,08 | 5,44 til 6,72 | **8,15** |
+| kl. 15-16 | 6,68 | 6,25 til 7,09 | **8,90** |
+| kl. 16-17 | 6,98 | 6,41 til 7,40 | **9,28** |
+| kl. 17-18 | 6,79 | 6,55 til 6,90 | **9,83** |
+| kl. 18-19 | 6,84 | 6,46 til 7,16 | **9,90** |
+| kl. 19-20 | 5,77 | 4,94 til 6,37 | **8,56** |
+| kl. 20-21 | 4,26 | 3,62 til 4,86 | **6,68** |
+| kl. 21-22 | 3,09 | 2,42 til 3,87 | **4,42** |
+| kl. 22-23 | 2,47 | 2,22 til 2,72 | **3,63** |
+| kl. 23-00 | 2,17 | 2,03 til 2,34 | **3,26** |
+
+Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % moms. Uden elselskabets tillæg og faste abonnementer. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
+
+## Samlet pris hos forskellige netselskaber 3. december 2026
+
+Nettariffen afhænger af, hvilket netselskab der ejer elnettet ved din adresse. Den er lavest kl. 00-06 og højest kl. 17-21 hos alle netselskaberne i tabellen. Her er dagens anslåede samlede pris hos 6 netselskaber, hvor prisområdet er entydigt. Dit netselskab står på elregningen.
+
+| Område | Netselskab | Nettarif C ekskl. moms | Samlet pris, gns. | Billigste time | Dyreste time |
+|---|---|---|---|---|---|
+| DK1 | N1 | 0,09 til 0,79 | 5,70 | kl. 03-04: 2,38 | kl. 18-19: 9,78 |
+| DK1 | Konstant | 0,05 til 0,45 | 5,54 | kl. 03-04: 2,33 | kl. 18-19: 9,35 |
+| DK1 | TREFOR El-net | 0,04 til 0,39 | 5,51 | kl. 03-04: 2,32 | kl. 18-19: 9,28 |
+| DK1 | Vores Elnet | 0,08 til 0,69 | 5,66 | kl. 03-04: 2,37 | kl. 18-19: 9,66 |
+| DK2 | Radius | 0,11 til 0,96 | 5,79 | kl. 03-04: 2,38 | kl. 18-19: 9,90 |
+| DK2 | Cerius | 0,12 til 1,04 | 5,83 | kl. 03-04: 2,40 | kl. 18-19: 10,00 |
+
+Nettarif C er tariffen for almindelige husstande på 0,4 kV-nettet. (Kilde: [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+
+## Hvad er strømmen fra solceller værd i dag?
+
+Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gennem en produktionselleverandør, afregnes typisk til spotprisen minus et gebyr. (Kilde: [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)) I dag mellem kl. 10 og 16 er den anslåede samlede pris i gennemsnit **7,13 kr.** i DK1 og **7,27 kr.** i DK2, mens spotprisen er 5,32 og 5,37 kr. pr. kWh. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+
+Derfor betyder egetforbruget mest for, om solceller kan betale sig. Læs [kan solceller betale sig](https://energitjekket.dk/solceller/kan-det-betale-sig/), regn på dit eget hus i [beregneren](https://energitjekket.dk/beregner/#solceller), eller [få tilbud på solceller](https://energitjekket.dk/solceller/tilbud/).
+
+## Hvornår er strømmen billigst til varmepumpen?
+
+Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag kl. 02-05 (gns. 2,40 kr.) i DK1 og kl. 02-05 (gns. 2,40 kr.) i DK2, målt på samlet pris. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+
+Se [skift fra gasfyr](https://energitjekket.dk/varmepumpe/skift-gasfyr/), [skift fra oliefyr](https://energitjekket.dk/varmepumpe/skift-oliefyr/), regn på driften i [beregneren](https://energitjekket.dk/beregner/#varmepumpe), eller [få tilbud på en varmepumpe](https://energitjekket.dk/varmepumpe/tilbud/).
+
+## Sådan regner vi
+
+- **Spotpris:** day-ahead-prisen fra datasættet Day-Ahead Prices hos Energi Data Service (Energinet), omregnet fra kr. pr. MWh til kr. pr. kWh. Energinet omregner fra euro med Nationalbankens kurs, så prisen kan afvige lidt fra andre danske kilder. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
+- **Nettarif C:** netselskabets timetarif for husstande, hentet fra DatahubPricelist. Standard er N1 i DK1 og Radius i DK2. Rabatter, som netselskabet selv har lagt ind, er trukket fra. (Kilde: [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+- **Energinet:** transmissionsnettarif 0,04 kr. og systemtarif 0,07 kr. pr. kWh ekskl. moms. (Kilde: [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+- **Elafgift:** 0,8 øre (0,01 kr.) pr. kWh ekskl. moms i 2026 og 2027. (Kilde: [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
+- **Moms:** 25 % af det hele.
+- **Ikke med:** elselskabets tillæg og abonnementer samt netselskabets faste abonnement. Din faktiske pris er derfor lidt højere.
+- Data hentet 2. december 2026 kl. 13:43. Vi opdaterer siden hver dag efter kl. 13, når morgendagens priser er offentliggjort.
+
+## Elprisen i din by
+
+Vores bysider viser dagens elpris for byens prisområde.
+
+- Kolding (DK1)[Solceller i Kolding](https://energitjekket.dk/solceller/kolding/)[Varmepumpe i Kolding](https://energitjekket.dk/varmepumpe/kolding/)
+- Vejle (DK1)[Solceller i Vejle](https://energitjekket.dk/solceller/vejle/)[Varmepumpe i Vejle](https://energitjekket.dk/varmepumpe/vejle/)
+- Esbjerg (DK1)[Solceller i Esbjerg](https://energitjekket.dk/solceller/esbjerg/)[Varmepumpe i Esbjerg](https://energitjekket.dk/varmepumpe/esbjerg/)
+- Odense (DK1)[Solceller i Odense](https://energitjekket.dk/solceller/odense/)[Varmepumpe i Odense](https://energitjekket.dk/varmepumpe/odense/)
+- Aalborg (DK1)[Solceller i Aalborg](https://energitjekket.dk/solceller/aalborg/)[Varmepumpe i Aalborg](https://energitjekket.dk/varmepumpe/aalborg/)
+- Randers (DK1)[Solceller i Randers](https://energitjekket.dk/solceller/randers/)[Varmepumpe i Randers](https://energitjekket.dk/varmepumpe/randers/)
+- Horsens (DK1)[Solceller i Horsens](https://energitjekket.dk/solceller/horsens/)[Varmepumpe i Horsens](https://energitjekket.dk/varmepumpe/horsens/)
+- Aarhus (DK1)[Solceller i Aarhus](https://energitjekket.dk/solceller/aarhus/)[Fjernvarme eller varmepumpe i Aarhus](https://energitjekket.dk/varmepumpe/aarhus/fjernvarme-eller-varmepumpe/)
+- Viborg (DK1)[Solceller i Viborg](https://energitjekket.dk/solceller/viborg/)[Varmepumpe i Viborg](https://energitjekket.dk/varmepumpe/viborg/)
+- Næstved (DK2)[Solceller i Næstved](https://energitjekket.dk/solceller/naestved/)[Varmepumpe i Næstved](https://energitjekket.dk/varmepumpe/naestved/)
+- Silkeborg (DK1)[Solceller i Silkeborg](https://energitjekket.dk/solceller/silkeborg/)[Varmepumpe i Silkeborg](https://energitjekket.dk/varmepumpe/silkeborg/)
+- Holbæk (DK2)[Solceller i Holbæk](https://energitjekket.dk/solceller/holbaek/)[Varmepumpe i Holbæk](https://energitjekket.dk/varmepumpe/holbaek/)
+- Slagelse (DK2)[Solceller i Slagelse](https://energitjekket.dk/solceller/slagelse/)[Varmepumpe i Slagelse](https://energitjekket.dk/varmepumpe/slagelse/)
+- Roskilde (DK2)[Solceller i Roskilde](https://energitjekket.dk/solceller/roskilde/)[Varmepumpe i Roskilde](https://energitjekket.dk/varmepumpe/roskilde/)
+- Sønderborg (DK1)[Solceller i Sønderborg](https://energitjekket.dk/solceller/soenderborg/)[Varmepumpe i Sønderborg](https://energitjekket.dk/varmepumpe/soenderborg/)
+- Køge (DK2)[Solceller i Køge](https://energitjekket.dk/solceller/koege/)[Varmepumpe i Køge](https://energitjekket.dk/varmepumpe/koege/)
+- Svendborg (DK1)[Solceller i Svendborg](https://energitjekket.dk/solceller/svendborg/)[Varmepumpe i Svendborg](https://energitjekket.dk/varmepumpe/svendborg/)
+- Faaborg (DK1)[Solceller i Faaborg](https://energitjekket.dk/solceller/faaborg/)[Varmepumpe i Faaborg](https://energitjekket.dk/varmepumpe/faaborg/)
+- Aabenraa (DK1)[Solceller i Aabenraa](https://energitjekket.dk/solceller/aabenraa/)[Varmepumpe i Aabenraa](https://energitjekket.dk/varmepumpe/aabenraa/)
+- Herning (DK1)[Solceller i Herning](https://energitjekket.dk/solceller/herning/)[Varmepumpe i Herning](https://energitjekket.dk/varmepumpe/herning/)
+- Greve (DK2)[Solceller i Greve](https://energitjekket.dk/solceller/greve/)[Varmepumpe i Greve](https://energitjekket.dk/varmepumpe/greve/)
+- Hjørring (DK1)[Solceller i Hjørring](https://energitjekket.dk/solceller/hjoerring/)[Varmepumpe i Hjørring](https://energitjekket.dk/varmepumpe/hjoerring/)
+- Holte (DK2)[Solceller i Holte](https://energitjekket.dk/solceller/holte/)[Varmepumpe i Holte](https://energitjekket.dk/varmepumpe/holte/)
+- Nykøbing Falster (DK2)[Solceller i Nykøbing Falster](https://energitjekket.dk/solceller/nykoebing-falster/)[Varmepumpe i Nykøbing Falster](https://energitjekket.dk/varmepumpe/nykoebing-falster/)
+- Haderslev (DK1)[Solceller i Haderslev](https://energitjekket.dk/solceller/haderslev/)[Varmepumpe i Haderslev](https://energitjekket.dk/varmepumpe/haderslev/)
+- Frederikshavn (DK1)[Solceller i Frederikshavn](https://energitjekket.dk/solceller/frederikshavn/)[Varmepumpe i Frederikshavn](https://energitjekket.dk/varmepumpe/frederikshavn/)
+- Hedensted (DK1)[Solceller i Hedensted](https://energitjekket.dk/solceller/hedensted/)[Varmepumpe i Hedensted](https://energitjekket.dk/varmepumpe/hedensted/)
+- Ringkøbing (DK1)[Solceller i Ringkøbing](https://energitjekket.dk/solceller/ringkoebing/)[Varmepumpe i Ringkøbing](https://energitjekket.dk/varmepumpe/ringkoebing/)
+- Helsingør (DK2)[Solceller i Helsingør](https://energitjekket.dk/solceller/helsingoer/)[Varmepumpe i Helsingør](https://energitjekket.dk/varmepumpe/helsingoer/)
+- Stenløse (DK2)[Solceller i Stenløse](https://energitjekket.dk/solceller/stenloese/)[Varmepumpe i Stenløse](https://energitjekket.dk/varmepumpe/stenloese/)
+- Frederikssund (DK2)[Solceller i Frederikssund](https://energitjekket.dk/solceller/frederikssund/)[Varmepumpe i Frederikssund](https://energitjekket.dk/varmepumpe/frederikssund/)
+- Skanderborg (DK1)[Solceller i Skanderborg](https://energitjekket.dk/solceller/skanderborg/)[Varmepumpe i Skanderborg](https://energitjekket.dk/varmepumpe/skanderborg/)
+- Vordingborg (DK2)[Solceller i Vordingborg](https://energitjekket.dk/solceller/vordingborg/)[Varmepumpe i Vordingborg](https://energitjekket.dk/varmepumpe/vordingborg/)
+- København (DK2)[Solceller i København](https://energitjekket.dk/solceller/koebenhavn/)[Fjernvarme eller varmepumpe i København](https://energitjekket.dk/varmepumpe/koebenhavn/fjernvarme-eller-varmepumpe/)
+- Vejen (DK1)[Solceller i Vejen](https://energitjekket.dk/solceller/vejen/)[Varmepumpe i Vejen](https://energitjekket.dk/varmepumpe/vejen/)
+- Varde (DK1)[Solceller i Varde](https://energitjekket.dk/solceller/varde/)[Varmepumpe i Varde](https://energitjekket.dk/varmepumpe/varde/)
+- Faxe (DK2)[Solceller i Faxe](https://energitjekket.dk/solceller/faxe/)[Varmepumpe i Faxe](https://energitjekket.dk/varmepumpe/faxe/)
+- Kalundborg (DK2)[Solceller i Kalundborg](https://energitjekket.dk/solceller/kalundborg/)[Varmepumpe i Kalundborg](https://energitjekket.dk/varmepumpe/kalundborg/)
+- Skive (DK1)[Solceller i Skive](https://energitjekket.dk/solceller/skive/)[Varmepumpe i Skive](https://energitjekket.dk/varmepumpe/skive/)
+- Gladsaxe (DK2)[Solceller i Gladsaxe](https://energitjekket.dk/solceller/gladsaxe/)[Varmepumpe i Gladsaxe](https://energitjekket.dk/varmepumpe/gladsaxe/)
+- Kongens Lyngby (DK2)[Solceller i Kongens Lyngby](https://energitjekket.dk/solceller/kongens-lyngby/)[Varmepumpe i Kongens Lyngby](https://energitjekket.dk/varmepumpe/kongens-lyngby/)
+- Holstebro (DK1)[Solceller i Holstebro](https://energitjekket.dk/solceller/holstebro/)[Varmepumpe i Holstebro](https://energitjekket.dk/varmepumpe/holstebro/)
+- Fredensborg (DK2)[Solceller i Fredensborg](https://energitjekket.dk/solceller/fredensborg/)[Varmepumpe i Fredensborg](https://energitjekket.dk/varmepumpe/fredensborg/)
+- Nakskov (DK2)[Solceller i Nakskov](https://energitjekket.dk/solceller/nakskov/)[Varmepumpe i Nakskov](https://energitjekket.dk/varmepumpe/nakskov/)
+- Assens (DK1)[Solceller i Assens](https://energitjekket.dk/solceller/assens/)[Varmepumpe i Assens](https://energitjekket.dk/varmepumpe/assens/)
+- Hinnerup (DK1)[Solceller i Hinnerup](https://energitjekket.dk/solceller/hinnerup/)[Varmepumpe i Hinnerup](https://energitjekket.dk/varmepumpe/hinnerup/)
+- Helsinge (DK2)[Solceller i Helsinge](https://energitjekket.dk/solceller/helsinge/)[Varmepumpe i Helsinge](https://energitjekket.dk/varmepumpe/helsinge/)
+- Middelfart (DK1)[Solceller i Middelfart](https://energitjekket.dk/solceller/middelfart/)[Varmepumpe i Middelfart](https://energitjekket.dk/varmepumpe/middelfart/)
+- Tønder (DK1)[Solceller i Tønder](https://energitjekket.dk/solceller/toender/)[Varmepumpe i Tønder](https://energitjekket.dk/varmepumpe/toender/)
+- Rønne (DK2)[Solceller i Rønne](https://energitjekket.dk/solceller/roenne/)[Varmepumpe i Rønne](https://energitjekket.dk/varmepumpe/roenne/)
+- Hobro (DK1)[Solceller i Hobro](https://energitjekket.dk/solceller/hobro/)[Varmepumpe i Hobro](https://energitjekket.dk/varmepumpe/hobro/)
+- Ebeltoft (DK1)[Solceller i Ebeltoft](https://energitjekket.dk/solceller/ebeltoft/)[Varmepumpe i Ebeltoft](https://energitjekket.dk/varmepumpe/ebeltoft/)
+- Thisted (DK1)[Solceller i Thisted](https://energitjekket.dk/solceller/thisted/)[Varmepumpe i Thisted](https://energitjekket.dk/varmepumpe/thisted/)
+- Frederiksberg (DK2)[Solceller i Frederiksberg](https://energitjekket.dk/solceller/frederiksberg/)[Fjernvarme eller varmepumpe i Frederiksberg](https://energitjekket.dk/varmepumpe/frederiksberg/fjernvarme-eller-varmepumpe/)
+- Gentofte (DK2)[Solceller i Gentofte](https://energitjekket.dk/solceller/gentofte/)[Varmepumpe i Gentofte](https://energitjekket.dk/varmepumpe/gentofte/)
+- Hvidovre (DK2)[Solceller i Hvidovre](https://energitjekket.dk/solceller/hvidovre/)[Varmepumpe i Hvidovre](https://energitjekket.dk/varmepumpe/hvidovre/)
+- Hørsholm (DK2)[Solceller i Hørsholm](https://energitjekket.dk/solceller/hoersholm/)[Varmepumpe i Hørsholm](https://energitjekket.dk/varmepumpe/hoersholm/)
+- Rødovre (DK2)[Solceller i Rødovre](https://energitjekket.dk/solceller/roedovre/)[Varmepumpe i Rødovre](https://energitjekket.dk/varmepumpe/roedovre/)
+- Ballerup (DK2)[Solceller i Ballerup](https://energitjekket.dk/solceller/ballerup/)[Varmepumpe i Ballerup](https://energitjekket.dk/varmepumpe/ballerup/)
+- Tårnby (DK2)[Solceller i Tårnby](https://energitjekket.dk/solceller/taarnby/)[Varmepumpe i Tårnby](https://energitjekket.dk/varmepumpe/taarnby/)
+- Fredericia (DK1)[Solceller i Fredericia](https://energitjekket.dk/solceller/fredericia/)[Varmepumpe i Fredericia](https://energitjekket.dk/varmepumpe/fredericia/)
+- Brøndby (DK2)[Solceller i Brøndby](https://energitjekket.dk/solceller/broendby/)[Varmepumpe i Brøndby](https://energitjekket.dk/varmepumpe/broendby/)
+- Taastrup (DK2)[Solceller i Taastrup](https://energitjekket.dk/solceller/taastrup/)[Varmepumpe i Taastrup](https://energitjekket.dk/varmepumpe/taastrup/)
+- Hillerød (DK2)[Solceller i Hillerød](https://energitjekket.dk/solceller/hilleroed/)[Varmepumpe i Hillerød](https://energitjekket.dk/varmepumpe/hilleroed/)
+- Herlev (DK2)[Solceller i Herlev](https://energitjekket.dk/solceller/herlev/)[Varmepumpe i Herlev](https://energitjekket.dk/varmepumpe/herlev/)
+- Albertslund (DK2)[Solceller i Albertslund](https://energitjekket.dk/solceller/albertslund/)[Fjernvarme eller varmepumpe i Albertslund](https://energitjekket.dk/varmepumpe/albertslund/fjernvarme-eller-varmepumpe/)
+- Glostrup (DK2)[Solceller i Glostrup](https://energitjekket.dk/solceller/glostrup/)[Varmepumpe i Glostrup](https://energitjekket.dk/varmepumpe/glostrup/)
+- Nørresundby (DK1)[Solceller i Nørresundby](https://energitjekket.dk/solceller/noerresundby/)[Varmepumpe i Nørresundby](https://energitjekket.dk/varmepumpe/noerresundby/)
+- Ringsted (DK2)[Solceller i Ringsted](https://energitjekket.dk/solceller/ringsted/)[Varmepumpe i Ringsted](https://energitjekket.dk/varmepumpe/ringsted/)
+- Ishøj (DK2)[Solceller i Ishøj](https://energitjekket.dk/solceller/ishoej/)[Varmepumpe i Ishøj](https://energitjekket.dk/varmepumpe/ishoej/)
+- Smørumnedre (DK2)[Solceller i Smørumnedre](https://energitjekket.dk/solceller/smoerumnedre/)[Varmepumpe i Smørumnedre](https://energitjekket.dk/varmepumpe/smoerumnedre/)
+- Birkerød (DK2)[Solceller i Birkerød](https://energitjekket.dk/solceller/birkeroed/)[Varmepumpe i Birkerød](https://energitjekket.dk/varmepumpe/birkeroed/)
+- Farum (DK2)[Solceller i Farum](https://energitjekket.dk/solceller/farum/)[Varmepumpe i Farum](https://energitjekket.dk/varmepumpe/farum/)
+
+## Ofte stillede spørgsmål om elprisen
+
+### Hvorfor er elprisen forskellig i Vest- og Østdanmark?
+
+Danmark er delt i to prisområder ved Storebælt: DK1 (Jylland og Fyn) og DK2 (Sjælland, øerne og Bornholm). Hvert område har sin egen day-ahead-pris, fordi udbud, forbrug og forbindelser til nabolandene er forskellige. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
+
+### Hvornår kommer morgendagens elpriser?
+
+Day-ahead-priserne for næste døgn offentliggøres om eftermiddagen. Energinet anbefaler at hente dem mellem kl. 13 og 14. Vi opdaterer siden dagligt efter kl. 13. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
+
+### Hvad er elafgiften i 2026?
+
+Elafgiften er sat ned til 0,8 øre pr. kWh ekskl. moms (0,01 kr. inkl. moms) i 2026 og 2027. (Kilde: [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+
+### Hvad koster 1000 kWh strøm?
+
+Med den gennemsnitlige samlede pris den 3. december 2026 koster 1000 kWh ca. 5.704 kr. i DK1 (Vestdanmark) og ca. 5.794 kr. i DK2 (Østdanmark), inkl. nettarif C, Energinets tariffer, elafgift og moms. Elselskabets tillæg og faste abonnementer er ikke med. Prisen skifter hver dag og hvert kvarter, så bruger du strømmen i de billige timer, bliver 1000 kWh billigere. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
+
+### Hvorfor er min elregning højere end spotprisen?
+
+Spotprisen er kun prisen for selve strømmen på elbørsen. Oven i kommer nettarif til netselskabet, Energinets tariffer, elafgift, moms, elselskabets tillæg og faste abonnementer. (Kilde: [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+
+### Hvorfor er prisen i 15-minutters intervaller?
+
+Siden 1. oktober 2025 fastsættes day-ahead-prisen pr. kvarter i stedet for pr. time. Vi viser kvartererne i grafen og gennemsnittet pr. time i tabellen. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
+
+## Kilder på siden
+
+- [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices)
+- [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist)
+- [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027)
+- [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
+- [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
