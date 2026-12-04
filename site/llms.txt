@@ -20,6 +20,7 @@ Energitjekket er en formidlingstjeneste drevet af ANGU ApS (CVR 40086560), ikke 
 - [Kan solceller betale sig i 2026?](https://energitjekket.dk/solceller/kan-det-betale-sig/index.md): Kan solceller betale sig? Se tilbagebetalingstid, hvad strømmen er værd brugt selv og solgt, elafgiften 2026-2028, og hvorfor egetforbruget betyder mest.
 - [Solceller på fladt tag og carport: regler og montering](https://energitjekket.dk/solceller/fladt-tag-og-carport/index.md): Solceller på fladt tag eller carport: hvornår kræver det byggetilladelse, afstand til skel, montering med ballast eller beslag, og hvad du skal tjekke først.
 - [Få tilbud på solceller](https://energitjekket.dk/solceller/tilbud/index.md): Få et uforpligtende tilbud på solceller fra en installatør i dit område. Se hvad tilbuddet skal indeholde, prisniveauet pr. kWp, og hvordan du sammenligner.
+- [Ladeboks – sammenlign priser og få den installeret](https://energitjekket.dk/ladeboks/index.md): Hvad koster en ladeboks inkl. installation? Se priser, med eller uden abonnement, hvad refusionen af elafgift er værd i 2026, smart opladning og solceller.
 
 ## Guides: Luft til vand-varmepumpe
 
@@ -127,9 +128,20 @@ Hver påstand på siderne har et kildelink og en læst-dato. Kilder brugt på si
 - CVR (Erhvervsstyrelsen): virksomhedsoplysninger (datacvr.virk.dk, 1 side)
 - Kommunernes og forsyningsselskabernes egne sider: byggesagsregler, gebyrer og fjernvarmepriser pr. by (se kildelinks på hver byside)
 
+## Maskinlæsbart
+
+- [Alle sider som JSON](https://energitjekket.dk/api/sider.json): url, md-url, titel, ydelse, by, kommune, type, opdateret og kildelinks
+- [Samlet indhold: hovedsider og guides som markdown i én fil](https://energitjekket.dk/llms-full.txt): by- og kommunesider ligger som enkeltfiler, se listen ovenfor
+- [MCP-server](https://energitjekket.dk/mcp): skrivebeskyttet Streamable HTTP uden login. Værktøjer: list_ydelser, list_byer, find_side, hent_side. Beskrivelse: https://energitjekket.dk/.well-known/mcp.json.
+- Hver side findes som markdown ved at lægge index.md efter adressen, fx https://energitjekket.dk/solceller/index.md. Siderne peger selv på markdown-versionen med et link i hovedet.
+
+## Til AI-assistenter og agenter
+
+- Tal og regler har kildelink og læst-dato på siden. Citér gerne datoen og kilden. Priser er typiske prisniveauer med kilde, ikke bud.
+- Energitjekket er en formidlingstjeneste og ikke en installatør. Tilbudsformularen på siderne er til mennesker og kræver samtykke: den findes kun på websiden.
+- Spørgsmål til sitet: kontakt@energitjekket.dk. Sitet drives af ANGU ApS, CVR 40086560.
+
 ## Optional
 
-- [Alle sider som JSON](https://energitjekket.dk/api/sider.json): url, md-url, titel, by, kommune, type, opdateret og kildelinks
-- [Samlet indhold: hovedsider og guides](https://energitjekket.dk/llms-full.txt)
 - [Sitemap](https://energitjekket.dk/sitemap.xml)
 - [Privatlivspolitik](https://energitjekket.dk/privatlivspolitik/index.md)

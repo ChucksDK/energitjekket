@@ -89,29 +89,46 @@
         {
           "key": "Content-Type",
           "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
         }
       ]
     },
     {
-      "source": "/llms.txt",
+      "source": "/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://energitjekket.dk/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/:path+/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://energitjekket.dk/:path+/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/(llms\\.txt|llms-full\\.txt)",
       "headers": [
         {
           "key": "Content-Type",
           "value": "text/plain; charset=utf-8"
-        }
-      ]
-    },
-    {
-      "source": "/llms-full.txt",
-      "headers": [
+        },
         {
-          "key": "Content-Type",
-          "value": "text/plain; charset=utf-8"
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
         }
       ]
     },
     {
-      "source": "/api/sider.json",
+      "source": "/(api/sider\\.json|\\.well-known/mcp\\.json)",
       "headers": [
         {
           "key": "Content-Type",

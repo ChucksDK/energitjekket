@@ -1,4 +1,83 @@
+# Energitjekket: alle crawlere er velkomne, også AI-søgning og agenter.
+# Maskinlæsbart: https://energitjekket.dk/llms.txt, https://energitjekket.dk/api/sider.json og MCP-serveren https://energitjekket.dk/mcp.
+
 User-agent: *
+Allow: /
+Disallow: /tak/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /tak/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /tak/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /tak/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /tak/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /tak/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /tak/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /tak/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /tak/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /tak/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /tak/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /tak/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /tak/
+
+User-agent: CCBot
+Allow: /
+Disallow: /tak/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /tak/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /tak/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /tak/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /tak/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /tak/
+
+User-agent: DuckAssistBot
 Allow: /
 Disallow: /tak/
 
