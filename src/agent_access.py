@@ -6,6 +6,9 @@ Kaldes fra build.py (main). Alt udledes af de sider, der alligevel bygges, så n
   - /<side>/index.md: markdown-udgave af <main> uden navigation, formular og andet støj, + <link rel="alternate" type="text/markdown"> i <head>
   - udvidet JSON-LD: citation (kildelinks på siden), spatialCoverage (fra Service.areaServed), encoding (md-udgaven), ItemList på hubsider
   - /api/sider.json: alle indekserbare sider med url, md-url, titel, by/kommune, type, sidst opdateret og kildelinks
+  - /.well-known/mcp.json: beskrivelse af den skrivebeskyttede MCP-server (api/mcp.js, rewrite /mcp). Serveren læser den committede site/-mappe
+    (api/sider.json + index.md) ved kørsel, så nye sider er med, så snart de ligger i site/ (ingen separat datafil at holde ajour)
+  - robots.txt: byder AI-crawlere og agenter velkommen (robots_txt)
 Kun offentligt indhold, kun stdlib, ingen netværk. Tilføjer ingen nye fakta: alt er allerede på siderne.
 """
 import json, os, re, html
@@ -18,6 +21,10 @@ SKIP_TAGS = {"script", "style", "svg", "form", "button", "nav", "aside", "select
 SKIP_CLASSES = {"eyebrow", "usp", "hero-actions", "links", "hero-form", "rgrid", "picker", "how-short", "crumbs", "toc", "side", "elbox",
                 "progress", "hp", "pm", "mcta", "lead", "side-cta", "skip"}
 SKIP_IDS = {"saadan-virker-det", "guides", "mere", "lead-form"}
+# AI-crawlere og agenter, der nævnes ved navn i robots.txt (samme liste som ejendomstjekket.dk)
+AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User", "Claude-SearchBot", "anthropic-ai", "PerplexityBot",
+           "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot", "CCBot", "Meta-ExternalAgent", "MistralAI-User",
+           "cohere-ai", "Bytespider", "Amazonbot", "DuckAssistBot"]
 LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 
 
@@ -365,13 +372,41 @@ class AgentAccess:
                            ("llms_txt", self.site + "/llms.txt"), ("sitemap", self.site + "/sitemap.xml"),
                            ("antal_sider", len(sider)), ("sider", sider)])
         write("/api/sider.json", json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
+        if self.cfg.get("mcp"):
+            write("/.well-known/mcp.json", json.dumps(self.mcp_json(), ensure_ascii=False, indent=1) + "\n")
+
+    def mcp_json(self):
+        """Beskrivelse af den rigtige, skrivebeskyttede MCP-server (api/mcp.js). Samme felter som ejendomstjekket.dk/.well-known/mcp.json."""
+        m = self.cfg["mcp"]
+        return OrderedDict([("name", m["name"]), ("title", self.cfg["brand"]), ("description", m["description"]),
+                            ("url", self.site + "/mcp"), ("transport", "streamable-http"), ("auth", "none"), ("readOnly", True),
+                            ("tools", m["tools"]), ("docs", self.site + "/llms.txt"), ("data", self.site + "/api/sider.json")])
 
     @staticmethod
-    def vercel_headers():
+    def robots_txt(brand, site_url, disallow=("/tak/",)):
+        """robots.txt: alle crawlere, også AI-søgning og agenter, er velkomne. /tak/ (noindex-kvittering) holdes ude i alle grupper."""
+        dis = "".join(f"Disallow: {d}\n" for d in disallow)
+        out = [f"# {brand}: alle crawlere er velkomne, også AI-søgning og agenter.",
+               f"# Maskinlæsbart: {site_url}/llms.txt, {site_url}/api/sider.json og MCP-serveren {site_url}/mcp.", "",
+               "User-agent: *\nAllow: /\n" + dis]
+        out += [f"User-agent: {b}\nAllow: /\n{dis}" for b in AI_BOTS]
+        out.append(f"Sitemap: {site_url}/sitemap.xml\n")
+        return "\n".join(out)
+
+    @staticmethod
+    def vercel_headers(site_url):
         """Headers til vercel.json (tilføjes uden at røre beskyttelse/redirects)."""
+        cors = {"key": "Access-Control-Allow-Origin", "value": "*"}
         return [
-            {"source": "/(.*)\\.md", "headers": [{"key": "Content-Type", "value": "text/markdown; charset=utf-8"}]},
-            {"source": "/llms.txt", "headers": [{"key": "Content-Type", "value": "text/plain; charset=utf-8"}]},
-            {"source": "/llms-full.txt", "headers": [{"key": "Content-Type", "value": "text/plain; charset=utf-8"}]},
-            {"source": "/api/sider.json", "headers": [{"key": "Content-Type", "value": "application/json; charset=utf-8"}, {"key": "Access-Control-Allow-Origin", "value": "*"}]},
+            {"source": "/(.*)\\.md", "headers": [{"key": "Content-Type", "value": "text/markdown; charset=utf-8"}, cors]},
+            {"source": "/index.md", "headers": [{"key": "Link", "value": f'<{site_url}/>; rel="canonical"'}]},
+            {"source": "/:path+/index.md", "headers": [{"key": "Link", "value": f'<{site_url}/:path+/>; rel="canonical"'}]},
+            {"source": "/(llms\\.txt|llms-full\\.txt)", "headers": [{"key": "Content-Type", "value": "text/plain; charset=utf-8"}, cors]},
+            {"source": "/(api/sider\\.json|\\.well-known/mcp\\.json)", "headers": [{"key": "Content-Type", "value": "application/json; charset=utf-8"}, cors]},
         ]
+
+    @staticmethod
+    def vercel_functions():
+        """Kun til git-deploy (repo-roden er roden): MCP-funktionen api/mcp.js på /mcp. Den læser site/api/sider.json og site/**/index.md."""
+        return {"rewrites": [{"source": "/mcp", "destination": "/api/mcp"}, {"source": "/mcp/", "destination": "/api/mcp"}],
+                "functions": {"api/mcp.js": {"includeFiles": "site/{api/sider.json,**/*.md}", "maxDuration": 10}}}

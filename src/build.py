@@ -1640,7 +1640,7 @@ def agent_llms(A):
         return f"- [{label or r['h1']}]({r['md_url']}){d}"
     L += ["## Hovedsider", ""] + [line(R[p]) for p in ("/", "/solceller/", "/varmepumpe/", "/beregner/", "/elpris/", "/om-os/") if p in R] + [""]
     for svc in SERVICES:
-        L += [f"## Guides: {SERVICES[svc]['name']}", ""] + [line(r) for r in R.values() if r["type"] == "guide" and r["path"].startswith(f"/{svc}/")] + [""]
+        L += [f"## Guides: {SERVICES[svc]['name']}", ""] + [line(r) for r in R.values() if r["type"] == "guide" and r.get("ydelse") == SERVICES[svc]["name"]] + [""]
     L += [f"## Byer ({len(CITIES)})", "", "Pr. by: solceller, regler og byggetilladelse, varmepumpe og fjernvarme-eller-varmepumpe (byer med over 90 % fjernvarme har kun fjernvarmesiden).", ""]
     for c, d in CITIES.items():
         cr = {r["path"]: r for r in R.values() if r.get("by_slug") == c}
@@ -1653,12 +1653,21 @@ def agent_llms(A):
         if h not in SOURCE_LABELS: continue   # kun officielle/kendte kilder navngives her; resten står som kildelinks på hver side
         L.append(f"- {SOURCE_LABELS.get(h, h)} ({h}, {e['pages']} {'side' if e['pages'] == 1 else 'sider'})")
     L += ["- Kommunernes og forsyningsselskabernes egne sider: byggesagsregler, gebyrer og fjernvarmepriser pr. by (se kildelinks på hver byside)", "",
-          "## Optional", "", f"- [Alle sider som JSON]({SITE_URL}/api/sider.json): url, md-url, titel, by, kommune, type, opdateret og kildelinks",
-          f"- [Samlet indhold: hovedsider og guides]({SITE_URL}/llms-full.txt)", f"- [Sitemap]({SITE_URL}/sitemap.xml)",
+          "## Maskinlæsbart", "", f"- [Alle sider som JSON]({SITE_URL}/api/sider.json): url, md-url, titel, ydelse, by, kommune, type, opdateret og kildelinks",
+          f"- [Samlet indhold: hovedsider og guides som markdown i én fil]({SITE_URL}/llms-full.txt): by- og kommunesider ligger som enkeltfiler, se listen ovenfor",
+          f"- [MCP-server]({SITE_URL}/mcp): skrivebeskyttet Streamable HTTP uden login. Værktøjer: list_ydelser, list_byer, find_side, hent_side. Beskrivelse: {SITE_URL}/.well-known/mcp.json.",
+          f"- Hver side findes som markdown ved at lægge index.md efter adressen, fx {SITE_URL}/solceller/index.md. Siderne peger selv på markdown-versionen med et link i hovedet.", "",
+          "## Til AI-assistenter og agenter", "",
+          "- Tal og regler har kildelink og læst-dato på siden. Citér gerne datoen og kilden. Priser er typiske prisniveauer med kilde, ikke bud.",
+          f"- {BRAND} er en formidlingstjeneste og ikke en installatør. Tilbudsformularen på siderne er til mennesker og kræver samtykke: den findes kun på websiden.",
+          f"- Spørgsmål til sitet: {CONTACT_EMAIL}. Sitet drives af {COMPANY_NAME}, CVR {CVR}.", "",
+          "## Optional", "", f"- [Sitemap]({SITE_URL}/sitemap.xml)",
           f"- [Privatlivspolitik]({R['/privatlivspolitik/']['md_url']})" if "/privatlivspolitik/" in R else "", ""]
     return "\n".join(L)
 AGENT = AA.AgentAccess({"site_url": SITE_URL, "brand": BRAND, "tagline": BRAND_TAGLINE, "classify": agent_classify, "llms": agent_llms,
-                        "hub_items": agent_hub_items, "full_filter": lambda r: r["type"] in ("forside", "hub", "guide", "vaerktoej", "info")})
+                        "hub_items": agent_hub_items, "full_filter": lambda r: r["type"] in ("forside", "hub", "guide", "vaerktoej", "info"),
+                        "mcp": {"name": "energitjekket", "tools": ["list_ydelser", "list_byer", "find_side", "hent_side"],
+                                "description": f"{BRAND} er en dansk formidlingstjeneste, der samler lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i {len(CITIES)} byer. Skrivebeskyttet MCP-server uden login. Den læser kun sitets offentlige sider."}})
 
 def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
@@ -1689,13 +1698,13 @@ def main():
     write("/sitemap.xml", sm)
     # Google Search Console-verifikation: skal ligge permanent i roden, ikke i sitemap
     write("/googleef0dc5cbecefbd94.html", "google-site-verification: googleef0dc5cbecefbd94.html")
-    write("/robots.txt", f"User-agent: *\nAllow: /\nDisallow: /tak/\n\nSitemap: {SITE_URL}/sitemap.xml\n")
-    vj = {"trailingSlash": True, "redirects": [{"source": "/(.*)", "has": [{"type": "host", "value": h}], "destination": "https://energitjekket.dk/$1", "permanent": True} for h in ("energitjekket-preview.vercel.app", "energitjekket-preview-chucksdks-projects.vercel.app")] + [{"source": src_, "destination": p_fv(c), "permanent": False} for c in CITIES if not has_vp(c) for src_ in (f"/varmepumpe/{c}", f"/varmepumpe/{c}/")], "headers": [{"source": "/assets/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}, {"source": "/og/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}] + AA.AgentAccess.vercel_headers()}
+    write("/robots.txt", AA.AgentAccess.robots_txt(BRAND, SITE_URL))
+    vj = {"trailingSlash": True, "redirects": [{"source": "/(.*)", "has": [{"type": "host", "value": h}], "destination": "https://energitjekket.dk/$1", "permanent": True} for h in ("energitjekket-preview.vercel.app", "energitjekket-preview-chucksdks-projects.vercel.app")] + [{"source": src_, "destination": p_fv(c), "permanent": False} for c in CITIES if not has_vp(c) for src_ in (f"/varmepumpe/{c}", f"/varmepumpe/{c}/")], "headers": [{"source": "/assets/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}, {"source": "/og/(.*)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]}] + AA.AgentAccess.vercel_headers(SITE_URL)}
     write("/vercel.json", json.dumps(vj, indent=2))
     # Git-deploy (GitHub ChucksDK/energitjekket -> Vercel): repo-roden får samme config + outputDirectory "site".
     # site/vercel.json bruges stadig ved fil-deploys (MCP), hvor site/ er roden.
     with open(os.path.join(OUT, "..", "vercel.json"), "w", encoding="utf-8") as f:
-        f.write(json.dumps({"framework": None, "buildCommand": "", "installCommand": "", "outputDirectory": "site", **vj}, indent=2) + "\n")
+        f.write(json.dumps({"framework": None, "buildCommand": "", "installCommand": "", "outputDirectory": "site", **vj, **AA.AgentAccess.vercel_functions()}, indent=2) + "\n")
     print(f"Byggede {len(pages)} sider til {os.path.abspath(OUT)}")
 
 if __name__ == "__main__": main()

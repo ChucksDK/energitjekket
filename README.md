@@ -151,6 +151,18 @@ By-rutinen kl. 08:00 bruger samme kommando i stedet for `cd src && python3 build
 - 2026-10-26 fix af tabt `form_submit`: beaconet blev droppet når form.js straks skiftede til /tak/. Nu gemmer form.js `{service, city, p: formularsidens sti}` i `sessionStorage['et_fs']` ved vellykket POST (ikke ved honeypot) og redirecter; `FP_JS` sender på /tak/ (efter pageview) `form_submit` med formularsidens sti (`t(e,x,p)` har valgfri sti) og sletter nøglen. Ligger i `build.py`, så rutinerne bevarer det. Backup: `_backup-2026-10-26-fsfix/`. Deploy: `dpl_EuAmX45hxn2oe4uzdHK56q2LVtpP`. Caspers test-lead (10:10:13Z) er lagt ind manuelt i `web_analytics.events` (id 14) og `daily_counts.accepted` +1.
 - Google Search Console: `googleef0dc5cbecefbd94.html` (indhold: `google-site-verification: googleef0dc5cbecefbd94.html`) skrives i roden af `build.py` ved hvert build. Skal blive liggende permanent, er ikke i sitemap, og `verify/check.py` springer den over som side men fejler, hvis den mangler eller er ændret. Første deploy: dpl_U2xSkGRqqA7RJPjUEngWUpdxQLqk (27. okt. 2026).
 
+## Agentadgang (4. dec. 2026)
+
+Samme opsætning som ejendomstjekket.dk, så AI-assistenter og agenter kan læse sitet uden at skrabe HTML. Alt udledes af de færdige sider i `src/build.py` (via `src/agent_access.py`), så **nye bysider automatisk får markdown, plads i `llms.txt`/`api/sider.json` og er med i MCP-serveren**. Intet skal rettes i hånden.
+
+- `/llms.txt` og `/llms-full.txt` (hovedsider og guides samlet; by- og kommunesider ligger som enkeltfiler, se `/llms.txt`).
+- `/<side>/index.md`: markdown-udgave af hver side, med `<link rel="alternate" type="text/markdown">` i `<head>`.
+- `/api/sider.json`: alle indekserbare sider med url, md-url, titel, type, ydelse/by/kommune, dato og kildelinks.
+- `/robots.txt`: byder alle crawlere og AI-agenter velkommen ved navn (`/tak/` holdes ude som før).
+- `/.well-known/mcp.json` og `/mcp`: skrivebeskyttet MCP-server (Streamable HTTP, JSON-RPC, uden login) i `api/mcp.js` med værktøjerne `list_ydelser`, `list_byer`, `find_side`, `hent_side`. Funktionen læser kun den committede `site/`-mappe (`site/api/sider.json` og `site/**/index.md`, jf. `includeFiles` i `vercel.json`), så der er ingen separat datafil, der kan blive forældet. `api/mcp.js` er statisk; kun blokken `SITE` øverst er sitespecifik.
+- Headers (`Content-Type` for `.md`/`llms*.txt`/json, CORS, canonical-`Link` på `.md`) og rewrite `/mcp` -> `/api/mcp` genereres i `vercel.json` af `build.py`. Rewrite og funktion findes kun i repo-rodens `vercel.json` (git-deploy). Et fil-deploy af kun `site/` (den gamle MCP-deploysti) har ingen `/mcp`, så brug altid push til `main`.
+- Tjek: `python3 verify/check_agent.py` efter `python3 src/build.py` (markdown og alternate-link på alle sider, JSON-LD, sider.json/sitemap/llms.txt, robots, mcp.json og en lokal kørsel af MCP-funktionen).
+
 ## GitHub og deploy (fra 27. okt. 2026)
 
 - Repo: https://github.com/ChucksDK/energitjekket (branch `main`). Vercel-projekt `energitjekket-preview` i ChucksDK-teamet (aldrig casper@casperlarsen.dk-kontoen).
