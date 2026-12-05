@@ -14375,9 +14375,9 @@
    "url": "https://energitjekket.dk/elpris/",
    "md_url": "https://energitjekket.dk/elpris/index.md",
    "titel": "Elpris i dag og i morgen: timepriser DK1 og DK2 | Energitjekket",
-   "beskrivelse": "Elprisen 3. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
+   "beskrivelse": "Elprisen 5. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
    "type": "vaerktoej",
-   "opdateret": "2026-12-02",
+   "opdateret": "2026-12-05",
    "kilder": [
     {
      "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",

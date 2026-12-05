@@ -10,7 +10,7 @@ Energitjekket er en formidlingstjeneste drevet af ANGU ApS (CVR 40086560), ikke 
 - [Solceller i din by: lokale regler, priser og tilbud](https://energitjekket.dk/solceller/index.md): Solceller i 75 byer fra Kolding til Solrød Strand: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.
 - [Luft til vand-varmepumpe: fjernvarme, tilskud og tilbud i din by](https://energitjekket.dk/varmepumpe/index.md): Luft til vand-varmepumpe i 75 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.
 - [Beregner: kan solceller eller en varmepumpe betale sig?](https://energitjekket.dk/beregner/index.md): Regn selv på tilbagebetalingstiden for solceller og luft til vand-varmepumpe. Ret alle tal, og se kilden bag hver standardværdi. Intet gemmes.
-- [Elprisen i dag og i morgen](https://energitjekket.dk/elpris/index.md): Elprisen 3. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.
+- [Elprisen i dag og i morgen](https://energitjekket.dk/elpris/index.md): Elprisen 5. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.
 - [Om os og vores metode](https://energitjekket.dk/om-os/index.md): Hvem står bag Energitjekket, hvordan vi vælger installatører, og hvordan vi faktatjekker regler, priser og tilskud.
 
 ## Guides: Solceller
