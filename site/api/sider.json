@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 311,
+ "antal_sider": 319,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 73 byer, fra Kolding til Farum.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 75 byer, fra Kolding til Solrød Strand.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": []
@@ -19,8 +19,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 73 byer | Energitjekket",
-   "beskrivelse": "Solceller i 73 byer fra Kolding til Farum: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 75 byer | Energitjekket",
+   "beskrivelse": "Solceller i 75 byer fra Kolding til Solrød Strand: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -54,8 +54,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 73 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 73 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 75 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 75 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -4144,6 +4144,132 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/vallensbaek/",
+   "md_url": "https://energitjekket.dk/solceller/vallensbaek/index.md",
+   "titel": "Solceller Vallensbæk 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Vallensbæk: hvad Vallensbæk Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Vallensbæk",
+   "kommune": "Vallensbæk Kommune",
+   "opdateret": "2026-12-05",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Vallensbæk Kommune: Solceller og solfanger (læst 5/12 2026)",
+     "url": "https://www.vallensbaek.dk/borger/by-og-bolig/varme/solceller-og-solfanger"
+    },
+    {
+     "titel": "Sagsvagt: Dispensation til solcelleanlæg i Vallensbæk Landsby, Klima-, Teknik- og Miljøudvalget 15/9 2026 (læst 5/12 2026)",
+     "url": "https://sagsvagt.dk/sag/vallensbaek-2026-09-15-klima-teknik-og-miljoeudvalget-6.html"
+    },
+    {
+     "titel": "Vallensbæk Kommune: Byggeri og byggetilladelser – gebyr og sagsbehandlingstid (læst 5/12 2026)",
+     "url": "https://www.vallensbaek.dk/borger/by-og-bolig/byggeri-og-byggetilladelser"
+    },
+    {
+     "titel": "Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)",
+     "url": "https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Vallensbæk (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.622&lon=12.385&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Vallensbæk (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.622&lon=12.385&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Vallensbæk (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.622&lon=12.385&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/solroed-strand/",
+   "md_url": "https://energitjekket.dk/solceller/solroed-strand/index.md",
+   "titel": "Solceller Solrød Strand 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Solrød Strand: hvad Solrød Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Solrød Strand",
+   "kommune": "Solrød Kommune",
+   "opdateret": "2026-12-05",
+   "kilder": [
+    {
+     "titel": "PVGIS 5.3-beregning for Solrød Strand (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.533&lon=12.222&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Solrød Strand (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.533&lon=12.222&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Solrød Strand (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.533&lon=12.222&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Solrød Kommune: Bygge nyt hus eller bygge til – solceller og solfangere (læst 5/12 2026)",
+     "url": "https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/byggeri/bygge-nyt-hus-eller-bygge-til"
+    },
+    {
+     "titel": "Solrød Kommune: Gebyr for byggesagsbehandling (læst 5/12 2026)",
+     "url": "https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/byggeri/gebyr-for-byggesagsbehandling"
+    },
+    {
+     "titel": "Solrød Kommune: Fastholder topplacering blandt Danmarks hurtigste til byggesager (17/3 2026, læst 5/12 2026)",
+     "url": "https://solrod.dk/aktuelt/nyheder/2026/mar/solroed-kommune-fastholder-topplacering-blandt-danmarks-hurtigste-til-byggesager"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -7493,6 +7619,96 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/vallensbaek/",
+   "md_url": "https://energitjekket.dk/varmepumpe/vallensbaek/index.md",
+   "titel": "Varmepumpe Vallensbæk: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Vallensbæk: fjernvarmestatus i Vallensbæk Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Vallensbæk",
+   "kommune": "Vallensbæk Kommune",
+   "opdateret": "2026-12-05",
+   "kilder": [
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)",
+     "url": "https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme"
+    },
+    {
+     "titel": "Vallensbæk Fjernvarme SYD: Etape 2 – tilmelding inden 28/2 2027 (læst 5/12 2026)",
+     "url": "https://vfsyd.dk/etape-2"
+    },
+    {
+     "titel": "Vallensbæk Fjernvarme SYD: Hvad koster det at få fjernvarme? (læst 5/12 2026)",
+     "url": "https://vfsyd.dk/faa-fjernvarme/hvad-koster-det-at-faa-fjernvarme"
+    },
+    {
+     "titel": "Sagsvagt: Vallensbæk Kommunalbestyrelse 7/10 2026 – godkendelse af projektforslag Fjernvarme syd, Etape 4 (læst 5/12 2026)",
+     "url": "https://sagsvagt.dk/sag/vallensbaek-2026-10-07-kommunalbestyrelsen-13.html"
+    },
+    {
+     "titel": "Vallensbæk Fjernvarme SYD: forside, Etape 1 afsluttet og Etape 2 åben (læst 5/12 2026)",
+     "url": "https://vfsyd.dk/"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/solroed-strand/",
+   "md_url": "https://energitjekket.dk/varmepumpe/solroed-strand/index.md",
+   "titel": "Varmepumpe Solrød Strand: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Solrød Strand: fjernvarmestatus i Solrød Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Solrød Strand",
+   "kommune": "Solrød Kommune",
+   "opdateret": "2026-12-05",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Solrød Kommune: Udbygning med fjernvarme i Solrød Kommune (læst 5/12 2026)",
+     "url": "https://solrod.dk/aktuelt/aktuelle-projekter-i-kommunen/udbygning-med-fjernvarme-i-solroed-kommune"
+    },
+    {
+     "titel": "Solrød Kommune: Varmeforsyning (læst 5/12 2026)",
+     "url": "https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/bolig/varmeforsyning"
+    },
+    {
+     "titel": "Solrød Fjernvarme (Solrød Forsyning): fjernvarme i Solrød (læst 5/12 2026)",
+     "url": "https://solrodforsyning.dk/fjernvarme"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -9510,6 +9726,68 @@
     {
      "titel": "Furesø Kommune: Takster i Furesø – byggesagsgebyr (læst 4/12 2026)",
      "url": "https://www.furesoe.dk/borger/borgerservice/oekonomi/takster-i-furesoe"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Vallensbæk Kommune: regler og tilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Vallensbæk Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 5. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Vallensbæk",
+   "kommune": "Vallensbæk Kommune",
+   "opdateret": "2026-12-05",
+   "kilder": [
+    {
+     "titel": "Vallensbæk Kommune: Solceller og solfanger (læst 5/12 2026)",
+     "url": "https://www.vallensbaek.dk/borger/by-og-bolig/varme/solceller-og-solfanger"
+    },
+    {
+     "titel": "Vallensbæk Kommune: Byggeri og byggetilladelser – gebyr og sagsbehandlingstid (læst 5/12 2026)",
+     "url": "https://www.vallensbaek.dk/borger/by-og-bolig/byggeri-og-byggetilladelser"
+    },
+    {
+     "titel": "Sagsvagt: Dispensation til solcelleanlæg i Vallensbæk Landsby, Klima-, Teknik- og Miljøudvalget 15/9 2026 (læst 5/12 2026)",
+     "url": "https://sagsvagt.dk/sag/vallensbaek-2026-09-15-klima-teknik-og-miljoeudvalget-6.html"
+    },
+    {
+     "titel": "Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)",
+     "url": "https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Solrød Kommune: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Solrød Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 5. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Solrød Strand",
+   "kommune": "Solrød Kommune",
+   "opdateret": "2026-12-05",
+   "kilder": [
+    {
+     "titel": "Solrød Kommune: Bygge nyt hus eller bygge til – solceller og solfangere (læst 5/12 2026)",
+     "url": "https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/byggeri/bygge-nyt-hus-eller-bygge-til"
+    },
+    {
+     "titel": "Solrød Kommune: Gebyr for byggesagsbehandling (læst 5/12 2026)",
+     "url": "https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/byggeri/gebyr-for-byggesagsbehandling"
+    },
+    {
+     "titel": "Solrød Kommune: Fastholder topplacering blandt Danmarks hurtigste til byggesager (17/3 2026, læst 5/12 2026)",
+     "url": "https://solrod.dk/aktuelt/nyheder/2026/mar/solroed-kommune-fastholder-topplacering-blandt-danmarks-hurtigste-til-byggesager"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -13335,6 +13613,108 @@
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
      "url": "https://www.statistikbanken.dk/BOL102"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/vallensbaek/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/vallensbaek/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Vallensbæk? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Vallensbæk? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Vallensbæk",
+   "kommune": "Vallensbæk Kommune",
+   "opdateret": "2026-12-05",
+   "kilder": [
+    {
+     "titel": "Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)",
+     "url": "https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Vallensbæk Fjernvarme SYD: Hvad koster det at få fjernvarme? (læst 5/12 2026)",
+     "url": "https://vfsyd.dk/faa-fjernvarme/hvad-koster-det-at-faa-fjernvarme"
+    },
+    {
+     "titel": "Vallensbæk Fjernvarme SYD: forside, Etape 1 afsluttet og Etape 2 åben (læst 5/12 2026)",
+     "url": "https://vfsyd.dk/"
+    },
+    {
+     "titel": "Vallensbæk Fjernvarme SYD: Etape 2 – tilmelding inden 28/2 2027 (læst 5/12 2026)",
+     "url": "https://vfsyd.dk/etape-2"
+    },
+    {
+     "titel": "Sagsvagt: Vallensbæk Kommunalbestyrelse 7/10 2026 – godkendelse af projektforslag Fjernvarme syd, Etape 4 (læst 5/12 2026)",
+     "url": "https://sagsvagt.dk/sag/vallensbaek-2026-10-07-kommunalbestyrelsen-13.html"
+    },
+    {
+     "titel": "Vallensbæk Fjernvarme SYD: Etape 4 (læst 5/12 2026)",
+     "url": "https://vfsyd.dk/etape-4"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/solroed-strand/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/solroed-strand/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Solrød Strand? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Solrød Strand? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Solrød Strand",
+   "kommune": "Solrød Kommune",
+   "opdateret": "2026-12-05",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Solrød Kommune: Udbygning med fjernvarme i Solrød Kommune (læst 5/12 2026)",
+     "url": "https://solrod.dk/aktuelt/aktuelle-projekter-i-kommunen/udbygning-med-fjernvarme-i-solroed-kommune"
+    },
+    {
+     "titel": "Solrød Fjernvarme (Solrød Forsyning): fjernvarme i Solrød (læst 5/12 2026)",
+     "url": "https://solrodforsyning.dk/fjernvarme"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Solrød Kommune: Varmeforsyning (læst 5/12 2026)",
+     "url": "https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/bolig/varmeforsyning"
     }
    ]
   },

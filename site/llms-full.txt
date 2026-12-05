@@ -91,6 +91,8 @@ Solceller i
 - [Smørumnedre](https://energitjekket.dk/solceller/smoerumnedre/)
 - [Birkerød](https://energitjekket.dk/solceller/birkeroed/)
 - [Farum](https://energitjekket.dk/solceller/farum/)
+- [Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/)
+- [Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)
 
 Luft til vand-varmepumpe i
 
@@ -167,6 +169,8 @@ Luft til vand-varmepumpe i
 - [Smørumnedre](https://energitjekket.dk/varmepumpe/smoerumnedre/)
 - [Birkerød](https://energitjekket.dk/varmepumpe/birkeroed/)
 - [Farum](https://energitjekket.dk/varmepumpe/farum/)
+- [Vallensbæk](https://energitjekket.dk/varmepumpe/vallensbaek/)
+- [Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
 
 Hver byside har kommunens regler, lokale kontakter og fjernvarmestatus, med kilder.
 
@@ -320,7 +324,11 @@ Hver by har sine egne regler, fjernvarmeplaner og kontakter. Vælg din by for at
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/birkeroed/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/birkeroed/fjernvarme-eller-varmepumpe/)
 - **Farum**Furesø Kommune [Solceller Farum](https://energitjekket.dk/solceller/farum/)[Varmepumpe Farum](https://energitjekket.dk/varmepumpe/farum/)
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/farum/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/farum/fjernvarme-eller-varmepumpe/)
-- **Bor du et andet sted?** Indtil videre har vi lokale sider for 73 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
+- **Vallensbæk**Vallensbæk Kommune [Solceller Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/)[Varmepumpe Vallensbæk](https://energitjekket.dk/varmepumpe/vallensbaek/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vallensbaek/fjernvarme-eller-varmepumpe/)
+- **Solrød Strand**Solrød Kommune [Solceller Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)[Varmepumpe Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/solroed-strand/fjernvarme-eller-varmepumpe/)
+- **Bor du et andet sted?** Indtil videre har vi lokale sider for 75 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
 
 ## Hvem står bag?
 
@@ -413,6 +421,8 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Smørumnedre**](https://energitjekket.dk/solceller/smoerumnedre/) Tre kommuner: Danmarks Statistiks Smørumnedre-byområde har i alt 21.918 indbyggere, fordelt med 10.835 i Egedal Kommune, 8.663 i Ballerup Ko… [Regler og byggetilladelse](https://energitjekket.dk/solceller/smoerumnedre/regler-og-byggetilladelse/)
 - [**Solceller i Birkerød**](https://energitjekket.dk/solceller/birkeroed/) Ingen tilladelse fra Byplan, når huset hverken er fredet eller bevaringsværdigt med værdi 1-3, ligger uden for fredning, og anlægget overhol… [Regler og byggetilladelse](https://energitjekket.dk/solceller/birkeroed/regler-og-byggetilladelse/)
 - [**Solceller i Farum**](https://energitjekket.dk/solceller/farum/) Normalt ingen byggetilladelse til solceller direkte på tagfladen og mindst 2,5 meter fra skel på enfamiliehuse, dobbelthuse, rækkehuse, somm… [Regler og byggetilladelse](https://energitjekket.dk/solceller/farum/regler-og-byggetilladelse/)
+- [**Solceller i Vallensbæk**](https://energitjekket.dk/solceller/vallensbaek/) Tjek lokalplan, deklaration og grundejerforening først: kommunen skriver, at du altid skal orientere dig i den gældende lokalplan eller dekl… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/)
+- [**Solceller i Solrød Strand**](https://energitjekket.dk/solceller/solroed-strand/) Som udgangspunkt ingen tilladelse til solceller eller solfangere på det eksisterende bygningstag. Orientér dig i lokalplanen, for lokale for… [Regler og byggetilladelse](https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
@@ -539,6 +549,8 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 - [**Varmepumpe i Smørumnedre**](https://energitjekket.dk/varmepumpe/smoerumnedre/) Kommunetal for opvarmning: ifølge Danmarks Statistik fyrer 39 % af de beboede parcel- og rækkehuse i Egedal Kommune med naturgas, 35 % har f… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/smoerumnedre/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Birkerød**](https://energitjekket.dk/varmepumpe/birkeroed/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 60 % af de beboede parcel- og rækkehuse i Rudersdal Kommune naturgas, 18 % varmepum… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/birkeroed/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Farum**](https://energitjekket.dk/varmepumpe/farum/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Furesø Kommune naturgas, 36 % fjernvarme … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/farum/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Vallensbæk**](https://energitjekket.dk/varmepumpe/vallensbaek/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Vallensbæk Kommune naturgas, 42 % fjernva… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vallensbaek/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Solrød Strand**](https://energitjekket.dk/varmepumpe/solroed-strand/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 44 % af de beboede parcel- og rækkehuse i Solrød Kommune fjernvarme, 37 % naturgas … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/solroed-strand/fjernvarme-eller-varmepumpe/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
@@ -2223,6 +2235,8 @@ Vores bysider viser dagens elpris for byens prisområde.
 - Smørumnedre (DK2)[Solceller i Smørumnedre](https://energitjekket.dk/solceller/smoerumnedre/)[Varmepumpe i Smørumnedre](https://energitjekket.dk/varmepumpe/smoerumnedre/)
 - Birkerød (DK2)[Solceller i Birkerød](https://energitjekket.dk/solceller/birkeroed/)[Varmepumpe i Birkerød](https://energitjekket.dk/varmepumpe/birkeroed/)
 - Farum (DK2)[Solceller i Farum](https://energitjekket.dk/solceller/farum/)[Varmepumpe i Farum](https://energitjekket.dk/varmepumpe/farum/)
+- Vallensbæk (DK2)[Solceller i Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/)[Varmepumpe i Vallensbæk](https://energitjekket.dk/varmepumpe/vallensbaek/)
+- Solrød Strand (DK2)[Solceller i Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)[Varmepumpe i Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
 
 ## Ofte stillede spørgsmål om elprisen
 
@@ -2840,6 +2854,22 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [Vestforbrænding: Priser og gebyrer – takstblad for fjernvarme (læst 4/12 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer)
 - [Vestforbrænding: Sammenlægning med Farum Fjernvarme er godkendt (23/4 2024)](https://vestfor.dk/bliv-klogere/nyheder/nyhedsoverblik/sammenlaegning-godkendt)
 - [Farum Fjernvarme a.m.b.a.: forside, «under nedlukning» (læst 4/12 2026)](https://www.farum-fjernvarme.dk/)
+- [Vallensbæk Kommune: Solceller og solfanger (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/varme/solceller-og-solfanger)
+- [Vallensbæk Kommune: Byggeri og byggetilladelser – gebyr og sagsbehandlingstid (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/byggeri-og-byggetilladelser)
+- [Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme)
+- [Sagsvagt: Dispensation til solcelleanlæg i Vallensbæk Landsby, Klima-, Teknik- og Miljøudvalget 15/9 2026 (læst 5/12 2026)](https://sagsvagt.dk/sag/vallensbaek-2026-09-15-klima-teknik-og-miljoeudvalget-6.html)
+- [Sagsvagt: Vallensbæk Kommunalbestyrelse 7/10 2026 – godkendelse af projektforslag Fjernvarme syd, Etape 4 (læst 5/12 2026)](https://sagsvagt.dk/sag/vallensbaek-2026-10-07-kommunalbestyrelsen-13.html)
+- [Vallensbæk Fjernvarme SYD: Hvad koster det at få fjernvarme? (læst 5/12 2026)](https://vfsyd.dk/faa-fjernvarme/hvad-koster-det-at-faa-fjernvarme)
+- [Vallensbæk Fjernvarme SYD: forside, Etape 1 afsluttet og Etape 2 åben (læst 5/12 2026)](https://vfsyd.dk/)
+- [Vallensbæk Fjernvarme SYD: Etape 2 – tilmelding inden 28/2 2027 (læst 5/12 2026)](https://vfsyd.dk/etape-2)
+- [Vallensbæk Fjernvarme SYD: Etape 4 (læst 5/12 2026)](https://vfsyd.dk/etape-4)
+- [Solrød Kommune: Bygge nyt hus eller bygge til – solceller og solfangere (læst 5/12 2026)](https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/byggeri/bygge-nyt-hus-eller-bygge-til)
+- [Solrød Kommune: Gebyr for byggesagsbehandling (læst 5/12 2026)](https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/byggeri/gebyr-for-byggesagsbehandling)
+- [Solrød Kommune: Fastholder topplacering blandt Danmarks hurtigste til byggesager (17/3 2026, læst 5/12 2026)](https://solrod.dk/aktuelt/nyheder/2026/mar/solroed-kommune-fastholder-topplacering-blandt-danmarks-hurtigste-til-byggesager)
+- [Solrød Kommune: Udbygning med fjernvarme i Solrød Kommune (læst 5/12 2026)](https://solrod.dk/aktuelt/aktuelle-projekter-i-kommunen/udbygning-med-fjernvarme-i-solroed-kommune)
+- [Solrød Kommune: Varmeforsyning (læst 5/12 2026)](https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/bolig/varmeforsyning)
+- [Solrød Fjernvarme (Solrød Forsyning): fjernvarme i Solrød (læst 5/12 2026)](https://solrodforsyning.dk/fjernvarme)
+- [Solrød Forsyning: Udrulning af fjernvarme i Solrød (læst 5/12 2026)](https://solrodforsyning.dk/fjernvarme/udrulning-af-fjernvarme-i-solroed)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
@@ -3076,6 +3106,12 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [PVGIS 5.3-beregning for Farum (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.80858&lon=12.36066&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3-beregning for Farum (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.80858&lon=12.36066&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
 - [PVGIS 5.3-beregning for Farum (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.80858&lon=12.36066&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
+- [PVGIS 5.3-beregning for Vallensbæk (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.622&lon=12.385&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
+- [PVGIS 5.3-beregning for Vallensbæk (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.622&lon=12.385&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
+- [PVGIS 5.3-beregning for Vallensbæk (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.622&lon=12.385&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
+- [PVGIS 5.3-beregning for Solrød Strand (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.533&lon=12.222&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
+- [PVGIS 5.3-beregning for Solrød Strand (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.533&lon=12.222&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
+- [PVGIS 5.3-beregning for Solrød Strand (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.533&lon=12.222&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen)
 - [SparEnergi: energiløsning, luft-luft-varmepumpe (PDF, jan. 2024)](https://sparenergi.dk/sites/default/files/media/documents/2024-01/Luft-luftvarmepumpe_OK.pdf)
 - [Miljøstyrelsen: jordvarmeanlæg (tilladelse og anmeldelse)](https://mst.dk/erhverv/groen-produktion-og-affald/industri/regulering-af-saerlige-brancher-og-aktiviteter/jordvarmeanlaeg)

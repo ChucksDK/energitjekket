@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Næstved: kun knap hvert tredje hus i kommunen har fj
 
 ## Næsten lige så mange gasfyr som fjernvarme i Næstved
 
-8.900 beboede parcel- og rækkehuse i Næstved Kommune (31,3 %) varmes op med naturgas, den treogtyvendehøjeste andel af de treoghalvfjerds byer og næsten lige så mange som dem med fjernvarme (31,6 %, den sekstendelaveste andel). 2.307 huse har elvarme (8,1 % mod 5,0 % på landsplan). Det er netop olie-, gas- og elvarme uden for fjernvarmen, som Varmepumpepuljen er rettet mod. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+8.900 beboede parcel- og rækkehuse i Næstved Kommune (31,3 %) varmes op med naturgas, den femogtyvendehøjeste andel af de femoghalvfjerds byer og næsten lige så mange som dem med fjernvarme (31,6 %, den sekstendelaveste andel). 2.307 huse har elvarme (8,1 % mod 5,0 % på landsplan). Det er netop olie-, gas- og elvarme uden for fjernvarmen, som Varmepumpepuljen er rettet mod. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
 
 ![Søjlediagram: opvarmning af huse i Næstved Kommune mod hele landet. Fjernvarme 31,6 % mod 54,5 %; Naturgas 31,3 % mod 17,0 %; Oliefyr 5,6 % mod 5,1 %; Varmepumpe 15,8 % mod 12,6 %; Centralvarme, anden kilde 6,2 % mod 5,2 %; Elvarme 8,1 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-naestved.svg)
 

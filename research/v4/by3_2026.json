@@ -5516,5 +5516,41 @@
    "230-10302 Brådebæk",
    0
   ]
+ ],
+ "vallensbaek": [
+  [
+   "187-01100 Vallensbæk (del af Hovedstadsområdet)",
+   18037
+  ],
+  [
+   "187-18391 Vallensbæk Landsby",
+   473
+  ]
+ ],
+ "solroed-strand": [
+  [
+   "269-10320 Solrød Strand",
+   17964
+  ],
+  [
+   "269-10942 Havdrup (del af flere kommuner)",
+   4597
+  ],
+  [
+   "269-10945 Jersie",
+   548
+  ],
+  [
+   "269-10319 Solrød",
+   546
+  ],
+  [
+   "269-10946 Lille Skensved (del af flere kommuner)",
+   66
+  ],
+  [
+   "269-01100 Hovedstadsområdet (del af)",
+   0
+  ]
  ]
 }

@@ -3708,3 +3708,100 @@ FV_PAGE["farum"] = {
     ("Hvornår kommer fjernvarmen til Lillevang og Solvang?", "Projekterne er genoptaget, men Furesø Kommune oplyser ingen dato. Mindst 50 % af boligerne i området skal tilmelde sig, før udbygningen kan gennemføres.", ["far_fjv"]),
   ],
 }
+
+FV_PRICES["vallensbaek"] = [("Vallensbæk Fjernvarme Nord a.m.b.a. (aug. 2026)", "2625", "18.397", "641"), ("Vallensbæk Fjernvarme Syd (aug. 2026)", "2665", "17.425", "633")]
+FV_PRICES["solroed-strand"] = [("Solrød Fjernvarme a.m.b.a. (aug. 2026)", "2680", "19.885", "786")]
+SOL_REG["vallensbaek"] = {
+  "kw": "solceller vallensbæk / byggetilladelse solceller vallensbæk kommune / solceller lokalplan vallensbæk landsby",
+  "evidence": "Vallensbæk Kommunes sider om solceller og byggetilladelser samt kommunens afgørelse om solceller i Vallensbæk Landsby (tjekket 5/12 2026).",
+  "intro": "Vallensbæk Kommune nævner kun fritstående solceller som tilladelsespligtige og beder dig tjekke lokalplan, deklaration og grundejerforening for krav til hældning og blankhed. I Vallensbæk Landsby gælder en lokalplan, der forbyder blanke tagmaterialer. Her er reglerne, gebyret og hvem du kontakter.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Fritstående solceller eller solfangere:</strong> kræver en byggetilladelse, som du søger via Byg og Miljø.", ["val_sol"]),
+        ("<strong>Solceller på taget:</strong> kommunens side beder dig altid orientere dig i lokalplan eller deklaration og undersøge, om grundejerforeningen har retningslinjer. Der kan være krav til tagkonstruktionens hældning og blankhed.", ["val_sol"]),
+        ("<strong>Dispensation:</strong> kan dit anlæg ikke overholde en bestemmelse, der gælder for huset eller grunden, kan du søge dispensation. Ansøgningen sendes til kommunens byggesagsafdeling og skal begrunde, hvorfor reglerne ikke kan overholdes.", ["val_byg"]),
+      ]),
+    ]),
+    ("Vallensbæk Landsby og lokalplan 73", [
+      ("p", "Landsbyens lokalplan nr. 73 begrænser tagene til bestemte materialer og forbyder blanke eller reflekterende tagmaterialer i hele landsbyen. Klima-, Teknik- og Miljøudvalget behandlede 15. september 2026 en ansøgning om 20 antireflekterende paneler på et parcelhus og en carport i delområde B5 og vurderede, at panelerne visuelt fremstår blanke. Dispensationen blev godkendt på vilkår om, at anlægget placeres mindst 2,5 meter fra naboskel og som ét sammenhængende anlæg. Sagen havde været i naboorientering i 14 dage.", ["val_disp"]),
+    ]),
+    ("Gebyr og sagsbehandlingstid", [
+      ("p", "Byggesagsgebyret er 808 kr. i timen i 2026, mod 781 kr. i 2025. For en ansøgning om byggetilladelse er sagsbehandlingstiden højst 4 uger, regnet fra kommunen har modtaget alt materiale. Byggesager, der kræver dispensation, har en længere sagsbehandlingstid end øvrige byggesager, og sager, der alene skal anmeldes, kan påbegyndes, hvis kommunen ikke har reageret inden for to uger.", ["val_byg"]),
+    ]),
+    ("Ansøg og kontakt", [
+      ("p", "Du søger om byggetilladelse via Byg og Miljø, og en ansøgning om dispensation sendes til kommunen på cet@vallensbaek.dk. Rådhuset ligger på Vallensbæk Stationstorv 100, 2665 Vallensbæk Strand, telefon 47 97 40 00.", ["val_byg", "val_fjv"]),
+    ]),
+  ],
+  "faq": [
+    ("Må jeg sætte solceller på taget i Vallensbæk uden at søge?", "Kommunens side kræver kun byggetilladelse til fritstående anlæg, men du skal altid tjekke lokalplan, deklaration og grundejerforening, som kan stille krav til hældning og blankhed.", ["val_sol"]),
+    ("Må jeg bruge antireflekterende paneler i Vallensbæk Landsby?", "Lokalplan nr. 73 forbyder blanke og reflekterende tagmaterialer, og i en sag fra 2026 vurderede kommunen, at antireflekterende paneler visuelt fremstod blanke. Anlægget fik dispensation med vilkår.", ["val_disp"]),
+    ("Hvor lang tid tager en byggetilladelse i Vallensbæk?", "Højst 4 uger fra kommunen har modtaget alt materiale. Sager med dispensation tager længere tid.", ["val_byg"]),
+  ],
+}
+FV_PAGE["vallensbaek"] = {
+  "kw": "fjernvarme vallensbæk / vallensbæk fjernvarme syd / varmepumpe vallensbæk",
+  "evidence": "Vallensbæk Kommunes fjernvarmeside, Vallensbæk Fjernvarme SYD's sider om pris, Etape 2 og Etape 4, kommunalbestyrelsens godkendelse af Etape 4 og Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 5/12 2026).",
+  "intro": "Fjernvarmen i Vallensbæk leveres af VEKS og fordeles af Vallensbæk Fjernvarme Nord og Syd, og 42 % af husene i kommunen har fjernvarme. Forsyningstilsynet opgjorde standardhuset til 18.397 kr. om året i Nord og 17.425 kr. i Syd pr. 31. august 2026. Her er status, priserne og hvad det betyder for en varmepumpe.",
+  "status": [
+    ("<strong>Leverandører:</strong> VEKS leverer fjernvarmen, som primært fordeles af Vallensbæk Fjernvarme Nord a.m.b.a. nord for Holbækmotorvejen og Vallensbæk Fjernvarme Syd a.m.b.a. syd for motorvejen. Kommunen henviser til selskabet i dit område.", ["val_fjv"]),
+    ("<strong>Priser (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset til 18.397 kr. om året og 641 kr. pr. MWh hos Nord og til 17.425 kr. og 633 kr. pr. MWh hos Syd, alt inkl. moms. Siden august 2025 steg prisen 1,0 % (190 kr.) hos Nord og 1,7 % (294 kr.) hos Syd.", ["ft_aug26"]),
+    ("<strong>Tilslutning i syd:</strong> kampagneprisen for den udvendige tilslutning er 35.000 kr. for Etape 1, 2 og 4 og dækker gravearbejde, hele stikledningen og genetablering. Beløbet opkræves først, når startdatoen er kendt, ca. 6-8 uger før arbejdet. Varmemesterordningen med fjernvarmeunit koster 299 kr. om måneden.", ["val_vfsyd"]),
+    ("<strong>Etape 1 og 2:</strong> Etape 1 er afsluttet. Etape 2 i Vallensbæk Strand kræver 65 % tilmeldte senest 28. februar 2027, før projektet kan sendes i EU-udbud.", ["val_vfsyd0", "val_e2"]),
+    ("<strong>Etape 4:</strong> kommunalbestyrelsen godkendte 7. oktober 2026 projektforslaget med 562 tilslutningspunkter og et forventet forbrug på ca. 11.466 MWh, betinget af mindst 65 % tilslutning. Selskabet forventer at kunne påbegynde etableringen i sidste halvdel af 2027, når tilmeldingerne er nået.", ["val_e4", "val_vfe4"]),
+  ],
+  "local_take": "Priserne i tabellen er Forsyningstilsynets standardhuspriser for de to selskaber, og din adresse afgør, hvilket der gælder. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Fyrer du med gas, så find ud af, om din adresse ligger i et af udbygningsområderne i syd, og husk, at projekterne kræver 65 % tilmeldte, før de kan udføres. Ligger adressen uden for, eller er tidsplanen for usikker, er en varmepumpe det sikre alternativ til gasfyret.",
+  "contact": ("Vallensbæk Fjernvarme SYD", "43 73 36 83 · info@vfsyd.dk", "val_vfsyd0"),
+  "faq": [
+    ("Hvad koster fjernvarme i Vallensbæk?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 18.397 kr. om året hos Vallensbæk Fjernvarme Nord (641 kr. pr. MWh) og 17.425 kr. hos Vallensbæk Fjernvarme Syd (633 kr. pr. MWh), alt inkl. moms.", ["ft_aug26"]),
+    ("Hvad koster det at blive tilsluttet i Vallensbæk Syd?", "Kampagneprisen for den udvendige tilslutning er 35.000 kr. for Etape 1, 2 og 4. Beløbet opkræves først ca. 6-8 uger før gravearbejdet. Varmemesterordningen koster 299 kr. om måneden.", ["val_vfsyd"]),
+    ("Hvornår kommer fjernvarmen i Etape 4?", "Kommunalbestyrelsen godkendte projektforslaget 7. oktober 2026, men der kræves mindst 65 % tilmeldte, før det kan udføres. Selskabet forventer at kunne begynde etableringen i sidste halvdel af 2027.", ["val_e4", "val_vfe4"]),
+  ],
+}
+SOL_REG["solroed-strand"] = {
+  "kw": "solceller solrød strand / byggetilladelse solceller solrød kommune / byggesagsgebyr solrød",
+  "evidence": "Solrød Kommunes side om at bygge nyt eller bygge til, kommunens side om gebyr for byggesagsbehandling og kommunens nyhed om sagsbehandlingstid (tjekket 5/12 2026).",
+  "intro": "Solrød Kommune kræver som udgangspunkt ikke tilladelse til solceller på det eksisterende bygningstag, men lokalplanen kan kræve dispensation, og bygningen kan være fredet eller omfattet af en deklaration. Private byggesager om én bolig koster fast 1.000 kr. Her er reglerne, gebyret og hvem du kontakter.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Som udgangspunkt ingen tilladelse:</strong> solceller eller solfangere på det eksisterende bygningstag kræver som udgangspunkt ikke tilladelse.", ["slr_byg"]),
+        ("<strong>Lokalplan:</strong> kommunen anbefaler, at du orienterer dig i lokalplanen, for lokale forhold kan gøre, at et anlæg kræver dispensation fra reglerne.", ["slr_byg"]),
+        ("<strong>Fredning, bevaringsværdi og deklarationer:</strong> tjek, om bygningen er fredet eller bevaringsværdig, og om tinglyste deklarationer begrænser, hvad du må gøre ved grunden.", ["slr_byg"]),
+      ]),
+    ]),
+    ("Forhåndsdialog og ansøgning", [
+      ("p", "Overvejer du et større byggeri, anbefaler kommunen en forhåndsdialog, hvor I taler om mulighederne og om det materiale, du skal indsende. Du søger om byggetilladelse gennem portalen Byg og Miljø med bl.a. projektbeskrivelse, situationsplan, plantegning og facadetegning.", ["slr_byg"]),
+    ]),
+    ("Gebyr og sagsbehandlingstid", [
+      ("p", "Solrød Byråd besluttede med budgetaftalen 2026-2029 et fast gebyr på 1.000 kr. for private byggesager, der vedrører en enkelt boligenhed, fx enfamiliehuse og sekundær bebyggelse, for sager modtaget i 2026. Det betales, når byggetilladelsen er givet, og der opkræves ikke gebyr ved afslag. Sager om dobbelthuse, rækkehuse, etagebyggeri og erhverv afregnes efter tidsforbrug til 730 kr. i timen. Kommunen skrev i marts 2026, at en byggeansøgning i gennemsnit er behandlet efter 13 dage mod 55 dage på landsplan.", ["slr_gebyr", "slr_hurtig"]),
+    ]),
+    ("Ansøg og kontakt", [
+      ("p", "Center for By og Bæredygtighed i Solrød Kommune sidder på Solrød Center 1, 2680 Solrød Strand, og kan kontaktes på telefon 56 18 20 00 eller cbb@solrod.dk.", ["slr_gebyr"]),
+    ]),
+  ],
+  "faq": [
+    ("Må jeg sætte solceller på taget i Solrød Strand uden at søge?", "Som udgangspunkt ja, hvis de sidder på det eksisterende bygningstag. Men lokalplanen kan kræve dispensation, så tjek den, og tjek om huset er fredet eller bevaringsværdigt.", ["slr_byg"]),
+    ("Hvad koster en byggesag for et enfamiliehus i Solrød?", "Et fast gebyr på 1.000 kr. for private byggesager om én boligenhed modtaget i 2026. Det betales ved byggetilladelsen, og der opkræves ikke gebyr ved afslag.", ["slr_gebyr"]),
+    ("Hvad koster en byggesag for et rækkehus eller etagebyggeri?", "Sager om dobbelthuse, rækkehuse og etagebyggeri afregnes efter tidsforbrug til 730 kr. i timen for sager modtaget i 2026, dog ikke sager om en enkelt bolig i et rækkehus eller dobbelthus.", ["slr_gebyr"]),
+  ],
+}
+FV_PAGE["solroed-strand"] = {
+  "kw": "fjernvarme solrød strand / solrød fjernvarme / varmepumpe solrød strand",
+  "evidence": "Solrød Kommunes sider om fjernvarmeudbygning og varmeforsyning, Solrød Forsynings sider om fjernvarme og Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 5/12 2026).",
+  "intro": "Fjernvarmen i Solrød Kommune leveres af Solrød Fjernvarme, og 44 % af husene har fjernvarme. Forsyningstilsynet opgjorde standardhuset til 19.885 kr. om året pr. 31. august 2026 med en varmepris på 786 kr. pr. MWh. Udbygningen i nye delområder er sat i bero i 2026. Her er status, prisen og hvad det betyder for en varmepumpe.",
+  "status": [
+    ("<strong>Leverandør:</strong> Solrød Fjernvarme a.m.b.a. anlægger og leverer fjernvarmen i hele kommunen. Selskabet skriver, at det i over 50 år har leveret varme til 5.000 brugere, altovervejende gennem VEKS, og at et solfangeranlæg i Havdrup og et halmfyret biofyr i Gl. Havdrup med ca. 100 aftagere også leverer varme.", ["slr_fjv", "slr_sfv"]),
+    ("<strong>Pris (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset til 19.885 kr. om året og 786 kr. pr. MWh inkl. moms. Prisen steg 3,2 % (607 kr.) siden august 2025.", ["ft_aug26"]),
+    ("<strong>Udbygning i bero:</strong> kommunen skriver, at Solrød Fjernvarme midlertidigt stopper alle planlagte konverteringer i nye områder. Aktuelle arbejder færdiggøres, men udbygning i nye delområder er sat i bero i 2026.", ["slr_fjv"]),
+    ("<strong>Havdrup:</strong> fase 2 med 285 husstande er gennemført, mens fase 3-6 er sat i bero. Selskabet har meddelt, at det vil genbesøge muligheden i 2027-2028, og områderne er indtil videre udlagt til naturgas.", ["slr_fjv"]),
+    ("<strong>Solrød Strand Vest:</strong> byrådet godkendte 11. oktober 2023 projektforslaget for 1.255 primært gasforsynede ejendomme, og projektet fik i juli 2024 tilskud fra den statslige fjernvarmepulje. Kommunens statustekst er opdateret 5. november 2024, så spørg selskabet om status på din adresse.", ["slr_fjv"]),
+  ],
+  "local_take": "Priserne i tabellen er Forsyningstilsynets standardhuspris for Solrød Fjernvarme. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Fyrer du med gas i et område uden fjernvarme, er udbygningen sat i bero i 2026, så en varmepumpe er det realistiske valg, når gasfyret skal skiftes. Kommunen skriver, at tilslutning er frivillig, og at boligejere i gasområderne kan vælge fx luft-til-vand-varmepumpe eller jordvarme.",
+  "contact": ("Solrød Fjernvarme", "56 14 28 14 · post@sfv-amba.dk", "slr_sfv"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Solrød Fjernvarme?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 19.885 kr. om året og en varmepris på 786 kr. pr. MWh inkl. moms.", ["ft_aug26"]),
+    ("Kan jeg få fjernvarme i Havdrup eller Solrød Strand Vest?", "Havdrup fase 2 er gennemført, mens fase 3-6 er sat i bero og først skal genbesøges i 2027-2028. I Solrød Strand Vest er projektforslaget godkendt, men kommunen oplyser, at udbygning i nye delområder er sat i bero i 2026, så spørg Solrød Fjernvarme om din adresse.", ["slr_fjv"]),
+    ("Er der tilslutningspligt til fjernvarme i Solrød?", "Nej. Kommunen skriver, at tilslutning er frivillig, og at en godkendelse af et projektforslag hverken medfører tilslutningspligt eller forblivelsespligt.", ["slr_varme", "slr_fjv"]),
+  ],
+}

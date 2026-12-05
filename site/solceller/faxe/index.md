@@ -27,7 +27,7 @@ Faxe Kommune har 14.741 beboede parcel- og rækkehuse, og 28 % er række-, kæde
 
 ## Solceller i Faxe: blandt de solrigeste på sitet
 
-PVGIS beregner ca. 1.047 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Faxe – den ellevtehøjeste af de treoghalvfjerds byer på dette site. Et 6 kWp-anlæg giver ca. 6.282 kWh om året. Mod øst giver det ca. 808 og mod vest ca. 825 kWh pr. kWp, så et øst-vest-tag giver ca. en femtedel mindre end et sydvendt. (Kilde: [PVGIS 5.3-beregning for Faxe (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2556&lon=12.1186&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Faxe (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2556&lon=12.1186&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Faxe (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2556&lon=12.1186&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
+PVGIS beregner ca. 1.047 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Faxe – den ellevtehøjeste af de femoghalvfjerds byer på dette site. Et 6 kWp-anlæg giver ca. 6.282 kWh om året. Mod øst giver det ca. 808 og mod vest ca. 825 kWh pr. kWp, så et øst-vest-tag giver ca. en femtedel mindre end et sydvendt. (Kilde: [PVGIS 5.3-beregning for Faxe (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2556&lon=12.1186&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Faxe (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2556&lon=12.1186&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Faxe (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2556&lon=12.1186&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -55,7 +55,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Få tegltage og mange cementsten i Faxe
 
-Kun 15 % af parcel- og rækkehusene i Faxe Kommune har **tegltag** – den fjerdelaveste andel af de treoghalvfjerds byer – mod 26 % på landsplan. 37 % har **fibercement** og 31 % **cementsten**. Flere lokalplaner i kommunen kræver, at solceller er nedfældet i tagfladen, så tjek lokalplanen, før du vælger montering. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
+Kun 15 % af parcel- og rækkehusene i Faxe Kommune har **tegltag** – den femtelaveste andel af de femoghalvfjerds byer – mod 26 % på landsplan. 37 % har **fibercement** og 31 % **cementsten**. Flere lokalplaner i kommunen kræver, at solceller er nedfældet i tagfladen, så tjek lokalplanen, før du vælger montering. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
 
 | Tagtype | Faxe Kommune | Hele landet |
 |---|---|---|

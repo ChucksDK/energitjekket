@@ -85,6 +85,8 @@ Solceller i
 - [Smørumnedre](https://energitjekket.dk/solceller/smoerumnedre/)
 - [Birkerød](https://energitjekket.dk/solceller/birkeroed/)
 - [Farum](https://energitjekket.dk/solceller/farum/)
+- [Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/)
+- [Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)
 
 Luft til vand-varmepumpe i
 
@@ -161,6 +163,8 @@ Luft til vand-varmepumpe i
 - [Smørumnedre](https://energitjekket.dk/varmepumpe/smoerumnedre/)
 - [Birkerød](https://energitjekket.dk/varmepumpe/birkeroed/)
 - [Farum](https://energitjekket.dk/varmepumpe/farum/)
+- [Vallensbæk](https://energitjekket.dk/varmepumpe/vallensbaek/)
+- [Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
 
 Hver byside har kommunens regler, lokale kontakter og fjernvarmestatus, med kilder.
 
@@ -314,7 +318,11 @@ Hver by har sine egne regler, fjernvarmeplaner og kontakter. Vælg din by for at
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/birkeroed/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/birkeroed/fjernvarme-eller-varmepumpe/)
 - **Farum**Furesø Kommune [Solceller Farum](https://energitjekket.dk/solceller/farum/)[Varmepumpe Farum](https://energitjekket.dk/varmepumpe/farum/)
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/farum/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/farum/fjernvarme-eller-varmepumpe/)
-- **Bor du et andet sted?** Indtil videre har vi lokale sider for 73 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
+- **Vallensbæk**Vallensbæk Kommune [Solceller Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/)[Varmepumpe Vallensbæk](https://energitjekket.dk/varmepumpe/vallensbaek/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vallensbaek/fjernvarme-eller-varmepumpe/)
+- **Solrød Strand**Solrød Kommune [Solceller Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)[Varmepumpe Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/solroed-strand/fjernvarme-eller-varmepumpe/)
+- **Bor du et andet sted?** Indtil videre har vi lokale sider for 75 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
 
 ## Hvem står bag?
 

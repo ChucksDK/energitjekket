@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Herning: næsten fire ud af fem huse i Herning Kommun
 
 ## Næsten fire ud af fem huse har fjernvarme i Herning Kommune
 
-78,0 % af de 28.491 beboede parcel- og rækkehuse i Herning Kommune har fjernvarme, mod 54,5 % på landsplan. Kun 562 (2,0 %) har naturgas og 951 oliefyr, mens 1.897 (6,7 %) har centralvarme med en anden kilde, fx træpiller, den toogtyvendestørste andel af de treoghalvfjerds byer. 2.338 huse (8,2 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+78,0 % af de 28.491 beboede parcel- og rækkehuse i Herning Kommune har fjernvarme, mod 54,5 % på landsplan. Kun 562 (2,0 %) har naturgas og 951 oliefyr, mens 1.897 (6,7 %) har centralvarme med en anden kilde, fx træpiller, den toogtyvendestørste andel af de femoghalvfjerds byer. 2.338 huse (8,2 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Herning Kommune mod hele landet. Fjernvarme 78,0 % mod 54,5 %; Naturgas 2,0 % mod 17,0 %; Oliefyr 3,3 % mod 5,1 %; Varmepumpe 8,2 % mod 12,6 %; Centralvarme, anden kilde 6,7 % mod 5,2 %; Elvarme 1,5 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-herning.svg)
 

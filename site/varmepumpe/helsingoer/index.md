@@ -36,7 +36,7 @@ Faktatjekket 5. november 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 ## Flere huse har naturgas end fjernvarme i Helsingør
 
-5.900 af de 15.640 beboede parcel- og rækkehuse i Helsingør Kommune (37,7 %) har naturgas, den tyvendehøjeste andel af de treoghalvfjerds byer og mod 17,0 % på landsplan. Kun 36,1 % har fjernvarme. 1.211 huse har elvarme og 2.160 varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Forsyning Helsingør: nye fjernvarmeområder](https://www.fh.dk/varme/nye-fjernvarmeomraader))
+5.900 af de 15.640 beboede parcel- og rækkehuse i Helsingør Kommune (37,7 %) har naturgas, den enogtyvendehøjeste andel af de femoghalvfjerds byer og mod 17,0 % på landsplan. Kun 36,1 % har fjernvarme. 1.211 huse har elvarme og 2.160 varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Forsyning Helsingør: nye fjernvarmeområder](https://www.fh.dk/varme/nye-fjernvarmeomraader))
 
 ![Søjlediagram: opvarmning af huse i Helsingør Kommune mod hele landet. Fjernvarme 36,1 % mod 54,5 %; Naturgas 37,7 % mod 17,0 %; Oliefyr 3,0 % mod 5,1 %; Varmepumpe 13,8 % mod 12,6 %; Centralvarme, anden kilde 0,9 % mod 5,2 %; Elvarme 7,7 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-helsingoer.svg)
 

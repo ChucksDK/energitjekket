@@ -222,6 +222,8 @@ Vores bysider viser dagens elpris for byens prisområde.
 - Smørumnedre (DK2)[Solceller i Smørumnedre](https://energitjekket.dk/solceller/smoerumnedre/)[Varmepumpe i Smørumnedre](https://energitjekket.dk/varmepumpe/smoerumnedre/)
 - Birkerød (DK2)[Solceller i Birkerød](https://energitjekket.dk/solceller/birkeroed/)[Varmepumpe i Birkerød](https://energitjekket.dk/varmepumpe/birkeroed/)
 - Farum (DK2)[Solceller i Farum](https://energitjekket.dk/solceller/farum/)[Varmepumpe i Farum](https://energitjekket.dk/varmepumpe/farum/)
+- Vallensbæk (DK2)[Solceller i Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/)[Varmepumpe i Vallensbæk](https://energitjekket.dk/varmepumpe/vallensbaek/)
+- Solrød Strand (DK2)[Solceller i Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)[Varmepumpe i Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
 
 ## Ofte stillede spørgsmål om elprisen
 

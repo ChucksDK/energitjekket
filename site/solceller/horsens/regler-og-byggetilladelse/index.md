@@ -27,7 +27,7 @@ For parcel-, række-, dobbelt- og sommerhuse gælder byggeretten i bygningsregle
 - Du skal altid anmelde anlægget til BBR med adresse, areal og samlet effekt i kW. Ansøgninger sendes via Byg og Miljø. (Kilde: [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller))
 - Har du et stort tag på over 250 m², nævner kommunen en screening af store tage via Klimapartnerskabet. På sologvind.dk kan du se kortlag med solindstråling. (Kilde: [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller))
 
-Horsens har den attendestørste ejerandel blandt de treoghalvfjerds kommuner på sitet: 77 % af de beboede huse er ejerboliger. Som lejer skal du altid have udlejers accept først. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Horsens har den tyvendestørste ejerandel blandt de femoghalvfjerds kommuner på sitet: 77 % af de beboede huse er ejerboliger. Som lejer skal du altid have udlejers accept først. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 Faktatjekket 4. november 2026 på Horsens Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
 

@@ -8,7 +8,7 @@ Solceller på Frederiksberg: i Frederiksberg Kommune skal du søge byggetilladel
 
 ## Ældre villaer og rækkehuse på Frederiksberg
 
-Frederiksberg Kommune har 1.643 beboede parcel- og rækkehuse, og 90 % er bygget før 1960 (den højeste andel af de treoghalvfjerds byer, mod 34 % på landsplan). 40 % er række-, kæde- eller dobbelthuse, og kommunen vurderer bevaringsværdi og arkitektur i hver enkelt byggesag. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi); [Frederiksberg Kommune: Fredede og bevaringsværdige bygninger – tag (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/fredede-og-bevaringsvaerdige-bygninger))
+Frederiksberg Kommune har 1.643 beboede parcel- og rækkehuse, og 90 % er bygget før 1960 (den højeste andel af de femoghalvfjerds byer, mod 34 % på landsplan). 40 % er række-, kæde- eller dobbelthuse, og kommunen vurderer bevaringsværdi og arkitektur i hver enkelt byggesag. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi); [Frederiksberg Kommune: Fredede og bevaringsværdige bygninger – tag (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/fredede-og-bevaringsvaerdige-bygninger))
 
 **Største byer i Frederiksberg Kommune** (indbyggere 1. januar 2026): Frederiksberg (del af hovedstadsområdet) 106.150. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -16,7 +16,7 @@ Bor du i en ejer- eller andelsboligforening i Frederiksberg, og skal solceller p
 
 ## Tegltage dominerer på Frederiksberg
 
-72 % af parcel- og rækkehusene i Frederiksberg Kommune har **tegltag** (den højeste andel af de treoghalvfjerds byer, mod 26 % på landsplan), mens 10 % har fibercement og 8 % fladt tag eller tagpap. Kommunen stiller krav om, at solceller integreres nænsomt i tagfladen – fx nedfældet på skrå tage. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi))
+72 % af parcel- og rækkehusene i Frederiksberg Kommune har **tegltag** (den højeste andel af de femoghalvfjerds byer, mod 26 % på landsplan), mens 10 % har fibercement og 8 % fladt tag eller tagpap. Kommunen stiller krav om, at solceller integreres nænsomt i tagfladen – fx nedfældet på skrå tage. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi))
 
 | Tagtype | Frederiksberg Kommune | Hele landet |
 |---|---|---|

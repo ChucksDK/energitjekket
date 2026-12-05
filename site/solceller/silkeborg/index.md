@@ -33,7 +33,7 @@ I Silkeborg Kommune er betontagsten og fibercement næsten lige udbredt: 28 % og
 
 ## Nyere huse i Silkeborg Kommune
 
-Silkeborg Kommune har 32.953 beboede parcel- og rækkehuse, og 28 % er bygget i 2000 eller senere, den højeste andel af de treoghalvfjerds byer. I nyere udstykninger regulerer lokalplanen ofte tagene, så slå adressen op på Silkeborglokalplaner.dk. Siden gælder også Kjellerup, Sejs-Svejbæk, Virklund, Them og Bryrup. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
+Silkeborg Kommune har 32.953 beboede parcel- og rækkehuse, og 28 % er bygget i 2000 eller senere, den højeste andel af de femoghalvfjerds byer. I nyere udstykninger regulerer lokalplanen ofte tagene, så slå adressen op på Silkeborglokalplaner.dk. Siden gælder også Kjellerup, Sejs-Svejbæk, Virklund, Them og Bryrup. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
 
 **Største byer i Silkeborg Kommune** (indbyggere 1. januar 2026): Silkeborg 53.058 · Kjellerup 5.295 · Sejs-Svejbæk 4.727 · Virklund 3.932 · Them 2.477 · Voel 1.995 · Ans 1.927 · Bryrup 1.651. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -41,7 +41,7 @@ Bor du i en ejer- eller andelsboligforening i Silkeborg, og skal solceller på f
 
 ## Søhøjlandet og solen: produktion i Silkeborg
 
-For et sydvendt tag med 35° hældning i Silkeborg beregner PVGIS ca. 940 kWh pr. kWp om året, den næstlaveste af de treoghalvfjerds byer på dette site. Et 6 kWp-anlæg ender på omkring 5.640 kWh. Ligger huset ved skov eller skrænt, betyder skyggen mere end den beregnede forskel mellem byerne, så få installatøren til at måle på netop dit tag. (Kilde: [PVGIS 5.3-beregning for Silkeborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1697&lon=9.5451&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
+For et sydvendt tag med 35° hældning i Silkeborg beregner PVGIS ca. 940 kWh pr. kWp om året, den næstlaveste af de femoghalvfjerds byer på dette site. Et 6 kWp-anlæg ender på omkring 5.640 kWh. Ligger huset ved skov eller skrænt, betyder skyggen mere end den beregnede forskel mellem byerne, så få installatøren til at måle på netop dit tag. (Kilde: [PVGIS 5.3-beregning for Silkeborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1697&lon=9.5451&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|

@@ -24,7 +24,7 @@ Bor du i en mindre landsby uden eget værk, så tjek Viborg Kommunes varmeplan p
 
 ## Mange oliefyr i Viborg: her passer en luft til vand-varmepumpe
 
-2.576 beboede parcel- og rækkehuse i Viborg Kommune (7,4 %) varmes stadig op med oliefyr, den femtendehøjeste andel af de treoghalvfjerds byer, og 5.626 (16,3 %) har naturgas. 54,2 % har fjernvarme, tæt på landsgennemsnittet på 54,5 %. Det er olie- og gasfyrene uden for fjernvarmeplanerne, som Varmepumpepuljen er rettet mod. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+2.576 beboede parcel- og rækkehuse i Viborg Kommune (7,4 %) varmes stadig op med oliefyr, den femtendehøjeste andel af de femoghalvfjerds byer, og 5.626 (16,3 %) har naturgas. 54,2 % har fjernvarme, tæt på landsgennemsnittet på 54,5 %. Det er olie- og gasfyrene uden for fjernvarmeplanerne, som Varmepumpepuljen er rettet mod. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
 
 ![Søjlediagram: opvarmning af huse i Viborg Kommune mod hele landet. Fjernvarme 54,2 % mod 54,5 %; Naturgas 16,3 % mod 17,0 %; Oliefyr 7,4 % mod 5,1 %; Varmepumpe 13,1 % mod 12,6 %; Centralvarme, anden kilde 6,7 % mod 5,2 %; Elvarme 1,8 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-viborg.svg)
 

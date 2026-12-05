@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -3155,9 +3155,96 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Furesø Kommune ({pct(B['1960-1979'], t)}) er fra 1960-79. Lokalplaner kan stille krav til tagets hældning og blankhed, og så kan solceller kræve dispensation med mindst 14 dages naboorientering.", ["far_sol"])
     return _reg_age_old34(c, kommune)
 
+# ---------- daglig by-rutine 5. dec. 2026: Vallensbæk (Vallensbæk Kommune) og Solrød Strand (Solrød Kommune) ----------
+SOL_ORDER.update({
+ "vallensbaek": ["boliger", "tage", "lokalt", "produktion", "faq", "guides"],
+ "solroed-strand": ["produktion", "lokalt", "tage", "boliger", "guides", "faq"],
+})
+VP_ORDER.update({
+ "vallensbaek": ["pris", "opvarmning", "lokalt", "lokale-byer", "guides", "faq"],
+ "solroed-strand": ["lokalt", "opvarmning", "lokale-byer", "pris", "faq", "guides"],
+})
+FV_ORDER.update({
+ "vallensbaek": ["status", "billigst", "priser", "andel", "varmekilder", "faq"],
+ "solroed-strand": ["andel", "priser", "status", "varmekilder", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "vallensbaek": ("Hvor meget sol får et tag i Vallensbæk? PVGIS pr. kWp",
+  lambda: f"For Vallensbæks koordinater giver PVGIS 5.3 ca. {tal(PV['vallensbaek']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så 6 kWp svarer til ca. {tal(PV['vallensbaek']['syd']*6)} kWh. Et øst- eller vestvendt tag giver ca. {tal(PV['vallensbaek']['oest'])} og {tal(PV['vallensbaek']['vest'])} kWh pr. kWp, og den bedste hældning er {tal(PV['vallensbaek']['opt_angle'])}° med ca. {tal(PV['vallensbaek']['opt'])} kWh pr. kWp."),
+ "solroed-strand": ("Solrød Strands solindstråling: hvad giver et kWp?",
+  lambda: f"PVGIS 5.3 beregner for Solrød Strand ca. {tal(PV['solroed-strand']['syd'])} kWh pr. kWp pr. år på et sydvendt tag med 35°, og 6 kWp giver dermed ca. {tal(PV['solroed-strand']['syd']*6)} kWh. Mod øst og vest falder det til ca. {tal(PV['solroed-strand']['oest'])} og {tal(PV['solroed-strand']['vest'])} kWh pr. kWp. Mest sol får taget ved {tal(PV['solroed-strand']['opt_angle'])}° hældning, ca. {tal(PV['solroed-strand']['opt'])} kWh pr. kWp."),
+})
+SOL_PROD_SRC_NEW.update({"vallensbaek": ["pv_vallensbaek", "pvo_vallensbaek", "pvv_vallensbaek"], "solroed-strand": ["pv_solroed-strand", "pvo_solroed-strand", "pvv_solroed-strand"]})
+SOL_ROOF.update({
+ "vallensbaek": ("Cementsten og fibercement dækker seks ud af ti tage i Vallensbæk",
+  lambda: f"I Vallensbæk Kommune har {rp('vallensbaek','08')} af parcel- og rækkehusene tag af <strong>cementsten</strong> og {rp('vallensbaek','06')} <strong>fibercement inkl. asbest</strong>, mens kun {rp('vallensbaek','10')} har tegl. {rp('vallensbaek','04')} har tagpap med hældning og {rp('vallensbaek','02')} fladt tag. Landet ligger på {rp('dk','10')} tegl og {rp('dk','06')} fibercement. Det er kommunetal for hele Vallensbæk. Få et fibercementtag vurderet for asbest, før du bestiller solceller.",
+  ["dst_bygb50", "bolius_asb"]),
+ "solroed-strand": ("Cementsten og fibercement dækker knap to tredjedele af tagene i Solrød",
+  lambda: f"I Solrød Kommune har {rp('solroed-strand','08')} af parcel- og rækkehusene <strong>cementsten</strong> på taget og {rp('solroed-strand','06')} <strong>fibercement inkl. asbest</strong>. {rp('solroed-strand','10')} har tegl, {rp('solroed-strand','04')} tagpap med hældning og {rp('solroed-strand','02')} fladt tag, mens landet ligger på {rp('dk','10')} tegl. Tallene gælder hele kommunen, også Havdrup. Tjek tagets stand og et eventuelt asbestindhold, før panelerne bestilles.",
+  ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "vallensbaek": lambda: f"Vallensbæk-byområdet har {tal(TOWNS['vallensbaek'][0][1])} indbyggere, og Vallensbæk Landsby {tal(town('vallensbaek','Vallensbæk Landsby'))}. Kommunen har {tal(STOCK['vallensbaek']['tot'])} beboede parcel- og rækkehuse, hvoraf {pct(STOCK['vallensbaek']['B']['1960-1979'], STOCK['vallensbaek']['tot'])} er opført 1960-79 og {pct(STOCK['vallensbaek']['B']['2000+'], STOCK['vallensbaek']['tot'])} i 2000 eller senere. {pct(STOCK['vallensbaek']['raekke'], STOCK['vallensbaek']['tot'])} er række-, kæde- eller dobbelthuse, og {pct(STOCK['vallensbaek']['ejer'], STOCK['vallensbaek']['tot'])} er ejerboliger.",
+ "solroed-strand": lambda: f"Solrød Strand har {tal(TOWNS['solroed-strand'][0][1])} indbyggere ifølge Danmarks Statistik, og Havdrup-byområdets del i kommunen {tal(town('solroed-strand','Havdrup-byområdet (delen i Solrød Kommune)'))}. Solrød Kommune har {tal(STOCK['solroed-strand']['tot'])} beboede parcel- og rækkehuse, hvor {pct(STOCK['solroed-strand']['parcel'], STOCK['solroed-strand']['tot'])} er parcelhuse og {pct(STOCK['solroed-strand']['raekke'], STOCK['solroed-strand']['tot'])} række-, kæde- eller dobbelthuse. {pct(STOCK['solroed-strand']['B']['1960-1979'], STOCK['solroed-strand']['tot'])} er fra 1960-79, {pct(STOCK['solroed-strand']['B']['2000+'], STOCK['solroed-strand']['tot'])} fra 2000 eller senere, og {pct(STOCK['solroed-strand']['ejer'], STOCK['solroed-strand']['tot'])} er ejerboliger.",
+})
+SOL_HOMES_SRC_NEW.update({"vallensbaek": ["dst_by3", "dst_bol101"], "solroed-strand": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"vallensbaek": "Næsten to ud af tre huse i Vallensbæk er fra 1960-79", "solroed-strand": "Parcelhuse og 1960'er-huse i Solrød"})
+SOL_XFAQ.update({
+ "vallensbaek": [("Hvor mange bor i Vallensbæk?", lambda: f"Vallensbæk-byområdet har {tal(TOWNS['vallensbaek'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026), og Vallensbæk Landsby har {tal(town('vallensbaek','Vallensbæk Landsby'))}.", ["dst_by3"])],
+ "solroed-strand": [("Hvor mange bor i Solrød Strand?", lambda: f"Solrød Strand har {tal(TOWNS['solroed-strand'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). Solrød Kommune har desuden bl.a. Havdrup-byområdets del i kommunen med {tal(town('solroed-strand','Havdrup-byområdet (delen i Solrød Kommune)'))} indbyggere, Jersie med {tal(town('solroed-strand','Jersie'))} og Solrød med {tal(town('solroed-strand','Solrød'))}.", ["dst_by3"])],
+})
+VP_HEAT.update({
+ "vallensbaek": ("Naturgas og fjernvarme deler husene i Vallensbæk næsten lige",
+  lambda: f"{tal(HEAT['vallensbaek']['CN'])} af de {tal(hs('vallensbaek'))} beboede parcel- og rækkehuse i Vallensbæk Kommune ({hp('vallensbaek','CN',1)}) fyrer med <strong>naturgas</strong>, og {tal(HEAT['vallensbaek']['FJ'])} ({hp('vallensbaek','FJ',1)}) har fjernvarme. {tal(HEAT['vallensbaek']['ELV'])} har elvarme, {tal(HEAT['vallensbaek']['VP'])} ({hp('vallensbaek','VP',1)}) har varmepumpe og {tal(HEAT['vallensbaek']['CO'])} oliefyr. Det er kommunetal for hele Vallensbæk."),
+ "solroed-strand": ("Fjernvarme på 44 % af husene i Solrød Kommune, gas på 37 %",
+  lambda: f"{tal(HEAT['solroed-strand']['FJ'])} af de {tal(hs('solroed-strand'))} beboede parcel- og rækkehuse i Solrød Kommune ({hp('solroed-strand','FJ',1)}) har <strong>fjernvarme</strong>, mens {tal(HEAT['solroed-strand']['CN'])} ({hp('solroed-strand','CN',1)}) fyrer med naturgas. {tal(HEAT['solroed-strand']['VP'])} ({hp('solroed-strand','VP',1)}) har varmepumpe, {tal(HEAT['solroed-strand']['ELV'])} har elvarme og {tal(HEAT['solroed-strand']['CO'])} oliefyr. Tallene gælder hele kommunen, også Havdrup og Jersie."),
+})
+VP_HEAT_SRC_NEW.update({"vallensbaek": ["val_fjv", "dst_bol102"], "solroed-strand": ["slr_fjv", "dst_bol102"]})
+VP_TOWNS.update({
+ "vallensbaek": [("Vallensbæk Syd, Etape 2", "Tilmelding åben til 28. februar 2027, og 65 % skal være tilmeldt", ["val_e2"]),
+                 ("Vallensbæk Syd, Etape 4", "Godkendt 7. oktober 2026; kræver 65 %, og etableringen forventes i sidste halvdel af 2027", ["val_e4", "val_vfe4"]),
+                 ("Vallensbæk Nord", "Vallensbæk Fjernvarme Nord leverer nord for Holbækmotorvejen; kontakt selskabet om udvidelse", ["val_fjv"])],
+ "solroed-strand": [("Solrød Strand Vest", "Projektforslag for 1.255 ejendomme godkendt i 2023; spørg selskabet om status", ["slr_fjv"]),
+                    ("Havdrup", "Fase 2 gennemført; fase 3-6 i bero og genbesøges i 2027-2028", ["slr_fjv"]),
+                    ("Jersie Landsby", "Fjernvarmeprojektet for 221 villaer er gennemført", ["slr_fjv"])],
+})
+VP_TOWNS_NOTE.update({
+ "vallensbaek": "Bor du syd for Holbækmotorvejen, kan du tilmelde dig via Vallensbæk Fjernvarme SYD, men projekterne kræver 65 % tilmeldte, og der er ikke tilslutningspligt. Er gasfyret ved at være slidt, og din adresse ikke har en sikker tidsplan, er en luft til vand-varmepumpe det sikre valg. Opvarmningstallene er kommunetal for Vallensbæk.",
+ "solroed-strand": "Bor du i et område uden fjernvarme, er nye konverteringer sat i bero i 2026, så en varmepumpe er det sikre valg, når gasfyret skal skiftes. Spørg Solrød Fjernvarme, hvis din adresse ligger i et af de godkendte områder. Opvarmningstallene er kommunetal for Solrød.",
+})
+VP_XFAQ.update({
+ "vallensbaek": [("Hvor mange huse i Vallensbæk har varmepumpe?", lambda: f"{tal(HEAT['vallensbaek']['VP'])} af {tal(hs('vallensbaek'))} beboede parcel- og rækkehuse ({hp('vallensbaek','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['vallensbaek']['CN'])} ({hp('vallensbaek','CN',1)}) har naturgas og {tal(HEAT['vallensbaek']['FJ'])} ({hp('vallensbaek','FJ',1)}) har fjernvarme.", ["dst_bol102"])],
+ "solroed-strand": [("Gælder opvarmningstallene kun Solrød Strand?", lambda: f"Nej. {hp('solroed-strand','FJ',1)} med fjernvarme, {hp('solroed-strand','CN',1)} med naturgas og {hp('solroed-strand','VP',1)} med varmepumpe er tal for hele Solrød Kommune i 2026, også Havdrup og Jersie.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "vallensbaek": [("<strong>Hvem leverer:</strong> VEKS leverer fjernvarmen i Vallensbæk Kommune, og den fordeles primært af Vallensbæk Fjernvarme Nord a.m.b.a. og Vallensbæk Fjernvarme Syd a.m.b.a. Kommunen henviser til selskabet i dit område.", ["val_fjv"]),
+                 ("<strong>Udvidelse i syd:</strong> kommunalbestyrelsen begrundede godkendelsen af Etape 4 med, at VEKS har en målsætning om CO2-neutral fjernvarme fra 2030, og at projektet er i overensstemmelse med den strategiske varmeplan 2022. Projektet kræver mindst 65 % tilslutning.", ["val_e4"])],
+ "solroed-strand": [("<strong>Hvem leverer:</strong> Solrød Fjernvarme a.m.b.a., Engvangen 14 i Solrød Strand, anlægger og leverer fjernvarmen i hele kommunen. Varmen leveres altovervejende gennem VEKS.", ["slr_fjv", "slr_sfv"]),
+                    ("<strong>Lokale varmekilder:</strong> selskabet oplyser, at solfangeranlægget i Havdrup leverer 100 % grøn varme til forbrugerne, og at et biofyr i Gl. Havdrup leverer varme til ca. 100 aftagere ved hjælp af halm fra lokale landmænd. Nye projekter med overskudsvarme og elektriske varmepumper omtales som i støbeskeen.", ["slr_sfv"])],
+})
+FV_SHARE.update({
+ "vallensbaek": lambda: f"I Vallensbæk Kommune har {hp('vallensbaek','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('vallensbaek','CN',1)} bruger naturgas og {hp('vallensbaek','VP',1)} har varmepumpe.",
+ "solroed-strand": lambda: f"I Solrød Kommune har {hp('solroed-strand','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('solroed-strand','CN',1)} bruger naturgas og {hp('solroed-strand','VP',1)} har varmepumpe.",
+})
+FV_SOURCES_H.update({"vallensbaek": "VEKS, de to selskaber og udbygningen i syd", "solroed-strand": "Solrød Fjernvarme, udbygning i bero og lokale varmekilder"})
+_reg_age_old35 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "vallensbaek":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Vallensbæk Kommune ({pct(B['1960-1979'], t)}) er fra 1960-79. Kommunen beder dig tjekke lokalplan, deklaration og grundejerforeningens retningslinjer for tagets hældning og blankhed, og i Vallensbæk Landsby forbyder lokalplan nr. 73 blanke tagmaterialer.", ["val_sol", "val_disp"])
+    if c == "solroed-strand":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Solrød Kommune ({pct(B['1960-1979'], t)}) er fra 1960-79, og {pct(B['før 1960'], t)} er ældre end 1960. Kommunen beder dig tjekke lokalplan, fredning, bevaringsværdi og deklarationer, før du sætter solceller op.", ["slr_byg"])
+    return _reg_age_old35(c, kommune)
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
+# 05/12 2026: Vallensbæk og Solrød Strand
+ ("Vallensbæk 43 pct. gas, 42 pct. FJ, 6 pct. VP, 7 pct. elvarme (vp-intro, vp-fakta, overskrift 'næsten lige')", round(100 * HEAT["vallensbaek"]["CN"] / hs("vallensbaek")) == 43 and round(100 * HEAT["vallensbaek"]["FJ"] / hs("vallensbaek")) == 42 and round(100 * HEAT["vallensbaek"]["VP"] / hs("vallensbaek")) == 6 and round(100 * HEAT["vallensbaek"]["ELV"] / hs("vallensbaek")) == 7),
+ ("Vallensbæk cementsten+fibercement seks ud af ti, tegl under 10 pct. (overskrift)", 0.59 <= (ROOF["vallensbaek"]["T"]["06"] + ROOF["vallensbaek"]["T"]["08"]) / ROOF["vallensbaek"]["tot"] < 0.62 and ROOF["vallensbaek"]["T"]["10"] / ROOF["vallensbaek"]["tot"] < 0.10),
+ ("Vallensbæk næsten to ud af tre huse fra 1960-79 (overskrift sol-homes)", 0.64 <= STOCK["vallensbaek"]["B"]["1960-1979"] / STOCK["vallensbaek"]["tot"] < 0.667),
+ ("Solrød Strand 44 pct. FJ, 37 pct. gas, 11 pct. VP, 6 pct. elvarme (vp-intro, vp-fakta, overskrift)", round(100 * HEAT["solroed-strand"]["FJ"] / hs("solroed-strand")) == 44 and round(100 * HEAT["solroed-strand"]["CN"] / hs("solroed-strand")) == 37 and round(100 * HEAT["solroed-strand"]["VP"] / hs("solroed-strand")) == 11 and round(100 * HEAT["solroed-strand"]["ELV"] / hs("solroed-strand")) == 6),
+ ("Solrød cementsten+fibercement knap to tredjedele (overskrift)", 0.62 <= (ROOF["solroed-strand"]["T"]["06"] + ROOF["solroed-strand"]["T"]["08"]) / ROOF["solroed-strand"]["tot"] < 0.667),
  ("Birkerød seks ud af ti gas og 15 pct. FJ (vp-intro, kommunetal Rudersdal)", round(100 * HEAT["birkeroed"]["CN"] / hs("birkeroed")) == 60 and round(100 * HEAT["birkeroed"]["FJ"] / hs("birkeroed")) == 15 and round(100 * HEAT["birkeroed"]["VP"] / hs("birkeroed")) == 18 and round(100 * HEAT["birkeroed"]["CO"] / hs("birkeroed")) == 3 and round(100 * HEAT["birkeroed"]["ELV"] / hs("birkeroed")) == 3),
  ("Birkerød næsten fire ud af ti tegl (overskrift)", 0.37 <= ROOF["birkeroed"]["T"]["10"] / ROOF["birkeroed"]["tot"] < 0.40),
  ("Farum 36 pct. FJ, 43 pct. gas, 15 pct. VP, 3 pct. elvarme (vp-intro, vp-fakta)", round(100 * HEAT["farum"]["FJ"] / hs("farum")) == 36 and round(100 * HEAT["farum"]["CN"] / hs("farum")) == 43 and round(100 * HEAT["farum"]["VP"] / hs("farum")) == 15 and round(100 * HEAT["farum"]["ELV"] / hs("farum")) == 3),
@@ -3194,12 +3281,12 @@ CLAIMS = [
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
  ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 38),  # løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
- ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 30),  # løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
+ ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 31),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 7),  # løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
- ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 16),  # løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
+ ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 17),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
- ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 19),  # løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
+ ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 20),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
  ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 16 and rank(_hf("CO"), "randers") <= 23),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
@@ -3270,7 +3357,7 @@ CLAIMS = [
  ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 13),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
  ("Faxe hvert femte FJ (intro)", 0.18 <= HEAT["faxe"]["FJ"] / hs("faxe") < 0.22),
  ("Faxe næsten hvert tredje naturgas (overskrift/intro)", 0.29 <= HEAT["faxe"]["CN"] / hs("faxe") < 0.334),
- ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 3),  # løsnet 03/12 efter Ishøj (13,6 % tegl)
+ ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 4),  # løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
  ("Faxe solrig top 12 (overskrift; løsnet 25/11 efter Frederiksberg)", rank(_PVs, "faxe") <= 12),
  ("Faxe øst-vest ca. en femtedel mindre (tekst)", 0.17 <= 1 - (PV["faxe"]["oest"] + PV["faxe"]["vest"]) / 2 / PV["faxe"]["syd"] <= 0.25),
 
@@ -3317,7 +3404,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 20),  # løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 21),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),

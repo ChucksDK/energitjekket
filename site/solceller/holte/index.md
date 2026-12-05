@@ -8,7 +8,7 @@ Solceller i Holte: i Rudersdal Kommune kræver solceller ikke tilladelse fra Byp
 
 ## Ejerboliger i Holte og resten af Rudersdal
 
-86 % af de 14.955 beboede parcel- og rækkehuse i Rudersdal Kommune er ejerboliger, den fjerdehøjeste andel af de treoghalvfjerds kommuner, og 39 % er bygget i 1960-1979. Ifølge Danmarks Statistik bor 20.267 i den del af Hovedstadsområdet, der ligger i kommunen, og 21.211 i Birkerød. Siden gælder hele Rudersdal Kommune, hvis rådhus ligger i Holte. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Rudersdal Kommune: status på fjernvarme i Rudersdal (læst 2/11 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/status-paa-fjernvarme-i-rudersdal))
+86 % af de 14.955 beboede parcel- og rækkehuse i Rudersdal Kommune er ejerboliger, den femtehøjeste andel af de femoghalvfjerds kommuner, og 39 % er bygget i 1960-1979. Ifølge Danmarks Statistik bor 20.267 i den del af Hovedstadsområdet, der ligger i kommunen, og 21.211 i Birkerød. Siden gælder hele Rudersdal Kommune, hvis rådhus ligger i Holte. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Rudersdal Kommune: status på fjernvarme i Rudersdal (læst 2/11 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/status-paa-fjernvarme-i-rudersdal))
 
 **Største byer i Rudersdal Kommune** (indbyggere 1. januar 2026): Birkerød 21.211 · Rudersdal (del af Hovedstadsområdet) 20.267 · Hørsholm-byområdet (delen i Rudersdal) 13.494 · Skodsborg 1.229 · Ravnsnæs 584 · Høsterkøb 315. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -29,7 +29,7 @@ Faktatjekket 2. november 2026. Regler og puljer kan ændre sig, så tjek altid R
 
 ## Tegl og flade tage i Rudersdal
 
-39 % af parcel- og rækkehusene i Rudersdal Kommune har **tegltag**, den tiendehøjeste andel af de treoghalvfjerds byer, og 11,6 % har **fladt tag**, den fjerdehøjeste andel på sitet, mod 4,6 % i hele landet. Kun 17 % har fibercement. Kommunen beder dig oplyse, om panelerne ligger oven på taget, er indfældet eller står på stativ, hvis du skal søge dispensation. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Rudersdal Kommune: hvis du vil have solceller eller varmepumpe](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/hvis-du-vil-have-solceller-eller-varmepumpe))
+39 % af parcel- og rækkehusene i Rudersdal Kommune har **tegltag**, den tiendehøjeste andel af de femoghalvfjerds byer, og 11,6 % har **fladt tag**, den fjerdehøjeste andel på sitet, mod 4,6 % i hele landet. Kun 17 % har fibercement. Kommunen beder dig oplyse, om panelerne ligger oven på taget, er indfældet eller står på stativ, hvis du skal søge dispensation. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Rudersdal Kommune: hvis du vil have solceller eller varmepumpe](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/hvis-du-vil-have-solceller-eller-varmepumpe))
 
 | Tagtype | Rudersdal Kommune | Hele landet |
 |---|---|---|

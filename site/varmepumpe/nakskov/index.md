@@ -8,7 +8,7 @@ Varmepumpe i Nakskov: lidt over halvdelen af husene i Lolland Kommune har fjernv
 
 ## Flest oliefyr på sitet: opvarmningen i Lolland Kommune
 
-2.102 af de 16.610 beboede parcel- og rækkehuse i Lolland Kommune (12,7 %) har stadig oliefyr – den højeste andel af de treoghalvfjerds byer og mod 5,1 % på landsplan. 2.016 (12,1 %) har elvarme, 9.021 (54,3 %) fjernvarme og 1.823 (11,0 %) varmepumpe. Ingen er registreret med naturgas. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Lolland Forsyning: din varme – forsyningsområde (læst 17/11 2026)](https://lollandforsyning.dk/kunde/varme/din-varme/))
+2.102 af de 16.610 beboede parcel- og rækkehuse i Lolland Kommune (12,7 %) har stadig oliefyr – den højeste andel af de femoghalvfjerds byer og mod 5,1 % på landsplan. 2.016 (12,1 %) har elvarme, 9.021 (54,3 %) fjernvarme og 1.823 (11,0 %) varmepumpe. Ingen er registreret med naturgas. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Lolland Forsyning: din varme – forsyningsområde (læst 17/11 2026)](https://lollandforsyning.dk/kunde/varme/din-varme/))
 
 ![Søjlediagram: opvarmning af huse i Lolland Kommune mod hele landet. Fjernvarme 54,3 % mod 54,5 %; Naturgas 0,0 % mod 17,0 %; Oliefyr 12,7 % mod 5,1 %; Varmepumpe 11,0 % mod 12,6 %; Centralvarme, anden kilde 6,8 % mod 5,2 %; Elvarme 12,1 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-nakskov.svg)
 

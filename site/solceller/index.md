@@ -81,6 +81,8 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Smørumnedre**](https://energitjekket.dk/solceller/smoerumnedre/) Tre kommuner: Danmarks Statistiks Smørumnedre-byområde har i alt 21.918 indbyggere, fordelt med 10.835 i Egedal Kommune, 8.663 i Ballerup Ko… [Regler og byggetilladelse](https://energitjekket.dk/solceller/smoerumnedre/regler-og-byggetilladelse/)
 - [**Solceller i Birkerød**](https://energitjekket.dk/solceller/birkeroed/) Ingen tilladelse fra Byplan, når huset hverken er fredet eller bevaringsværdigt med værdi 1-3, ligger uden for fredning, og anlægget overhol… [Regler og byggetilladelse](https://energitjekket.dk/solceller/birkeroed/regler-og-byggetilladelse/)
 - [**Solceller i Farum**](https://energitjekket.dk/solceller/farum/) Normalt ingen byggetilladelse til solceller direkte på tagfladen og mindst 2,5 meter fra skel på enfamiliehuse, dobbelthuse, rækkehuse, somm… [Regler og byggetilladelse](https://energitjekket.dk/solceller/farum/regler-og-byggetilladelse/)
+- [**Solceller i Vallensbæk**](https://energitjekket.dk/solceller/vallensbaek/) Tjek lokalplan, deklaration og grundejerforening først: kommunen skriver, at du altid skal orientere dig i den gældende lokalplan eller dekl… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/)
+- [**Solceller i Solrød Strand**](https://energitjekket.dk/solceller/solroed-strand/) Som udgangspunkt ingen tilladelse til solceller eller solfangere på det eksisterende bygningstag. Orientér dig i lokalplanen, for lokale for… [Regler og byggetilladelse](https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
