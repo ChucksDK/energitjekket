@@ -83,6 +83,8 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 - [**Varmepumpe i Farum**](https://energitjekket.dk/varmepumpe/farum/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Furesø Kommune naturgas, 36 % fjernvarme … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/farum/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Vallensbæk**](https://energitjekket.dk/varmepumpe/vallensbaek/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Vallensbæk Kommune naturgas, 42 % fjernva… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vallensbaek/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Solrød Strand**](https://energitjekket.dk/varmepumpe/solroed-strand/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 44 % af de beboede parcel- og rækkehuse i Solrød Kommune fjernvarme, 37 % naturgas … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/solroed-strand/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Hedehusene**](https://energitjekket.dk/varmepumpe/hedehusene/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 76 % af de beboede parcel- og rækkehuse i Høje-Taastrup Kommune fjernvarme, 10 % na… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hedehusene/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Nyborg**](https://energitjekket.dk/varmepumpe/nyborg/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 61 % af de beboede parcel- og rækkehuse i Nyborg Kommune fjernvarme, 14 % naturgas … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nyborg/fjernvarme-eller-varmepumpe/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 

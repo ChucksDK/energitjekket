@@ -87,6 +87,8 @@ Solceller i
 - [Farum](https://energitjekket.dk/solceller/farum/)
 - [Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/)
 - [Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)
+- [Hedehusene](https://energitjekket.dk/solceller/hedehusene/)
+- [Nyborg](https://energitjekket.dk/solceller/nyborg/)
 
 Luft til vand-varmepumpe i
 
@@ -165,6 +167,8 @@ Luft til vand-varmepumpe i
 - [Farum](https://energitjekket.dk/varmepumpe/farum/)
 - [Vallensbæk](https://energitjekket.dk/varmepumpe/vallensbaek/)
 - [Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
+- [Hedehusene](https://energitjekket.dk/varmepumpe/hedehusene/)
+- [Nyborg](https://energitjekket.dk/varmepumpe/nyborg/)
 
 Hver byside har kommunens regler, lokale kontakter og fjernvarmestatus, med kilder.
 
@@ -322,7 +326,11 @@ Hver by har sine egne regler, fjernvarmeplaner og kontakter. Vælg din by for at
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vallensbaek/fjernvarme-eller-varmepumpe/)
 - **Solrød Strand**Solrød Kommune [Solceller Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)[Varmepumpe Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/solroed-strand/fjernvarme-eller-varmepumpe/)
-- **Bor du et andet sted?** Indtil videre har vi lokale sider for 75 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
+- **Hedehusene**Høje-Taastrup Kommune [Solceller Hedehusene](https://energitjekket.dk/solceller/hedehusene/)[Varmepumpe Hedehusene](https://energitjekket.dk/varmepumpe/hedehusene/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hedehusene/fjernvarme-eller-varmepumpe/)
+- **Nyborg**Nyborg Kommune [Solceller Nyborg](https://energitjekket.dk/solceller/nyborg/)[Varmepumpe Nyborg](https://energitjekket.dk/varmepumpe/nyborg/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nyborg/fjernvarme-eller-varmepumpe/)
+- **Bor du et andet sted?** Indtil videre har vi lokale sider for 77 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
 
 ## Hvem står bag?
 

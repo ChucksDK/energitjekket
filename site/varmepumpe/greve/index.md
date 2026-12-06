@@ -36,7 +36,7 @@ Bor du øst for motorvejen, så tjek Greve Fjernvarmes udbygningsfaser, før du 
 
 ## Over halvdelen af husene i Greve har naturgas
 
-8.561 beboede parcel- og rækkehuse i Greve Kommune (52,9 %) har naturgas, den ottendehøjeste andel af de femoghalvfjerds byer, mod 17,0 % på landsplan. Kun 24,2 % har fjernvarme. 2.141 huse (13,2 %) har allerede varmepumpe, og 1.154 har elvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+8.561 beboede parcel- og rækkehuse i Greve Kommune (52,9 %) har naturgas, den ottendehøjeste andel af de syvoghalvfjerds byer, mod 17,0 % på landsplan. Kun 24,2 % har fjernvarme. 2.141 huse (13,2 %) har allerede varmepumpe, og 1.154 har elvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Greve Kommune mod hele landet. Fjernvarme 24,2 % mod 54,5 %; Naturgas 52,9 % mod 17,0 %; Oliefyr 1,9 % mod 5,1 %; Varmepumpe 13,2 % mod 12,6 %; Centralvarme, anden kilde 0,5 % mod 5,2 %; Elvarme 7,1 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-greve.svg)
 

@@ -36,7 +36,7 @@ Bor du i en lokalby med gasfyr, kommer fjernvarmen ikke. Ligger du derimod i et 
 
 ## Fire ud af ti huse har fjernvarme, og hvert fjerde har naturgas
 
-39,4 % af de 18.947 beboede parcel- og rækkehuse i Haderslev Kommune har fjernvarme, mod 54,5 % på landsplan, og 4.693 (24,8 %) har naturgas. 1.876 huse (9,9 %) har centralvarme med en anden kilde, fx træpiller, den tredjehøjeste andel af de femoghalvfjerds byer. 2.794 har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+39,4 % af de 18.947 beboede parcel- og rækkehuse i Haderslev Kommune har fjernvarme, mod 54,5 % på landsplan, og 4.693 (24,8 %) har naturgas. 1.876 huse (9,9 %) har centralvarme med en anden kilde, fx træpiller, den tredjehøjeste andel af de syvoghalvfjerds byer. 2.794 har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Haderslev Kommune mod hele landet. Fjernvarme 39,4 % mod 54,5 %; Naturgas 24,8 % mod 17,0 %; Oliefyr 5,4 % mod 5,1 %; Varmepumpe 14,7 % mod 12,6 %; Centralvarme, anden kilde 9,9 % mod 5,2 %; Elvarme 5,4 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-haderslev.svg)
 

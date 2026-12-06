@@ -83,6 +83,8 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Farum**](https://energitjekket.dk/solceller/farum/) Normalt ingen byggetilladelse til solceller direkte på tagfladen og mindst 2,5 meter fra skel på enfamiliehuse, dobbelthuse, rækkehuse, somm… [Regler og byggetilladelse](https://energitjekket.dk/solceller/farum/regler-og-byggetilladelse/)
 - [**Solceller i Vallensbæk**](https://energitjekket.dk/solceller/vallensbaek/) Tjek lokalplan, deklaration og grundejerforening først: kommunen skriver, at du altid skal orientere dig i den gældende lokalplan eller dekl… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/)
 - [**Solceller i Solrød Strand**](https://energitjekket.dk/solceller/solroed-strand/) Som udgangspunkt ingen tilladelse til solceller eller solfangere på det eksisterende bygningstag. Orientér dig i lokalplanen, for lokale for… [Regler og byggetilladelse](https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/)
+- [**Solceller i Hedehusene**](https://energitjekket.dk/solceller/hedehusene/) Som udgangspunkt ingen byggetilladelse til solceller på taget af et enfamilie- eller rækkehus, skriver kommunen. Bygningsreglementet og best… [Regler og byggetilladelse](https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/)
+- [**Solceller i Nyborg**](https://energitjekket.dk/solceller/nyborg/) Nogle anlæg kræver ingen tilladelse, andre gør: mindre solcelle- og solfangeranlæg kan i nogle tilfælde opsættes helt uden tilladelse. I and… [Regler og byggetilladelse](https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 

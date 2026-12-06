@@ -28,7 +28,7 @@ Bor du i en ejer- eller andelsboligforening i Odense, og skal solceller på fore
 
 ## Tegltage dominerer i Odense
 
-39 % af parcel- og rækkehusene i Odense Kommune har tegltag. Det er den niendehøjeste andel af de femoghalvfjerds byer og langt over landsgennemsnittet på 26 %. Bolius beskriver to måder at montere på tegl: tagkroge, der går ind under stenene, eller ansatsskruer gennem tagbeklædningen. Tagkroge tager længere tid, fordi teglene skal tilpasses for at holde tæt. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+39 % af parcel- og rækkehusene i Odense Kommune har tegltag. Det er den niendehøjeste andel af de syvoghalvfjerds byer og langt over landsgennemsnittet på 26 %. Bolius beskriver to måder at montere på tegl: tagkroge, der går ind under stenene, eller ansatsskruer gennem tagbeklædningen. Tagkroge tager længere tid, fordi teglene skal tilpasses for at holde tæt. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 | Tagtype | Odense Kommune | Hele landet |
 |---|---|---|

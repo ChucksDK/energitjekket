@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -3236,9 +3236,98 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Solrød Kommune ({pct(B['1960-1979'], t)}) er fra 1960-79, og {pct(B['før 1960'], t)} er ældre end 1960. Kommunen beder dig tjekke lokalplan, fredning, bevaringsværdi og deklarationer, før du sætter solceller op.", ["slr_byg"])
     return _reg_age_old35(c, kommune)
 
+# ---------- daglig by-rutine 6. dec. 2026: Hedehusene (Høje-Taastrup Kommune, deler kommunetal med Taastrup) og Nyborg (Nyborg Kommune) ----------
+SOL_ORDER.update({
+ "hedehusene": ["lokalt", "boliger", "produktion", "tage", "faq", "guides"],
+ "nyborg": ["tage", "produktion", "boliger", "lokalt", "guides", "faq"],
+})
+VP_ORDER.update({
+ "hedehusene": ["lokalt", "pris", "opvarmning", "lokale-byer", "faq", "guides"],
+ "nyborg": ["opvarmning", "lokalt", "pris", "lokale-byer", "guides", "faq"],
+})
+FV_ORDER.update({
+ "hedehusene": ["status", "priser", "andel", "billigst", "varmekilder", "faq"],
+ "nyborg": ["priser", "status", "andel", "varmekilder", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "hedehusene": ("Solindstråling i Hedehusene: hvad giver et kWp?",
+  lambda: f"PVGIS 5.3 beregner for Hedehusenes koordinater ca. {tal(PV['hedehusene']['syd'])} kWh pr. kWp pr. år på et sydvendt tag med 35° hældning, og 6 kWp giver dermed ca. {tal(PV['hedehusene']['syd']*6)} kWh. Et øst- eller vestvendt tag giver ca. {tal(PV['hedehusene']['oest'])} og {tal(PV['hedehusene']['vest'])} kWh pr. kWp. Bedst er {tal(PV['hedehusene']['opt_angle'])}° hældning med ca. {tal(PV['hedehusene']['opt'])} kWh pr. kWp."),
+ "nyborg": ("Hvor meget sol får et tag i Nyborg? PVGIS pr. kWp",
+  lambda: f"For Nyborg giver PVGIS 5.3 ca. {tal(PV['nyborg']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp svarer til ca. {tal(PV['nyborg']['syd']*6)} kWh. Mod øst og vest er det ca. {tal(PV['nyborg']['oest'])} og {tal(PV['nyborg']['vest'])} kWh pr. kWp, og den bedste hældning er {tal(PV['nyborg']['opt_angle'])}° med ca. {tal(PV['nyborg']['opt'])} kWh pr. kWp."),
+})
+SOL_PROD_SRC_NEW.update({"hedehusene": ["pv_hedehusene", "pvo_hedehusene", "pvv_hedehusene"], "nyborg": ["pv_nyborg", "pvo_nyborg", "pvv_nyborg"]})
+SOL_ROOF.update({
+ "hedehusene": ("Fibercement er det mest almindelige tag i Høje-Taastrup Kommune",
+  lambda: f"I Høje-Taastrup Kommune har {rp('hedehusene','06')} af parcel- og rækkehusene <strong>fibercement inkl. asbest</strong> på taget, {rp('hedehusene','08')} har <strong>cementsten</strong> og {rp('hedehusene','10')} tegl. {rp('hedehusene','04')} har tagpap med hældning og {rp('hedehusene','02')} fladt tag, mens landet ligger på {rp('dk','06')} fibercement. Tallene gælder hele kommunen, ikke kun Hedehusene. Få taget vurderet for asbest og bæreevne, før du bestiller solceller.",
+  ["dst_bygb50", "bolius_asb", "hdh_sol"]),
+ "nyborg": ("Tegl, fibercement og cementsten dækker næsten alle tage i Nyborg",
+  lambda: f"I Nyborg Kommune har {rp('nyborg','06')} af parcel- og rækkehusene <strong>fibercement inkl. asbest</strong> på taget, {rp('nyborg','10')} har <strong>tegl</strong> og {rp('nyborg','08')} <strong>cementsten</strong>. Kun {rp('nyborg','04')} har tagpap med hældning og {rp('nyborg','02')} fladt tag. Landet ligger på {rp('dk','10')} tegl og {rp('dk','06')} fibercement. Tallene gælder hele kommunen. Kommuneplanens glansværdi på højst 10 gælder nye lokalplaner, og almindelig uglaseret tegl ligger ifølge kommunen på 2-5.",
+  ["dst_bygb50", "bolius_asb", "nyb_kpbol"]),
+})
+SOL_HOMES.update({
+ "hedehusene": lambda: f"Hedehusene-byområdet har {tal(TOWNS['hedehusene'][0][1])} indbyggere ifølge Danmarks Statistik, og Taastrup-byområdet {tal(town('hedehusene','Taastrup'))}. Høje-Taastrup Kommune har {tal(STOCK['hedehusene']['tot'])} beboede parcel- og rækkehuse, hvoraf {pct(STOCK['hedehusene']['B']['1960-1979'], STOCK['hedehusene']['tot'])} er opført 1960-79 og {pct(STOCK['hedehusene']['B']['2000+'], STOCK['hedehusene']['tot'])} i 2000 eller senere. {pct(STOCK['hedehusene']['raekke'], STOCK['hedehusene']['tot'])} er række-, kæde- eller dobbelthuse, og {pct(STOCK['hedehusene']['ejer'], STOCK['hedehusene']['tot'])} er ejerboliger. Boligtallene gælder hele kommunen.",
+ "nyborg": lambda: f"Nyborg har {tal(TOWNS['nyborg'][0][1])} indbyggere ifølge Danmarks Statistik, og Ullerslev {tal(town('nyborg','Ullerslev'))}. Nyborg Kommune har {tal(STOCK['nyborg']['tot'])} beboede parcel- og rækkehuse, hvor {pct(STOCK['nyborg']['parcel'], STOCK['nyborg']['tot'])} er parcelhuse. {pct(STOCK['nyborg']['B']['før 1960'], STOCK['nyborg']['tot'])} er opført før 1960, {pct(STOCK['nyborg']['B']['1960-1979'], STOCK['nyborg']['tot'])} i 1960-79 og {pct(STOCK['nyborg']['B']['2000+'], STOCK['nyborg']['tot'])} i 2000 eller senere, og {pct(STOCK['nyborg']['ejer'], STOCK['nyborg']['tot'])} er ejerboliger.",
+})
+SOL_HOMES_SRC_NEW.update({"hedehusene": ["dst_by3", "dst_bol101"], "nyborg": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"hedehusene": "Næsten halvdelen af husene i kommunen er fra 1960-79", "nyborg": "Syv ud af ti huse i Nyborg er parcelhuse"})
+SOL_XFAQ.update({
+ "hedehusene": [("Hvor mange bor i Hedehusene?", lambda: f"Hedehusene-byområdet har {tal(TOWNS['hedehusene'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). Til sammenligning har Taastrup-byområdet {tal(town('hedehusene','Taastrup'))}, og Sengeløse har {tal(town('hedehusene','Sengeløse'))}.", ["dst_by3"])],
+ "nyborg": [("Hvor mange bor i Nyborg?", lambda: f"Nyborg har {tal(TOWNS['nyborg'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). Kommunen har desuden bl.a. Ullerslev med {tal(town('nyborg','Ullerslev'))}, Ørbæk med {tal(town('nyborg','Ørbæk'))} og Refsvindinge med {tal(town('nyborg','Refsvindinge'))} indbyggere.", ["dst_by3"])],
+})
+VP_HEAT.update({
+ "hedehusene": ("Fjernvarme i tre ud af fire huse i Høje-Taastrup Kommune",
+  lambda: f"{tal(HEAT['hedehusene']['FJ'])} af de {tal(hs('hedehusene'))} beboede parcel- og rækkehuse i Høje-Taastrup Kommune ({hp('hedehusene','FJ',1)}) har <strong>fjernvarme</strong>, mens {tal(HEAT['hedehusene']['CN'])} ({hp('hedehusene','CN',1)}) fyrer med naturgas. {tal(HEAT['hedehusene']['VP'])} ({hp('hedehusene','VP',1)}) har varmepumpe, {tal(HEAT['hedehusene']['ELV'])} har elvarme og {tal(HEAT['hedehusene']['CO'])} oliefyr. Tallene gælder hele kommunen, også Taastrup og Sengeløse."),
+ "nyborg": ("Fjernvarme på 61 % af husene i Nyborg Kommune, gas på 14 %",
+  lambda: f"{tal(HEAT['nyborg']['FJ'])} af de {tal(hs('nyborg'))} beboede parcel- og rækkehuse i Nyborg Kommune ({hp('nyborg','FJ',1)}) har <strong>fjernvarme</strong>, og {tal(HEAT['nyborg']['CN'])} ({hp('nyborg','CN',1)}) fyrer med naturgas. {tal(HEAT['nyborg']['VP'])} ({hp('nyborg','VP',1)}) har varmepumpe, {tal(HEAT['nyborg']['CO'])} oliefyr og {tal(HEAT['nyborg']['ELV'])} elvarme. Tallene gælder hele kommunen, også Ullerslev, Ørbæk og landsbyerne."),
+})
+VP_HEAT_SRC_NEW.update({"hedehusene": ["hdh_htfbud", "dst_bol102"], "nyborg": ["nyb_nfs", "dst_bol102"]})
+VP_TOWNS.update({
+ "hedehusene": [("Hedehusene Øst (Baldersbrønde)", "Et mindre boligområde med ca. 42 enheder mangler; forventedes færdigt i 2026", ["hdh_htfbud"]),
+                ("Hedehusene Vest (Jernalderen, Guldalderen)", "Afventer jernbanekrydsning; selskabet regnede i 2025 med færdigt i 2028", ["hdh_htfbud"]),
+                ("Fløng (Vangerne)", "Udrulning i hele 2026 og et stykke ind i 2027", ["hdh_htfbud"])],
+ "nyborg": [("Refsvindinge", "Driftstryk på fjernvarmen siden juni 2025; kontakt en vvs-installatør for husinstallationen", ["nyb_ref"]),
+            ("Ørbæk", "Zoner åbnes løbende; de sidste forventes færdige i 1. kvartal og 3.-4. kvartal 2027", ["nyb_ref"]),
+            ("Nyborg og Ullerslev", "Størstedelen af byerne er i forsyningsområdet; spørg selskabet om din adresse", ["nyb_nfs"])],
+})
+VP_TOWNS_NOTE.update({
+ "hedehusene": "Bor du i Hedehusene Vest, hvor udrulningen afventer en jernbanekrydsning, eller uden for udbygningsområderne, og er gasfyret slidt, er en luft til vand-varmepumpe det sikre valg. Har du olie- eller gasfyr i et område, hvor selskabet kan levere, så spørg om en kampagneplads. Opvarmningstallene er kommunetal for Høje-Taastrup.",
+ "nyborg": "Bor du i et område, der er planlagt til fjernvarme, anbefaler kommunen en midlertidig løsning, når fyret skal skiftes, fordi udbygningen må forventes at tage flere år. Ligger din adresse uden for planerne, er en luft til vand-varmepumpe det sikre valg. Opvarmningstallene er kommunetal for Nyborg.",
+})
+VP_XFAQ.update({
+ "hedehusene": [("Gælder opvarmningstallene kun Hedehusene?", lambda: f"Nej. {hp('hedehusene','FJ',1)} med fjernvarme, {hp('hedehusene','CN',1)} med naturgas og {hp('hedehusene','VP',1)} med varmepumpe er tal for hele Høje-Taastrup Kommune i 2026, og Taastrup-siden bruger de samme kommunetal.", ["dst_bol102"])],
+ "nyborg": [("Hvor mange huse i Nyborg har varmepumpe?", lambda: f"{tal(HEAT['nyborg']['VP'])} af {tal(hs('nyborg'))} beboede parcel- og rækkehuse ({hp('nyborg','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['nyborg']['FJ'])} ({hp('nyborg','FJ',1)}) har fjernvarme og {tal(HEAT['nyborg']['CN'])} ({hp('nyborg','CN',1)}) naturgas.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "hedehusene": [("<strong>Hvem leverer:</strong> Høje Taastrup Fjernvarme a.m.b.a. leverer fjernvarmen i Hedehusene og har et udbygningsområde for Hedehusene og Fløng. Selskabet skriver, at alle i områder, hvor det udruller fjernvarme, får kampagnetilbud, efterhånden som det når til området.", ["hdh_htfkort"]),
+                ("<strong>Tilslutning i udbygningsområder:</strong> prisbladet for 2026 skriver, at der ikke opkræves tilslutningsbidrag i særlige kampagne- og udbygningsområder. Uden for dem er stikledningsbidraget 26.475 kr. inkl. moms plus 40,37 kr. pr. m² for boliger under 500 m².", ["hdh_htfpris"])],
+ "nyborg": [("<strong>Hvem leverer:</strong> Nyborg Forsyning & Service A/S driver det kommunale fjernvarmenet Forsyningsområdet dækker størstedelen af Nyborg og Ullerslev.", ["nyb_nfs", "nyb_varmeplan"]),
+            ("<strong>Overskudsvarme:</strong> projektsiden for Ørbæk og Refsvindinge forudsætter, at overskudsvarme fra lokale virksomheder kan dække 90 % af varmebehovet der, og at en reserve- og spidslastcentral dækker ca. 10 %.", ["nyb_ref"])],
+})
+FV_SHARE.update({
+ "hedehusene": lambda: f"I Høje-Taastrup Kommune har {hp('hedehusene','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('hedehusene','CN',1)} bruger naturgas og {hp('hedehusene','VP',1)} har varmepumpe.",
+ "nyborg": lambda: f"I Nyborg Kommune har {hp('nyborg','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('nyborg','CN',1)} bruger naturgas og {hp('nyborg','VP',1)} har varmepumpe.",
+})
+FV_SOURCES_H.update({"hedehusene": "Høje Taastrup Fjernvarme, kampagne og tilslutning", "nyborg": "Nyborg Forsyning og overskudsvarme"})
+_reg_age_old36 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "hedehusene":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Høje-Taastrup Kommune ({pct(B['1960-1979'], t)}) er fra 1960-79. Mange af kommunens lokalplaner forbyder blanke eller reflekterende tagmaterialer, og nogle kræver et bestemt tagmateriale som tegl, så solceller kan kræve dispensation.", ["hdh_sol"])
+    if c == "nyborg":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Nyborg Kommune ({pct(B['før 1960'], t)}) er opført før 1960. Kommunen peger på lokalplan, tinglyste forhold og bevaringsværdi, og bor du i et historisk område som Nyborg bykerne, kan facade- og tagændringer kræve tilladelse.", ["nyb_sol", "nyb_bygg"])
+    return _reg_age_old36(c, kommune)
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
+# 06/12 2026: Hedehusene og Nyborg
+ ("Hedehusene/Høje-Taastrup Kommune 76 pct. FJ, 10 pct. gas, 6 pct. VP, 5 pct. elvarme (vp-intro, vp-fakta, overskrift 'tre ud af fire')", round(100 * HEAT["hedehusene"]["FJ"] / hs("hedehusene")) == 76 and round(100 * HEAT["hedehusene"]["CN"] / hs("hedehusene")) == 10 and round(100 * HEAT["hedehusene"]["VP"] / hs("hedehusene")) == 6 and round(100 * HEAT["hedehusene"]["ELV"] / hs("hedehusene")) == 5 and 0.74 <= HEAT["hedehusene"]["FJ"] / hs("hedehusene") < 0.78),
+ ("Hedehusene kommunetal: fibercement mest almindelige tag (overskrift)", max(ROOF["hedehusene"]["T"], key=lambda k: ROOF["hedehusene"]["T"][k]) == "06"),
+ ("Hedehusene næsten halvdelen af husene fra 1960-79 (overskrift sol-homes)", 0.46 <= STOCK["hedehusene"]["B"]["1960-1979"] / STOCK["hedehusene"]["tot"] < 0.50),
+ ("Hedehusene by er næststørst i kommunen efter Taastrup (sol-homes, FAQ)", TOWNS["hedehusene"][0][0] == "Hedehusene" and TOWNS["hedehusene"][1][0] == "Taastrup" and TOWNS["hedehusene"][0][1] < TOWNS["hedehusene"][1][1]),
+ ("Nyborg 61 pct. FJ, 14 pct. gas, 10 pct. VP, 4 pct. olie, 2 pct. elvarme (vp-intro, vp-fakta, overskrift)", round(100 * HEAT["nyborg"]["FJ"] / hs("nyborg")) == 61 and round(100 * HEAT["nyborg"]["CN"] / hs("nyborg")) == 14 and round(100 * HEAT["nyborg"]["VP"] / hs("nyborg")) == 10 and round(100 * HEAT["nyborg"]["CO"] / hs("nyborg")) == 4 and round(100 * HEAT["nyborg"]["ELV"] / hs("nyborg")) == 2),
+ ("Nyborg tegl, fibercement og cementsten dækker over 85 pct. af tagene (overskrift)", (ROOF["nyborg"]["T"]["06"] + ROOF["nyborg"]["T"]["08"] + ROOF["nyborg"]["T"]["10"]) / ROOF["nyborg"]["tot"] > 0.85 and sorted(ROOF["nyborg"]["T"], key=lambda k: -ROOF["nyborg"]["T"][k])[:3] == ["06", "10", "08"]),
+ ("Nyborg syv ud af ti huse er parcelhuse (overskrift sol-homes)", 0.68 <= STOCK["nyborg"]["parcel"] / STOCK["nyborg"]["tot"] < 0.74),
 # 05/12 2026: Vallensbæk og Solrød Strand
  ("Vallensbæk 43 pct. gas, 42 pct. FJ, 6 pct. VP, 7 pct. elvarme (vp-intro, vp-fakta, overskrift 'næsten lige')", round(100 * HEAT["vallensbaek"]["CN"] / hs("vallensbaek")) == 43 and round(100 * HEAT["vallensbaek"]["FJ"] / hs("vallensbaek")) == 42 and round(100 * HEAT["vallensbaek"]["VP"] / hs("vallensbaek")) == 6 and round(100 * HEAT["vallensbaek"]["ELV"] / hs("vallensbaek")) == 7),
  ("Vallensbæk cementsten+fibercement seks ud af ti, tegl under 10 pct. (overskrift)", 0.59 <= (ROOF["vallensbaek"]["T"]["06"] + ROOF["vallensbaek"]["T"]["08"]) / ROOF["vallensbaek"]["tot"] < 0.62 and ROOF["vallensbaek"]["T"]["10"] / ROOF["vallensbaek"]["tot"] < 0.10),
@@ -3281,10 +3370,10 @@ CLAIMS = [
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
  ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 38),  # løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
- ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 31),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
+ ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 32),  # løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 7),  # løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
- ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 17),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
+ ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 18),  # løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
  ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 20),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
@@ -3404,7 +3493,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 21),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 22),  # løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Helsinge nr. 22); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),

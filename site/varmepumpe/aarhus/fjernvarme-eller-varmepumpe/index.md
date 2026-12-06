@@ -8,7 +8,7 @@ I Aarhus Kommune har ni ud af ti huse fjernvarme, de fleste fra Kredsløb, og se
 
 ## Hvor mange huse har fjernvarme i Aarhus Kommune?
 
-92,9 % af de beboede parcel- og rækkehuse i Aarhus Kommune har fjernvarme. Kun Albertslund, Frederiksberg, Odense og København har en højere andel blandt de femoghalvfjerds byer på dette site. Det efterlader ca. 5.021 huse med anden opvarmning, heraf 2.598 med varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+92,9 % af de beboede parcel- og rækkehuse i Aarhus Kommune har fjernvarme. Kun Albertslund, Frederiksberg, Odense og København har en højere andel blandt de syvoghalvfjerds byer på dette site. Det efterlader ca. 5.021 huse med anden opvarmning, heraf 2.598 med varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ## Status for fjernvarmen i Aarhus
 

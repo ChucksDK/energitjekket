@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 319,
+ "antal_sider": 327,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 75 byer, fra Kolding til Solrød Strand.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 77 byer, fra Kolding til Nyborg.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": []
@@ -19,8 +19,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 75 byer | Energitjekket",
-   "beskrivelse": "Solceller i 75 byer fra Kolding til Solrød Strand: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 77 byer | Energitjekket",
+   "beskrivelse": "Solceller i 77 byer fra Kolding til Nyborg: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -54,8 +54,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 75 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 75 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 77 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 77 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -4270,6 +4270,140 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/hedehusene/",
+   "md_url": "https://energitjekket.dk/solceller/hedehusene/index.md",
+   "titel": "Solceller Hedehusene 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Hedehusene: hvad Høje-Taastrup Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Hedehusene",
+   "kommune": "Høje-Taastrup Kommune",
+   "opdateret": "2026-12-06",
+   "kilder": [
+    {
+     "titel": "Høje-Taastrup Kommune: Når du skal opsætte solcelleanlæg (læst 6/12 2026)",
+     "url": "https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/naar-du-skal-opsaette-solcelleanlaeg"
+    },
+    {
+     "titel": "Høje-Taastrup Kommune: Lokalplan 4.42 – Rammeplan for Nærheden, en bydel i Hedehusene (PDF, læst 6/12 2026)",
+     "url": "https://naerheden.dk/media/gxbczdtv/rammeplan-for-n%C3%A6rheden-hedehusene-lokalplan-4-42.pdf"
+    },
+    {
+     "titel": "Høje-Taastrup Kommune: Lokalplaner for Hedehusene og Baldersbrønde (læst 6/12 2026)",
+     "url": "https://www.htk.dk/politik/politikker-og-planer/lokalplaner-for-hedehusene-og-baldersbroende"
+    },
+    {
+     "titel": "Høje-Taastrup Kommune: Byggetilladelse – sagsbehandlingstider og Byg og Miljø (læst 6/12 2026)",
+     "url": "https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/byggetilladelse"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Hedehusene (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6495&lon=12.1983&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Hedehusene (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6495&lon=12.1983&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Hedehusene (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6495&lon=12.1983&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Høje-Taastrup Kommune: Takster – byggesagsgebyr (læst 6/12 2026)",
+     "url": "https://www.htk.dk/om-kommunen/info-om-kommunen/takster"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/nyborg/",
+   "md_url": "https://energitjekket.dk/solceller/nyborg/index.md",
+   "titel": "Solceller Nyborg 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Nyborg: hvad Nyborg Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Nyborg",
+   "kommune": "Nyborg Kommune",
+   "opdateret": "2026-12-06",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Nyborg Kommune: Kommuneplan 2025 – rammebestemmelser for boligområder (læst 6/12 2026)",
+     "url": "https://kommuneplan2025.nyborg.dk/rammer/generelle-rammer/boligomraader/"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Nyborg (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3127&lon=10.7896&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Nyborg (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3127&lon=10.7896&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Nyborg (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3127&lon=10.7896&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Nyborg Kommune: Vil du opsætte solceller på din grund eller tag? (senest opdateret 25/2 2026, læst 6/12 2026)",
+     "url": "https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/vil-du-opsaette-solceller-paa-din-grund-eller-tag/"
+    },
+    {
+     "titel": "Nyborg Kommune: Kommuneplan 2025 – rammebestemmelser for solceller og solfangere (læst 6/12 2026)",
+     "url": "https://kommuneplan2025.nyborg.dk/rammer/generelle-rammer/solceller-og-solfangere/"
+    },
+    {
+     "titel": "Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)",
+     "url": "https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -7709,6 +7843,92 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/hedehusene/",
+   "md_url": "https://energitjekket.dk/varmepumpe/hedehusene/index.md",
+   "titel": "Varmepumpe Hedehusene: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Hedehusene: fjernvarmestatus i Høje-Taastrup Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Hedehusene",
+   "kommune": "Høje-Taastrup Kommune",
+   "opdateret": "2026-12-06",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Høje Taastrup Fjernvarme: Budget for 2026, dateret 27. november 2025 (PDF, læst 6/12 2026)",
+     "url": "https://htf.dk/wp-content/uploads/2025/12/Budget-2026.pdf"
+    },
+    {
+     "titel": "Høje Taastrup Fjernvarme: Kampagne om 30 pladser til fjernvarme (læst 6/12 2026)",
+     "url": "https://htf.dk/kampagne/"
+    },
+    {
+     "titel": "Høje Taastrup Fjernvarme: Kort over nye områder – Hedehusene/Fløng og Sengeløse (læst 6/12 2026)",
+     "url": "https://htf.dk/kunde/faa-fjernvarme/kort-over-nye-omraader/"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Høje Taastrup Fjernvarme: Prisblad 2026 (PDF, læst 6/12 2026)",
+     "url": "https://htf.dk/wp-content/uploads/2025/12/Prisblad-2026.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/nyborg/",
+   "md_url": "https://energitjekket.dk/varmepumpe/nyborg/index.md",
+   "titel": "Varmepumpe Nyborg: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Nyborg: fjernvarmestatus i Nyborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Nyborg",
+   "kommune": "Nyborg Kommune",
+   "opdateret": "2026-12-06",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Nyborg Forsyning & Service: Få fjernvarme (læst 6/12 2026)",
+     "url": "https://www.nfs.as/faa-fjernvarme/"
+    },
+    {
+     "titel": "Nyborg Kommune: Varmeplan (senest opdateret 28/8 2024, læst 6/12 2026)",
+     "url": "https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/varmeplan/"
+    },
+    {
+     "titel": "Nyborg Forsyning & Service: Projektområde Refsvindinge og Ørbæk (læst 6/12 2026)",
+     "url": "https://www.nfs.as/varme/projektomraade-refsvindinge-og-oerbaek/"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -9788,6 +10008,76 @@
     {
      "titel": "Solrød Kommune: Fastholder topplacering blandt Danmarks hurtigste til byggesager (17/3 2026, læst 5/12 2026)",
      "url": "https://solrod.dk/aktuelt/nyheder/2026/mar/solroed-kommune-fastholder-topplacering-blandt-danmarks-hurtigste-til-byggesager"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Hedehusene: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Høje-Taastrup Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 6. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Hedehusene",
+   "kommune": "Høje-Taastrup Kommune",
+   "opdateret": "2026-12-06",
+   "kilder": [
+    {
+     "titel": "Høje-Taastrup Kommune: Når du skal opsætte solcelleanlæg (læst 6/12 2026)",
+     "url": "https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/naar-du-skal-opsaette-solcelleanlaeg"
+    },
+    {
+     "titel": "Høje-Taastrup Kommune: Lokalplaner for Hedehusene og Baldersbrønde (læst 6/12 2026)",
+     "url": "https://www.htk.dk/politik/politikker-og-planer/lokalplaner-for-hedehusene-og-baldersbroende"
+    },
+    {
+     "titel": "Høje-Taastrup Kommune: Lokalplan 4.42 – Rammeplan for Nærheden, en bydel i Hedehusene (PDF, læst 6/12 2026)",
+     "url": "https://naerheden.dk/media/gxbczdtv/rammeplan-for-n%C3%A6rheden-hedehusene-lokalplan-4-42.pdf"
+    },
+    {
+     "titel": "Høje-Taastrup Kommune: Takster – byggesagsgebyr (læst 6/12 2026)",
+     "url": "https://www.htk.dk/om-kommunen/info-om-kommunen/takster"
+    },
+    {
+     "titel": "Høje-Taastrup Kommune: Byggetilladelse – sagsbehandlingstider og Byg og Miljø (læst 6/12 2026)",
+     "url": "https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/byggetilladelse"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Nyborg Kommune: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Nyborg Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 6. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Nyborg",
+   "kommune": "Nyborg Kommune",
+   "opdateret": "2026-12-06",
+   "kilder": [
+    {
+     "titel": "Nyborg Kommune: Vil du opsætte solceller på din grund eller tag? (senest opdateret 25/2 2026, læst 6/12 2026)",
+     "url": "https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/vil-du-opsaette-solceller-paa-din-grund-eller-tag/"
+    },
+    {
+     "titel": "Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)",
+     "url": "https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/"
+    },
+    {
+     "titel": "Nyborg Kommune: Kommuneplan 2025 – rammebestemmelser for solceller og solfangere (læst 6/12 2026)",
+     "url": "https://kommuneplan2025.nyborg.dk/rammer/generelle-rammer/solceller-og-solfangere/"
+    },
+    {
+     "titel": "Nyborg Kommune: Kommuneplan 2025 – rammebestemmelser for boligområder (læst 6/12 2026)",
+     "url": "https://kommuneplan2025.nyborg.dk/rammer/generelle-rammer/boligomraader/"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -13719,6 +14009,100 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/hedehusene/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/hedehusene/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Hedehusene? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Hedehusene? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Hedehusene",
+   "kommune": "Høje-Taastrup Kommune",
+   "opdateret": "2026-12-06",
+   "kilder": [
+    {
+     "titel": "Høje Taastrup Fjernvarme: Kort over nye områder – Hedehusene/Fløng og Sengeløse (læst 6/12 2026)",
+     "url": "https://htf.dk/kunde/faa-fjernvarme/kort-over-nye-omraader/"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Høje Taastrup Fjernvarme: Budget for 2026, dateret 27. november 2025 (PDF, læst 6/12 2026)",
+     "url": "https://htf.dk/wp-content/uploads/2025/12/Budget-2026.pdf"
+    },
+    {
+     "titel": "Høje Taastrup Fjernvarme: Kampagne om 30 pladser til fjernvarme (læst 6/12 2026)",
+     "url": "https://htf.dk/kampagne/"
+    },
+    {
+     "titel": "Høje Taastrup Fjernvarme: Prisblad 2026 (PDF, læst 6/12 2026)",
+     "url": "https://htf.dk/wp-content/uploads/2025/12/Prisblad-2026.pdf"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/nyborg/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/nyborg/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Nyborg? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Nyborg? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Nyborg",
+   "kommune": "Nyborg Kommune",
+   "opdateret": "2026-12-06",
+   "kilder": [
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Nyborg Forsyning & Service: Få fjernvarme (læst 6/12 2026)",
+     "url": "https://www.nfs.as/faa-fjernvarme/"
+    },
+    {
+     "titel": "Nyborg Kommune: Varmeplan (senest opdateret 28/8 2024, læst 6/12 2026)",
+     "url": "https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/varmeplan/"
+    },
+    {
+     "titel": "Nyborg Forsyning & Service: Projektområde Refsvindinge og Ørbæk (læst 6/12 2026)",
+     "url": "https://www.nfs.as/varme/projektomraade-refsvindinge-og-oerbaek/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/pris/",
    "md_url": "https://energitjekket.dk/solceller/pris/index.md",
    "titel": "Solceller pris 2026: hvad koster et anlæg inkl. montering?",
@@ -14375,9 +14759,9 @@
    "url": "https://energitjekket.dk/elpris/",
    "md_url": "https://energitjekket.dk/elpris/index.md",
    "titel": "Elpris i dag og i morgen: timepriser DK1 og DK2 | Energitjekket",
-   "beskrivelse": "Elprisen 5. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
+   "beskrivelse": "Elprisen 6. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
    "type": "vaerktoej",
-   "opdateret": "2026-12-05",
+   "opdateret": "2026-12-06",
    "kilder": [
     {
      "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",

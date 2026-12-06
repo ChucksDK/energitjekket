@@ -17,7 +17,7 @@ Kun 15 % af husene i Rudersdal Kommune har fjernvarme, og seks ud af ti har natu
 
 ## Hvor mange huse har fjernvarme i Rudersdal Kommune?
 
-Kun 15,0 % af de beboede parcel- og rækkehuse i Rudersdal Kommune har fjernvarme, mod 54,5 % i hele landet. 8.909 huse (59,6 %) har naturgas, den fjerdehøjeste andel af de femoghalvfjerds byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+Kun 15,0 % af de beboede parcel- og rækkehuse i Rudersdal Kommune har fjernvarme, mod 54,5 % i hele landet. 8.909 huse (59,6 %) har naturgas, den fjerdehøjeste andel af de syvoghalvfjerds byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ## Usserødværket og overskudsvarme fra spildevand
 

@@ -30,7 +30,7 @@ Anlæg på erhvervsvirksomheder, avls- og driftsbygninger, industribygninger og 
 - Ansøgningen sendes via Byg og Miljø. Den skal bl.a. indeholde en fuldmagt fra ejeren og oplysning om, hvorvidt projektet kræver dispensation fra lokalplanen. Kommunen screener ansøgningen, før sagsbehandlingen begynder. (Kilde: [Viborg Kommune: søg byggetilladelse (opdateret 5/8 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/naar-du-vil-bygge/soeg-byggetilladelse/))
 - Når anlægget er færdigt, skal det registreres i BBR via kommunens selvbetjening for tekniske anlæg. (Kilde: [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
-32 % af husene i Viborg Kommune er bygget før 1960, den niogtredivtestørste andel af de femoghalvfjerds byer på sitet. Er dit hus registreret som bevaringsværdigt, så kontakt kommunen, før du går i gang. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
+32 % af husene i Viborg Kommune er bygget før 1960, den fyrretyvendestørste andel af de syvoghalvfjerds byer på sitet. Er dit hus registreret som bevaringsværdigt, så kontakt kommunen, før du går i gang. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
 Faktatjekket 26. oktober 2026 på Viborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
 

@@ -18,7 +18,7 @@ Vejle Kommune er midt i en stor udrulning af fjernvarme med frist i 2028, og kom
 
 ## Hvor mange huse har fjernvarme i Vejle Kommune?
 
-Vejle ligger præcis på landsgennemsnittet: 54 % af de beboede parcel- og rækkehuse har fjernvarme. Til gengæld har 16,8 % varmepumpe, mere end i nogen af de andre fireoghalvfjerds kommuner på dette site. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+Vejle ligger præcis på landsgennemsnittet: 54 % af de beboede parcel- og rækkehuse har fjernvarme. Til gengæld har 16,8 % varmepumpe, mere end i nogen af de andre seksoghalvfjerds kommuner på dette site. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ## Fjernvarmepriser i og omkring Vejle
 

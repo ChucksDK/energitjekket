@@ -8,7 +8,7 @@ Solceller i Svendborg: på et almindeligt parcelhus kræver solceller umiddelbar
 
 ## Sydfyn har sol: produktion i Svendborg
 
-For et sydvendt tag med 35° hældning i Svendborg beregner PVGIS ca. **1.058 kWh pr. kWp om året**, den syvendehøjeste af de femoghalvfjerds byer på dette site. Ved den optimale hældning på 41° bliver det ca. 1.063 kWh. Maj er den bedste måned med ca. 876 kWh fra et 6 kWp-anlæg, december den svageste med ca. 114 kWh. (Kilde: [PVGIS 5.3-beregning for Svendborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.0598&lon=10.6068&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
+For et sydvendt tag med 35° hældning i Svendborg beregner PVGIS ca. **1.058 kWh pr. kWp om året**, den syvendehøjeste af de syvoghalvfjerds byer på dette site. Ved den optimale hældning på 41° bliver det ca. 1.063 kWh. Maj er den bedste måned med ca. 876 kWh fra et 6 kWp-anlæg, december den svageste med ca. 114 kWh. (Kilde: [PVGIS 5.3-beregning for Svendborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.0598&lon=10.6068&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -36,7 +36,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Ældre huse på Sydfyn og Tåsinge
 
-41 % af de 21.017 beboede parcel- og rækkehuse i Svendborg Kommune er bygget før 1960, den attendestørste andel af de femoghalvfjerds byer. Tjek lokalplan, byplanvedtægt og deklarationer, før du bestiller. Siden gælder også Thurø, Tåsinge (Vindeby og Troense), Stenstrup, Skårup og Gudme. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Svendborg Kommune: overvejer du solceller? (tilladelser på tag, landbrugsbygninger og terræn)](https://www.svendborg.dk/borger/bolig-og-byggeri/el-og-varme/overvejer-du-solceller/))
+41 % af de 21.017 beboede parcel- og rækkehuse i Svendborg Kommune er bygget før 1960, den attendestørste andel af de syvoghalvfjerds byer. Tjek lokalplan, byplanvedtægt og deklarationer, før du bestiller. Siden gælder også Thurø, Tåsinge (Vindeby og Troense), Stenstrup, Skårup og Gudme. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Svendborg Kommune: overvejer du solceller? (tilladelser på tag, landbrugsbygninger og terræn)](https://www.svendborg.dk/borger/bolig-og-byggeri/el-og-varme/overvejer-du-solceller/))
 
 **Største byer i Svendborg Kommune** (indbyggere 1. januar 2026): Svendborg 27.593 · Thurø By 3.414 · Vindeby 2.355 · Rantzausminde 2.227 · Skårup 1.924 · Stenstrup 1.748 · Ollerup 1.582 · Troense 1.442. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

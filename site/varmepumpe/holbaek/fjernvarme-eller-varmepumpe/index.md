@@ -17,7 +17,7 @@ I Holbæk Kommune har under hvert tiende hus fjernvarme, en af de laveste andele
 
 ## Hvor mange huse har fjernvarme i Holbæk Kommune?
 
-Kun 9,0 % af de beboede parcel- og rækkehuse i Holbæk Kommune har fjernvarme, den næstlaveste andel af de femoghalvfjerds byer på dette site, mod 54,5 % i hele landet. 13.765 huse har gas, olie eller elvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+Kun 9,0 % af de beboede parcel- og rækkehuse i Holbæk Kommune har fjernvarme, den næstlaveste andel af de syvoghalvfjerds byer på dette site, mod 54,5 % i hele landet. 13.765 huse har gas, olie eller elvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ## Fjernvarmepriser i og omkring Holbæk
 

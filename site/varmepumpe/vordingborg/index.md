@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Vordingborg: kun hvert tredje hus i kommunen har fjer
 
 ## Mange med elvarme og oliefyr: opvarmning i Vordingborg
 
-1.688 beboede parcel- og rækkehuse i Vordingborg Kommune (10,2 %) har oliefyr – den tredjehøjeste andel – og 2.279 (13,7 %) elvarme – den næsthøjeste andel af de femoghalvfjerds byer. 3.543 har allerede varmepumpe (21,3 %), den femtehøjeste andel, og kun 31,9 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Vordingborg Kommune: varmeforsyning (læst 9/11 2026)](https://www.vordingborg.dk/borger/bolig-og-byggeri/bolig-og-oekonomi/varmeforsyning))
+1.688 beboede parcel- og rækkehuse i Vordingborg Kommune (10,2 %) har oliefyr – den tredjehøjeste andel – og 2.279 (13,7 %) elvarme – den næsthøjeste andel af de syvoghalvfjerds byer. 3.543 har allerede varmepumpe (21,3 %), den femtehøjeste andel, og kun 31,9 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Vordingborg Kommune: varmeforsyning (læst 9/11 2026)](https://www.vordingborg.dk/borger/bolig-og-byggeri/bolig-og-oekonomi/varmeforsyning))
 
 ![Søjlediagram: opvarmning af huse i Vordingborg Kommune mod hele landet. Fjernvarme 31,9 % mod 54,5 %; Naturgas 12,8 % mod 17,0 %; Oliefyr 10,2 % mod 5,1 %; Varmepumpe 21,3 % mod 12,6 %; Centralvarme, anden kilde 7,3 % mod 5,2 %; Elvarme 13,7 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-vordingborg.svg)
 

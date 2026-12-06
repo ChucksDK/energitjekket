@@ -8,7 +8,7 @@ I Næstved Kommune har under en tredjedel af husene fjernvarme, og knap lige så
 
 ## Hvor mange huse har fjernvarme i Næstved Kommune?
 
-Kun 31,6 % af de beboede parcel- og rækkehuse i Næstved Kommune har fjernvarme, den sekstendelaveste andel af de femoghalvfjerds byer på dette site, mod 54,5 % i hele landet. 12.792 huse har gas, olie eller elvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+Kun 31,6 % af de beboede parcel- og rækkehuse i Næstved Kommune har fjernvarme, den sekstendelaveste andel af de syvoghalvfjerds byer på dette site, mod 54,5 % i hele landet. 12.792 huse har gas, olie eller elvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ## Status for fjernvarmen i Næstved
 

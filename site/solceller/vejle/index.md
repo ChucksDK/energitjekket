@@ -20,7 +20,7 @@ Faktatjekket 18. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Nyere huse i Vejle Kommune
 
-Vejle Kommune har 37.148 beboede parcel- og rækkehuse, og 26 % er bygget i 2000 eller senere. Kun Silkeborg, Skanderborg og Horsens har en højere andel af nyere huse blandt de femoghalvfjerds byer på dette site. Kommunens regler gælder også i Børkop, Give, Jelling, Brejning og Egtved. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Vejle Kommune har 37.148 beboede parcel- og rækkehuse, og 26 % er bygget i 2000 eller senere. Kun Silkeborg, Skanderborg og Horsens har en højere andel af nyere huse blandt de syvoghalvfjerds byer på dette site. Kommunens regler gælder også i Børkop, Give, Jelling, Brejning og Egtved. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Vejle Kommune** (indbyggere 1. januar 2026): Vejle 62.153 · Børkop 6.361 · Give 5.215 · Jelling 4.038 · Brejning 3.149 · Skibet 2.609 · Egtved 2.408 · Bredsten 1.881. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

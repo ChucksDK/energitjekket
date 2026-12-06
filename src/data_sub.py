@@ -3805,3 +3805,105 @@ FV_PAGE["solroed-strand"] = {
     ("Er der tilslutningspligt til fjernvarme i Solrød?", "Nej. Kommunen skriver, at tilslutning er frivillig, og at en godkendelse af et projektforslag hverken medfører tilslutningspligt eller forblivelsespligt.", ["slr_varme", "slr_fjv"]),
   ],
 }
+
+FV_PRICES["hedehusene"] = [("Høje Taastrup Fjernvarme a.m.b.a. (aug. 2026)", "2630", "18.850", "692")]
+FV_PRICES["nyborg"] = [("Nyborg Forsyning Varme A/S (aug. 2026)", "5800", "16.405", "750")]
+SOL_REG["hedehusene"] = {
+  "kw": "solceller hedehusene / lokalplan solceller nærheden hedehusene / byggetilladelse solceller høje-taastrup kommune",
+  "evidence": "Høje-Taastrup Kommunes sider om solcelleanlæg, byggetilladelse, takster og lokalplaner for Hedehusene og Baldersbrønde samt lokalplan 4.42 for Nærheden (tjekket 6/12 2026).",
+  "intro": "Høje-Taastrup Kommune kræver som udgangspunkt ikke byggetilladelse til solceller på taget af et enfamilie- eller rækkehus, men lokalplaner og byplanvedtægter skal overholdes. I Hedehusene gælder bl.a. lokalplan 4.42 for Nærheden, der kræver solceller integreret i tagfladen. Her er reglerne, og hvem du kontakter.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Tag på enfamilie- eller rækkehus:</strong> som udgangspunkt ingen byggetilladelse, men bygningsreglementet og bestemmelserne i lokalplan og byplanvedtægt skal overholdes.", ["hdh_sol"]),
+        ("<strong>Byggeretten overskrides:</strong> du skal søge, hvis anlægget ikke overholder byggeretten i bygningsreglementets kapitel 8, fx højde- og afstandskrav, hvis anlægget sidder på en carport tættere end 2,5 meter på skel og bliver højere end 2,5 meter.", ["hdh_sol"]),
+        ("<strong>Etagebyggeri, erhverv og terræn:</strong> solenergianlæg på etagebebyggelse, erhvervs- eller driftsbygninger eller på terræn kan kræve byggetilladelse. Kommunen anbefaler, at du sender en forespørgsel, og i landzone skal du søge landzonetilladelse først.", ["hdh_sol"]),
+      ]),
+    ]),
+    ("Lokalplaner i Hedehusene og Baldersbrønde", [
+      ("p", "Kommunen har samlet lokalplaner og byplanvedtægter for Hedehusene og Baldersbrønde på én side, og du kan finde den plan, der gælder for din adresse, på kommunens digitale kort. I mange af kommunens planer må tagmaterialer ikke være blanke eller reflekterende, og nogle kræver et bestemt tagmateriale som tegl, så en dispensation kan være nødvendig, hvis anlægget fylder for meget af tagfladen.", ["hdh_lp", "hdh_sol"]),
+      ("p", "I lokalplan 4.42 for Nærheden gælder der for delområde 1.1 (tæt-lave boliger), at tagene skal være flade eller have saddeltag eller ensidig hældning på højst 30 grader, og at tagmaterialet skal være tagpap, uglaseret tegl, flade skiferfliser, metalplader med stående fals eller grønne tage. Eventuelle solpaneler skal integreres i tagfladen, og kravet om ikke-reflekterende tag- og facadematerialer omfatter ikke solenergianlæg.", ["hdh_lp442"]),
+    ]),
+    ("Meld anlægget til BBR", [
+      ("p", "Kan anlægget opsættes uden forudgående tilladelse, er du selv ansvarlig for, at det registreres i BBR. Send kommunens BBR-ansvarlige en mail med anlæggets størrelse i m² og ydelse i kW, når anlægget er sat op.", ["hdh_sol"]),
+    ]),
+    ("Gebyr og sagsbehandlingstid", [
+      ("p", "Kommunens takstkatalog opfører en timepris på 750 kr. for byggesager om industri- og lagerbygninger, etagebyggeri og øvrigt erhvervsbyggeri, og beløbet står i kolonnen for 2027. Der er ikke anført et særskilt gebyr for enfamiliehuse. Kommunen skriver, at sagsbehandlingstiderne tager udgangspunkt i servicemål aftalt mellem regeringen og KL, og at der for tiden kan være længere sagsbehandlings- og svartider end normalt. Byggetilladelser søges via Byg og Miljø.", ["hdh_takst", "hdh_bygg"]),
+    ]),
+    ("Ansøg og kontakt", [
+      ("p", "Plan og byg i Høje-Taastrup Kommune kan kontaktes på telefon 43 59 12 02 eller bmc@htk.dk. Dispensation fra en lokalplan, byplanvedtægt eller deklaration, hvor kommunen er påtaleberettiget, sendes til samme adresse.", ["hdh_bygg", "hdh_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Må jeg sætte solceller på taget i Hedehusene uden at søge?", "Som udgangspunkt ja på et enfamilie- eller rækkehus, hvis anlægget overholder byggeretten og de bestemmelser, der gælder for din adresse. Tjek lokalplanen, og meld anlægget til BBR bagefter.", ["hdh_sol"]),
+    ("Må solceller være blanke i Hedehusene?", "I mange af kommunens lokalplaner må tagmaterialer ikke være blanke eller reflekterende, og kommunen anbefaler refleksfri solceller. I Nærheden er solenergianlæg dog undtaget fra kravet om ikke-reflekterende materialer, men skal integreres i tagfladen.", ["hdh_sol", "hdh_lp442"]),
+    ("Hvor sender jeg en dispensationsansøgning i Høje-Taastrup Kommune?", "Dispensation fra en lokalplan, byplanvedtægt eller deklaration, hvor kommunen er påtaleberettiget, kan sendes til bmc@htk.dk. Du kan også ansøge via Byg og Miljø.", ["hdh_sol", "hdh_bygg"]),
+  ],
+}
+FV_PAGE["hedehusene"] = {
+  "kw": "fjernvarme hedehusene / høje taastrup fjernvarme hedehusene / varmepumpe hedehusene",
+  "evidence": "Høje Taastrup Fjernvarmes budget for 2026, prisblad 2026, kampagneside og kort over nye områder samt Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 6/12 2026).",
+  "intro": "Fjernvarmen i Hedehusene leveres af Høje Taastrup Fjernvarme, og 76 % af husene i Høje-Taastrup Kommune har fjernvarme. Forsyningstilsynet opgjorde standardhuset til 18.850 kr. om året pr. 31. august 2026 med en varmepris på 692 kr. pr. MWh. Udrulningen i Hedehusene Vest afventer en jernbanekrydsning. Her er status og prisen.",
+  "status": [
+    ("<strong>Leverandør:</strong> Høje Taastrup Fjernvarme a.m.b.a., Malervej 7 A i Taastrup, har et udbygningsområde for Hedehusene og Fløng og et for Sengeløse. Selskabet kalder sig en fjernvarme ejet af kunderne.", ["hdh_htfkort"]),
+    ("<strong>Pris (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset til 18.850 kr. om året og 692 kr. pr. MWh inkl. moms. Prisen steg 2,6 % (473 kr.) siden august 2025 og 21,8 % (3.370 kr.) siden august 2023.", ["ft_aug26"]),
+    ("<strong>Hedehusene Øst:</strong> budgettet for 2026 skriver, at der kun mangler et mindre boligområde i Baldersbrønde, og at ca. 42 enheder skal tilsluttes. Projektet forventedes færdiggjort i 2026.", ["hdh_htfbud"]),
+    ("<strong>Hedehusene Vest:</strong> den resterende del med bl.a. Jernalderen og Guldalderen kræver, at jernbanen krydses. Da budgettet blev skrevet 27. november 2025, havde selskabet ikke aftalt krydsningen med Banedanmark, og det regnede med at blive færdigt i 2028. Det kalder tidsplanen et foreløbigt estimat, så spørg selskabet om status.", ["hdh_htfbud"]),
+    ("<strong>Kampagne og tilslutning:</strong> selskabet åbner for 30 ejendomme med olie- eller gasfyr, hvor det kan levere. Stikledningen koster 26.475 kr. inkl. moms plus 40,37 kr. pr. m², og for gaskunder kan kampagnen dække afkoblingsgebyret på op til 9.500 kr. efter kampagnens betingelser.", ["hdh_htfkamp", "hdh_htfpris"]),
+  ],
+  "local_take": "Priserne i tabellen er Forsyningstilsynets standardhuspris for Høje Taastrup Fjernvarme, som også forsyner Taastrup. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Fyrer du med gas eller olie, så find ud af, om din adresse ligger i et område, hvor udrulningen er afsluttet eller på vej, eller om du kan få en af kampagnens pladser. Ligger din adresse uden for, er en varmepumpe det naturlige alternativ til fyret.",
+  "contact": ("Høje Taastrup Fjernvarme", "43 55 30 10 · htf@htf.dk", "hdh_htfkort"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Høje Taastrup Fjernvarme i Hedehusene?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 18.850 kr. om året og en varmepris på 692 kr. pr. MWh inkl. moms. Prisbladet for 2026 har en variabel afgift på 692,50 kr. pr. MWh og for boliger under 500 m² et målerabonnement på 1.567,50 kr. om året og en effektafgift på 36,52 kr. pr. m².", ["ft_aug26", "hdh_htfpris"]),
+    ("Hvornår kommer fjernvarmen til Jernalderen og Guldalderen i Hedehusene Vest?", "Selskabets budget for 2026 siger, at udrulningen afventer en krydsning af jernbanen, og at projektet forventes endeligt færdigt i 2028. Tidsplanen er et foreløbigt estimat, så kontakt selskabet for status på din adresse.", ["hdh_htfbud"]),
+    ("Hvad koster det at koble gasfyret fra i Hedehusene?", "Selskabets kampagneside oplyser, at en almindelig gaskunde kan få et afkoblingsgebyr på op til 9.500 kr. Opfylder du betingelserne for Statens Afkoblingsordning, kan afkoblingen dækkes der, og er puljen tom, dækker selskabet gebyret efter kampagnens betingelser.", ["hdh_htfkamp"]),
+  ],
+}
+SOL_REG["nyborg"] = {
+  "kw": "solceller nyborg / byggetilladelse solceller nyborg kommune / byggesagsgebyr nyborg",
+  "evidence": "Nyborg Kommunes sider om solceller og byggetilladelse samt Kommuneplan 2025's rammebestemmelser for solceller og boligområder (tjekket 6/12 2026).",
+  "intro": "Nyborg Kommune skriver, at mindre solcelleanlæg i nogle tilfælde kan opsættes uden tilladelse, men at andre kræver byggetilladelse, landzonetilladelse eller dispensation fra lokalplan. Timeprisen for byggesager er 747 kr. i 2026. Her er reglerne, gebyret og hvem du kontakter.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Nogle anlæg uden tilladelse:</strong> mindre solcelle- og solfangeranlæg kan i nogle tilfælde opsættes helt uden tilladelse.", ["nyb_sol"]),
+        ("<strong>Andre anlæg:</strong> kan kræve byggetilladelse, landzonetilladelse, dispensation fra lokalplan eller en vurdering af, om andre regler er overholdt.", ["nyb_sol"]),
+        ("<strong>Bevaringsværdige huse og bykerne:</strong> ejer du et bevaringsværdigt hus eller bor i et historisk område som Nyborg bykerne, kan det forudsætte kommunens tilladelse at ændre facade, tag, vinduer og døre.", ["nyb_bygg"]),
+      ]),
+    ]),
+    ("Retningslinjer for solceller i kommuneplanen", [
+      ("p", "Kommuneplan 2025's rammebestemmelser for mindre solceller og solfangere gælder ved lokalplanlægning. Anlæg på bygninger skal placeres på taget og følge tagfladens hældning, mens flade tage kan få en hældning, hvis den visuelle påvirkning begrænses mest muligt. Anlæggene må ikke have reflekterende materialer eller overflader, der kan give generende eller blændende reflekser for naboer eller trafik, og de må ikke sættes op på fredede bygninger, bygninger med bevaringsværdi 1-4 eller inden for udpegede kulturmiljøer, hvis det vurderes at give en væsentlig negativ visuel påvirkning. Siden omtaler stadig forslaget, som var i høring til 9. marts 2026.", ["nyb_kp"]),
+      ("p", "For boligområder fastsætter rammerne, at lokalplaner ikke må give mulighed for tage med reflekterende materialer med en glansværdi over 10. Kommunen skriver, at helt almindelige uglaserede røde tegl normalt ligger på 2-5, og at der i særlige tilfælde kan tillades højere glansværdi af arkitektoniske hensyn.", ["nyb_kpbol"]),
+    ]),
+    ("Gebyr og sagsbehandlingstid", [
+      ("p", "Kommunen opkræver en timepris for sagsbehandlingen, som er sat til 747 kr. i 2026. Gebyret beregnes, når byggetilladelsen udstedes, uanset hvornår ansøgningen kom, og det opkræves, når der træffes afgørelse. Forventet sagsbehandlingstid er 10-12 uger for boligsager og 3-4 uger for forespørgsler, og kommunen skriver, at tiden i perioder kan være længere, fordi Nyborg er en kommune i vækst.", ["nyb_bygg"]),
+    ]),
+    ("Ansøg og kontakt", [
+      ("p", "Du søger byggetilladelse via Byg og Miljø og kan sende spørgsmål og ansøgninger om solceller til byggesag@nyborg.dk. Byggesag har telefontid mandag-torsdag kl. 12.30-14.30 på 63 33 70 65, og kommunen anbefaler at booke et forhåndsdialogmøde, hvis du har brug for hjælp før ansøgningen.", ["nyb_bygg", "nyb_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Må jeg sætte solceller på taget i Nyborg uden at søge?", "I nogle tilfælde, skriver kommunen. Andre anlæg kræver byggetilladelse, landzonetilladelse eller dispensation fra lokalplan, så skriv til byggesag@nyborg.dk, hvis du er i tvivl.", ["nyb_sol"]),
+    ("Må solceller være reflekterende i Nyborg?", "Nej, ifølge kommuneplanens rammer for solenergianlæg må de ikke udføres med reflekterende materialer eller overflader, der kan give generende eller blændende reflekser for naboer eller trafik. Siden omtaler forslaget til Kommuneplan 2025, så tjek også lokalplanen for din adresse.", ["nyb_kp"]),
+    ("Hvad koster en byggesag for et enfamiliehus i Nyborg?", "Kommunen oplyser timeprisen 747 kr. i 2026, og gebyret beregnes efter den tid, sagen tager. Der er ikke anført en fast pris for et enfamiliehus.", ["nyb_bygg"]),
+  ],
+}
+FV_PAGE["nyborg"] = {
+  "kw": "fjernvarme nyborg / nyborg forsyning fjernvarme / varmepumpe nyborg",
+  "evidence": "Nyborg Forsyning & Services sider om fjernvarme og projektet i Refsvindinge og Ørbæk, Nyborg Kommunes varmeplan og Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 6/12 2026).",
+  "intro": "Fjernvarmen i Nyborg leveres af Nyborg Forsyning & Service, og 61 % af husene i Nyborg Kommune har fjernvarme. Forsyningstilsynet opgjorde standardhuset til 16.405 kr. om året pr. 31. august 2026 med en varmepris på 750 kr. pr. MWh. Ørbæk og Refsvindinge er under udbygning. Her er status og prisen.",
+  "status": [
+    ("<strong>Leverandør:</strong> Nyborg Forsyning & Service A/S, Gasværksvej 2 i Nyborg, driver det kommunale fjernvarmenet, og forsyningsområdet dækker størstedelen af Nyborg og Ullerslev. Selskabet skriver, at 96 % af fjernvarmen er overskudsvarme fra byens produktionsvirksomheder.", ["nyb_nfs", "nyb_varmeplan"]),
+    ("<strong>Pris (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset til 16.405 kr. om året og 750 kr. pr. MWh inkl. moms. Siden august 2023 er prisen steget 12,0 % (1.754 kr.).", ["ft_aug26"]),
+    ("<strong>Refsvindinge:</strong> selskabet skrev i juni 2025, at der var driftstryk på fjernvarmen i Refsvindinge og langs hovedvejen, så husejere kan kontakte en vvs-installatør for at få udført husinstallationen.", ["nyb_ref"]),
+    ("<strong>Ørbæk:</strong> områderne åbnes efterhånden, og selskabets seneste opdatering fra oktober 2026 nævner bl.a. dele af Rosenvej og Assensvej. De sidste zoner, gul og orange, forventes færdige i 1. kvartal 2027 og 3.-4. kvartal 2027.", ["nyb_ref"]),
+    ("<strong>Tilslutningspris i Ørbæk og Refsvindinge:</strong> projektsiden nævner en standardtilslutning til 34.500 kr. plus 2.750 kr. om året i 10 år, inkl. højst 20 meter stikledning og højst 334 m² bolig- eller erhvervsareal. Regler og vilkår gælder.", ["nyb_ref"]),
+  ],
+  "local_take": "Priserne i tabellen er Forsyningstilsynets standardhuspris for Nyborg Forsyning Varme. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Bor du i et område, der er planlagt til fjernvarme, anbefaler kommunens varmeplan en midlertidig opvarmningsform, som senere kan udskiftes, når gasfyret eller oliefyret skal skiftes. Ligger din adresse uden for fjernvarmens område, er en varmepumpe det naturlige alternativ, og selskabet kan oplyse, om din adresse kan få fjernvarme.",
+  "contact": ("Nyborg Forsyning & Service", "63 31 50 00 · nfs@nfs.as", "nyb_nfs"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Nyborg Forsyning?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 16.405 kr. om året og en varmepris på 750 kr. pr. MWh inkl. moms.", ["ft_aug26"]),
+    ("Hvornår får Ørbæk fjernvarme?", "Det sker i zoner. Selskabet har åbnet flere områder i Ørbæk fra oktober 2025 til oktober 2026 og forventer, at de sidste zoner bliver færdige i 1. kvartal 2027 og 3.-4. kvartal 2027. Spørg selskabet om status på din vej.", ["nyb_ref"]),
+    ("Hvor stor en del af fjernvarmen i Nyborg er overskudsvarme?", "Nyborg Forsyning skriver, at 96 % af fjernvarmen fra selskabet er overskudsvarme fra byens produktionsvirksomheder. Det er selskabets egen oplysning på siden om at få fjernvarme.", ["nyb_nfs"]),
+  ],
+}
