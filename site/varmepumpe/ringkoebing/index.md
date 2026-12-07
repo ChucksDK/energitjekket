@@ -21,7 +21,7 @@ Faktatjekket 5. november 2026. Regler og puljer kan ændre sig, så tjek altid R
 
 ## Tre ud af fem huse har fjernvarme, men oliefyrene er mange
 
-60,7 % af de 21.989 beboede parcel- og rækkehuse i Ringkøbing-Skjern Kommune har fjernvarme, mod 54,5 % på landsplan. 1.658 huse (7,5 %) har stadig oliefyr, den fjortendehøjeste andel af de syvoghalvfjerds byer, og 1.590 har naturgas. 2.937 har allerede varmepumpe, og 1.742 har centralvarme med en anden kilde, fx træpiller. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+60,7 % af de 21.989 beboede parcel- og rækkehuse i Ringkøbing-Skjern Kommune har fjernvarme, mod 54,5 % på landsplan. 1.658 huse (7,5 %) har stadig oliefyr, den fjortendehøjeste andel af de nioghalvfjerds byer, og 1.590 har naturgas. 2.937 har allerede varmepumpe, og 1.742 har centralvarme med en anden kilde, fx træpiller. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Ringkøbing-Skjern Kommune mod hele landet. Fjernvarme 60,7 % mod 54,5 %; Naturgas 7,2 % mod 17,0 %; Oliefyr 7,5 % mod 5,1 %; Varmepumpe 13,4 % mod 12,6 %; Centralvarme, anden kilde 7,9 % mod 5,2 %; Elvarme 3,0 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-ringkoebing.svg)
 

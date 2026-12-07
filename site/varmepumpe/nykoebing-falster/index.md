@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Nykøbing Falster: Danmarks Statistik registrerer ing
 
 ## Ingen naturgas, men mange oliefyr og elvarme i Guldborgsund
 
-Danmarks Statistik registrerer ingen beboede parcel- og rækkehuse med naturgas i Guldborgsund Kommune. 57,3 % har fjernvarme, men 2.403 huse (10,7 %) har **elvarme** og 2.147 (9,6 %) har **oliefyr** – den ottendehøjeste elvarmeandel og den fjerdehøjeste olieandel af de syvoghalvfjerds byer, mod 5,0 % og 5,1 % på landsplan. 2.709 huse har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+Danmarks Statistik registrerer ingen beboede parcel- og rækkehuse med naturgas i Guldborgsund Kommune. 57,3 % har fjernvarme, men 2.403 huse (10,7 %) har **elvarme** og 2.147 (9,6 %) har **oliefyr** – den ottendehøjeste elvarmeandel og den fjerdehøjeste olieandel af de nioghalvfjerds byer, mod 5,0 % og 5,1 % på landsplan. 2.709 huse har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Guldborgsund Kommune mod hele landet. Fjernvarme 57,3 % mod 54,5 %; Naturgas 0,0 % mod 17,0 %; Oliefyr 9,6 % mod 5,1 %; Varmepumpe 12,1 % mod 12,6 %; Centralvarme, anden kilde 7,5 % mod 5,2 %; Elvarme 10,7 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-nykoebing-falster.svg)
 

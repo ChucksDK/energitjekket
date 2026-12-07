@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Holstebro: fire ud af fem huse i Holstebro Kommune ha
 
 ## Fjernvarme i fire ud af fem huse i Holstebro
 
-16.354 af de 20.576 beboede parcel- og rækkehuse i Holstebro Kommune (79,5 %) har fjernvarme – den tiendehøjeste andel af de syvoghalvfjerds byer. Kun 208 (1,0 %) har naturgas, mens 1.028 (5,0 %) stadig har oliefyr og 1.388 (6,7 %) varmepumpe, mod 12,6 % på landsplan. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Holstebro Kommune: varmeforsyning (læst 16/11 2026)](https://www.holstebro.dk/borger/bolig-og-byggeri/boligejer/el-og-varme/varme))
+16.354 af de 20.576 beboede parcel- og rækkehuse i Holstebro Kommune (79,5 %) har fjernvarme – den tiendehøjeste andel af de nioghalvfjerds byer. Kun 208 (1,0 %) har naturgas, mens 1.028 (5,0 %) stadig har oliefyr og 1.388 (6,7 %) varmepumpe, mod 12,6 % på landsplan. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Holstebro Kommune: varmeforsyning (læst 16/11 2026)](https://www.holstebro.dk/borger/bolig-og-byggeri/boligejer/el-og-varme/varme))
 
 ![Søjlediagram: opvarmning af huse i Holstebro Kommune mod hele landet. Fjernvarme 79,5 % mod 54,5 %; Naturgas 1,0 % mod 17,0 %; Oliefyr 5,0 % mod 5,1 %; Varmepumpe 6,7 % mod 12,6 %; Centralvarme, anden kilde 4,8 % mod 5,2 %; Elvarme 2,7 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-holstebro.svg)
 

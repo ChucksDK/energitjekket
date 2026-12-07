@@ -3050,3 +3050,88 @@ CONTACTS["nyborg"] = {
   "sol": [("Nyborg Kommune, Teknik og Miljø (byggesag)", "63 33 70 65 · byggesag@nyborg.dk", "nyb_bygg")],
   "vp": [("Nyborg Forsyning & Service", "63 31 50 00 · nfs@nfs.as", "nyb_nfs")],
 }
+
+# ---------- daglig by-rutine 7. dec. 2026: Ikast (Ikast-Brande Kommune, vp_page True) og Lillerød (Allerød Kommune, vp_page True) ----------
+S.update({
+ "ikb_bygg": ("Ikast-Brande Kommune: Skal du bygge eller lave om – gebyr og servicemål (læst 7/12 2026)", "https://ikast-brande.dk/borger/teknik-og-miljoe/bolig-og-byggeri/skal-du-bygge-nyt-eller-lave-om"),
+ "ikb_kp": ("Ikast-Brande Kommune: Kommuneplan 2025 – Hvad betyder planen for dig (læst 7/12 2026)", "https://ikast-brande.dk/kommuneplan2025/om-planen/hvad-betyder-planen-for-dig"),
+ "ikb_ens": ("Energistyrelsen: Sådan opstiller du solceller på tage (læst 7/12 2026)", "https://ens.dk/energikilder/solenergi/saadan-opstiller-du-solceller-paa-tage"),
+ "ikb_ei": ("Energi Ikast: Fjernvarme – forsyningsområde og priser (læst 7/12 2026)", "https://energi-ikast.dk/fjernvarme/"),
+ "ikb_fakta": ("Energi Ikast: Fakta om din fjernvarme (læst 7/12 2026)", "https://energi-ikast.dk/fjernvarme/fakta/"),
+ "ikb_takst": ("Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2026 (PDF, læst 7/12 2026)", "https://energi-ikast.dk/wp-content/uploads/2026/01/Takstblad.-Varmeforbrug-1.-januar-2026-Ikast-Bording.pdf"),
+ "ikb_takst27": ("Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2027 (PDF, læst 7/12 2026)", "https://energi-ikast.dk/wp-content/uploads/2026/10/Takstblad.-Varmeforbrug-1.-januar-2027-Ikast-Bording.pdf"),
+ "ikb_til": ("Energi Ikast Varme: Takstblad fjernvarme, tilslutningsbidrag Ikast–Bording–Engesvang, 1. januar 2026 (PDF, læst 7/12 2026)", "https://energi-ikast.dk/wp-content/uploads/2026/01/Varme-Tilslutningsbidrag-Ikast-Bording-Engesvang-2026.pdf"),
+ "all_sol": ("Allerød Kommune: Regler og lovgivning om solceller (læst 7/12 2026)", "https://alleroed.dk/kommunen/klimaindsatser/groen-elforsyning/solcelleportalen/regler-og-lovgivning-om-solceller"),
+ "all_gebyr": ("Allerød Kommune: Byggesagsgebyr (læst 7/12 2026)", "https://alleroed.dk/borger/byggeri/byggesagsgebyr"),
+ "all_tider": ("Allerød Kommune: Sagsbehandlingstider og servicemål for byggesager (læst 7/12 2026)", "https://alleroed.dk/borger/byggeri/byggesagstider"),
+ "all_fjv": ("Allerød Kommune: Fjernvarme og kollektive løsninger (læst 7/12 2026)", "https://alleroed.dk/kommunen/klimaindsatser/groen-varme/fjernvarme-og-kollektive-loesninger"),
+ "all_sags": ("Sagsvagt: Allerød Økonomiudvalg 10/11 2026 – Status og proces for varmeplanlægningen (læst 7/12 2026)", "https://sagsvagt.dk/sag/alleroed-2026-11-10-oekonomiudvalget-9.html"),
+ "all_gas": ("Allerød Kommune: Olie- og naturgasfyr – hvad gælder? (læst 7/12 2026)", "https://alleroed.dk/borger/bolig-forsyning-og-udearealer/varme-og-energi/olie-og-naturgasfyr-udfases"),
+})
+CITIES["ikast"] = {
+  "name": "Ikast", "kommune": "Ikast-Brande Kommune", "updated": ("7. december 2026", "2026-12-07"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Ikast-Brande",
+  "vp_title": "Varmepumpe Ikast: luft til vand og pris | Energitjekket",
+  "fv_title": "Fjernvarme eller varmepumpe i Ikast? 2026 | Energitjekket",
+  "sol_intro": "Solceller i Ikast: kommunens side om at bygge eller lave om nævner ikke solceller særskilt, men bygningsreglementet og lokalplanen gælder, og byggesager er gebyrfrie i Ikast-Brande Kommune. Kommunen sigter mod en afgørelse på 20 arbejdsdage. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Byggesager er gebyrfrie:</strong> kommunen skriver, at alle afgørelser efter byggeloven er gebyrfrie, herunder byggetilladelser og nedrivningstilladelser. Du søger via Byg og Miljø.", ["ikb_bygg"]),
+    ("<strong>Servicemål:</strong> kommunen tilbyder et indledende møde senest 5 arbejdsdage efter din henvendelse og sigter mod at behandle en byggetilladelse inden for 20 arbejdsdage efter, at den har alle oplysninger. I sager med høring eller dispensation forventes tilladelsen 10 arbejdsdage efter, at dispensationen foreligger.", ["ikb_bygg"]),
+    ("<strong>Lokalplan eller kommuneplanramme:</strong> kommunen skriver, at hvis din ejendom er omfattet af en lokalplan, er det lokalplanens bestemmelser, der gælder. Er den ikke det, er det kommuneplanens rammer, som kommunen bruger som administrationsgrundlag i byggesager. Energistyrelsen skriver, at solceller kan kræve dispensation, hvis de ikke stemmer med lokalplanens bestemmelser om tagmateriale.", ["ikb_bygg", "ikb_kp", "ikb_ens"]),
+    ("<strong>BBR og svarfrist:</strong> som ejer skal du sikre, at BBR er korrekt, også når du ikke skal søge om tilladelse. Energistyrelsen skriver, at myndighederne som udgangspunkt har tre måneder til solcelleanlæg på tage, og at en tilladelse til et tagmonteret anlæg på højst 100 kW betragtes som givet, hvis du ikke har fået svar inden for en måned.", ["ikb_bygg", "ikb_ens"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Ikast?", "Kommunens side om at bygge eller lave om nævner ikke solceller særskilt, så kontakt byggeafdelingen, hvis du er i tvivl. Alt byggeri skal overholde bygningsreglementet, og lokalplan eller byplanvedtægt kan stille krav til tagmateriale. Energistyrelsen anbefaler altid at kontakte kommunen, før du sætter solceller op.", ["ikb_bygg", "ikb_ens"]),
+    ("Hvad koster en byggesag i Ikast-Brande Kommune?", "Ingenting i gebyr. Kommunen skriver, at byggesager i Ikast-Brande Kommune er gebyrfrie, og det gælder alle afgørelser efter byggeloven, fx byggetilladelser og nedrivningstilladelser.", ["ikb_bygg"]),
+    ("Hvor lang tid tager en byggesag i Ikast-Brande Kommune?", "Kommunens mål er en byggetilladelse inden for 20 arbejdsdage, efter at alle oplysninger er modtaget. Kræver sagen høring eller dispensation, forventes tilladelsen 10 arbejdsdage efter, at den gældende dispensation foreligger.", ["ikb_bygg"]),
+  ],
+  "vp_intro": "Varmepumpe i Ikast: 66 % af parcel- og rækkehusene i Ikast-Brande Kommune har fjernvarme, og 13 % har varmepumpe. Energi Ikast Varme forsyner Ikast med varme, der hovedsagelig kommer fra Herningværket. Her er status, og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 66 % af de beboede parcel- og rækkehuse i Ikast-Brande Kommune fjernvarme og 13 % varmepumpe, mens 6 % fyrer med naturgas, 4 % har oliefyr og 4 % elvarme. Tallene gælder hele kommunen, ikke kun Ikast.", ["dst_bol102"]),
+    ("<strong>Forsyningsområde:</strong> Energi Ikast forsyner Ikast, Tulstrup, Isenvad, Bording og Engesvang-Moselund. Vil du have fjernvarme, kontakter du en autoriseret vvs-installatør, der tager dialogen med selskabet.", ["ikb_ei"]),
+    ("<strong>Varmekilde i Ikast:</strong> selskabet skriver, at en stor del af fjernvarmen i Ikast kommer fra Herningværket via en 15 km lang transmissionsledning, og at omkring 90 % af den varme, selskabet leverer, kan kaldes grøn.", ["ikb_fakta"]),
+    ("<strong>Tilslutning:</strong> selskabets takstblad for 2026 har et tilslutningsbidrag til et parcelhus på 18.125 kr. inkl. moms med de første 15 meter stikledning, og hver ekstra meter koster 1.000 kr. inkl. moms. Samme bidrag står i takstbladet for 2027.", ["ikb_til"]),
+    ("<strong>Pris pr. MWh i 2027:</strong> selskabets takstblad for Ikast/Bording pr. 1. januar 2027 har en pris på 573,75 kr. pr. MWh inkl. moms mod 596,25 kr. i takstbladet for 2026. Arealafgiften er uændret 25 kr. pr. m² og abonnementet 875 kr. om året.", ["ikb_takst", "ikb_takst27"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Ikast?", "Ikast ligger i Energi Ikasts forsyningsområde. Selskabet afgør, om din adresse kan tilsluttes, så bed en vvs-installatør om at kontakte Energi Ikast, eller ring til selskabet.", ["ikb_ei"]),
+    ("Hvad koster det at få fjernvarme i Ikast?", "Takstbladet for 2026 har et tilslutningsbidrag til et parcelhus på 18.125 kr. inkl. moms med de første 15 meter stikledning, og yderligere meter koster 1.000 kr. inkl. moms. Dertil kommer husinstallationen og selskabets løbende forbrugsafgifter.", ["ikb_til"]),
+  ],
+}
+CONTACTS["ikast"] = {
+  "sol": [("Ikast-Brande Kommune, Teknik og Miljø (Plan og Udvikling)", "99 60 33 50 · teknikogmiljoomraade@ikast-brande.dk", "ikb_bygg")],
+  "vp": [("Energi Ikast", "96 60 00 33 · info@energi-ikast.dk", "ikb_ei")],
+}
+CITIES["lilleroed"] = {
+  "name": "Lillerød", "kommune": "Allerød Kommune", "updated": ("7. december 2026", "2026-12-07"),
+  "vp_page": True, "price_area": "DK2",
+  "vp_title": "Varmepumpe Lillerød: luft til vand og pris | Energitjekket",
+  "fv_title": "Fjernvarme eller varmepumpe i Lillerød? 2026 | Energitjekket",
+  "sol_intro": "Solceller i Lillerød: Allerød Kommune kræver som udgangspunkt ikke tilladelse til solceller, der ligger plant på taget, men flade tage har en højdegrænse, og lokalplanen kan stille krav. Byggesager koster 1.137 kr. i timen i 2026. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Som udgangspunkt ingen tilladelse</strong> til solceller, der ligger plant på taget. Kommunen skriver, at der kræves byggetilladelse, hvis byggeretten i bygningsreglementet ikke overholdes, og at lokalplaner, byplanvedtægter og tinglyste deklarationer kan stille krav til placering og udseende.", ["all_sol"]),
+    ("<strong>Terræn:</strong> et fritstående anlæg på terræn kræver byggetilladelse og vurderes konkret, fordi der ikke findes en byggeret til dem. Ansøgningen sendes via Byg og Miljø eller til kommunens Plan og Byg.", ["all_sol"]),
+    ("<strong>Lokalplan og dispensation:</strong> et solcelleanlæg kan have en størrelse og udformning, så det efter lokalplanens bestemmelser skal betragtes som en del af tagmaterialet. Kræver projektet dispensation, skal du vedlægge en begrundet dispensationsansøgning og gerne angive, hvilken bestemmelse du søger fra. Kommunen nævner også, at solceller på bevaringsværdige bygninger kan kræve dispensation fra en lokalplan.", ["all_sol"]),
+    ("<strong>Gebyr og tid:</strong> timeprisen er 1.137 kr. fra 1. januar 2026, og gebyret opkræves i to rater. Målet er i gennemsnit 70 kalenderdage fra sagen er fuldt oplyst, men dispensation, høring eller tilladelser efter anden lovgivning lægger typisk 2-3 måneder oveni.", ["all_gebyr", "all_tider"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge tilladelse til solceller på taget i Lillerød?", "Som udgangspunkt ikke, hvis anlægget ligger plant på taget, men byggetilladelse kræves, hvis byggeretten i bygningsreglementet ikke overholdes, og et fritstående anlæg på terræn kræver altid byggetilladelse. Lokalplan, byplanvedtægt eller deklaration kan også stille krav, så spørg Plan og Byg, hvis du er i tvivl.", ["all_sol"]),
+    ("Hvad koster en byggesag i Allerød Kommune?", "Timeprisen er 1.137 kr. for 2026, og gebyret dækker sagsbehandlingen også ved afslag og tilbagetrukne ansøgninger. Det opkræves i to rater: fra sagen påbegyndes til afgørelsen, og fra afgørelsen til sagens afslutning.", ["all_gebyr"]),
+    ("Hvor lang tid tager en byggesag i Allerød Kommune?", "Kommunens målsætning er i gennemsnit 10 uger (70 kalenderdage) fra sagen er fuldt oplyst, bl.a. for enfamiliehuse. Kræver sagen dispensation, helhedsvurdering, anden tilladelse eller høring, skal du typisk regne med 2-3 måneder ekstra.", ["all_tider"]),
+  ],
+  "vp_intro": "Varmepumpe i Lillerød: 60 % af parcel- og rækkehusene i Allerød Kommune fyrer med naturgas, 21 % har varmepumpe, og kun 12 % har fjernvarme. Norfors forventes tidligst at fremlægge et fjernvarmeprojekt for Lillerød og Blovstrød i 2028. Her er status, og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 60 % af de beboede parcel- og rækkehuse i Allerød Kommune naturgas, 21 % varmepumpe og 12 % fjernvarme, mens 4 % har elvarme og 2 % oliefyr. Tallene gælder hele kommunen, ikke kun Lillerød.", ["dst_bol102"]),
+    ("<strong>Projekt for 5.100 ejendomme:</strong> kommunen skriver, at Norfors aktuelt planlægger at fremsende et projektforslag for fjernvarme i Lillerød og Blovstrød medio 2028. Byrådet godkendte tidsplanen 25. juni 2026, og Økonomiudvalget drøftede 10. november 2026, om varmeplanen skal revideres uden at vente på Norfors.", ["all_sags"]),
+    ("<strong>Ingen tilslutningspligt:</strong> kommunen skriver, at der ikke længere er tilslutningspligt til fjernvarme, så udbygning afhænger af frivillig tilslutning. Der pågår afgrænsede projekter i bl.a. Lynge-Uggeløse, Brødeskov Kaserne og Teglværkskvarteret.", ["all_sags"]),
+    ("<strong>Gas og olie:</strong> nye oliefyr må ikke installeres siden 2016, og regeringens mål er, at naturgasfyr er udfaset i 2035, men der er ikke lovgivning på området, så naturgasfyr er fortsat lovlige.", ["all_gas"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Lillerød?", "Kun enkelte afgrænsede projekter er i gang i kommunen. For Lillerød og Blovstrød skriver kommunen, at Norfors tidligst fremsender et projektforslag medio 2028, og et projekt kan først derefter etableres. Spørg kommunen om status for din adresse.", ["all_sags"]),
+    ("Skal jeg vente på fjernvarme, før jeg skifter gasfyret i Lillerød?", "Kommunen skriver, at Norfors tidligst fremlægger et projektforslag i 2028, og at borgere, der i mellemtiden vælger en individuel varmepumpe, kan reducere tilslutningsgrundlaget for et senere projekt. Er gasfyret slidt, er en varmepumpe derfor et realistisk valg nu.", ["all_sags"]),
+  ],
+}
+CONTACTS["lilleroed"] = {
+  "sol": [("Allerød Kommune, Plan og Byg", "48 10 08 17 · planogbyg@alleroed.dk", "all_sol")],
+  "vp": [("Allerød Kommune (varmeplan og fjernvarme)", "48 10 01 00 · kommunen@alleroed.dk", "all_fjv")],
+}

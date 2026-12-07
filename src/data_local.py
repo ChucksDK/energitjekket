@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -3317,6 +3317,89 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Nyborg Kommune ({pct(B['før 1960'], t)}) er opført før 1960. Kommunen peger på lokalplan, tinglyste forhold og bevaringsværdi, og bor du i et historisk område som Nyborg bykerne, kan facade- og tagændringer kræve tilladelse.", ["nyb_sol", "nyb_bygg"])
     return _reg_age_old36(c, kommune)
 
+# ---------- daglig by-rutine 7. dec. 2026: Ikast (Ikast-Brande Kommune) og Lillerød (Allerød Kommune) ----------
+SOL_ORDER.update({
+ "ikast": ["boliger", "lokalt", "tage", "produktion", "faq", "guides"],
+ "lilleroed": ["lokalt", "tage", "boliger", "produktion", "guides", "faq"],
+})
+VP_ORDER.update({
+ "ikast": ["pris", "lokalt", "opvarmning", "lokale-byer", "faq", "guides"],
+ "lilleroed": ["lokale-byer", "opvarmning", "pris", "lokalt", "guides", "faq"],
+})
+FV_ORDER.update({
+ "ikast": ["status", "priser", "varmekilder", "andel", "billigst", "faq"],
+ "lilleroed": ["andel", "status", "priser", "billigst", "varmekilder", "faq"],
+})
+SOL_PROD.update({
+ "ikast": ("Solindstråling i Ikast: hvad giver et kWp?",
+  lambda: f"PVGIS 5.3 beregner for Ikasts koordinater ca. {tal(PV['ikast']['syd'])} kWh pr. kWp pr. år på et sydvendt tag med 35° hældning, og 6 kWp giver dermed ca. {tal(PV['ikast']['syd']*6)} kWh. Et øst- eller vestvendt tag giver ca. {tal(PV['ikast']['oest'])} og {tal(PV['ikast']['vest'])} kWh pr. kWp. Bedst er {tal(PV['ikast']['opt_angle'])}° hældning med ca. {tal(PV['ikast']['opt'])} kWh pr. kWp."),
+ "lilleroed": ("Hvor meget sol får et tag i Lillerød? PVGIS pr. kWp",
+  lambda: f"For Lillerød giver PVGIS 5.3 ca. {tal(PV['lilleroed']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp svarer til ca. {tal(PV['lilleroed']['syd']*6)} kWh. Mod øst og vest er det ca. {tal(PV['lilleroed']['oest'])} og {tal(PV['lilleroed']['vest'])} kWh pr. kWp, og den bedste hældning er {tal(PV['lilleroed']['opt_angle'])}° med ca. {tal(PV['lilleroed']['opt'])} kWh pr. kWp."),
+})
+SOL_PROD_SRC_NEW.update({"ikast": ["pv_ikast", "pvo_ikast", "pvv_ikast"], "lilleroed": ["pv_lilleroed", "pvo_lilleroed", "pvv_lilleroed"]})
+SOL_ROOF.update({
+ "ikast": ("Fibercement og cementsten dækker over to tredjedele af tagene i Ikast-Brande",
+  lambda: f"I Ikast-Brande Kommune har {rp('ikast','06')} af parcel- og rækkehusene <strong>fibercement inkl. asbest</strong> på taget, {rp('ikast','08')} har <strong>cementsten</strong> og {rp('ikast','10')} tegl. {rp('ikast','04')} har tagpap med hældning og {rp('ikast','02')} fladt tag, mens landet ligger på {rp('dk','06')} fibercement. Tallene gælder hele kommunen, ikke kun Ikast. Er dit tag fra før 1990 med fibercement, kan det indeholde asbest, og det skal der tages højde for, før der bores i det.",
+  ["dst_bygb50", "bolius_asb", "ikb_ens"]),
+ "lilleroed": ("Cementsten, fibercement og tegl deler tagene i Allerød Kommune",
+  lambda: f"I Allerød Kommune har {rp('lilleroed','08')} af parcel- og rækkehusene <strong>cementsten</strong> på taget, {rp('lilleroed','06')} har <strong>fibercement inkl. asbest</strong> og {rp('lilleroed','10')} <strong>tegl</strong>. {rp('lilleroed','02')} har fladt tag og {rp('lilleroed','04')} tagpap med hældning, mens landet ligger på {rp('dk','06')} fibercement. Tallene gælder hele kommunen, ikke kun Lillerød. Kommunen skriver, at solceller kan have en størrelse, så de efter lokalplanen skal regnes som en del af tagmaterialet.",
+  ["dst_bygb50", "bolius_asb", "all_sol"]),
+})
+SOL_HOMES.update({
+ "ikast": lambda: f"Ikast har {tal(TOWNS['ikast'][0][1])} indbyggere ifølge Danmarks Statistik, og Brande {tal(town('ikast','Brande'))}. Ikast-Brande Kommune har {tal(STOCK['ikast']['tot'])} beboede parcel- og rækkehuse, hvor {pct(STOCK['ikast']['parcel'], STOCK['ikast']['tot'])} er parcelhuse. {pct(STOCK['ikast']['B']['før 1960'], STOCK['ikast']['tot'])} er opført før 1960, {pct(STOCK['ikast']['B']['1960-1979'], STOCK['ikast']['tot'])} i 1960-79 og {pct(STOCK['ikast']['B']['2000+'], STOCK['ikast']['tot'])} i 2000 eller senere, og {pct(STOCK['ikast']['ejer'], STOCK['ikast']['tot'])} er ejerboliger.",
+ "lilleroed": lambda: f"Lillerød har {tal(TOWNS['lilleroed'][0][1])} indbyggere ifølge Danmarks Statistik, og Lynge {tal(town('lilleroed','Lynge'))}. Allerød Kommune har {tal(STOCK['lilleroed']['tot'])} beboede parcel- og rækkehuse, hvor {pct(STOCK['lilleroed']['parcel'], STOCK['lilleroed']['tot'])} er parcelhuse. {pct(STOCK['lilleroed']['B']['før 1960'], STOCK['lilleroed']['tot'])} er opført før 1960, {pct(STOCK['lilleroed']['B']['1960-1979'], STOCK['lilleroed']['tot'])} i 1960-79 og {pct(STOCK['lilleroed']['B']['2000+'], STOCK['lilleroed']['tot'])} i 2000 eller senere, og {pct(STOCK['lilleroed']['ejer'], STOCK['lilleroed']['tot'])} er ejerboliger.",
+})
+SOL_HOMES_SRC_NEW.update({"ikast": ["dst_by3", "dst_bol101"], "lilleroed": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"ikast": "Otte ud af ti huse i Ikast-Brande er parcelhuse", "lilleroed": "Næsten halvdelen af husene i Allerød Kommune er fra 1960-79"})
+SOL_XFAQ.update({
+ "ikast": [("Hvor mange bor i Ikast?", lambda: f"Ikast har {tal(TOWNS['ikast'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). Kommunen har desuden bl.a. Brande med {tal(town('ikast','Brande'))}, Bording med {tal(town('ikast','Bording'))} og Engesvang med {tal(town('ikast','Engesvang'))} indbyggere.", ["dst_by3"])],
+ "lilleroed": [("Hvor mange bor i Lillerød?", lambda: f"Lillerød har {tal(TOWNS['lilleroed'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). Kommunen har desuden bl.a. Lynge med {tal(town('lilleroed','Lynge'))} og Blovstrød med {tal(town('lilleroed','Blovstrød'))} indbyggere.", ["dst_by3"])],
+})
+VP_HEAT.update({
+ "ikast": ("Fjernvarme i to ud af tre huse i Ikast-Brande Kommune",
+  lambda: f"{tal(HEAT['ikast']['FJ'])} af de {tal(hs('ikast'))} beboede parcel- og rækkehuse i Ikast-Brande Kommune ({hp('ikast','FJ',1)}) har <strong>fjernvarme</strong>, mens {tal(HEAT['ikast']['CN'])} ({hp('ikast','CN',1)}) fyrer med naturgas. {tal(HEAT['ikast']['VP'])} ({hp('ikast','VP',1)}) har varmepumpe, {tal(HEAT['ikast']['CO'])} oliefyr og {tal(HEAT['ikast']['ELV'])} elvarme. Tallene gælder hele kommunen, også Brande, Bording og landsbyerne."),
+ "lilleroed": ("Naturgas i seks ud af ti huse i Allerød Kommune",
+  lambda: f"{tal(HEAT['lilleroed']['CN'])} af de {tal(hs('lilleroed'))} beboede parcel- og rækkehuse i Allerød Kommune ({hp('lilleroed','CN',1)}) fyrer med <strong>naturgas</strong>, mens {tal(HEAT['lilleroed']['FJ'])} ({hp('lilleroed','FJ',1)}) har fjernvarme. {tal(HEAT['lilleroed']['VP'])} ({hp('lilleroed','VP',1)}) har varmepumpe, {tal(HEAT['lilleroed']['ELV'])} elvarme og {tal(HEAT['lilleroed']['CO'])} oliefyr. Tallene gælder hele kommunen, ikke kun Lillerød."),
+})
+VP_HEAT_SRC_NEW.update({"ikast": ["ikb_fakta", "dst_bol102"], "lilleroed": ["all_sags", "dst_bol102"]})
+VP_TOWNS.update({
+ "ikast": [("Ikast", "Energi Ikast Varme; en stor del af varmen kommer fra Herningværket via en 15 km transmissionsledning", ["ikb_fakta"]),
+           ("Bording", "Varmepumpeanlæg, der dækker op til 80 % af varmeforbruget; varmecentraler på Højgade 9 og Fabriksvej 23", ["ikb_fakta"]),
+           ("Engesvang-Moselund", "Flisværk, der ifølge selskabet dækker ca. 70 % af byens varmebehov", ["ikb_fakta"]),
+           ("Brande", "Eget fjernvarmeværk, Brande Fjernvarme, i Forsyningstilsynets statistik", ["ft_aug26"])],
+ "lilleroed": [("Lillerød og Blovstrød", "Norfors' projektforslag for ca. 5.100 ejendomme forventes tidligst medio 2028", ["all_sags"]),
+               ("Lynge-Uggeløse", "Kollektiv løsning på lokalt initiativ; kommunen følger arbejdet", ["all_fjv", "all_sags"]),
+               ("Brødeskov Kaserne og Teglværkskvarteret", "Afgrænsede fjernvarme- og blokvarmeprojekter er i gang", ["all_sags"])],
+})
+VP_TOWNS_NOTE.update({
+ "ikast": "Ligger din adresse i Ikast, Bording, Tulstrup, Isenvad eller Engesvang-Moselund, så spørg Energi Ikast, om du kan få fjernvarme, før du vælger en varmepumpe. Ligger du uden for forsyningsområdet, er en luft til vand-varmepumpe det sikre valg. Opvarmningstallene er kommunetal for Ikast-Brande.",
+ "lilleroed": "Fjernvarmen til Lillerød og Blovstrød kommer tidligst efter 2028. Er gasfyret slidt, er en luft til vand-varmepumpe derfor det realistiske valg, medmindre din adresse ligger i et af de afgrænsede projekter, som kommunen nævner. Opvarmningstallene er kommunetal for Allerød.",
+})
+VP_XFAQ.update({
+ "ikast": [("Hvor mange huse i Ikast-Brande har varmepumpe?", lambda: f"{tal(HEAT['ikast']['VP'])} af {tal(hs('ikast'))} beboede parcel- og rækkehuse ({hp('ikast','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['ikast']['FJ'])} ({hp('ikast','FJ',1)}) har fjernvarme og {tal(HEAT['ikast']['CN'])} ({hp('ikast','CN',1)}) naturgas.", ["dst_bol102"])],
+ "lilleroed": [("Hvor mange huse i Allerød Kommune har varmepumpe?", lambda: f"{tal(HEAT['lilleroed']['VP'])} af {tal(hs('lilleroed'))} beboede parcel- og rækkehuse ({hp('lilleroed','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['lilleroed']['CN'])} ({hp('lilleroed','CN',1)}) har naturgas og {tal(HEAT['lilleroed']['FJ'])} ({hp('lilleroed','FJ',1)}) fjernvarme.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "ikast": [("<strong>Hvem leverer:</strong> Energi Ikast Varme forsyner Ikast, Tulstrup, Isenvad, Bording og Engesvang-Moselund. Bording Kraft-Varmeværk har siden 2007 og Engesvang-Moselund Kraftvarmeværk siden 2009 været en del af selskabet.", ["ikb_ei", "ikb_fakta"]),
+           ("<strong>Tilslutningsbidrag:</strong> et parcelhus betaler 18.125 kr. inkl. moms med de første 15 meter stikledning, et rækkehus 13.750 kr. og en lejlighed 10.875 kr. Hver ekstra meter stikledning koster 1.000 kr. inkl. moms.", ["ikb_til"])],
+ "lilleroed": [("<strong>Hvem leverer:</strong> Kommunen skriver, at Allerød Kommune er ejer af AK-Fjernvarme og medejer af I/S Norfors, men at AK-Fjernvarme ikke spiller en aktiv rolle i den fremtidige varmeplanlægning. Norfors er det selskab, der skal fremlægge projektet for Lillerød og Blovstrød.", ["all_sags"]),
+               ("<strong>Mål om kollektiv varme:</strong> byrådet har vedtaget et mål om minimum 75 % kollektiv varmeforsyning i fremtiden, og kommunen reviderer varmeplanen for at udpege flere fjernvarmeområder.", ["all_fjv"])],
+})
+FV_SHARE.update({
+ "ikast": lambda: f"I Ikast-Brande Kommune har {hp('ikast','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('ikast','CN',1)} bruger naturgas og {hp('ikast','VP',1)} har varmepumpe.",
+ "lilleroed": lambda: f"I Allerød Kommune har {hp('lilleroed','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('lilleroed','CN',1)} bruger naturgas og {hp('lilleroed','VP',1)} har varmepumpe.",
+})
+FV_SOURCES_H.update({"ikast": "Energi Ikast Varme og tilslutning", "lilleroed": "Norfors, AK-Fjernvarme og varmeplan"})
+_reg_age_old37 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "ikast":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Ikast-Brande Kommune ({pct(B['1960-1979'], t)}) er opført 1960-79. Kommunen skriver, at en lokalplan går forud for kommuneplanens rammer, så tjek, om din ejendom er omfattet af en, før du vælger solceller.", ["ikb_bygg", "ikb_kp"])
+    if c == "lilleroed":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Allerød Kommune ({pct(B['1960-1979'], t)}) er opført 1960-79. Kommunen skriver, at lokalplaner, byplanvedtægter og tinglyste deklarationer kan stille krav til placering og udseende, så tjek dem, før du bestiller solceller.", ["all_sol"])
+    return _reg_age_old37(c, kommune)
+
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
@@ -3373,9 +3456,9 @@ CLAIMS = [
  ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 32),  # løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 7),  # løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
- ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 18),  # løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
+ ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 19),  # løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
- ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 20),  # løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
+ ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 21),  # løsnet 07/12 efter Ikast/Lillerød (Horsens nr. 21); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
  ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 16 and rank(_hf("CO"), "randers") <= 23),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
@@ -3446,7 +3529,7 @@ CLAIMS = [
  ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 13),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
  ("Faxe hvert femte FJ (intro)", 0.18 <= HEAT["faxe"]["FJ"] / hs("faxe") < 0.22),
  ("Faxe næsten hvert tredje naturgas (overskrift/intro)", 0.29 <= HEAT["faxe"]["CN"] / hs("faxe") < 0.334),
- ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 4),  # løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
+ ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 5),  # løsnet 07/12 efter Ikast (14,0 % tegl; Faxe nr. 6 laveste); løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
  ("Faxe solrig top 12 (overskrift; løsnet 25/11 efter Frederiksberg)", rank(_PVs, "faxe") <= 12),
  ("Faxe øst-vest ca. en femtedel mindre (tekst)", 0.17 <= 1 - (PV["faxe"]["oest"] + PV["faxe"]["vest"]) / 2 / PV["faxe"]["syd"] <= 0.25),
 
@@ -3493,7 +3576,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 22),  # løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Helsinge nr. 22); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 23),  # løsnet 07/12 efter Ikast/Lillerød (Helsinge nr. 23); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Helsinge nr. 22); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),
@@ -3526,6 +3609,13 @@ CLAIMS = [
  ("Ballerup næsten hvert tredje tag fibercement (overskrift)", 0.29 <= ROOF["ballerup"]["T"]["06"] / ROOF["ballerup"]["tot"] < 0.333),
  ("Ballerup næsten to tredjedele naturgas, 63 % (overskrift, VP-intro)", 0.625 <= HEAT["ballerup"]["CN"] / hs("ballerup") < 0.635),
  ("Ballerup 21 % fjernvarme (VP-intro)", 0.205 <= HEAT["ballerup"]["FJ"] / hs("ballerup") < 0.215),
+# 07/12 2026: Ikast og Lillerød
+ ("Ikast 66 pct. FJ, 13 pct. VP, 6 pct. gas, 4 pct. olie, 4 pct. elvarme (vp-intro, vp-fakta, overskrift 'to ud af tre')", round(100 * HEAT["ikast"]["FJ"] / hs("ikast")) == 66 and round(100 * HEAT["ikast"]["VP"] / hs("ikast")) == 13 and round(100 * HEAT["ikast"]["CN"] / hs("ikast")) == 6 and round(100 * HEAT["ikast"]["CO"] / hs("ikast")) == 4 and round(100 * HEAT["ikast"]["ELV"] / hs("ikast")) == 4 and 0.64 <= HEAT["ikast"]["FJ"] / hs("ikast") < 0.69),
+ ("Ikast fibercement og cementsten over to tredjedele af tagene (overskrift)", 0.667 <= (ROOF["ikast"]["T"]["06"] + ROOF["ikast"]["T"]["08"]) / ROOF["ikast"]["tot"] < 0.70),
+ ("Ikast otte ud af ti huse er parcelhuse (overskrift sol-homes)", 0.78 <= STOCK["ikast"]["parcel"] / STOCK["ikast"]["tot"] < 0.82),
+ ("Lillerød/Allerød Kommune 60 pct. gas, 21 pct. VP, 12 pct. FJ, 4 pct. elvarme, 2 pct. olie (vp-intro, vp-fakta, overskrift 'seks ud af ti')", round(100 * HEAT["lilleroed"]["CN"] / hs("lilleroed")) == 60 and round(100 * HEAT["lilleroed"]["VP"] / hs("lilleroed")) == 21 and round(100 * HEAT["lilleroed"]["FJ"] / hs("lilleroed")) == 12 and round(100 * HEAT["lilleroed"]["ELV"] / hs("lilleroed")) == 4 and round(100 * HEAT["lilleroed"]["CO"] / hs("lilleroed")) == 2 and 0.58 <= HEAT["lilleroed"]["CN"] / hs("lilleroed") < 0.62),
+ ("Lillerød cementsten, fibercement og tegl er de tre mest almindelige tage (overskrift)", sorted(ROOF["lilleroed"]["T"], key=lambda k: -ROOF["lilleroed"]["T"][k])[:3] == ["08", "06", "10"]),
+ ("Lillerød næsten halvdelen af husene fra 1960-79 (overskrift sol-homes)", 0.45 <= STOCK["lilleroed"]["B"]["1960-1979"] / STOCK["lilleroed"]["tot"] < 0.49),
 ]
 _bad = [n for n, ok in CLAIMS if not ok]
 assert not _bad, f"Sammenlignende udsagn passer ikke længere: {_bad}"

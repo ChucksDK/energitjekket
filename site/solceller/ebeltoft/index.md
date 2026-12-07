@@ -21,7 +21,7 @@ Faktatjekket 23. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Fibercement, tegl og cementsten i Syddjurs
 
-34 % af parcel- og rækkehusene i Syddjurs Kommune har tag af **fibercement**, 26 % **tegl** og 17 % cementsten, og 3,7 % har metalplader – den femtendehøjeste andel af de syvoghalvfjerds byer. Kommunen anbefaler paneler med antirefleksbelægning, så naboer og trafikanter ikke generes af genskin, og at du får en rådgiver til at vurdere, om tagkonstruktionen kan bære vægten. Et ældre fibercementtag bør også vurderes for asbest. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Syddjurs Kommune: solceller og solvarme (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/byggeri/naar-du-vil-bygge/solceller-og-solvarme); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+34 % af parcel- og rækkehusene i Syddjurs Kommune har tag af **fibercement**, 26 % **tegl** og 17 % cementsten, og 3,7 % har metalplader – den sekstendehøjeste andel af de nioghalvfjerds byer. Kommunen anbefaler paneler med antirefleksbelægning, så naboer og trafikanter ikke generes af genskin, og at du får en rådgiver til at vurdere, om tagkonstruktionen kan bære vægten. Et ældre fibercementtag bør også vurderes for asbest. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Syddjurs Kommune: solceller og solvarme (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/byggeri/naar-du-vil-bygge/solceller-og-solvarme); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Syddjurs Kommune | Hele landet |
 |---|---|---|
@@ -33,7 +33,7 @@ Faktatjekket 23. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Solcelleproduktion på Djursland
 
-PVGIS 5.3 beregner ca. 1.044 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Ebeltoft – den trettendehøjeste værdi af de syvoghalvfjerds byer på dette site. Ved den bedste hældning på 42° bliver det ca. 1.050 kWh. Et 6 kWp-anlæg giver ca. 6.264 kWh om året, heraf ca. 840 kWh i juli og ca. 144 kWh i januar. Mod vest giver hver kWp ca. 810 kWh og mod øst ca. 792 kWh. (Kilde: [PVGIS 5.3-beregning for Ebeltoft (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1944&lon=10.6821&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Ebeltoft (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1944&lon=10.6821&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Ebeltoft (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1944&lon=10.6821&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
+PVGIS 5.3 beregner ca. 1.044 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Ebeltoft – den trettendehøjeste værdi af de nioghalvfjerds byer på dette site. Ved den bedste hældning på 42° bliver det ca. 1.050 kWh. Et 6 kWp-anlæg giver ca. 6.264 kWh om året, heraf ca. 840 kWh i juli og ca. 144 kWh i januar. Mod vest giver hver kWp ca. 810 kWh og mod øst ca. 792 kWh. (Kilde: [PVGIS 5.3-beregning for Ebeltoft (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1944&lon=10.6821&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Ebeltoft (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1944&lon=10.6821&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Ebeltoft (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1944&lon=10.6821&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -79,7 +79,7 @@ Ca. 6.264 kWh om året på et sydvendt tag med 35° hældning ifølge PVGIS 5.3.
 
 ## Mange nyere huse: boligerne i Syddjurs
 
-Syddjurs Kommune har 16.600 beboede parcel- og rækkehuse. 21 % er bygget i 2000 eller senere – den trettendehøjeste andel af de syvoghalvfjerds byer – og 34 % før 1960. 74 % bebos af ejeren. Ebeltoft har 7.437 indbyggere, Hornslet 6.446, Rønde 3.329 og Ryomgård 2.779. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+Syddjurs Kommune har 16.600 beboede parcel- og rækkehuse. 21 % er bygget i 2000 eller senere – den trettendehøjeste andel af de nioghalvfjerds byer – og 34 % før 1960. 74 % bebos af ejeren. Ebeltoft har 7.437 indbyggere, Hornslet 6.446, Rønde 3.329 og Ryomgård 2.779. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 **Største byer i Syddjurs Kommune** (indbyggere 1. januar 2026): Ebeltoft 7.437 · Hornslet 6.446 · Rønde 3.329 · Ryomgård 2.779 · Kolind 1.923 · Mørke 1.738 · Ugelbølle 1.542 · Thorsager 1.400. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

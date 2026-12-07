@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 327,
+ "antal_sider": 335,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 77 byer, fra Kolding til Nyborg.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 79 byer, fra Kolding til Lillerød.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": []
@@ -19,8 +19,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 77 byer | Energitjekket",
-   "beskrivelse": "Solceller i 77 byer fra Kolding til Nyborg: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 79 byer | Energitjekket",
+   "beskrivelse": "Solceller i 79 byer fra Kolding til Lillerød: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -54,8 +54,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 77 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 77 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 79 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 79 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -4404,6 +4404,128 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/ikast/",
+   "md_url": "https://energitjekket.dk/solceller/ikast/index.md",
+   "titel": "Solceller Ikast 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Ikast: hvad Ikast-Brande Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Ikast",
+   "kommune": "Ikast-Brande Kommune",
+   "opdateret": "2026-12-07",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Ikast-Brande Kommune: Skal du bygge eller lave om – gebyr og servicemål (læst 7/12 2026)",
+     "url": "https://ikast-brande.dk/borger/teknik-og-miljoe/bolig-og-byggeri/skal-du-bygge-nyt-eller-lave-om"
+    },
+    {
+     "titel": "Ikast-Brande Kommune: Kommuneplan 2025 – Hvad betyder planen for dig (læst 7/12 2026)",
+     "url": "https://ikast-brande.dk/kommuneplan2025/om-planen/hvad-betyder-planen-for-dig"
+    },
+    {
+     "titel": "Energistyrelsen: Sådan opstiller du solceller på tage (læst 7/12 2026)",
+     "url": "https://ens.dk/energikilder/solenergi/saadan-opstiller-du-solceller-paa-tage"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Ikast (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1388&lon=9.1577&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Ikast (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1388&lon=9.1577&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Ikast (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1388&lon=9.1577&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/lilleroed/",
+   "md_url": "https://energitjekket.dk/solceller/lilleroed/index.md",
+   "titel": "Solceller Lillerød 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Lillerød: hvad Allerød Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Lillerød",
+   "kommune": "Allerød Kommune",
+   "opdateret": "2026-12-07",
+   "kilder": [
+    {
+     "titel": "Allerød Kommune: Regler og lovgivning om solceller (læst 7/12 2026)",
+     "url": "https://alleroed.dk/kommunen/klimaindsatser/groen-elforsyning/solcelleportalen/regler-og-lovgivning-om-solceller"
+    },
+    {
+     "titel": "Allerød Kommune: Byggesagsgebyr (læst 7/12 2026)",
+     "url": "https://alleroed.dk/borger/byggeri/byggesagsgebyr"
+    },
+    {
+     "titel": "Allerød Kommune: Sagsbehandlingstider og servicemål for byggesager (læst 7/12 2026)",
+     "url": "https://alleroed.dk/borger/byggeri/byggesagstider"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Lillerød (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Lillerød (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Lillerød (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -7929,6 +8051,96 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/ikast/",
+   "md_url": "https://energitjekket.dk/varmepumpe/ikast/index.md",
+   "titel": "Varmepumpe Ikast: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Ikast: fjernvarmestatus i Ikast-Brande Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Ikast",
+   "kommune": "Ikast-Brande Kommune",
+   "opdateret": "2026-12-07",
+   "kilder": [
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energi Ikast: Fjernvarme – forsyningsområde og priser (læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/fjernvarme/"
+    },
+    {
+     "titel": "Energi Ikast: Fakta om din fjernvarme (læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/fjernvarme/fakta/"
+    },
+    {
+     "titel": "Energi Ikast Varme: Takstblad fjernvarme, tilslutningsbidrag Ikast–Bording–Engesvang, 1. januar 2026 (PDF, læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/wp-content/uploads/2026/01/Varme-Tilslutningsbidrag-Ikast-Bording-Engesvang-2026.pdf"
+    },
+    {
+     "titel": "Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2026 (PDF, læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/wp-content/uploads/2026/01/Takstblad.-Varmeforbrug-1.-januar-2026-Ikast-Bording.pdf"
+    },
+    {
+     "titel": "Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2027 (PDF, læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/wp-content/uploads/2026/10/Takstblad.-Varmeforbrug-1.-januar-2027-Ikast-Bording.pdf"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/lilleroed/",
+   "md_url": "https://energitjekket.dk/varmepumpe/lilleroed/index.md",
+   "titel": "Varmepumpe Lillerød: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Lillerød: fjernvarmestatus i Allerød Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Lillerød",
+   "kommune": "Allerød Kommune",
+   "opdateret": "2026-12-07",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Sagsvagt: Allerød Økonomiudvalg 10/11 2026 – Status og proces for varmeplanlægningen (læst 7/12 2026)",
+     "url": "https://sagsvagt.dk/sag/alleroed-2026-11-10-oekonomiudvalget-9.html"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Allerød Kommune: Olie- og naturgasfyr – hvad gælder? (læst 7/12 2026)",
+     "url": "https://alleroed.dk/borger/bolig-forsyning-og-udearealer/varme-og-energi/olie-og-naturgasfyr-udfases"
+    },
+    {
+     "titel": "Allerød Kommune: Fjernvarme og kollektive løsninger (læst 7/12 2026)",
+     "url": "https://alleroed.dk/kommunen/klimaindsatser/groen-varme/fjernvarme-og-kollektive-loesninger"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -10078,6 +10290,64 @@
     {
      "titel": "Nyborg Kommune: Kommuneplan 2025 – rammebestemmelser for boligområder (læst 6/12 2026)",
      "url": "https://kommuneplan2025.nyborg.dk/rammer/generelle-rammer/boligomraader/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/ikast/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/ikast/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Ikast-Brande Kommune: regler og tilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Ikast-Brande Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 7. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Ikast",
+   "kommune": "Ikast-Brande Kommune",
+   "opdateret": "2026-12-07",
+   "kilder": [
+    {
+     "titel": "Ikast-Brande Kommune: Skal du bygge eller lave om – gebyr og servicemål (læst 7/12 2026)",
+     "url": "https://ikast-brande.dk/borger/teknik-og-miljoe/bolig-og-byggeri/skal-du-bygge-nyt-eller-lave-om"
+    },
+    {
+     "titel": "Ikast-Brande Kommune: Kommuneplan 2025 – Hvad betyder planen for dig (læst 7/12 2026)",
+     "url": "https://ikast-brande.dk/kommuneplan2025/om-planen/hvad-betyder-planen-for-dig"
+    },
+    {
+     "titel": "Energistyrelsen: Sådan opstiller du solceller på tage (læst 7/12 2026)",
+     "url": "https://ens.dk/energikilder/solenergi/saadan-opstiller-du-solceller-paa-tage"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Allerød Kommune: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Allerød Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 7. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Lillerød",
+   "kommune": "Allerød Kommune",
+   "opdateret": "2026-12-07",
+   "kilder": [
+    {
+     "titel": "Allerød Kommune: Regler og lovgivning om solceller (læst 7/12 2026)",
+     "url": "https://alleroed.dk/kommunen/klimaindsatser/groen-elforsyning/solcelleportalen/regler-og-lovgivning-om-solceller"
+    },
+    {
+     "titel": "Allerød Kommune: Byggesagsgebyr (læst 7/12 2026)",
+     "url": "https://alleroed.dk/borger/byggeri/byggesagsgebyr"
+    },
+    {
+     "titel": "Allerød Kommune: Sagsbehandlingstider og servicemål for byggesager (læst 7/12 2026)",
+     "url": "https://alleroed.dk/borger/byggeri/byggesagstider"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -14103,6 +14373,104 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/ikast/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/ikast/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Ikast? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Ikast? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Ikast",
+   "kommune": "Ikast-Brande Kommune",
+   "opdateret": "2026-12-07",
+   "kilder": [
+    {
+     "titel": "Energi Ikast: Fjernvarme – forsyningsområde og priser (læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/fjernvarme/"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2026 (PDF, læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/wp-content/uploads/2026/01/Takstblad.-Varmeforbrug-1.-januar-2026-Ikast-Bording.pdf"
+    },
+    {
+     "titel": "Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2027 (PDF, læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/wp-content/uploads/2026/10/Takstblad.-Varmeforbrug-1.-januar-2027-Ikast-Bording.pdf"
+    },
+    {
+     "titel": "Energi Ikast: Fakta om din fjernvarme (læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/fjernvarme/fakta/"
+    },
+    {
+     "titel": "Energi Ikast Varme: Takstblad fjernvarme, tilslutningsbidrag Ikast–Bording–Engesvang, 1. januar 2026 (PDF, læst 7/12 2026)",
+     "url": "https://energi-ikast.dk/wp-content/uploads/2026/01/Varme-Tilslutningsbidrag-Ikast-Bording-Engesvang-2026.pdf"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Lillerød? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Lillerød? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Lillerød",
+   "kommune": "Allerød Kommune",
+   "opdateret": "2026-12-07",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Sagsvagt: Allerød Økonomiudvalg 10/11 2026 – Status og proces for varmeplanlægningen (læst 7/12 2026)",
+     "url": "https://sagsvagt.dk/sag/alleroed-2026-11-10-oekonomiudvalget-9.html"
+    },
+    {
+     "titel": "Allerød Kommune: Fjernvarme og kollektive løsninger (læst 7/12 2026)",
+     "url": "https://alleroed.dk/kommunen/klimaindsatser/groen-varme/fjernvarme-og-kollektive-loesninger"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Allerød Kommune: Olie- og naturgasfyr – hvad gælder? (læst 7/12 2026)",
+     "url": "https://alleroed.dk/borger/bolig-forsyning-og-udearealer/varme-og-energi/olie-og-naturgasfyr-udfases"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/pris/",
    "md_url": "https://energitjekket.dk/solceller/pris/index.md",
    "titel": "Solceller pris 2026: hvad koster et anlæg inkl. montering?",
@@ -14759,9 +15127,9 @@
    "url": "https://energitjekket.dk/elpris/",
    "md_url": "https://energitjekket.dk/elpris/index.md",
    "titel": "Elpris i dag og i morgen: timepriser DK1 og DK2 | Energitjekket",
-   "beskrivelse": "Elprisen 6. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
+   "beskrivelse": "Elprisen 7. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
    "type": "vaerktoej",
-   "opdateret": "2026-12-06",
+   "opdateret": "2026-12-07",
    "kilder": [
     {
      "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",

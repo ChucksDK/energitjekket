@@ -21,7 +21,7 @@ Faktatjekket 16. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Hvad giver solceller i Holstebro?
 
-PVGIS beregner ca. 962 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Holstebro – den femtelaveste værdi af de syvoghalvfjerds byer. Et 6 kWp-anlæg giver dermed ca. 5.772 kWh om året, heraf ca. 804 kWh i juni og kun 96 kWh i december. Vender taget mod vest, giver det ca. 762 kWh pr. kWp, mod øst ca. 751. (Kilde: [PVGIS 5.3-beregning for Holstebro (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.3601&lon=8.6161&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Holstebro (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.3601&lon=8.6161&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Holstebro (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.3601&lon=8.6161&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
+PVGIS beregner ca. 962 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Holstebro – den sjettelaveste værdi af de nioghalvfjerds byer. Et 6 kWp-anlæg giver dermed ca. 5.772 kWh om året, heraf ca. 804 kWh i juni og kun 96 kWh i december. Vender taget mod vest, giver det ca. 762 kWh pr. kWp, mod øst ca. 751. (Kilde: [PVGIS 5.3-beregning for Holstebro (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.3601&lon=8.6161&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Holstebro (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.3601&lon=8.6161&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Holstebro (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.3601&lon=8.6161&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -49,7 +49,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Mange nyere huse i Holstebro Kommune
 
-Holstebro Kommune har 20.576 beboede parcel- og rækkehuse, og 22 % af dem er bygget i 2000 eller senere – den tiendehøjeste andel af de syvoghalvfjerds byer og mod 17 % på landsplan. 75 % bebos af ejeren. Holstebro by har 37.533 indbyggere, Vinderup 3.103 og Ulfborg 2.032. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+Holstebro Kommune har 20.576 beboede parcel- og rækkehuse, og 22 % af dem er bygget i 2000 eller senere – den tiendehøjeste andel af de nioghalvfjerds byer og mod 17 % på landsplan. 75 % bebos af ejeren. Holstebro by har 37.533 indbyggere, Vinderup 3.103 og Ulfborg 2.032. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 **Største byer i Holstebro Kommune** (indbyggere 1. januar 2026): Holstebro 37.533 · Vinderup 3.103 · Ulfborg 2.032 · Tvis 1.380 · Vemb 1.224 · Nørre Felding 735 · Sevel 498 · Skave 497. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -75,7 +75,7 @@ Holstebro Kommune skriver, at du til enhver tid kan henvende dig til Teknik og M
 
 ## Fibercement og cementsten dominerer tagene i Holstebro
 
-36 % af parcel- og rækkehusene i Holstebro Kommune har **fibercement** og 27 % **cementsten**, mens kun 18 % har tegltag – den sekstendelaveste andel af de syvoghalvfjerds byer og mod 26 % på landsplan. Bølgeplader fra før 1984 kan indeholde asbest, så få taget vurderet, før der monteres solceller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+36 % af parcel- og rækkehusene i Holstebro Kommune har **fibercement** og 27 % **cementsten**, mens kun 18 % har tegltag – den syttendelaveste andel af de nioghalvfjerds byer og mod 26 % på landsplan. Bølgeplader fra før 1984 kan indeholde asbest, så få taget vurderet, før der monteres solceller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 | Tagtype | Holstebro Kommune | Hele landet |
 |---|---|---|

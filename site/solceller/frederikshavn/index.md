@@ -8,7 +8,7 @@ Solceller i Frederikshavn: på taget af dit hus kræver solceller som udgangspun
 
 ## Over fire ud af ti tage i Frederikshavn er fibercement
 
-44 % af parcel- og rækkehusene i Frederikshavn Kommune har tag af **fibercement**, den sjettehøjeste andel af de syvoghalvfjerds byer, og 26 % har **tegl**. Ifølge Bolius indeholder bølge- og kunstskiferplader fra før 1984 næsten altid asbest, så få taget vurderet, før panelerne monteres. Har dit kvarter en lokalplan eller deklaration med regler om tagmaterialer eller refleksioner, kan solcellerne kræve dispensation. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
+44 % af parcel- og rækkehusene i Frederikshavn Kommune har tag af **fibercement**, den sjettehøjeste andel af de nioghalvfjerds byer, og 26 % har **tegl**. Ifølge Bolius indeholder bølge- og kunstskiferplader fra før 1984 næsten altid asbest, så få taget vurderet, før panelerne monteres. Har dit kvarter en lokalplan eller deklaration med regler om tagmaterialer eller refleksioner, kan solcellerne kræve dispensation. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
 
 | Tagtype | Frederikshavn Kommune | Hele landet |
 |---|---|---|
@@ -61,7 +61,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Huse fra 1960'erne og 70'erne fra Frederikshavn til Skagen og Sæby
 
-38 % af de 22.478 beboede parcel- og rækkehuse i Frederikshavn Kommune er bygget i 1960-1979, den fireogtyvendehøjeste andel af de syvoghalvfjerds byer, og kun 13 % er fra 2000 eller senere. Frederikshavn by har 22.496 indbyggere, og siden gælder også Sæby (9.012), Skagen (7.250), Strandby (2.266) og Ålbæk. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+38 % af de 22.478 beboede parcel- og rækkehuse i Frederikshavn Kommune er bygget i 1960-1979, den femogtyvendehøjeste andel af de nioghalvfjerds byer, og kun 13 % er fra 2000 eller senere. Frederikshavn by har 22.496 indbyggere, og siden gælder også Sæby (9.012), Skagen (7.250), Strandby (2.266) og Ålbæk. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Frederikshavn Kommune** (indbyggere 1. januar 2026): Frederikshavn 22.496 · Sæby 9.012 · Skagen 7.250 · Strandby 2.266 · Ålbæk 1.379 · Østervrå 1.281 · Elling 1.081 · Kilden 880. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

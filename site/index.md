@@ -89,6 +89,8 @@ Solceller i
 - [Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)
 - [Hedehusene](https://energitjekket.dk/solceller/hedehusene/)
 - [Nyborg](https://energitjekket.dk/solceller/nyborg/)
+- [Ikast](https://energitjekket.dk/solceller/ikast/)
+- [Lillerød](https://energitjekket.dk/solceller/lilleroed/)
 
 Luft til vand-varmepumpe i
 
@@ -169,6 +171,8 @@ Luft til vand-varmepumpe i
 - [Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
 - [Hedehusene](https://energitjekket.dk/varmepumpe/hedehusene/)
 - [Nyborg](https://energitjekket.dk/varmepumpe/nyborg/)
+- [Ikast](https://energitjekket.dk/varmepumpe/ikast/)
+- [Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
 
 Hver byside har kommunens regler, lokale kontakter og fjernvarmestatus, med kilder.
 
@@ -330,7 +334,11 @@ Hver by har sine egne regler, fjernvarmeplaner og kontakter. Vælg din by for at
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hedehusene/fjernvarme-eller-varmepumpe/)
 - **Nyborg**Nyborg Kommune [Solceller Nyborg](https://energitjekket.dk/solceller/nyborg/)[Varmepumpe Nyborg](https://energitjekket.dk/varmepumpe/nyborg/)
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nyborg/fjernvarme-eller-varmepumpe/)
-- **Bor du et andet sted?** Indtil videre har vi lokale sider for 77 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
+- **Ikast**Ikast-Brande Kommune [Solceller Ikast](https://energitjekket.dk/solceller/ikast/)[Varmepumpe Ikast](https://energitjekket.dk/varmepumpe/ikast/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/ikast/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/ikast/fjernvarme-eller-varmepumpe/)
+- **Lillerød**Allerød Kommune [Solceller Lillerød](https://energitjekket.dk/solceller/lilleroed/)[Varmepumpe Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/)
+- **Bor du et andet sted?** Indtil videre har vi lokale sider for 79 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
 
 ## Hvem står bag?
 

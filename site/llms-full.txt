@@ -95,6 +95,8 @@ Solceller i
 - [Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)
 - [Hedehusene](https://energitjekket.dk/solceller/hedehusene/)
 - [Nyborg](https://energitjekket.dk/solceller/nyborg/)
+- [Ikast](https://energitjekket.dk/solceller/ikast/)
+- [Lillerød](https://energitjekket.dk/solceller/lilleroed/)
 
 Luft til vand-varmepumpe i
 
@@ -175,6 +177,8 @@ Luft til vand-varmepumpe i
 - [Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
 - [Hedehusene](https://energitjekket.dk/varmepumpe/hedehusene/)
 - [Nyborg](https://energitjekket.dk/varmepumpe/nyborg/)
+- [Ikast](https://energitjekket.dk/varmepumpe/ikast/)
+- [Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
 
 Hver byside har kommunens regler, lokale kontakter og fjernvarmestatus, med kilder.
 
@@ -336,7 +340,11 @@ Hver by har sine egne regler, fjernvarmeplaner og kontakter. Vælg din by for at
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hedehusene/fjernvarme-eller-varmepumpe/)
 - **Nyborg**Nyborg Kommune [Solceller Nyborg](https://energitjekket.dk/solceller/nyborg/)[Varmepumpe Nyborg](https://energitjekket.dk/varmepumpe/nyborg/)
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nyborg/fjernvarme-eller-varmepumpe/)
-- **Bor du et andet sted?** Indtil videre har vi lokale sider for 77 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
+- **Ikast**Ikast-Brande Kommune [Solceller Ikast](https://energitjekket.dk/solceller/ikast/)[Varmepumpe Ikast](https://energitjekket.dk/varmepumpe/ikast/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/ikast/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/ikast/fjernvarme-eller-varmepumpe/)
+- **Lillerød**Allerød Kommune [Solceller Lillerød](https://energitjekket.dk/solceller/lilleroed/)[Varmepumpe Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/)
+- **Bor du et andet sted?** Indtil videre har vi lokale sider for 79 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
 
 ## Hvem står bag?
 
@@ -433,6 +441,8 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Solrød Strand**](https://energitjekket.dk/solceller/solroed-strand/) Som udgangspunkt ingen tilladelse til solceller eller solfangere på det eksisterende bygningstag. Orientér dig i lokalplanen, for lokale for… [Regler og byggetilladelse](https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/)
 - [**Solceller i Hedehusene**](https://energitjekket.dk/solceller/hedehusene/) Som udgangspunkt ingen byggetilladelse til solceller på taget af et enfamilie- eller rækkehus, skriver kommunen. Bygningsreglementet og best… [Regler og byggetilladelse](https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/)
 - [**Solceller i Nyborg**](https://energitjekket.dk/solceller/nyborg/) Nogle anlæg kræver ingen tilladelse, andre gør: mindre solcelle- og solfangeranlæg kan i nogle tilfælde opsættes helt uden tilladelse. I and… [Regler og byggetilladelse](https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/)
+- [**Solceller i Ikast**](https://energitjekket.dk/solceller/ikast/) Byggesager er gebyrfrie: kommunen skriver, at alle afgørelser efter byggeloven er gebyrfrie, herunder byggetilladelser og nedrivningstillade… [Regler og byggetilladelse](https://energitjekket.dk/solceller/ikast/regler-og-byggetilladelse/)
+- [**Solceller i Lillerød**](https://energitjekket.dk/solceller/lilleroed/) Som udgangspunkt ingen tilladelse til solceller, der ligger plant på taget. Kommunen skriver, at der kræves byggetilladelse, hvis byggerette… [Regler og byggetilladelse](https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
@@ -563,6 +573,8 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 - [**Varmepumpe i Solrød Strand**](https://energitjekket.dk/varmepumpe/solroed-strand/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 44 % af de beboede parcel- og rækkehuse i Solrød Kommune fjernvarme, 37 % naturgas … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/solroed-strand/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Hedehusene**](https://energitjekket.dk/varmepumpe/hedehusene/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 76 % af de beboede parcel- og rækkehuse i Høje-Taastrup Kommune fjernvarme, 10 % na… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hedehusene/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Nyborg**](https://energitjekket.dk/varmepumpe/nyborg/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 61 % af de beboede parcel- og rækkehuse i Nyborg Kommune fjernvarme, 14 % naturgas … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nyborg/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Ikast**](https://energitjekket.dk/varmepumpe/ikast/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 66 % af de beboede parcel- og rækkehuse i Ikast-Brande Kommune fjernvarme og 13 % v… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/ikast/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Lillerød**](https://energitjekket.dk/varmepumpe/lilleroed/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 60 % af de beboede parcel- og rækkehuse i Allerød Kommune naturgas, 21 % varmepumpe… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
@@ -2025,64 +2037,19 @@ Standardværdierne er tjekket 25. oktober 2026. Resultatet er et overslag, ikke 
 
 # Elprisen i dag og i morgen
 
-URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-06 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-07 · Sprog: dansk (da-DK)
 
-> Data fra Energinet (Energi Data Service), hentet 6. december 2026 kl. 13:39. Energitjekket drives af ANGU ApS · CVR 40086560 · Opdateret 6. december 2026.
+> Data fra Energinet (Energi Data Service), hentet 6. december 2026 kl. 13:39. Energitjekket drives af ANGU ApS · CVR 40086560 · Opdateret 7. december 2026.
 
-Spotprisen og den anslåede samlede pris pr. kWh i Vest- og Østdanmark, kvarter for kvarter. Søndag 6. december 2026 er spotprisen i gennemsnit 1,92 kr. i DK1 og 1,95 kr. i DK2. Med nettarif, afgift og moms er det ca. 2,94 og 3,05 kr. pr. kWh.
+Spotprisen og den anslåede samlede pris pr. kWh i Vest- og Østdanmark, kvarter for kvarter. Mandag 7. december 2026 er spotprisen i gennemsnit 2,33 kr. i DK1 og 2,48 kr. i DK2. Med nettarif, afgift og moms er det ca. 3,46 og 3,72 kr. pr. kWh.
 
-Priserne her er fra søndag 6. december 2026. Nyere priser kommer, når siden opdateres.
+Priserne her er fra mandag 7. december 2026. Nyere priser kommer, når siden opdateres.
 
 ## Elpriser pr. prisområde
 
 ## Vestdanmark (DK1): Jylland og Fyn
 
-### I dag: søndag 6. december 2026
-
-**Spotpris, gennemsnit**
-1,92 kr.pr. kWh ekskl. moms
-
-**Anslået samlet pris, gennemsnit**
-2,94 kr.pr. kWh inkl. moms (N1)
-
-**Billigste time**
-kl. 05-062,27 kr. samlet · spot 1,61 kr.
-
-**Dyreste time**
-kl. 17-184,23 kr. samlet · spot 2,47 kr.
-
-_Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh. Vores grafik ud fra Energi Data Service._
-
-### Se alle timer 6. december 2026
-
-| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (N1) |
-|---|---|---|---|
-| kl. 00-01 | 1,71 | 1,65 til 1,75 | **2,40** |
-| kl. 01-02 | 1,73 | 1,67 til 1,79 | **2,43** |
-| kl. 02-03 | 1,68 | 1,64 til 1,73 | **2,36** |
-| kl. 03-04 | 1,61 | 1,61 til 1,62 | **2,28** |
-| kl. 04-05 | 1,61 | 1,60 til 1,63 | **2,27** |
-| kl. 05-06 | 1,61 | 1,59 til 1,62 | **2,27** |
-| kl. 06-07 | 1,60 | 1,59 til 1,61 | **2,48** |
-| kl. 07-08 | 1,63 | 1,61 til 1,68 | **2,52** |
-| kl. 08-09 | 1,70 | 1,68 til 1,73 | **2,61** |
-| kl. 09-10 | 1,77 | 1,74 til 1,82 | **2,70** |
-| kl. 10-11 | 1,77 | 1,71 til 1,84 | **2,69** |
-| kl. 11-12 | 1,82 | 1,81 til 1,82 | **2,76** |
-| kl. 12-13 | 1,82 | 1,81 til 1,83 | **2,76** |
-| kl. 13-14 | 1,84 | 1,81 til 1,90 | **2,79** |
-| kl. 14-15 | 1,89 | 1,77 til 2,05 | **2,85** |
-| kl. 15-16 | 2,14 | 1,95 til 2,33 | **3,16** |
-| kl. 16-17 | 2,31 | 2,15 til 2,44 | **3,38** |
-| kl. 17-18 | 2,47 | 2,45 til 2,51 | **4,23** |
-| kl. 18-19 | 2,44 | 2,41 til 2,48 | **4,20** |
-| kl. 19-20 | 2,38 | 2,36 til 2,42 | **4,12** |
-| kl. 20-21 | 2,36 | 2,25 til 2,45 | **4,10** |
-| kl. 21-22 | 2,16 | 2,02 til 2,30 | **3,19** |
-| kl. 22-23 | 2,07 | 1,94 til 2,20 | **3,07** |
-| kl. 23-00 | 1,90 | 1,86 til 1,98 | **2,86** |
-
-### I morgen: mandag 7. december 2026
+### I dag: mandag 7. december 2026
 
 **Spotpris, gennemsnit**
 2,33 kr.pr. kWh ekskl. moms
@@ -2127,54 +2094,11 @@ _Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh.
 | kl. 22-23 | 1,43 | 1,22 til 1,56 | **2,27** |
 | kl. 23-00 | 1,15 | 1,12 til 1,20 | **1,92** |
 
+Morgendagens priser er ikke offentliggjort endnu. De kommer normalt i løbet af eftermiddagen. Energinet anbefaler at hente dem mellem kl. 13 og 14. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
+
 ## Østdanmark (DK2): Sjælland, øerne og Bornholm
 
-### I dag: søndag 6. december 2026
-
-**Spotpris, gennemsnit**
-1,95 kr.pr. kWh ekskl. moms
-
-**Anslået samlet pris, gennemsnit**
-3,05 kr.pr. kWh inkl. moms (Radius)
-
-**Billigste time**
-kl. 03-042,30 kr. samlet · spot 1,61 kr.
-
-**Dyreste time**
-kl. 17-184,45 kr. samlet · spot 2,48 kr.
-
-_Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh. Vores grafik ud fra Energi Data Service._
-
-### Se alle timer 6. december 2026
-
-| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (Radius) |
-|---|---|---|---|
-| kl. 00-01 | 1,74 | 1,68 til 1,78 | **2,46** |
-| kl. 01-02 | 1,74 | 1,67 til 1,82 | **2,46** |
-| kl. 02-03 | 1,68 | 1,64 til 1,73 | **2,39** |
-| kl. 03-04 | 1,61 | 1,61 til 1,62 | **2,30** |
-| kl. 04-05 | 1,62 | 1,61 til 1,63 | **2,31** |
-| kl. 05-06 | 1,64 | 1,62 til 1,65 | **2,33** |
-| kl. 06-07 | 1,63 | 1,62 til 1,64 | **2,59** |
-| kl. 07-08 | 1,66 | 1,64 til 1,71 | **2,63** |
-| kl. 08-09 | 1,77 | 1,72 til 1,82 | **2,77** |
-| kl. 09-10 | 1,84 | 1,83 til 1,85 | **2,86** |
-| kl. 10-11 | 1,84 | 1,82 til 1,87 | **2,85** |
-| kl. 11-12 | 1,85 | 1,85 til 1,86 | **2,87** |
-| kl. 12-13 | 1,86 | 1,85 til 1,87 | **2,88** |
-| kl. 13-14 | 1,90 | 1,86 til 1,95 | **2,93** |
-| kl. 14-15 | 1,94 | 1,80 til 2,09 | **2,98** |
-| kl. 15-16 | 2,17 | 1,98 til 2,36 | **3,27** |
-| kl. 16-17 | 2,34 | 2,19 til 2,46 | **3,48** |
-| kl. 17-18 | 2,48 | 2,46 til 2,51 | **4,45** |
-| kl. 18-19 | 2,44 | 2,42 til 2,47 | **4,40** |
-| kl. 19-20 | 2,40 | 2,37 til 2,44 | **4,35** |
-| kl. 20-21 | 2,39 | 2,27 til 2,48 | **4,33** |
-| kl. 21-22 | 2,18 | 2,03 til 2,32 | **3,27** |
-| kl. 22-23 | 2,08 | 1,94 til 2,23 | **3,15** |
-| kl. 23-00 | 1,91 | 1,86 til 2,00 | **2,94** |
-
-### I morgen: mandag 7. december 2026
+### I dag: mandag 7. december 2026
 
 **Spotpris, gennemsnit**
 2,48 kr.pr. kWh ekskl. moms
@@ -2219,32 +2143,34 @@ _Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh.
 | kl. 22-23 | 1,40 | 1,20 til 1,53 | **2,30** |
 | kl. 23-00 | 1,08 | 0,97 til 1,20 | **1,90** |
 
+Morgendagens priser er ikke offentliggjort endnu. De kommer normalt i løbet af eftermiddagen. Energinet anbefaler at hente dem mellem kl. 13 og 14. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
+
 Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % moms. Uden elselskabets tillæg og faste abonnementer. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 
-## Samlet pris hos forskellige netselskaber 6. december 2026
+## Samlet pris hos forskellige netselskaber 7. december 2026
 
 Nettariffen afhænger af, hvilket netselskab der ejer elnettet ved din adresse. Den er lavest kl. 00-06 og højest kl. 17-21 hos alle netselskaberne i tabellen. Her er dagens anslåede samlede pris hos 6 netselskaber, hvor prisområdet er entydigt. Dit netselskab står på elregningen.
 
 | Område | Netselskab | Nettarif C ekskl. moms | Samlet pris, gns. | Billigste time | Dyreste time |
 |---|---|---|---|---|---|
-| DK1 | N1 | 0,09 til 0,79 | 2,94 | kl. 05-06: 2,27 | kl. 17-18: 4,23 |
-| DK1 | Konstant | 0,05 til 0,45 | 2,77 | kl. 05-06: 2,22 | kl. 17-18: 3,80 |
-| DK1 | TREFOR El-net | 0,04 til 0,39 | 2,74 | kl. 05-06: 2,22 | kl. 17-18: 3,73 |
-| DK1 | Vores Elnet | 0,08 til 0,69 | 2,89 | kl. 05-06: 2,26 | kl. 17-18: 4,11 |
-| DK2 | Radius | 0,11 til 0,96 | 3,05 | kl. 03-04: 2,30 | kl. 17-18: 4,45 |
-| DK2 | Cerius | 0,12 til 1,04 | 3,09 | kl. 03-04: 2,32 | kl. 17-18: 4,55 |
+| DK1 | N1 | 0,09 til 0,79 | 3,46 | kl. 23-00: 1,92 | kl. 08-09: 6,91 |
+| DK1 | Konstant | 0,05 til 0,45 | 3,29 | kl. 23-00: 1,78 | kl. 08-09: 6,77 |
+| DK1 | TREFOR El-net | 0,04 til 0,39 | 3,26 | kl. 23-00: 1,75 | kl. 08-09: 6,74 |
+| DK1 | Vores Elnet | 0,08 til 0,69 | 3,41 | kl. 23-00: 1,88 | kl. 08-09: 6,87 |
+| DK2 | Radius | 0,11 til 0,96 | 3,72 | kl. 23-00: 1,90 | kl. 08-09: 7,12 |
+| DK2 | Cerius | 0,12 til 1,04 | 3,76 | kl. 23-00: 1,93 | kl. 08-09: 7,15 |
 
 Nettarif C er tariffen for almindelige husstande på 0,4 kV-nettet. (Kilde: [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 ## Hvad er strømmen fra solceller værd i dag?
 
-Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gennem en produktionselleverandør, afregnes typisk til spotprisen minus et gebyr. (Kilde: [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)) I dag mellem kl. 10 og 16 er den anslåede samlede pris i gennemsnit **2,83 kr.** i DK1 og **2,96 kr.** i DK2, mens spotprisen er 1,88 og 1,93 kr. pr. kWh. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gennem en produktionselleverandør, afregnes typisk til spotprisen minus et gebyr. (Kilde: [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)) I dag mellem kl. 10 og 16 er den anslåede samlede pris i gennemsnit **4,01 kr.** i DK1 og **4,13 kr.** i DK2, mens spotprisen er 2,82 og 2,86 kr. pr. kWh. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 Derfor betyder egetforbruget mest for, om solceller kan betale sig. Læs [kan solceller betale sig](https://energitjekket.dk/solceller/kan-det-betale-sig/), regn på dit eget hus i [beregneren](https://energitjekket.dk/beregner/#solceller), eller [få tilbud på solceller](https://energitjekket.dk/solceller/tilbud/).
 
 ## Hvornår er strømmen billigst til varmepumpen?
 
-Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag kl. 03-06 (gns. 2,28 kr.) i DK1 og kl. 03-06 (gns. 2,32 kr.) i DK2, målt på samlet pris. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag kl. 21-00 (gns. 2,19 kr.) i DK1 og kl. 21-00 (gns. 2,21 kr.) i DK2, målt på samlet pris. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 Se [skift fra gasfyr](https://energitjekket.dk/varmepumpe/skift-gasfyr/), [skift fra oliefyr](https://energitjekket.dk/varmepumpe/skift-oliefyr/), regn på driften i [beregneren](https://energitjekket.dk/beregner/#varmepumpe), eller [få tilbud på en varmepumpe](https://energitjekket.dk/varmepumpe/tilbud/).
 
@@ -2339,6 +2265,8 @@ Vores bysider viser dagens elpris for byens prisområde.
 - Solrød Strand (DK2)[Solceller i Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)[Varmepumpe i Solrød Strand](https://energitjekket.dk/varmepumpe/solroed-strand/)
 - Hedehusene (DK2)[Solceller i Hedehusene](https://energitjekket.dk/solceller/hedehusene/)[Varmepumpe i Hedehusene](https://energitjekket.dk/varmepumpe/hedehusene/)
 - Nyborg (DK1)[Solceller i Nyborg](https://energitjekket.dk/solceller/nyborg/)[Varmepumpe i Nyborg](https://energitjekket.dk/varmepumpe/nyborg/)
+- Ikast (DK1)[Solceller i Ikast](https://energitjekket.dk/solceller/ikast/)[Varmepumpe i Ikast](https://energitjekket.dk/varmepumpe/ikast/)
+- Lillerød (DK2)[Solceller i Lillerød](https://energitjekket.dk/solceller/lilleroed/)[Varmepumpe i Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
 
 ## Ofte stillede spørgsmål om elprisen
 
@@ -2356,7 +2284,7 @@ Elafgiften er sat ned til 0,8 øre pr. kWh ekskl. moms (0,01 kr. inkl. moms) i 2
 
 ### Hvad koster 1000 kWh strøm?
 
-Med den gennemsnitlige samlede pris den 6. december 2026 koster 1000 kWh ca. 2.936 kr. i DK1 (Vestdanmark) og ca. 3.052 kr. i DK2 (Østdanmark), inkl. nettarif C, Energinets tariffer, elafgift og moms. Elselskabets tillæg og faste abonnementer er ikke med. Prisen skifter hver dag og hvert kvarter, så bruger du strømmen i de billige timer, bliver 1000 kWh billigere. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
+Med den gennemsnitlige samlede pris den 7. december 2026 koster 1000 kWh ca. 3.457 kr. i DK1 (Vestdanmark) og ca. 3.723 kr. i DK2 (Østdanmark), inkl. nettarif C, Energinets tariffer, elafgift og moms. Elselskabets tillæg og faste abonnementer er ikke med. Prisen skifter hver dag og hvert kvarter, så bruger du strømmen i de billige timer, bliver 1000 kWh billigere. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 
 ### Hvorfor er min elregning højere end spotprisen?
 
@@ -2988,6 +2916,20 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [Nyborg Kommune: Varmeplan (senest opdateret 28/8 2024, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/varmeplan/)
 - [Nyborg Forsyning & Service: Få fjernvarme (læst 6/12 2026)](https://www.nfs.as/faa-fjernvarme/)
 - [Nyborg Forsyning & Service: Projektområde Refsvindinge og Ørbæk (læst 6/12 2026)](https://www.nfs.as/varme/projektomraade-refsvindinge-og-oerbaek/)
+- [Ikast-Brande Kommune: Skal du bygge eller lave om – gebyr og servicemål (læst 7/12 2026)](https://ikast-brande.dk/borger/teknik-og-miljoe/bolig-og-byggeri/skal-du-bygge-nyt-eller-lave-om)
+- [Ikast-Brande Kommune: Kommuneplan 2025 – Hvad betyder planen for dig (læst 7/12 2026)](https://ikast-brande.dk/kommuneplan2025/om-planen/hvad-betyder-planen-for-dig)
+- [Energistyrelsen: Sådan opstiller du solceller på tage (læst 7/12 2026)](https://ens.dk/energikilder/solenergi/saadan-opstiller-du-solceller-paa-tage)
+- [Energi Ikast: Fjernvarme – forsyningsområde og priser (læst 7/12 2026)](https://energi-ikast.dk/fjernvarme/)
+- [Energi Ikast: Fakta om din fjernvarme (læst 7/12 2026)](https://energi-ikast.dk/fjernvarme/fakta/)
+- [Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2026 (PDF, læst 7/12 2026)](https://energi-ikast.dk/wp-content/uploads/2026/01/Takstblad.-Varmeforbrug-1.-januar-2026-Ikast-Bording.pdf)
+- [Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2027 (PDF, læst 7/12 2026)](https://energi-ikast.dk/wp-content/uploads/2026/10/Takstblad.-Varmeforbrug-1.-januar-2027-Ikast-Bording.pdf)
+- [Energi Ikast Varme: Takstblad fjernvarme, tilslutningsbidrag Ikast–Bording–Engesvang, 1. januar 2026 (PDF, læst 7/12 2026)](https://energi-ikast.dk/wp-content/uploads/2026/01/Varme-Tilslutningsbidrag-Ikast-Bording-Engesvang-2026.pdf)
+- [Allerød Kommune: Regler og lovgivning om solceller (læst 7/12 2026)](https://alleroed.dk/kommunen/klimaindsatser/groen-elforsyning/solcelleportalen/regler-og-lovgivning-om-solceller)
+- [Allerød Kommune: Byggesagsgebyr (læst 7/12 2026)](https://alleroed.dk/borger/byggeri/byggesagsgebyr)
+- [Allerød Kommune: Sagsbehandlingstider og servicemål for byggesager (læst 7/12 2026)](https://alleroed.dk/borger/byggeri/byggesagstider)
+- [Allerød Kommune: Fjernvarme og kollektive løsninger (læst 7/12 2026)](https://alleroed.dk/kommunen/klimaindsatser/groen-varme/fjernvarme-og-kollektive-loesninger)
+- [Sagsvagt: Allerød Økonomiudvalg 10/11 2026 – Status og proces for varmeplanlægningen (læst 7/12 2026)](https://sagsvagt.dk/sag/alleroed-2026-11-10-oekonomiudvalget-9.html)
+- [Allerød Kommune: Olie- og naturgasfyr – hvad gælder? (læst 7/12 2026)](https://alleroed.dk/borger/bolig-forsyning-og-udearealer/varme-og-energi/olie-og-naturgasfyr-udfases)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
@@ -3236,6 +3178,12 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [PVGIS 5.3-beregning for Nyborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3127&lon=10.7896&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3-beregning for Nyborg (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3127&lon=10.7896&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
 - [PVGIS 5.3-beregning for Nyborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3127&lon=10.7896&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
+- [PVGIS 5.3-beregning for Ikast (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1388&lon=9.1577&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
+- [PVGIS 5.3-beregning for Ikast (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1388&lon=9.1577&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
+- [PVGIS 5.3-beregning for Ikast (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1388&lon=9.1577&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
+- [PVGIS 5.3-beregning for Lillerød (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
+- [PVGIS 5.3-beregning for Lillerød (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
+- [PVGIS 5.3-beregning for Lillerød (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen)
 - [SparEnergi: energiløsning, luft-luft-varmepumpe (PDF, jan. 2024)](https://sparenergi.dk/sites/default/files/media/documents/2024-01/Luft-luftvarmepumpe_OK.pdf)
 - [Miljøstyrelsen: jordvarmeanlæg (tilladelse og anmeldelse)](https://mst.dk/erhverv/groen-produktion-og-affald/industri/regulering-af-saerlige-brancher-og-aktiviteter/jordvarmeanlaeg)

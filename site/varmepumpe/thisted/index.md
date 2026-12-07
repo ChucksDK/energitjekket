@@ -36,7 +36,7 @@ Thisted Kommune har en række fjernvarmeværker fra Hanstholm til Hurup. I lands
 
 ## Seks ud af ti med fjernvarme – men mange oliefyr i Thy
 
-10.103 af de 16.884 beboede parcel- og rækkehuse i Thisted Kommune (59,8 %) har fjernvarme. 1.477 (8,7 %) har **oliefyr** – den sjettehøjeste andel af de syvoghalvfjerds byer og mod 5,1 % på landsplan – og 1.513 (9,0 %) anden centralvarme som fx træpiller. 880 har naturgas, og 2.173 (12,9 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Thisted Kommune: miljøvenlig varmeforsyning – fjernvarme, jordvarme og varmepumper (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/min-bolig/miljoevenlig-varmeforsyning))
+10.103 af de 16.884 beboede parcel- og rækkehuse i Thisted Kommune (59,8 %) har fjernvarme. 1.477 (8,7 %) har **oliefyr** – den sjettehøjeste andel af de nioghalvfjerds byer og mod 5,1 % på landsplan – og 1.513 (9,0 %) anden centralvarme som fx træpiller. 880 har naturgas, og 2.173 (12,9 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Thisted Kommune: miljøvenlig varmeforsyning – fjernvarme, jordvarme og varmepumper (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/min-bolig/miljoevenlig-varmeforsyning))
 
 ![Søjlediagram: opvarmning af huse i Thisted Kommune mod hele landet. Fjernvarme 59,8 % mod 54,5 %; Naturgas 5,2 % mod 17,0 %; Oliefyr 8,7 % mod 5,1 %; Varmepumpe 12,9 % mod 12,6 %; Centralvarme, anden kilde 9,0 % mod 5,2 %; Elvarme 3,9 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-thisted.svg)
 

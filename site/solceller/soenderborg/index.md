@@ -33,7 +33,7 @@ Faktatjekket 29. oktober 2026. Regler og puljer kan ændre sig, så tjek altid S
 
 ## Sol over Als: produktion i Sønderborg
 
-For et sydvendt tag med 35° hældning i Sønderborg beregner PVGIS ca. **1.000 kWh pr. kWp om året**, den syvogfyrretyvendehøjeste af de syvoghalvfjerds byer på dette site. Fra april til august giver et 6 kWp-anlæg ca. 3.864 kWh, mens november, december og januar tilsammen kun giver ca. 444 kWh. (Kilde: [PVGIS 5.3-beregning for Sønderborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.9138&lon=9.7922&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
+For et sydvendt tag med 35° hældning i Sønderborg beregner PVGIS ca. **1.000 kWh pr. kWp om året**, den syvogfyrretyvendehøjeste af de nioghalvfjerds byer på dette site. Fra april til august giver et 6 kWp-anlæg ca. 3.864 kWh, mens november, december og januar tilsammen kun giver ca. 444 kWh. (Kilde: [PVGIS 5.3-beregning for Sønderborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.9138&lon=9.7922&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -61,7 +61,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Ældre huse fra Gråsten til Nordborg
 
-34 % af de 26.095 beboede parcel- og rækkehuse i Sønderborg Kommune er bygget før 1960, den fireogtredivtestørste andel af de syvoghalvfjerds byer. Er huset registreret som bevaringsværdigt, skal du kontakte kommunen, før du sætter solceller op. Siden gælder også Nordborg, Gråsten, Broager, Augustenborg og Høruphav. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
+34 % af de 26.095 beboede parcel- og rækkehuse i Sønderborg Kommune er bygget før 1960, den fireogtredivtestørste andel af de nioghalvfjerds byer. Er huset registreret som bevaringsværdigt, skal du kontakte kommunen, før du sætter solceller op. Siden gælder også Nordborg, Gråsten, Broager, Augustenborg og Høruphav. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
 
 **Største byer i Sønderborg Kommune** (indbyggere 1. januar 2026): Sønderborg 28.564 · Nordborg 5.661 · Gråsten 4.291 · Broager 3.202 · Augustenborg 3.164 · Høruphav 2.740 · Guderup 2.406 · Dybbøl 2.272. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Kalundborg: mere end hvert tiende hus i kommunen har 
 
 ## Mange huse med elvarme i Kalundborg
 
-2.083 af de 18.422 beboede parcel- og rækkehuse i Kalundborg Kommune (11,3 %) har elvarme – den sjettehøjeste andel af de syvoghalvfjerds byer og mod 5,0 % på landsplan. 1.412 har oliefyr og kun 690 naturgas. 3.466 har allerede varmepumpe (18,8 %), og 47 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [TV-Kalundborg: Hvem skal betale for kuldsejlet projekt? (fjernvarme i Gørlev og Kirke Helsinge)](https://tv-kalundborg.dk/nyheder/hvem-skal-betale-for-kuldsejlet-projekt/))
+2.083 af de 18.422 beboede parcel- og rækkehuse i Kalundborg Kommune (11,3 %) har elvarme – den sjettehøjeste andel af de nioghalvfjerds byer og mod 5,0 % på landsplan. 1.412 har oliefyr og kun 690 naturgas. 3.466 har allerede varmepumpe (18,8 %), og 47 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [TV-Kalundborg: Hvem skal betale for kuldsejlet projekt? (fjernvarme i Gørlev og Kirke Helsinge)](https://tv-kalundborg.dk/nyheder/hvem-skal-betale-for-kuldsejlet-projekt/))
 
 ![Søjlediagram: opvarmning af huse i Kalundborg Kommune mod hele landet. Fjernvarme 47,2 % mod 54,5 %; Naturgas 3,7 % mod 17,0 %; Oliefyr 7,7 % mod 5,1 %; Varmepumpe 18,8 % mod 12,6 %; Centralvarme, anden kilde 9,6 % mod 5,2 %; Elvarme 11,3 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-kalundborg.svg)
 

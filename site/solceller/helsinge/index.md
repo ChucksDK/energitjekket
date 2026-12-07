@@ -8,7 +8,7 @@ Solceller i Helsinge: Gribskov Kommune har ingen særskilt solcelleside, men byg
 
 ## Mange stråtage i Gribskov
 
-33 % af parcel- og rækkehusene i Gribskov Kommune har **fibercement**, 22 % tegl og 21 % cementsten. 601 huse (4,8 %) har **stråtag** – den næsthøjeste andel af de syvoghalvfjerds byer – og 10 % har fladt tag eller tagpap. Gribskov Kommune skriver, at en lokalplan eller byplanvedtægt skal overholdes – tjek din, før du bestiller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Gribskov Kommune: praktisk information ved byggeri (læst 18/11 2026)](https://gribskov.dk/borger/flyt-bolig-og-byg/byggeri/praktisk-information-ved-byggeri); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+33 % af parcel- og rækkehusene i Gribskov Kommune har **fibercement**, 22 % tegl og 21 % cementsten. 601 huse (4,8 %) har **stråtag** – den næsthøjeste andel af de nioghalvfjerds byer – og 10 % har fladt tag eller tagpap. Gribskov Kommune skriver, at en lokalplan eller byplanvedtægt skal overholdes – tjek din, før du bestiller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Gribskov Kommune: praktisk information ved byggeri (læst 18/11 2026)](https://gribskov.dk/borger/flyt-bolig-og-byg/byggeri/praktisk-information-ved-byggeri); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 | Tagtype | Gribskov Kommune | Hele landet |
 |---|---|---|
@@ -33,7 +33,7 @@ Faktatjekket 18. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Nordkystens sol: produktion i Helsinge
 
-PVGIS beregner ca. 1.042 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Helsinge – den femtendehøjeste værdi af de syvoghalvfjerds byer. Et 6 kWp-anlæg giver dermed ca. 6.252 kWh om året, heraf ca. 822 kWh i juli. Mod vest giver hver kWp ca. 817 kWh og mod øst ca. 790 kWh. (Kilde: [PVGIS 5.3-beregning for Helsinge (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.0222&lon=12.1972&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Helsinge (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.0222&lon=12.1972&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Helsinge (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.0222&lon=12.1972&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
+PVGIS beregner ca. 1.042 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Helsinge – den femtendehøjeste værdi af de nioghalvfjerds byer. Et 6 kWp-anlæg giver dermed ca. 6.252 kWh om året, heraf ca. 822 kWh i juli. Mod vest giver hver kWp ca. 817 kWh og mod øst ca. 790 kWh. (Kilde: [PVGIS 5.3-beregning for Helsinge (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.0222&lon=12.1972&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Helsinge (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.0222&lon=12.1972&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Helsinge (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.0222&lon=12.1972&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -79,7 +79,7 @@ Ca. 6.252 kWh om året på et sydvendt tag med 35° hældning ifølge PVGIS 5.3.
 
 ## Huse fra 60'erne og 70'erne: boligerne i Gribskov
 
-Gribskov Kommune har 14.386 beboede parcel- og rækkehuse. 38 % er bygget 1960-1979 – den toogtyvendehøjeste andel af de syvoghalvfjerds byer – og 75 % bebos af ejeren. Helsinge har 9.853 indbyggere, Gilleleje 6.598 og Græsted 3.596. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+Gribskov Kommune har 14.386 beboede parcel- og rækkehuse. 38 % er bygget 1960-1979 – den treogtyvendehøjeste andel af de nioghalvfjerds byer – og 75 % bebos af ejeren. Helsinge har 9.853 indbyggere, Gilleleje 6.598 og Græsted 3.596. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 **Største byer i Gribskov Kommune** (indbyggere 1. januar 2026): Helsinge 9.853 · Gilleleje 6.598 · Græsted 3.596 · Annisse Nord 1.621 · Ramløse 1.551 · Hornbæk-Dronningmølle 1.460 · Esbønderup 1.416 · Tisvilde 1.341. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

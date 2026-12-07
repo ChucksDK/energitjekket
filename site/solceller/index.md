@@ -85,6 +85,8 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Solrød Strand**](https://energitjekket.dk/solceller/solroed-strand/) Som udgangspunkt ingen tilladelse til solceller eller solfangere på det eksisterende bygningstag. Orientér dig i lokalplanen, for lokale for… [Regler og byggetilladelse](https://energitjekket.dk/solceller/solroed-strand/regler-og-byggetilladelse/)
 - [**Solceller i Hedehusene**](https://energitjekket.dk/solceller/hedehusene/) Som udgangspunkt ingen byggetilladelse til solceller på taget af et enfamilie- eller rækkehus, skriver kommunen. Bygningsreglementet og best… [Regler og byggetilladelse](https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/)
 - [**Solceller i Nyborg**](https://energitjekket.dk/solceller/nyborg/) Nogle anlæg kræver ingen tilladelse, andre gør: mindre solcelle- og solfangeranlæg kan i nogle tilfælde opsættes helt uden tilladelse. I and… [Regler og byggetilladelse](https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/)
+- [**Solceller i Ikast**](https://energitjekket.dk/solceller/ikast/) Byggesager er gebyrfrie: kommunen skriver, at alle afgørelser efter byggeloven er gebyrfrie, herunder byggetilladelser og nedrivningstillade… [Regler og byggetilladelse](https://energitjekket.dk/solceller/ikast/regler-og-byggetilladelse/)
+- [**Solceller i Lillerød**](https://energitjekket.dk/solceller/lilleroed/) Som udgangspunkt ingen tilladelse til solceller, der ligger plant på taget. Kommunen skriver, at der kræves byggetilladelse, hvis byggerette… [Regler og byggetilladelse](https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
