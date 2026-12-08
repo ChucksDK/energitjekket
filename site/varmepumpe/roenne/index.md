@@ -8,7 +8,7 @@ Varmepumpe i Rønne og på Bornholm: næsten ingen huse har naturgas, men næste
 
 ## Ingen gas, men meget elvarme: opvarmningen på Bornholm
 
-1.980 af de 17.099 beboede parcel- og rækkehuse i Bornholms Regionskommune (11,6 %) har elvarme – den femtehøjeste andel af de nioghalvfjerds byer – mod 5,0 % på landsplan. 10.383 (60,7 %) har fjernvarme, 2.153 (12,6 %) varmepumpe, 1.203 anden centralvarme som fx træpiller og 1.108 oliefyr. Kun 1 hus har naturgas. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Rønne Varme A/S: fjernvarme – hvor varmen produceres (læst 20/11 2026)](https://rvv.dk/fjernvarme/))
+1.980 af de 17.099 beboede parcel- og rækkehuse i Bornholms Regionskommune (11,6 %) har elvarme – den femtehøjeste andel af de enogfirs byer – mod 5,0 % på landsplan. 10.383 (60,7 %) har fjernvarme, 2.153 (12,6 %) varmepumpe, 1.203 anden centralvarme som fx træpiller og 1.108 oliefyr. Kun 1 hus har naturgas. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Rønne Varme A/S: fjernvarme – hvor varmen produceres (læst 20/11 2026)](https://rvv.dk/fjernvarme/))
 
 ![Søjlediagram: opvarmning af huse i Bornholms Regionskommune mod hele landet. Fjernvarme 60,7 % mod 54,5 %; Naturgas 0,0 % mod 17,0 %; Oliefyr 6,5 % mod 5,1 %; Varmepumpe 12,6 % mod 12,6 %; Centralvarme, anden kilde 7,0 % mod 5,2 %; Elvarme 11,6 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-roenne.svg)
 

@@ -8,7 +8,7 @@ Varmepumpe i Tønder: Tønder Kommune har en af de højeste andele huse med elva
 
 ## Mange med elvarme og oliefyr: opvarmningen i Tønder
 
-1.773 af de 14.680 beboede parcel- og rækkehuse i Tønder Kommune (12,1 %) har elvarme – den fjerdehøjeste andel af de nioghalvfjerds byer – og 1.320 (9,0 %) har oliefyr, den femtehøjeste andel. 2.213 (15,1 %) har allerede varmepumpe, 1.685 (11,5 %) naturgas, og 43,4 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Tønder Kommune: Kommuneplan 2017-2029, varmeforsyning](https://toender.cowiplan.dk/kommuneplan17/hovedstruktur/energi-og-klima/varmeforsyning/))
+1.773 af de 14.680 beboede parcel- og rækkehuse i Tønder Kommune (12,1 %) har elvarme – den fjerdehøjeste andel af de enogfirs byer – og 1.320 (9,0 %) har oliefyr, den sjettehøjeste andel. 2.213 (15,1 %) har allerede varmepumpe, 1.685 (11,5 %) naturgas, og 43,4 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Tønder Kommune: Kommuneplan 2017-2029, varmeforsyning](https://toender.cowiplan.dk/kommuneplan17/hovedstruktur/energi-og-klima/varmeforsyning/))
 
 ![Søjlediagram: opvarmning af huse i Tønder Kommune mod hele landet. Fjernvarme 43,4 % mod 54,5 %; Naturgas 11,5 % mod 17,0 %; Oliefyr 9,0 % mod 5,1 %; Varmepumpe 15,1 % mod 12,6 %; Centralvarme, anden kilde 8,4 % mod 5,2 %; Elvarme 12,1 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-toender.svg)
 

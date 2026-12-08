@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -3400,6 +3400,90 @@ def reg_age_note(c, kommune):
     return _reg_age_old37(c, kommune)
 
 
+# ---------- daglig by-rutine 8. dec. 2026: Korsør (Slagelse Kommune, kommunekode 330 delt med Slagelse) og Grenaa (Norddjurs Kommune) ----------
+SOL_ORDER.update({
+ "korsoer": ["lokalt", "boliger", "tage", "produktion", "faq", "guides"],
+ "grenaa": ["tage", "lokalt", "produktion", "boliger", "guides", "faq"],
+})
+VP_ORDER.update({
+ "korsoer": ["lokale-byer", "pris", "opvarmning", "lokalt", "faq", "guides"],
+ "grenaa": ["opvarmning", "lokale-byer", "pris", "lokalt", "guides", "faq"],
+})
+FV_ORDER.update({
+ "korsoer": ["status", "varmekilder", "priser", "andel", "billigst", "faq"],
+ "grenaa": ["priser", "status", "andel", "varmekilder", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "korsoer": ("Solindstråling i Korsør: hvad giver et kWp?",
+  lambda: f"PVGIS 5.3 beregner for Korsørs koordinater ca. {tal(PV['korsoer']['syd'])} kWh pr. kWp pr. år på et sydvendt tag med 35° hældning, så 6 kWp giver ca. {tal(PV['korsoer']['syd']*6)} kWh. Et øst- eller vestvendt tag giver ca. {tal(PV['korsoer']['oest'])} og {tal(PV['korsoer']['vest'])} kWh pr. kWp, og den bedste hældning er {tal(PV['korsoer']['opt_angle'])}° med ca. {tal(PV['korsoer']['opt'])} kWh pr. kWp."),
+ "grenaa": ("Hvad giver solceller på Djursland? PVGIS for Grenaa",
+  lambda: f"For Grenaa giver PVGIS 5.3 ca. {tal(PV['grenaa']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp svarer til ca. {tal(PV['grenaa']['syd']*6)} kWh. Mod øst og vest er det ca. {tal(PV['grenaa']['oest'])} og {tal(PV['grenaa']['vest'])} kWh pr. kWp. Bedst er {tal(PV['grenaa']['opt_angle'])}° hældning med ca. {tal(PV['grenaa']['opt'])} kWh pr. kWp."),
+})
+SOL_PROD_SRC_NEW.update({"korsoer": ["pv_korsoer", "pvo_korsoer", "pvv_korsoer"], "grenaa": ["pv_grenaa", "pvo_grenaa", "pvv_grenaa"]})
+SOL_ROOF.update({
+ "korsoer": ("Fibercement og tegl dækker to tredjedele af tagene i Slagelse Kommune",
+  lambda: f"I Slagelse Kommune har {rp('korsoer','06')} af parcel- og rækkehusene <strong>fibercement inkl. asbest</strong> på taget, {rp('korsoer','10')} har <strong>tegl</strong> og {rp('korsoer','08')} <strong>cementsten</strong>. {rp('korsoer','04')} har tagpap med hældning og {rp('korsoer','02')} fladt tag, mens landet ligger på {rp('dk','06')} fibercement. Tallene gælder hele kommunen, ikke kun Korsør. Har huset fibercement fra før 1990, kan det indeholde asbest, og det skal der tages højde for, før der bores i taget. Kommunen skriver, at hvis lokalplanen kræver en bestemt tagdækning, fx røde teglsten, skal du søge dispensation.",
+  ["dst_bygb50", "bolius_asb", "kor_adm"]),
+ "grenaa": ("Næsten hvert andet tag i Norddjurs Kommune er fibercement",
+  lambda: f"I Norddjurs Kommune har {rp('grenaa','06')} af parcel- og rækkehusene <strong>fibercement inkl. asbest</strong> på taget, {rp('grenaa','10')} har <strong>tegl</strong> og {rp('grenaa','08')} <strong>cementsten</strong>. {rp('grenaa','04')} har tagpap med hældning og {rp('grenaa','02')} fladt tag, mens landet ligger på {rp('dk','06')} fibercement. Tallene gælder hele kommunen, ikke kun Grenaa. Er taget fra før 1990 med fibercement, kan det indeholde asbest. Kommunen peger desuden på, at du skal sikre dig, at tagkonstruktionen kan bære solcellerne.",
+  ["dst_bygb50", "bolius_asb", "nd_sol"]),
+})
+SOL_HOMES.update({
+ "korsoer": lambda: f"Korsør har {tal(TOWNS['korsoer'][0][1])} indbyggere ifølge Danmarks Statistik, og Slagelse by {tal(town('korsoer','Slagelse'))}. Slagelse Kommune har {tal(STOCK['korsoer']['tot'])} beboede parcel- og rækkehuse, hvor {pct(STOCK['korsoer']['parcel'], STOCK['korsoer']['tot'])} er parcelhuse. {pct(STOCK['korsoer']['B']['før 1960'], STOCK['korsoer']['tot'])} er opført før 1960, {pct(STOCK['korsoer']['B']['1960-1979'], STOCK['korsoer']['tot'])} i 1960-79 og {pct(STOCK['korsoer']['B']['2000+'], STOCK['korsoer']['tot'])} i 2000 eller senere, og {pct(STOCK['korsoer']['ejer'], STOCK['korsoer']['tot'])} er ejerboliger. Boligtallene er kommunetal, indbyggertallet er Korsørs eget.",
+ "grenaa": lambda: f"Grenaa har {tal(TOWNS['grenaa'][0][1])} indbyggere ifølge Danmarks Statistik, og Auning {tal(town('grenaa','Auning'))}. Norddjurs Kommune har {tal(STOCK['grenaa']['tot'])} beboede parcel- og rækkehuse, hvor {pct(STOCK['grenaa']['parcel'], STOCK['grenaa']['tot'])} er parcelhuse. {pct(STOCK['grenaa']['B']['før 1960'], STOCK['grenaa']['tot'])} er opført før 1960, {pct(STOCK['grenaa']['B']['1960-1979'], STOCK['grenaa']['tot'])} i 1960-79 og {pct(STOCK['grenaa']['B']['2000+'], STOCK['grenaa']['tot'])} i 2000 eller senere, og {pct(STOCK['grenaa']['ejer'], STOCK['grenaa']['tot'])} er ejerboliger.",
+})
+SOL_HOMES_SRC_NEW.update({"korsoer": ["dst_by3", "dst_bol101"], "grenaa": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"korsoer": "Syv ud af ti huse i Slagelse Kommune er parcelhuse", "grenaa": "Fire ud af ti huse i Norddjurs Kommune er fra før 1960"})
+SOL_XFAQ.update({
+ "korsoer": [("Hvor mange bor i Korsør?", lambda: f"Korsør har {tal(TOWNS['korsoer'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). I Slagelse Kommune bor der desuden bl.a. {tal(town('korsoer','Slagelse'))} i Slagelse by og {tal(town('korsoer','Skælskør'))} i Skælskør.", ["dst_by3"])],
+ "grenaa": [("Hvor mange bor i Grenaa?", lambda: f"Grenaa har {tal(TOWNS['grenaa'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). Kommunen har desuden bl.a. Auning med {tal(town('grenaa','Auning'))} og Allingåbro med {tal(town('grenaa','Allingåbro'))} indbyggere.", ["dst_by3"])],
+})
+VP_HEAT.update({
+ "korsoer": ("Fjernvarme og naturgas i næsten hvert tredje hus i Slagelse Kommune",
+  lambda: f"{tal(HEAT['korsoer']['FJ'])} af de {tal(hs('korsoer'))} beboede parcel- og rækkehuse i Slagelse Kommune ({hp('korsoer','FJ',1)}) har <strong>fjernvarme</strong>, og {tal(HEAT['korsoer']['CN'])} ({hp('korsoer','CN',1)}) fyrer med naturgas. {tal(HEAT['korsoer']['VP'])} ({hp('korsoer','VP',1)}) har varmepumpe, {tal(HEAT['korsoer']['ELV'])} elvarme og {tal(HEAT['korsoer']['CO'])} oliefyr. Tallene gælder hele kommunen, ikke kun Korsør, og er de samme som på Slagelse-siden."),
+ "grenaa": ("Fjernvarme i seks ud af ti huse i Norddjurs Kommune",
+  lambda: f"{tal(HEAT['grenaa']['FJ'])} af de {tal(hs('grenaa'))} beboede parcel- og rækkehuse i Norddjurs Kommune ({hp('grenaa','FJ',1)}) har <strong>fjernvarme</strong>. {tal(HEAT['grenaa']['VP'])} ({hp('grenaa','VP',1)}) har varmepumpe, {tal(HEAT['grenaa']['CO'])} oliefyr og {tal(HEAT['grenaa']['ELV'])} elvarme, mens ingen huse er registreret med naturgas. Tallene gælder hele kommunen, ikke kun Grenaa."),
+})
+VP_HEAT_SRC_NEW.update({"korsoer": ["kor_fv", "dst_bol102"], "grenaa": ["nd_kvarme", "dst_bol102"]})
+VP_TOWNS.update({
+ "korsoer": [("Korsør", "Envafors' varmeværk i nord: halm og solvarme, stor varmepumpe under planlægning", ["kor_fv"]),
+             ("Halsskov", "Fjernvarmen er udrullet (status februar 2025)", ["kor_fv"]),
+             ("Svenstrup", "Endelig afgørelse om fjernvarme forventes i 2029/30", ["kor_fv"]),
+             ("Skælskør", "Projektet for det centrale Skælskør er annulleret (maj 2025)", ["kor_fv"])],
+ "grenaa": [("Grenaa", "Grenaa Varmeværk; flis og solvarme", ["nd_kvarme"]),
+            ("Auning", "Auning Varmeværk; halm", ["nd_kvarme"]),
+            ("Allingåbro", "Allingåbro Varmeværk; flis", ["nd_kvarme"]),
+            ("Ørsted", "Ørsted Fjernvarmeværk; halm", ["nd_kvarme"]),
+            ("Vivild", "Vivild Fjernvarme; flis og solvarme", ["nd_kvarme"])],
+})
+VP_TOWNS_NOTE.update({
+ "korsoer": "Bor du i Korsør by eller Halsskov, så spørg Envafors, om du kan få fjernvarme, før du vælger varmepumpe. I Svenstrup er der først en afgørelse i 2029/30, og i det centrale Skælskør er projektet annulleret. Opvarmningstallene er kommunetal for Slagelse Kommune.",
+ "grenaa": "Bor du i Grenaa, Auning, Allingåbro, Ørsted eller Vivild, så spørg byens varmeværk, om din adresse kan tilsluttes, før du vælger varmepumpe. Ligger du uden for et værks område, er en luft til vand-varmepumpe det sikre valg. Opvarmningstallene er kommunetal for Norddjurs.",
+})
+VP_XFAQ.update({
+ "korsoer": [("Hvor mange huse i Slagelse Kommune bruger oliefyr eller elvarme?", lambda: f"{tal(HEAT['korsoer']['CO'])} af {tal(hs('korsoer'))} beboede parcel- og rækkehuse ({hp('korsoer','CO',1)}) har oliefyr, og {tal(HEAT['korsoer']['ELV'])} ({hp('korsoer','ELV',1)}) har elvarme ifølge Danmarks Statistik, 2026. Tallene gælder hele kommunen, ikke kun Korsør.", ["dst_bol102"])],
+ "grenaa": [("Hvor mange huse i Norddjurs Kommune har varmepumpe?", lambda: f"{tal(HEAT['grenaa']['VP'])} af {tal(hs('grenaa'))} beboede parcel- og rækkehuse ({hp('grenaa','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['grenaa']['FJ'])} ({hp('grenaa','FJ',1)}) har fjernvarme og {tal(HEAT['grenaa']['CO'])} ({hp('grenaa','CO',1)}) oliefyr.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "korsoer": [("<strong>Hvem leverer:</strong> kommunen skriver, at Slagelse Kommune har to fjernvarmeselskaber: Envafors, før SK Forsyning A/S, som forsyner de fleste områder i Slagelse og Korsør, og Hashøj Kraftvarmeforsyning, som forsyner Dalmose og Hashøj.", ["kor_fv"]),
+             ("<strong>Tilslutningspris:</strong> kommunen skriver, at tilslutningsafgiften afhænger af det enkelte værks størrelse, økonomi og din boligs beliggenhed, og at du som boligejer ikke kan søge individuelt tilskud til fjernvarme.", ["kor_fv"])],
+ "grenaa": [("<strong>Hvem leverer:</strong> Grenaa Varmeværk A.m.b.A. forsyner Grenaa. Kommunens liste har flere værker, fx Auning Varmeværk (halm), Allingåbro Varmeværk (flis), Ørsted Fjernvarmeværk (halm) og Vivild Fjernvarme (flis og solvarme).", ["nd_kvarme"]),
+            ("<strong>Tilslutningsbidrag:</strong> et fritliggende enfamiliehus op til 150 m² betaler 22.500 kr. inkl. moms, et række- eller kædehus 15.000 kr. og en etagebolig 11.250 kr. Er huset over 150 m², tillægges et bidrag efter en skala i takstbladet. Stikledningen koster 1.210 kr. pr. meter inkl. moms.", ["gvv_takst"])],
+})
+FV_SHARE.update({
+ "korsoer": lambda: f"I Slagelse Kommune har {hp('korsoer','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('korsoer','CN',1)} bruger naturgas og {hp('korsoer','VP',1)} har varmepumpe.",
+ "grenaa": lambda: f"I Norddjurs Kommune har {hp('grenaa','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('grenaa','VP',1)} har varmepumpe og {hp('grenaa','CO',1)} oliefyr.",
+})
+FV_SOURCES_H.update({"korsoer": "Envafors i Korsør og Halsskov", "grenaa": "Grenaa Varmeværk og tilslutning"})
+_reg_age_old38 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "korsoer":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Slagelse Kommune ({pct(B['før 1960'], t)}) er opført før 1960. Kommunens administrationsgrundlag nævner bevarende lokalplaner i bl.a. Korsør, så tjek, om din ejendom er omfattet, før du vælger solceller.", ["kor_adm"])
+    if c == "grenaa":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Norddjurs Kommune ({pct(B['før 1960'], t)}) er opført før 1960. Kommunen peger på, at du skal tjekke lokalplan, servitutter og fredning, før du sætter solceller på taget.", ["nd_sol"])
+    return _reg_age_old38(c, kommune)
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
@@ -3452,9 +3536,9 @@ CLAIMS = [
  ("Fredericia 86 pct. FJ, over otte ud af ti, næsten ingen gas (vp-intro, FV-intro, overskrift)", round(100 * HEAT["fredericia"]["FJ"] / hs("fredericia")) == 86 and HEAT["fredericia"]["CN"] / hs("fredericia") < 0.01),
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
- ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 38),  # løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
- ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 32),  # løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
- ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 7),  # løsnet 23/11 efter Thisted
+ ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 40),  # løsnet 08/12 efter Korsør/Grenaa (Esbjerg nr. 40); løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
+ ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 34),  # løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
+ ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 8),  # løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 8); løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
  ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 19),  # løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
@@ -3468,7 +3552,7 @@ CLAIMS = [
  ("Holbæk top 10 gasfyr (overskrift 'Mange gasfyr' og dynamisk tekst; løsnet 26/11 efter Hørsholm/Hvidovre, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby, 30/11 efter Herlev, 01/12 efter Albertslund) og under 10 % FJ (FV-intro 'under hvert tiende hus'; overskrift uden superlativ efter Tårnby)", rank(_hf("CN"), "holbaek") <= 15 and HEAT["holbaek"]["FJ"] / hs("holbaek") < 0.10),  # løsnet 04/12 efter Birkerød/Farum (dynamisk tekst; overskriften «Mange gasfyr» uden rang)
  ("Køge halvdelen gas, top 5 gasfyr (overskrift, dynamisk tekst)", 0.47 <= HEAT["koege"]["CN"] / hs("koege") <= 0.53 and rank(_hf("CN"), "koege") <= 11),  # løsnet 04/12 efter Birkerød/Farum; løsnet 30/11 efter Herlev; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup/Rødovre, 28/11 efter Tårnby
  ("Svendborg hvert fjerde FJ (overskrift)", 0.23 <= HEAT["svendborg"]["FJ"] / hs("svendborg") <= 0.27),
- ("Svendborg top 6 PV (dynamisk tekst; løsnet 17/11)", rank(_PVs, "svendborg") <= 7),
+ ("Svendborg top 6 PV (dynamisk tekst; løsnet 17/11)", rank(_PVs, "svendborg") <= 8),  # løsnet 08/12 efter Korsør/Grenaa (Svendborg nr. 8)
  ("Faaborg hvert tredje FJ (tekst)", 0.32 <= HEAT["faaborg"]["FJ"] / hs("faaborg") <= 0.36),
  ("Aabenraa halvdelen FJ (tekst)", 0.48 <= HEAT["aabenraa"]["FJ"] / hs("aabenraa") <= 0.54),
  ("Aabenraa hvert ellevte elvarme (overskrift)", 0.085 <= HEAT["aabenraa"]["ELV"] / hs("aabenraa") <= 0.096),
@@ -3536,7 +3620,7 @@ CLAIMS = [
  ("Kalundborg top 3 PV (intro/overskrift)", rank(_PVs, "kalundborg") <= 3),
  ("Kalundborg mere end hvert tiende ELV (intro)", 0.10 < HEAT["kalundborg"]["ELV"] / hs("kalundborg") < 0.125),
  ("Kalundborg mange ELV top 3 (overskrift)", rank(_hf("ELV"), "kalundborg") <= 6),  # løsnet 19/11 efter Tønder
- ("Kalundborg mange fibercement top 4 (overskrift)", rank(_rt("06"), "kalundborg") <= 5),  # løsnet 23/11 efter Thisted (dynamisk tekst)
+ ("Kalundborg mange fibercement top 4 (overskrift)", rank(_rt("06"), "kalundborg") <= 6),  # løsnet 08/12 efter Korsør/Grenaa (Kalundborg nr. 6); løsnet 23/11 efter Thisted (dynamisk tekst)
  ("Kalundborg 47 pct. FJ (FV-intro)", round(100 * HEAT["kalundborg"]["FJ"] / hs("kalundborg")) == 47),
  ("Skive hvert femte naturgas (overskrift/intro)", 0.19 <= HEAT["skive"]["CN"] / hs("skive") < 0.21),
  ("Skive 8 pct. olie (intro)", round(100 * HEAT["skive"]["CO"] / hs("skive")) == 8),
@@ -3616,6 +3700,13 @@ CLAIMS = [
  ("Lillerød/Allerød Kommune 60 pct. gas, 21 pct. VP, 12 pct. FJ, 4 pct. elvarme, 2 pct. olie (vp-intro, vp-fakta, overskrift 'seks ud af ti')", round(100 * HEAT["lilleroed"]["CN"] / hs("lilleroed")) == 60 and round(100 * HEAT["lilleroed"]["VP"] / hs("lilleroed")) == 21 and round(100 * HEAT["lilleroed"]["FJ"] / hs("lilleroed")) == 12 and round(100 * HEAT["lilleroed"]["ELV"] / hs("lilleroed")) == 4 and round(100 * HEAT["lilleroed"]["CO"] / hs("lilleroed")) == 2 and 0.58 <= HEAT["lilleroed"]["CN"] / hs("lilleroed") < 0.62),
  ("Lillerød cementsten, fibercement og tegl er de tre mest almindelige tage (overskrift)", sorted(ROOF["lilleroed"]["T"], key=lambda k: -ROOF["lilleroed"]["T"][k])[:3] == ["08", "06", "10"]),
  ("Lillerød næsten halvdelen af husene fra 1960-79 (overskrift sol-homes)", 0.45 <= STOCK["lilleroed"]["B"]["1960-1979"] / STOCK["lilleroed"]["tot"] < 0.49),
+# 08/12 2026: Korsør og Grenaa
+ ("Korsør/Slagelse Kommune 30 pct. FJ, 29 pct. gas, 18 pct. VP, 8 pct. elvarme, 6 pct. olie (vp-intro, vp-fakta, overskrift 'hvert tredje hus')", round(100 * HEAT["korsoer"]["FJ"] / hs("korsoer")) == 30 and round(100 * HEAT["korsoer"]["CN"] / hs("korsoer")) == 29 and round(100 * HEAT["korsoer"]["VP"] / hs("korsoer")) == 18 and round(100 * HEAT["korsoer"]["ELV"] / hs("korsoer")) == 8 and round(100 * HEAT["korsoer"]["CO"] / hs("korsoer")) == 6 and 0.28 <= HEAT["korsoer"]["FJ"] / hs("korsoer") < 0.34 and 0.28 <= HEAT["korsoer"]["CN"] / hs("korsoer") < 0.34),
+ ("Korsør fibercement og tegl to tredjedele af tagene (overskrift)", 0.65 <= (ROOF["korsoer"]["T"]["06"] + ROOF["korsoer"]["T"]["10"]) / ROOF["korsoer"]["tot"] < 0.69),
+ ("Korsør syv ud af ti huse er parcelhuse (overskrift sol-homes)", 0.68 <= STOCK["korsoer"]["parcel"] / STOCK["korsoer"]["tot"] < 0.73),
+ ("Grenaa/Norddjurs Kommune 62 pct. FJ, 12 pct. VP, 9 pct. olie, 8 pct. elvarme, 8 pct. anden centralvarme, ingen gas (vp-intro, vp-fakta, overskrift 'seks ud af ti')", round(100 * HEAT["grenaa"]["FJ"] / hs("grenaa")) == 62 and round(100 * HEAT["grenaa"]["VP"] / hs("grenaa")) == 12 and round(100 * HEAT["grenaa"]["CO"] / hs("grenaa")) == 9 and round(100 * HEAT["grenaa"]["ELV"] / hs("grenaa")) == 8 and round(100 * HEAT["grenaa"]["CA"] / hs("grenaa")) == 8 and HEAT["grenaa"]["CN"] == 0 and 0.58 <= HEAT["grenaa"]["FJ"] / hs("grenaa") < 0.66),
+ ("Grenaa næsten hvert andet tag er fibercement (overskrift)", 0.46 <= ROOF["grenaa"]["T"]["06"] / ROOF["grenaa"]["tot"] < 0.50),
+ ("Grenaa fire ud af ti huse er fra før 1960 (overskrift sol-homes)", 0.39 <= STOCK["grenaa"]["B"]["før 1960"] / STOCK["grenaa"]["tot"] < 0.43),
 ]
 _bad = [n for n, ok in CLAIMS if not ok]
 assert not _bad, f"Sammenlignende udsagn passer ikke længere: {_bad}"

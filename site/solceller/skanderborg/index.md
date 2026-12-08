@@ -8,7 +8,7 @@ Solceller i Skanderborg: på enfamiliehuse, dobbelthuse og sommerhuse kan du som
 
 ## Mange nye huse fra Skanderborg til Galten, Hørning og Ry
 
-Skanderborg Kommune har 21.893 beboede parcel- og rækkehuse, og 28 % er bygget i 2000 eller senere – den næsthøjeste andel af de nioghalvfjerds byer, mod 17 % på landsplan. 79 % bebos af ejeren. Skanderborg by har 20.370 indbyggere, Galten 9.442, Hørning 8.572 og Ry 7.750. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Skanderborg Kommune har 21.893 beboede parcel- og rækkehuse, og 28 % er bygget i 2000 eller senere – den næsthøjeste andel af de enogfirs byer, mod 17 % på landsplan. 79 % bebos af ejeren. Skanderborg by har 20.370 indbyggere, Galten 9.442, Hørning 8.572 og Ry 7.750. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Skanderborg Kommune** (indbyggere 1. januar 2026): Skanderborg 20.370 · Galten 9.442 · Hørning 8.572 · Ry 7.750 · Låsby 2.059 · Gammel Rye 1.568 · Virring 1.200 · Stjær 1.054. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

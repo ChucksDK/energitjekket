@@ -8,7 +8,7 @@ Varmepumpe i Ebeltoft og Syddjurs: ingen huse i kommunen har naturgas, men hvert
 
 ## Ingen naturgas, men meget elvarme: opvarmningen i Syddjurs
 
-Danmarks Statistik registrerer ingen beboede parcel- og rækkehuse med naturgas i Syddjurs Kommune. 8.818 af de 16.600 huse (53,1 %) har fjernvarme, 3.130 (18,9 %) har allerede varmepumpe – den tiendehøjeste andel af de nioghalvfjerds byer – og 1.845 (11,1 %) har **elvarme**, mod 5,0 % på landsplan. 1.373 (8,3 %) har oliefyr og 1.251 anden centralvarme som fx træpiller. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Syddjurs Kommune: fjernvarme og tilslutningspligt (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/bolig/opvarmning-af-bolig/fjernvarme))
+Danmarks Statistik registrerer ingen beboede parcel- og rækkehuse med naturgas i Syddjurs Kommune. 8.818 af de 16.600 huse (53,1 %) har fjernvarme, 3.130 (18,9 %) har allerede varmepumpe – den tiendehøjeste andel af de enogfirs byer – og 1.845 (11,1 %) har **elvarme**, mod 5,0 % på landsplan. 1.373 (8,3 %) har oliefyr og 1.251 anden centralvarme som fx træpiller. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Syddjurs Kommune: fjernvarme og tilslutningspligt (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/bolig/opvarmning-af-bolig/fjernvarme))
 
 ![Søjlediagram: opvarmning af huse i Syddjurs Kommune mod hele landet. Fjernvarme 53,1 % mod 54,5 %; Naturgas 0,0 % mod 17,0 %; Oliefyr 8,3 % mod 5,1 %; Varmepumpe 18,9 % mod 12,6 %; Centralvarme, anden kilde 7,5 % mod 5,2 %; Elvarme 11,1 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-ebeltoft.svg)
 

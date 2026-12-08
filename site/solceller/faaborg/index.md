@@ -8,7 +8,7 @@ Solceller i Faaborg: på den eksisterende tagkonstruktion af et parcelhus, dobbe
 
 ## Ældre huse fra Faaborg til Ringe
 
-42 % af de 21.725 beboede parcel- og rækkehuse i Faaborg-Midtfyn Kommune er bygget før 1960, den sekstendestørste andel af de nioghalvfjerds byer. Kommunens største by er Ringe med 6.852 indbyggere, tæt fulgt af Faaborg med 6.822. Siden gælder også Årslev, Nørre Lyndelse, Ryslinge og Kværndrup. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Faaborg-Midtfyn Kommune: el og varme (solenergianlæg, varmepumper, fjernvarmeselskaber)](https://www.fmk.dk/borger/natur-og-miljoe/energi-og-miljoe/el-og-varme/))
+42 % af de 21.725 beboede parcel- og rækkehuse i Faaborg-Midtfyn Kommune er bygget før 1960, den sekstendestørste andel af de enogfirs byer. Kommunens største by er Ringe med 6.852 indbyggere, tæt fulgt af Faaborg med 6.822. Siden gælder også Årslev, Nørre Lyndelse, Ryslinge og Kværndrup. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Faaborg-Midtfyn Kommune: el og varme (solenergianlæg, varmepumper, fjernvarmeselskaber)](https://www.fmk.dk/borger/natur-og-miljoe/energi-og-miljoe/el-og-varme/))
 
 **Største byer i Faaborg-Midtfyn Kommune** (indbyggere 1. januar 2026): Ringe 6.852 · Faaborg 6.822 · Årslev 4.427 · Nørre Lyndelse 2.340 · Ryslinge 2.009 · Kværndrup 1.673 · Nørre Broby 1.442 · Gislev 1.245. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -29,7 +29,7 @@ Faktatjekket 31. oktober 2026. Regler og puljer kan ændre sig, så tjek altid F
 
 ## Solproduktion på Sydfyn: Faaborg
 
-PVGIS beregner ca. **1.037 kWh pr. kWp om året** for et sydvendt tag med 35° hældning i Faaborg, den syttendehøjeste af de nioghalvfjerds byer på dette site. Et 6 kWp-anlæg mod syd giver dermed ca. 6.222 kWh om året. Maj er den bedste måned med ca. 864 kWh, mens december kun giver ca. 114 kWh. (Kilde: [PVGIS 5.3-beregning for Faaborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.095&lon=10.242&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
+PVGIS beregner ca. **1.037 kWh pr. kWp om året** for et sydvendt tag med 35° hældning i Faaborg, den attendehøjeste af de enogfirs byer på dette site. Et 6 kWp-anlæg mod syd giver dermed ca. 6.222 kWh om året. Maj er den bedste måned med ca. 864 kWh, mens december kun giver ca. 114 kWh. (Kilde: [PVGIS 5.3-beregning for Faaborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.095&lon=10.242&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -57,7 +57,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Stråtag og cementsten i Faaborg-Midtfyn
 
-649 parcel- og rækkehuse i Faaborg-Midtfyn Kommune har **stråtag** (3,5 %), den syvendestørste andel af de nioghalvfjerds byer og mod 1,4 % i hele landet. 29 % har cementsten, 33 % fibercement og 24 % tegl. Er taget af ældre fibercement, så få det vurderet, før panelerne skrues fast: ifølge Bolius kan det indeholde asbest. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+649 parcel- og rækkehuse i Faaborg-Midtfyn Kommune har **stråtag** (3,5 %), den syvendestørste andel af de enogfirs byer og mod 1,4 % i hele landet. 29 % har cementsten, 33 % fibercement og 24 % tegl. Er taget af ældre fibercement, så få det vurderet, før panelerne skrues fast: ifølge Bolius kan det indeholde asbest. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Faaborg-Midtfyn Kommune | Hele landet |
 |---|---|---|

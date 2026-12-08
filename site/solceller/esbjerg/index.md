@@ -33,7 +33,7 @@ Tre tagtyper deler næsten husene i Esbjerg Kommune mellem sig: tegl (31 %), bet
 
 ## Mere sol ved Vestkysten: produktion i Esbjerg
 
-Esbjerg har den otteogtredivtehøjeste beregnede produktion af de nioghalvfjerds byer på dette site: ca. **1.012 kWh pr. kWp om året** for et sydvendt anlæg på 35° (PVGIS). For et 6 kWp-anlæg svarer det til ca. 6.072 kWh. Husk dog Esbjerg Kommunes krav til, hvordan anlægget skal ligge på taget. (Kilde: [PVGIS 5.3-beregning for Esbjerg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4765&lon=8.4594&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [Esbjerg Kommune: kommuneplan, vedvarende energi (VE 11-12)](https://kommuneplan.esbjerg.dk/hovedstruktur/sektorer/vedvarende-energi-ve/))
+Esbjerg har den fyrretyvendehøjeste beregnede produktion af de enogfirs byer på dette site: ca. **1.012 kWh pr. kWp om året** for et sydvendt anlæg på 35° (PVGIS). For et 6 kWp-anlæg svarer det til ca. 6.072 kWh. Husk dog Esbjerg Kommunes krav til, hvordan anlægget skal ligge på taget. (Kilde: [PVGIS 5.3-beregning for Esbjerg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4765&lon=8.4594&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [Esbjerg Kommune: kommuneplan, vedvarende energi (VE 11-12)](https://kommuneplan.esbjerg.dk/hovedstruktur/sektorer/vedvarende-energi-ve/))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -61,7 +61,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Huse fra 60'erne og 70'erne i Esbjerg
 
-39 % af de 36.263 beboede parcel- og rækkehuse i Esbjerg Kommune er opført 1960-1979, den nittendestørste andel af de nioghalvfjerds byer. Bolius anbefaler at sikre, at taget har tilstrækkelig restlevetid, før solcellerne monteres. Siden gælder også Ribe, Bramming, Tjæreborg, Gørding og Tarp. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+39 % af de 36.263 beboede parcel- og rækkehuse i Esbjerg Kommune er opført 1960-1979, den nittendestørste andel af de enogfirs byer. Bolius anbefaler at sikre, at taget har tilstrækkelig restlevetid, før solcellerne monteres. Siden gælder også Ribe, Bramming, Tjæreborg, Gørding og Tarp. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 **Største byer i Esbjerg Kommune** (indbyggere 1. januar 2026): Esbjerg 71.371 · Ribe 8.403 · Bramming 7.244 · Tjæreborg 2.959 · Gørding 1.774 · Tarp 1.683 · Andrup 1.471 · Egebæk 1.129. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

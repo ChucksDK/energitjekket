@@ -36,7 +36,7 @@ Faktatjekket 20. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Olie, træpiller og gas uden for byerne: opvarmningen i Mariagerfjord
 
-8.667 af de 15.927 beboede parcel- og rækkehuse i Mariagerfjord Kommune (54,4 %) har fjernvarme. 1.844 (11,6 %) har naturgas, 1.333 (8,4 %) oliefyr og 1.529 (9,6 %) anden centralvarme som fx træpiller – den femtehøjeste andel af de nioghalvfjerds byer. 1.795 (11,3 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Mariagerfjordposten: status på udrulning af grøn varme – orientering til Udvalget for Klima og Landdistrikter 4/12 2025](https://mariagerfjordposten.dk/status-paa-groen-varme/))
+8.667 af de 15.927 beboede parcel- og rækkehuse i Mariagerfjord Kommune (54,4 %) har fjernvarme. 1.844 (11,6 %) har naturgas, 1.333 (8,4 %) oliefyr og 1.529 (9,6 %) anden centralvarme som fx træpiller – den femtehøjeste andel af de enogfirs byer. 1.795 (11,3 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Mariagerfjordposten: status på udrulning af grøn varme – orientering til Udvalget for Klima og Landdistrikter 4/12 2025](https://mariagerfjordposten.dk/status-paa-groen-varme/))
 
 ![Søjlediagram: opvarmning af huse i Mariagerfjord Kommune mod hele landet. Fjernvarme 54,4 % mod 54,5 %; Naturgas 11,6 % mod 17,0 %; Oliefyr 8,4 % mod 5,1 %; Varmepumpe 11,3 % mod 12,6 %; Centralvarme, anden kilde 9,6 % mod 5,2 %; Elvarme 4,3 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-hobro.svg)
 

@@ -91,6 +91,8 @@ Solceller i
 - [Nyborg](https://energitjekket.dk/solceller/nyborg/)
 - [Ikast](https://energitjekket.dk/solceller/ikast/)
 - [Lillerød](https://energitjekket.dk/solceller/lilleroed/)
+- [Korsør](https://energitjekket.dk/solceller/korsoer/)
+- [Grenaa](https://energitjekket.dk/solceller/grenaa/)
 
 Luft til vand-varmepumpe i
 
@@ -173,6 +175,8 @@ Luft til vand-varmepumpe i
 - [Nyborg](https://energitjekket.dk/varmepumpe/nyborg/)
 - [Ikast](https://energitjekket.dk/varmepumpe/ikast/)
 - [Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
+- [Korsør](https://energitjekket.dk/varmepumpe/korsoer/)
+- [Grenaa](https://energitjekket.dk/varmepumpe/grenaa/)
 
 Hver byside har kommunens regler, lokale kontakter og fjernvarmestatus, med kilder.
 
@@ -338,7 +342,11 @@ Hver by har sine egne regler, fjernvarmeplaner og kontakter. Vælg din by for at
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/ikast/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/ikast/fjernvarme-eller-varmepumpe/)
 - **Lillerød**Allerød Kommune [Solceller Lillerød](https://energitjekket.dk/solceller/lilleroed/)[Varmepumpe Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/)
-- **Bor du et andet sted?** Indtil videre har vi lokale sider for 79 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
+- **Korsør**Slagelse Kommune [Solceller Korsør](https://energitjekket.dk/solceller/korsoer/)[Varmepumpe Korsør](https://energitjekket.dk/varmepumpe/korsoer/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/)
+- **Grenaa**Norddjurs Kommune [Solceller Grenaa](https://energitjekket.dk/solceller/grenaa/)[Varmepumpe Grenaa](https://energitjekket.dk/varmepumpe/grenaa/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/)
+- **Bor du et andet sted?** Indtil videre har vi lokale sider for 81 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
 
 ## Hvem står bag?
 

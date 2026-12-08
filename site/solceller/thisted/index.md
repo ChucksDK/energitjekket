@@ -8,7 +8,7 @@ Solceller i Thisted og Thy: Thisted Kommune kræver som udgangspunkt ikke bygget
 
 ## Flest fibercementtage på sitet: Thisted Kommune
 
-55 % af parcel- og rækkehusene i Thisted Kommune har tag af **fibercement** – den højeste andel af de nioghalvfjerds byer – mens kun 14 % har tegl, den fjerdelaveste andel. 16 % har cementsten. Fibercementtage fra før 1984 kan indeholde asbest, så få taget vurderet, før der monteres solceller – og husk, at panelerne skal ligge plant med tagfladen, hvis du vil undgå en byggetilladelse. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Thisted Kommune: vejledning om solcelleanlæg, version 2.0 (3/9 2025, PDF)](https://cdn2.gopublic.dk/thistedkommune/Media/638962055650214021/Vejledning_Solceller.pdf); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+55 % af parcel- og rækkehusene i Thisted Kommune har tag af **fibercement** – den højeste andel af de enogfirs byer – mens kun 14 % har tegl, den fjerdelaveste andel. 16 % har cementsten. Fibercementtage fra før 1984 kan indeholde asbest, så få taget vurderet, før der monteres solceller – og husk, at panelerne skal ligge plant med tagfladen, hvis du vil undgå en byggetilladelse. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Thisted Kommune: vejledning om solcelleanlæg, version 2.0 (3/9 2025, PDF)](https://cdn2.gopublic.dk/thistedkommune/Media/638962055650214021/Vejledning_Solceller.pdf); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Thisted Kommune | Hele landet |
 |---|---|---|

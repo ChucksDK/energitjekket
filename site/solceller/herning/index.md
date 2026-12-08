@@ -21,7 +21,7 @@ Faktatjekket 1. november 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 ## Få tegltage: cementsten dominerer i Herning
 
-Danmarks Statistik viser, at 30,6 % af parcel- og rækkehusene i Herning Kommune har **cementsten** – den ottendestørste andel af de nioghalvfjerds byer. Fibercement dækker 34 %, mens tegl kun sidder på 16 % (landsplan 26 %). Bolius advarer om, at ældre fibercementplader fra før 1984 næsten altid indeholder asbest, så få taget tjekket før montage. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+Danmarks Statistik viser, at 30,6 % af parcel- og rækkehusene i Herning Kommune har **cementsten** – den ottendestørste andel af de enogfirs byer. Fibercement dækker 34 %, mens tegl kun sidder på 16 % (landsplan 26 %). Bolius advarer om, at ældre fibercementplader fra før 1984 næsten altid indeholder asbest, så få taget tjekket før montage. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Herning Kommune | Hele landet |
 |---|---|---|
@@ -33,7 +33,7 @@ Danmarks Statistik viser, at 30,6 % af parcel- og rækkehusene i Herning Kommune
 
 ## Sol i Midtjylland: juni vs. december i Herning
 
-Et sydvendt 6 kWp-anlæg i Herning giver ifølge PVGIS ca. 780 kWh i juni, men kun ca. 96 kWh i december. Over hele året lander et anlæg med 35° hældning på ca. **5.634 kWh** (939 kWh pr. kWp) – den næstlaveste blandt de nioghalvfjerds byer her på sitet. Ved optimal hældning (40°) stiger årsudbyttet til ca. 5.652 kWh. (Kilde: [PVGIS 5.3-beregning for Herning (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1366&lon=8.9764&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
+Et sydvendt 6 kWp-anlæg i Herning giver ifølge PVGIS ca. 780 kWh i juni, men kun ca. 96 kWh i december. Over hele året lander et anlæg med 35° hældning på ca. **5.634 kWh** (939 kWh pr. kWp) – den næstlaveste blandt de enogfirs byer her på sitet. Ved optimal hældning (40°) stiger årsudbyttet til ca. 5.652 kWh. (Kilde: [PVGIS 5.3-beregning for Herning (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1366&lon=8.9764&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -61,7 +61,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Fra Herning by til Sunds, Vildbjerg og Aulum
 
-Fra Herning by (52.264 indbyggere) til Sunds (4.335) og Vildbjerg (4.169) tæller kommunen 28.491 beboede parcel- og rækkehuse. 40 % er fra 1960-1979 – den attendestørste andel blandt de nioghalvfjerds byer. Aulum, Kibæk og Sønder Felding er også dækket af siden. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Fra Herning by (52.264 indbyggere) til Sunds (4.335) og Vildbjerg (4.169) tæller kommunen 28.491 beboede parcel- og rækkehuse. 40 % er fra 1960-1979 – den attendestørste andel blandt de enogfirs byer. Aulum, Kibæk og Sønder Felding er også dækket af siden. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Herning Kommune** (indbyggere 1. januar 2026): Herning 52.264 · Sunds 4.335 · Vildbjerg 4.169 · Aulum 3.232 · Kibæk 2.640 · Gullestrup 1.914 · Sønder Felding 1.385 · Sørvad 1.104. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

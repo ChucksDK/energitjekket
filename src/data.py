@@ -3135,3 +3135,86 @@ CONTACTS["lilleroed"] = {
   "sol": [("Allerød Kommune, Plan og Byg", "48 10 08 17 · planogbyg@alleroed.dk", "all_sol")],
   "vp": [("Allerød Kommune (varmeplan og fjernvarme)", "48 10 01 00 · kommunen@alleroed.dk", "all_fjv")],
 }
+
+# ---------- daglig by-rutine 8. dec. 2026: Korsør (Slagelse Kommune, deler kommunekode 330 med Slagelse, vp_page True) og Grenaa (Norddjurs Kommune, vp_page True) ----------
+S.update({
+ "kor_bygge": ("Slagelse Kommune: Når du vil bygge – sagsbehandlingstider og gebyr (læst 8/12 2026)", "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/byggeri-bbr-lokalplaner-og-kommuneplan/naar-du-vil-bygge/"),
+ "kor_sol": ("Slagelse Kommune: Vil du opsætte solcelleanlæg? (læst 8/12 2026)", "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/solcelleanlaeg/"),
+ "kor_adm": ("Slagelse Kommune: Solfanger og solcelleanlæg – administrationsgrundlag (20. september 2022, PDF, læst 8/12 2026)", "https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf"),
+ "kor_fv": ("Slagelse Kommune: Kan jeg få fjernvarme? – Korsør, Halsskov og Svenstrup (senest opdateret 2/12 2026, læst 8/12 2026)", "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/fjernvarme/"),
+ "kor_env": ("Envafors: Vi leverer fjernvarme på 95 % VE (læst 8/12 2026)", "https://www.envafors.dk/slagelse/klima---milj%c3%b8/vi-leverer-fjernvarme-p%c3%a5-95---ve"),
+ "kor_byg": ("Slagelse Kommune: Få hjælp af en byggesagsbehandler – telefontider (senest opdateret 5/11 2026, læst 8/12 2026)", "https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/"),
+ "nd_sol": ("Norddjurs Kommune: Solcelleanlæg og solfangere – byggetilladelse (læst 8/12 2026)", "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/sagstyper/solcelleanlaeg-og-solfangere-byggetilladelse"),
+ "nd_gebyr": ("Norddjurs Kommune: Byggesagsgebyr 2026 (læst 8/12 2026)", "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/byggesagsgebyr"),
+ "nd_tider": ("Norddjurs Kommune: Sagsbehandlingstider og straksbehandling (læst 8/12 2026)", "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/sagsbehandlingstider-og-straksbehandling"),
+ "nd_nyhed": ("Norddjurs Kommune: Den gode udvikling i byggesagsbehandlingen fortsætter (9. april 2026, læst 8/12 2026)", "https://norddjurs.dk/nyheder/2026/april/den-gode-udvikling-i-byggesagsbehandlingen-fortsaetter-i-norddjurs-kommune"),
+ "nd_kvarme": ("Norddjurs Kommune: Kollektiv varmeforsyning – pligter, forbud og fjernvarmeværker (læst 8/12 2026)", "https://norddjurs.dk/borger-og-selvbetjening/natur-vand-og-miljoe/varmeforsyning/kollektiv-varmeforsyning"),
+ "gvv_takst": ("Grenaa Varmeværk: Takstblad 2026 (PDF, vedtaget 10/12 2025, læst 8/12 2026)", "https://www.grenaa-varmevaerk.dk/p/Grenaa%20Varmev%C3%A6rk/%C3%98konomi/Takstblad-2026.pdf"),
+})
+CITIES["korsoer"] = {
+  "name": "Korsør", "kommune": "Slagelse Kommune", "updated": ("8. december 2026", "2026-12-08"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Slagelse",
+  "reg_title": "Solceller Korsør: regler og byggetilladelse | Energitjekket",  # unik titel: Korsør deler kommune med Slagelse
+  "vp_title": "Varmepumpe Korsør: luft til vand og pris | Energitjekket",
+  "fv_title": "Fjernvarme eller varmepumpe i Korsør? 2026 | Energitjekket",
+  "sol_intro": "Solceller i Korsør: ligger huset uden for en lokalplan, og overholder anlægget byggeretten, skal du ikke søge. I Korsør by gælder en ny, restriktiv lokalplan, så tjek den først. Byggetilladelser er gebyrfrie i Slagelse Kommune. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Tjek lokalplanen i Korsør by:</strong> kommunens administrationsgrundlag fra 2022 nævner, at der i Korsør by både findes en registrant, der hjælper til en vis grad, og en ny, restriktiv lokalplan. Ligger huset i en bevarende lokalplan, vurderes hver sag konkret.", ["kor_adm"]),
+    ("<strong>Blanke tagmaterialer:</strong> står der i lokalplanen, at blanke eller reflekterende tagmaterialer ikke må bruges, vurderer kommunen, at solceller ikke specifikt strider mod bestemmelsen. Kræver planen en bestemt tagdækning, fx røde teglsten, skal du søge dispensation, og kommunen foretager normalt naboorientering.", ["kor_adm"]),
+    ("<strong>Ingen gebyr, tre ugers mål:</strong> kommunen skriver, at du ikke skal betale gebyr for en byggetilladelse. Målet for enfamiliehuse er svar inden for 3 uger, og kræver sagen dispensation, partshøring eller naboorientering, lægges der normalt 3-4 uger til.", ["kor_bygge"]),
+    ("<strong>Uden tilladelse:</strong> kræver anlægget ingen tilladelse, skal du selv rette oplysningerne i BBR. Tjek først lokalplaner, tinglyste deklarationer, fredede eller bevaringsværdige bygninger og naturbeskyttelse.", ["kor_sol"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge tilladelse til solceller på mit hus i Korsør?", "Ikke hvis huset ligger uden for en lokalplan, og anlægget overholder byggeretten i bygningsreglementet. Har lokalplanen krav til tagdækningen, eller ligger huset i en bevarende lokalplan, skal du søge dispensation. I Korsør by er der ifølge kommunens administrationsgrundlag udarbejdet en ny, restriktiv lokalplan.", ["kor_adm", "kor_sol"]),
+    ("Koster det noget at søge byggetilladelse i Slagelse Kommune?", "Nej. Kommunen skriver, at du ikke skal betale gebyr for din byggetilladelse.", ["kor_bygge"]),
+    ("Hvor lang tid tager en byggetilladelse i Korsør?", "Slagelse Kommune arbejder for svar inden for 3 uger for enfamiliehuse, hvis sagen er fuldt belyst og ikke kræver dispensation, partshøring, naboorientering eller andre tilladelser. Ellers lægges normalt 3-4 uger til. Landzonetilladelser til private tager 12-15 uger.", ["kor_bygge"]),
+  ],
+  "vp_intro": "Varmepumpe i Korsør: Envafors' varmeværk i det nordlige Korsør producerer fjernvarmen på halm og solvarme, og i Halsskov er fjernvarmen udrullet. Kommunen er så stor, at 30 % af husene har fjernvarme og 29 % naturgas. Her er status og betydningen for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal, ikke bytal:</strong> ifølge Danmarks Statistik har 30 % af de beboede parcel- og rækkehuse i Slagelse Kommune fjernvarme og 29 % naturgas. 18 % har varmepumpe, 8 % elvarme og 6 % oliefyr. Korsør har ikke egne BBR-tal, så det er tal for hele Slagelse Kommune.", ["dst_bol102"]),
+    ("<strong>Varmeværket i Korsør:</strong> kommunen skriver, at Envafors' varmeværk i den nordlige del af Korsør producerer fjernvarmen på et halmfyret anlæg og et solvarmeanlæg, og at der arbejdes på en stor varmepumpe. Anlægget leverer til Korsør og dele af Halsskov.", ["kor_fv"]),
+    ("<strong>Halsskov og Svenstrup:</strong> fjernvarmen i Halsskov er udrullet (status februar 2025). I Svenstrup ventes en endelig afgørelse i 2029/30, og Musholm afventer den nye varmeplan.", ["kor_fv"]),
+    ("<strong>Mod gas:</strong> går du fra gas til fjernvarme, kan du søge Evidas afkoblingsordning, som kommunen skriver løber til udgangen af 2026.", ["kor_fv"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Korsør?", "Envafors forsyner de fleste områder i Slagelse og Korsør, og varmeværket i den nordlige del af Korsør leverer til byen og dele af Halsskov. Om netop din adresse kan tilsluttes, afgør selskabet.", ["kor_fv", "kor_env"]),
+    ("Hvad producerer fjernvarmen i Korsør?", "Kommunen skriver, at Envafors' varmeværk i det nordlige Korsør bruger et halmfyret anlæg og et solvarmeanlæg, og at der arbejdes på at etablere en stor varmepumpe.", ["kor_fv"]),
+  ],
+}
+CONTACTS["korsoer"] = {
+  "sol": [("Slagelse Kommune, Plan, Byg og Erhverv", "58 57 37 37 · teknik@slagelse.dk", "kor_byg")],
+  "vp": [("Envafors (fjernvarme i Slagelse og Korsør)", "58 36 25 00 · kontakt@envafors.dk", "kor_env")],
+}
+CITIES["grenaa"] = {
+  "name": "Grenaa", "kommune": "Norddjurs Kommune", "updated": ("8. december 2026", "2026-12-08"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Norddjurs",
+  "vp_title": "Varmepumpe Grenaa: luft til vand og pris | Energitjekket",
+  "fv_title": "Fjernvarme eller varmepumpe i Grenaa? 2026 | Energitjekket",
+  "sol_intro": "Solceller i Grenaa: på et enfamiliehus kræver solceller ikke byggetilladelse, hvis byggeretten overholdes, men lokalplan, servitutter og tagets bæreevne skal tjekkes. Byggesagsgebyret er 686 kr. i timen i 2026. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Ingen tilladelse på huset:</strong> solceller på enfamiliehuse, sommerhuse og sekundære bygninger kræver ikke byggetilladelse, når byggerettens regler om højde og afstand overholdes. Anlægget skal meldes til BBR med adresse, areal og effekt i kW.", ["nd_sol"]),
+    ("<strong>Tjek, før du bestiller:</strong> kommunen peger på lokalplan, byplanvedtægt og servitutter, fredning eller bevaringsværdi, risiko for refleksioner mod naboer og om tagkonstruktionen kan bære belastningen.", ["nd_sol"]),
+    ("<strong>På terræn:</strong> et anlæg på terræn er en selvstændig konstruktion og kræver byggetilladelse. Ligger grunden i landzone, kræves også landzonetilladelse.", ["nd_sol"]),
+    ("<strong>Gebyr og tid:</strong> byggesagsgebyret er 686 kr. i timen i 2026, momsfrit, og solcelleanlæg er ikke undtaget. Servicemålet er svar inden for 15 arbejdsdage på fuldt oplyste, ukomplicerede sager.", ["nd_gebyr", "nd_tider"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller på taget i Grenaa?", "Ikke på et enfamiliehus, sommerhus eller en sekundær bygning, hvis anlægget overholder byggerettens højde- og afstandsregler. Kan det ikke det, skal du søge før opsætning. Tjek lokalplan, servitutter og fredning først.", ["nd_sol"]),
+    ("Hvad koster en byggesag i Norddjurs Kommune?", "Kommunen opkræver efter forbrugt tid, og timeprisen er 686 kr. i 2026. Gebyret betales i to rater: ved tilladelsen og ved ibrugtagning eller afslutning. Erhvervsejendomme er undtaget, men solcelleanlæg på boliger er det ikke.", ["nd_gebyr"]),
+    ("Hvor lang tid tager en byggesag i Norddjurs Kommune?", "Fuldt oplyste, ukomplicerede sager skal behandles inden for 15 arbejdsdage. Er sagen ikke fuldt oplyst, kan der gå 8-10 uger, før kommunen begynder sagsbehandlingen. DI Byggeri opgjorde en gennemsnitlig sagsbehandlingstid på 32 dage, mod 56 dage i landet.", ["nd_tider", "nd_nyhed"]),
+  ],
+  "vp_intro": "Varmepumpe i Grenaa: 62 % af parcel- og rækkehusene i Norddjurs Kommune har fjernvarme, og 12 % har varmepumpe. Grenaa Varmeværk leverer fjernvarme fra flis og solvarme, så for mange huse i byen er spørgsmålet, om fjernvarmen kan nås. Her er status og det, du bør spørge om.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 62 % af de beboede parcel- og rækkehuse i Norddjurs Kommune fjernvarme og 12 % varmepumpe, mens 9 % har oliefyr, 8 % elvarme og 8 % centralvarme fra anden kilde, fx træpiller. Ingen huse er registreret med naturgas. Tallene gælder hele kommunen, ikke kun Grenaa.", ["dst_bol102"]),
+    ("<strong>Grenaa Varmeværk:</strong> kommunens liste over kollektive fjernvarmeværker anfører flis og solvarme som værkets primære energikilder.", ["nd_kvarme"]),
+    ("<strong>Pligter og forbud:</strong> der er tilslutningspligt for ny bebyggelse i flere områder, typisk fastsat i lokalplanen. Eksisterende bebyggelse kan pålægges pligten med 9 års varsel, og den skal tinglyses. I områder udlagt til kollektiv varme er der elvarmeforbud, men eldrevne varmepumper er tilladt.", ["nd_kvarme"]),
+    ("<strong>Tilslutning:</strong> takstbladet for 2026 har et investeringsbidrag på 22.500 kr. inkl. moms til et fritliggende enfamiliehus på op til 150 m², og stikledningen koster 1.210 kr. pr. meter inkl. moms.", ["gvv_takst"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Grenaa?", "Grenaa har et fjernvarmeværk, Grenaa Varmeværk A.m.b.A. Om din adresse kan tilsluttes, og om der er tilslutningspligt, afklarer du med værket og kommunen, før du vælger varmepumpe.", ["nd_kvarme", "gvv_takst"]),
+    ("Hvad koster det at tilslutte sig Grenaa Varmeværk?", "Takstbladet for 2026 har et investeringsbidrag på 22.500 kr. inkl. moms til et fritliggende enfamiliehus op til 150 m², 15.000 kr. til et rækkehus og 1.210 kr. pr. meter stikledning. Nye lavenergihuse får 50 % rabat på investeringsbidraget.", ["gvv_takst"]),
+  ],
+}
+CONTACTS["grenaa"] = {
+  "sol": [("Norddjurs Kommune, Byggegruppen", "89 59 11 68 · byggesag@norddjurs.dk", "nd_sol")],
+  "vp": [("Grenaa Varmeværk", "86 32 17 44 · adm@grenaavarme.dk", "gvv_takst")],
+}

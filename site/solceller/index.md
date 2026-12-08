@@ -87,6 +87,8 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Nyborg**](https://energitjekket.dk/solceller/nyborg/) Nogle anlæg kræver ingen tilladelse, andre gør: mindre solcelle- og solfangeranlæg kan i nogle tilfælde opsættes helt uden tilladelse. I and… [Regler og byggetilladelse](https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/)
 - [**Solceller i Ikast**](https://energitjekket.dk/solceller/ikast/) Byggesager er gebyrfrie: kommunen skriver, at alle afgørelser efter byggeloven er gebyrfrie, herunder byggetilladelser og nedrivningstillade… [Regler og byggetilladelse](https://energitjekket.dk/solceller/ikast/regler-og-byggetilladelse/)
 - [**Solceller i Lillerød**](https://energitjekket.dk/solceller/lilleroed/) Som udgangspunkt ingen tilladelse til solceller, der ligger plant på taget. Kommunen skriver, at der kræves byggetilladelse, hvis byggerette… [Regler og byggetilladelse](https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/)
+- [**Solceller i Korsør**](https://energitjekket.dk/solceller/korsoer/) Tjek lokalplanen i Korsør by: kommunens administrationsgrundlag fra 2022 nævner, at der i Korsør by både findes en registrant, der hjælper t… [Regler og byggetilladelse](https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/)
+- [**Solceller i Grenaa**](https://energitjekket.dk/solceller/grenaa/) Ingen tilladelse på huset: solceller på enfamiliehuse, sommerhuse og sekundære bygninger kræver ikke byggetilladelse, når byggerettens regle… [Regler og byggetilladelse](https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 

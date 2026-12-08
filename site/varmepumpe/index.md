@@ -87,6 +87,8 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 - [**Varmepumpe i Nyborg**](https://energitjekket.dk/varmepumpe/nyborg/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 61 % af de beboede parcel- og rækkehuse i Nyborg Kommune fjernvarme, 14 % naturgas … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nyborg/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Ikast**](https://energitjekket.dk/varmepumpe/ikast/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 66 % af de beboede parcel- og rækkehuse i Ikast-Brande Kommune fjernvarme og 13 % v… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/ikast/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Lillerød**](https://energitjekket.dk/varmepumpe/lilleroed/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 60 % af de beboede parcel- og rækkehuse i Allerød Kommune naturgas, 21 % varmepumpe… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Korsør**](https://energitjekket.dk/varmepumpe/korsoer/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 30 % af de beboede parcel- og rækkehuse i Slagelse Kommune fjernvarme og 29 % naturgas… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Grenaa**](https://energitjekket.dk/varmepumpe/grenaa/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 62 % af de beboede parcel- og rækkehuse i Norddjurs Kommune fjernvarme og 12 % varm… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 

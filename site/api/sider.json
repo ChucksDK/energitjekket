@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 335,
+ "antal_sider": 343,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 79 byer, fra Kolding til Lillerød.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 81 byer, fra Kolding til Grenaa.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": []
@@ -19,8 +19,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 79 byer | Energitjekket",
-   "beskrivelse": "Solceller i 79 byer fra Kolding til Lillerød: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 81 byer | Energitjekket",
+   "beskrivelse": "Solceller i 81 byer fra Kolding til Grenaa: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -54,8 +54,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 79 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 79 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 81 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 81 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -4526,6 +4526,136 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/korsoer/",
+   "md_url": "https://energitjekket.dk/solceller/korsoer/index.md",
+   "titel": "Solceller Korsør 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Korsør: hvad Slagelse Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Korsør",
+   "kommune": "Slagelse Kommune",
+   "opdateret": "2026-12-08",
+   "kilder": [
+    {
+     "titel": "Slagelse Kommune: Solfanger og solcelleanlæg – administrationsgrundlag (20. september 2022, PDF, læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf"
+    },
+    {
+     "titel": "Slagelse Kommune: Når du vil bygge – sagsbehandlingstider og gebyr (læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/byggeri-bbr-lokalplaner-og-kommuneplan/naar-du-vil-bygge/"
+    },
+    {
+     "titel": "Slagelse Kommune: Vil du opsætte solcelleanlæg? (læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/solcelleanlaeg/"
+    },
+    {
+     "titel": "Slagelse Kommune: Få hjælp af en byggesagsbehandler – telefontider (senest opdateret 5/11 2026, læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Korsør (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3305&lon=11.1383&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Korsør (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3305&lon=11.1383&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Korsør (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3305&lon=11.1383&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/grenaa/",
+   "md_url": "https://energitjekket.dk/solceller/grenaa/index.md",
+   "titel": "Solceller Grenaa 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Grenaa: hvad Norddjurs Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Grenaa",
+   "kommune": "Norddjurs Kommune",
+   "opdateret": "2026-12-08",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Norddjurs Kommune: Solcelleanlæg og solfangere – byggetilladelse (læst 8/12 2026)",
+     "url": "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/sagstyper/solcelleanlaeg-og-solfangere-byggetilladelse"
+    },
+    {
+     "titel": "Norddjurs Kommune: Byggesagsgebyr 2026 (læst 8/12 2026)",
+     "url": "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/byggesagsgebyr"
+    },
+    {
+     "titel": "Norddjurs Kommune: Sagsbehandlingstider og straksbehandling (læst 8/12 2026)",
+     "url": "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/sagsbehandlingstider-og-straksbehandling"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Grenaa (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4153&lon=10.8776&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Grenaa (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4153&lon=10.8776&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Grenaa (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4153&lon=10.8776&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Norddjurs Kommune: Den gode udvikling i byggesagsbehandlingen fortsætter (9. april 2026, læst 8/12 2026)",
+     "url": "https://norddjurs.dk/nyheder/2026/april/den-gode-udvikling-i-byggesagsbehandlingen-fortsaetter-i-norddjurs-kommune"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -8141,6 +8271,80 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/korsoer/",
+   "md_url": "https://energitjekket.dk/varmepumpe/korsoer/index.md",
+   "titel": "Varmepumpe Korsør: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Korsør: fjernvarmestatus i Slagelse Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Korsør",
+   "kommune": "Slagelse Kommune",
+   "opdateret": "2026-12-08",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Slagelse Kommune: Kan jeg få fjernvarme? – Korsør, Halsskov og Svenstrup (senest opdateret 2/12 2026, læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/fjernvarme/"
+    },
+    {
+     "titel": "Envafors: Vi leverer fjernvarme på 95 % VE (læst 8/12 2026)",
+     "url": "https://www.envafors.dk/slagelse/klima---milj%c3%b8/vi-leverer-fjernvarme-p%c3%a5-95---ve"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/grenaa/",
+   "md_url": "https://energitjekket.dk/varmepumpe/grenaa/index.md",
+   "titel": "Varmepumpe Grenaa: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Grenaa: fjernvarmestatus i Norddjurs Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Grenaa",
+   "kommune": "Norddjurs Kommune",
+   "opdateret": "2026-12-08",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Norddjurs Kommune: Kollektiv varmeforsyning – pligter, forbud og fjernvarmeværker (læst 8/12 2026)",
+     "url": "https://norddjurs.dk/borger-og-selvbetjening/natur-vand-og-miljoe/varmeforsyning/kollektiv-varmeforsyning"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Grenaa Varmeværk: Takstblad 2026 (PDF, vedtaget 10/12 2025, læst 8/12 2026)",
+     "url": "https://www.grenaa-varmevaerk.dk/p/Grenaa%20Varmev%C3%A6rk/%C3%98konomi/Takstblad-2026.pdf"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -10348,6 +10552,72 @@
     {
      "titel": "Allerød Kommune: Sagsbehandlingstider og servicemål for byggesager (læst 7/12 2026)",
      "url": "https://alleroed.dk/borger/byggeri/byggesagstider"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Korsør: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Slagelse Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 8. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Korsør",
+   "kommune": "Slagelse Kommune",
+   "opdateret": "2026-12-08",
+   "kilder": [
+    {
+     "titel": "Slagelse Kommune: Solfanger og solcelleanlæg – administrationsgrundlag (20. september 2022, PDF, læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf"
+    },
+    {
+     "titel": "Slagelse Kommune: Når du vil bygge – sagsbehandlingstider og gebyr (læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/byggeri-bbr-lokalplaner-og-kommuneplan/naar-du-vil-bygge/"
+    },
+    {
+     "titel": "Slagelse Kommune: Vil du opsætte solcelleanlæg? (læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/solcelleanlaeg/"
+    },
+    {
+     "titel": "Slagelse Kommune: Få hjælp af en byggesagsbehandler – telefontider (senest opdateret 5/11 2026, læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Norddjurs Kommune: regler og tilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Norddjurs Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 8. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Grenaa",
+   "kommune": "Norddjurs Kommune",
+   "opdateret": "2026-12-08",
+   "kilder": [
+    {
+     "titel": "Norddjurs Kommune: Solcelleanlæg og solfangere – byggetilladelse (læst 8/12 2026)",
+     "url": "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/sagstyper/solcelleanlaeg-og-solfangere-byggetilladelse"
+    },
+    {
+     "titel": "Norddjurs Kommune: Byggesagsgebyr 2026 (læst 8/12 2026)",
+     "url": "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/byggesagsgebyr"
+    },
+    {
+     "titel": "Norddjurs Kommune: Sagsbehandlingstider og straksbehandling (læst 8/12 2026)",
+     "url": "https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/sagsbehandlingstider-og-straksbehandling"
+    },
+    {
+     "titel": "Norddjurs Kommune: Den gode udvikling i byggesagsbehandlingen fortsætter (9. april 2026, læst 8/12 2026)",
+     "url": "https://norddjurs.dk/nyheder/2026/april/den-gode-udvikling-i-byggesagsbehandlingen-fortsaetter-i-norddjurs-kommune"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -14471,6 +14741,88 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Korsør? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Korsør? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Korsør",
+   "kommune": "Slagelse Kommune",
+   "opdateret": "2026-12-08",
+   "kilder": [
+    {
+     "titel": "Slagelse Kommune: Kan jeg få fjernvarme? – Korsør, Halsskov og Svenstrup (senest opdateret 2/12 2026, læst 8/12 2026)",
+     "url": "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/fjernvarme/"
+    },
+    {
+     "titel": "Envafors: Vi leverer fjernvarme på 95 % VE (læst 8/12 2026)",
+     "url": "https://www.envafors.dk/slagelse/klima---milj%c3%b8/vi-leverer-fjernvarme-p%c3%a5-95---ve"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Grenaa? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Grenaa? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Grenaa",
+   "kommune": "Norddjurs Kommune",
+   "opdateret": "2026-12-08",
+   "kilder": [
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Norddjurs Kommune: Kollektiv varmeforsyning – pligter, forbud og fjernvarmeværker (læst 8/12 2026)",
+     "url": "https://norddjurs.dk/borger-og-selvbetjening/natur-vand-og-miljoe/varmeforsyning/kollektiv-varmeforsyning"
+    },
+    {
+     "titel": "Grenaa Varmeværk: Takstblad 2026 (PDF, vedtaget 10/12 2025, læst 8/12 2026)",
+     "url": "https://www.grenaa-varmevaerk.dk/p/Grenaa%20Varmev%C3%A6rk/%C3%98konomi/Takstblad-2026.pdf"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/pris/",
    "md_url": "https://energitjekket.dk/solceller/pris/index.md",
    "titel": "Solceller pris 2026: hvad koster et anlæg inkl. montering?",
@@ -15127,9 +15479,9 @@
    "url": "https://energitjekket.dk/elpris/",
    "md_url": "https://energitjekket.dk/elpris/index.md",
    "titel": "Elpris i dag og i morgen: timepriser DK1 og DK2 | Energitjekket",
-   "beskrivelse": "Elprisen 7. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
+   "beskrivelse": "Elprisen 8. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
    "type": "vaerktoej",
-   "opdateret": "2026-12-07",
+   "opdateret": "2026-12-08",
    "kilder": [
     {
      "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",

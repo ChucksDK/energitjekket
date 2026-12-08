@@ -21,7 +21,7 @@ Bor du i et af Skive Fjernvarmes udvidelsesområder, så tjek din adresse først
 
 ## Hvert femte hus har naturgas i Skive
 
-3.288 af de 16.402 beboede parcel- og rækkehuse i Skive Kommune (20,0 %) har naturgas, og 1.378 (8,4 %) har oliefyr – den ottendehøjeste olieandel af de nioghalvfjerds byer og mod 5,1 % på landsplan. 2.176 har allerede varmepumpe (13,3 %), og 45 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Skive Fjernvarme: ny kunde, udvidelsesområde og tidsplan (læst 12/11 2026)](https://www.skivefjernvarme.dk/ny-kunde))
+3.288 af de 16.402 beboede parcel- og rækkehuse i Skive Kommune (20,0 %) har naturgas, og 1.378 (8,4 %) har oliefyr – den niendehøjeste olieandel af de enogfirs byer og mod 5,1 % på landsplan. 2.176 har allerede varmepumpe (13,3 %), og 45 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Skive Fjernvarme: ny kunde, udvidelsesområde og tidsplan (læst 12/11 2026)](https://www.skivefjernvarme.dk/ny-kunde))
 
 ![Søjlediagram: opvarmning af huse i Skive Kommune mod hele landet. Fjernvarme 44,9 % mod 54,5 %; Naturgas 20,0 % mod 17,0 %; Oliefyr 8,4 % mod 5,1 %; Varmepumpe 13,3 % mod 12,6 %; Centralvarme, anden kilde 9,8 % mod 5,2 %; Elvarme 3,2 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-skive.svg)
 

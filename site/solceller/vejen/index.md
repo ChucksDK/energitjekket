@@ -8,7 +8,7 @@ Solceller i Vejen: et anlæg til én familie på det eksisterende tag af en boli
 
 ## Fibercement og cementsten på tagene i Vejen
 
-37 % af parcel- og rækkehusene i Vejen Kommune har tag af **fibercement** og 29 % **cementsten** – den fjortendehøjeste andel cementsten af de nioghalvfjerds byer. 20 % har tegl. Bølgeplader fra før 1984 kan indeholde asbest, så få taget vurderet, før panelerne monteres. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+37 % af parcel- og rækkehusene i Vejen Kommune har tag af **fibercement** og 29 % **cementsten** – den fjortendehøjeste andel cementsten af de enogfirs byer. 20 % har tegl. Bølgeplader fra før 1984 kan indeholde asbest, så få taget vurderet, før panelerne monteres. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Vejen Kommune | Hele landet |
 |---|---|---|

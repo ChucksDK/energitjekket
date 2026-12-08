@@ -61,7 +61,7 @@ I Horsens Kommune er fibercement (31 %), betontagsten (26 %) og tegl (24 %) de t
 
 ## Ejerboliger i Horsens Kommune
 
-Horsens har den enogtyvendehøjeste andel ejerboliger af de nioghalvfjerds kommuner: 77 % af de 27.932 beboede parcel- og rækkehuse bebos af ejeren. 27 % er bygget i 2000 eller senere. Siden gælder også Brædstrup, Lund, Egebjerg, Østbirk og Gedved. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Horsens har den enogtyvendehøjeste andel ejerboliger af de enogfirs kommuner: 77 % af de 27.932 beboede parcel- og rækkehuse bebos af ejeren. 27 % er bygget i 2000 eller senere. Siden gælder også Brædstrup, Lund, Egebjerg, Østbirk og Gedved. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Horsens Kommune** (indbyggere 1. januar 2026): Horsens 65.037 · Brædstrup 3.917 · Lund 3.317 · Egebjerg 3.263 · Østbirk 2.652 · Gedved 2.475 · Hovedgård 2.335 · Hatting 2.132. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
