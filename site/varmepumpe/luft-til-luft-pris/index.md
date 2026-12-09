@@ -1,8 +1,8 @@
 # Luft til luft-varmepumpe: pris, besparelse og begrænsninger
 
-URL: https://energitjekket.dk/varmepumpe/luft-til-luft-pris/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/varmepumpe/luft-til-luft-pris/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 En luft til luft-varmepumpe er den billigste varmepumpe, men den varmer kun luften i de rum, den kan nå, og giver ikke varmt vand. Den passer bedst til huse og sommerhuse med elvarme. Her er priserne, hvad du kan spare, og hvornår en luft til vand-varmepumpe er det bedre valg.
 
@@ -38,7 +38,7 @@ I 2026 og 2027 er elafgiften nede på 0,8 øre pr. kWh (ekskl. moms) for alle. D
 
 Varmepumpepuljen giver kun tilskud til luft til vand og væske til vand (jordvarme). En luft til luft-varmepumpe er ikke omfattet. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
 
-Har du radiatorer eller gulvvarme med vand og varmer op med olie eller gas, kan en luft til vand-varmepumpe overtage både rumvarme og varmt vand. Den er dyrere, men kan give 27.000 kr. i tilskud, hvis du opfylder kravene. Se forskellen i guiden til [luft til luft varmepumpe](https://energitjekket.dk/varmepumpe/luft-til-luft/). (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+Har du radiatorer eller gulvvarme med vand og varmer op med olie eller gas, kan en luft til vand-varmepumpe overtage både rumvarme og varmt vand. Den er dyrere, men er omfattet af Varmepumpepuljen, der gav 27.000 kr. i 2026 og forlænges i 2027. Se forskellen i guiden til [luft til luft varmepumpe](https://energitjekket.dk/varmepumpe/luft-til-luft/). (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ## Krav til selve varmepumpen
 
@@ -64,7 +64,7 @@ Sjældent. Den varmer det rum, den står i, og SparEnergi regner i sit eksempel 
 
 Nej. Brugsvandet skal stadig opvarmes på anden vis, fx med en elvandvarmer. (Kilde: [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen))
 
-Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+Faktatjekket 9. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 
@@ -75,3 +75,4 @@ Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder
 - [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
 - [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)

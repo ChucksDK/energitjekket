@@ -25,14 +25,14 @@ Energitjekket er en formidlingstjeneste drevet af ANGU ApS (CVR 40086560), ikke 
 ## Guides: Luft til vand-varmepumpe
 
 - [Luft til vand-varmepumpe pris inkl. montering 2026](https://energitjekket.dk/varmepumpe/pris/index.md): En luft til vand-varmepumpe koster typisk 90.000-150.000 kr. inkl. montering. Se driftsudgift, tilskud, ekstraposter og hvad tilbuddet skal vise.
-- [Varmepumpepuljen 2026: status, krav og frist](https://energitjekket.dk/varmepumpe/tilskud/index.md): Varmepumpepuljen 2026 giver 27.000 kr. til luft til vand og jordvarme. Status 25/10: puljen er åben, lukker senest 30/11. Se de 5 krav og afkoblingspuljen.
-- [Jordvarme pris 2026: hvad koster det at få jordvarme?](https://energitjekket.dk/varmepumpe/jordvarme-pris/index.md): Jordvarme koster typisk 120.000-200.000 kr. inkl. montering. Se drift pr. år, tilskud på 27.000 kr., krav til grunden og tilladelse fra kommunen.
+- [Varmepumpepuljen: lukket i 2026, forlænges i 2027](https://energitjekket.dk/varmepumpe/tilskud/index.md): Varmepumpepuljen 2026 er lukket, fordi alle midler er givet som tilsagn. Den forlænges i 2027 med knap 267,5 mio. kr. Se status, krav og hvad du gør nu.
+- [Jordvarme pris 2026: hvad koster det at få jordvarme?](https://energitjekket.dk/varmepumpe/jordvarme-pris/index.md): Jordvarme koster typisk 120.000-200.000 kr. inkl. montering. Se drift pr. år, status på tilskud, krav til grunden og tilladelse fra kommunen.
 - [Luft til luft-varmepumpe: pris, besparelse og begrænsninger](https://energitjekket.dk/varmepumpe/luft-til-luft-pris/index.md): En luft til luft-varmepumpe koster typisk 12.000-40.000 kr. inkl. montering. Se hvad den kan erstatte, hvad du sparer, og hvorfor der ikke er tilskud.
-- [Skift oliefyr til varmepumpe: økonomi, tilskud og olietanken](https://energitjekket.dk/varmepumpe/skift-oliefyr/index.md): Sådan skifter du oliefyret ud med en varmepumpe: hvad du sparer om året, tilskud på 27.000 kr. (frist 30/11 2026), og hvad du skal gøre med olietanken.
-- [Skift gasfyr til varmepumpe: start med varmeplanen](https://energitjekket.dk/varmepumpe/skift-gasfyr/index.md): Før du skifter gasfyret ud: tjek kommunens varmeplan for fjernvarme, tilskud på 27.000 kr. og gratis afkobling fra gasnettet i 2026. Se pris og besparelse.
+- [Skift oliefyr til varmepumpe: økonomi, tilskud og olietanken](https://energitjekket.dk/varmepumpe/skift-oliefyr/index.md): Sådan skifter du oliefyret ud med en varmepumpe: hvad du sparer om året, status på tilskud, og hvad du skal gøre med olietanken.
+- [Skift gasfyr til varmepumpe: start med varmeplanen](https://energitjekket.dk/varmepumpe/skift-gasfyr/index.md): Før du skifter gasfyret ud: tjek kommunens varmeplan for fjernvarme, status på tilskud og gratis afkobling fra gasnettet i 2026. Se pris og besparelse.
 - [Få tilbud på luft til vand-varmepumpe](https://energitjekket.dk/varmepumpe/tilbud/index.md): Få et uforpligtende tilbud på en luft til vand-varmepumpe fra en installatør i dit område. Se hvad tilbuddet skal vise, og hvornår du må skrive under.
 - [Luft til luft varmepumpe – pris og hvad du sparer](https://energitjekket.dk/varmepumpe/luft-til-luft/index.md): Hvad er en luft til luft varmepumpe, hvad koster den med montering, og hvor meget sparer du? Se forskellen til luft til vand, støjkrav og håndværkerfradrag.
-- [Luft til vand varmepumpe: sådan virker den, pris og tilskud](https://energitjekket.dk/varmepumpe/luft-til-vand/index.md): Luft til vand varmepumpe: sådan virker den, pris for et hus på 150 og 200 m², tilskud på 27.000 kr. (frist 30/11 2026), støjregler og tilbagebetalingstid.
+- [Luft til vand varmepumpe: sådan virker den, pris og tilskud](https://energitjekket.dk/varmepumpe/luft-til-vand/index.md): Luft til vand varmepumpe: sådan virker den, pris for et hus på 150 og 200 m², status på tilskud, støjregler og tilbagebetalingstid.
 - [Omregning af træpiller til kWh](https://energitjekket.dk/varmepumpe/traepiller-til-kwh/index.md): 1 ton træpiller indeholder ca. 4.861 kWh og 1 kg ca. 4,86 kWh (Energistyrelsens brændværdi 17,5 GJ/ton). Se tabel, sammenligning med olie og gas og varmepumpe.
 
 ## Byer (83)
@@ -132,8 +132,8 @@ Hver påstand på siderne har et kildelink og en læst-dato. Kilder brugt på si
 - PVGIS (EU-Kommissionen): sol- og produktionsberegninger (re.jrc.ec.europa.eu, 84 sider)
 - Dansk Fjernvarme: oplysninger om fjernvarme (danskfjernvarme.dk, 21 sider)
 - Plandata.dk: lokalplaner og kommuneplaner (kort.plandata.dk, 13 sider)
-- Energistyrelsen: tilskud, regler og energidata (ens.dk, 9 sider)
 - Skatteforvaltningen: skat og håndværkerfradrag (skat.dk, 9 sider)
+- Energistyrelsen: tilskud, regler og energidata (ens.dk, 8 sider)
 - Retsinformation: love og bekendtgørelser (retsinformation.dk, 4 sider)
 - CVR (Erhvervsstyrelsen): virksomhedsoplysninger (datacvr.virk.dk, 1 side)
 - Kommunernes og forsyningsselskabernes egne sider: byggesagsregler, gebyrer og fjernvarmepriser pr. by (se kildelinks på hver byside)

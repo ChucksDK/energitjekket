@@ -67,7 +67,7 @@ Tjek din adresse på Vejle Kommunes fjernvarmekort. Er dit område gult, blåt e
 
 ### Kan jeg få tilskud til varmepumpe i Vejle?
 
-Kun hvis du bor i et område med individuel varmeforsyning. Er der et godkendt projektforslag for fjernvarme i dit område, kan du ikke søge. Varmepumpepuljen giver 27.000 kr. og lukker senest 30. november 2026. (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+Kun hvis du bor i et område med individuel varmeforsyning. Er der et godkendt projektforslag for fjernvarme i dit område, kan du ikke søge. Varmepumpepuljen 2026 er lukket og forlænges i 2027. (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Hvor mange i Vejle har varmepumpe?
 
@@ -89,5 +89,5 @@ Vi har ikke fundet kilder med en særlig Vejle-pris. Energisparer.dk angiver ca.
 - [Vejle Kommune: varme (9 fjernvarmeværker og 1 naturgasselskab)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)

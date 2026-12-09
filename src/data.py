@@ -27,6 +27,8 @@ S = {
  "ean_udtr": ("Energiankenævnet: udtrædelsesgodtgørelse", "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"),
  "es_vp": ("Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)", "https://energisparer.dk/varmepumpe/pris/"),
  "se_vpp": ("SparEnergi: søg tilskud til en varmepumpe (5 krav)", "https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe"),
+ "se_vpp_luk": ("SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)", "https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe"),
+ "kefm_vpp27": ("Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027", "https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da"),
  "vpp_puljer": ("Statens tilskudspuljer: Varmepumpepuljen (redigeret 4/8 2026)", "https://www.statens-tilskudspuljer.dk/klima-energi-og-forsyningsministeriet/energistyrelsen/42"),
  "vpp_tekniq": ("TEKNIQ 13/10 2026: Husk varmepumperne i Finansloven", "https://www.tekniq.dk/nyheder/tekniq-husk-varmepumperne-i-finansloven/"),
  "evida_afk": ("Evida: Afkoblingspuljen for 2026 er åben", "https://evida.dk/nyheder/afkoblingspulje-2026/"),
@@ -128,7 +130,7 @@ CITIES = {
   ],
   "vp_faq": [
     ("Skal jeg vente på fjernvarme i Vejle eller købe en varmepumpe nu?", "Tjek din adresse på Vejle Kommunes fjernvarmekort. Er dit område gult, blåt eller grønt, anbefaler kommunen at overveje nøje, om det er værd at vente. Står det ikke på kortet, er der ingen umiddelbare planer, og så er en varmepumpe typisk det oplagte valg.", ["vej_fv"]),
-    ("Kan jeg få tilskud til varmepumpe i Vejle?", "Kun hvis du bor i et område med individuel varmeforsyning. Er der et godkendt projektforslag for fjernvarme i dit område, kan du ikke søge. Varmepumpepuljen giver 27.000 kr. og lukker senest 30. november 2026.", ["vej_fv", "vpp_faq"]),
+    ("Kan jeg få tilskud til varmepumpe i Vejle?", "Kun hvis du bor i et område med individuel varmeforsyning. Er der et godkendt projektforslag for fjernvarme i dit område, kan du ikke søge. Varmepumpepuljen 2026 er lukket og forlænges i 2027.", ["vej_fv", "se_vpp_luk", "kefm_vpp27"]),
   ],
  },
  "esbjerg": {
@@ -194,7 +196,7 @@ CITIES = {
   "vp_facts": [
     ("I varmeplanen fra 2022 blev <strong>21 områder</strong> screenet for fjernvarme. Fire havde potentiale (Ajstrup, Hostrup, St. Restrup og Nr. Kongerslev), men ved udgangen af 2025 gennemføres kun konverteringen af Ajstrup.", ["aal_fv"]),
     ("Kommunen skriver, at der på nuværende tidspunkt ikke er mulighed for yderligere udbygning med fjernvarme, og at borgere i områderne bør overveje andre grønne opvarmningsformer, fx varmepumper.", ["aal_fv"]),
-    ("Står du uden for fjernvarmen med olie, gas eller elvarme, kan du søge 27.000 kr. fra Varmepumpepuljen, så længe der er midler, dog senest 30. november 2026.", ["vpp_faq", "vpp_ens"]),
+    ("Står du uden for fjernvarmen med olie, gas eller elvarme, er du ikke udelukket fra Varmepumpepuljen. Den gav 27.000 kr. i 2026, er lukket nu og forlænges i 2027.", ["vpp_faq", "se_vpp_luk", "kefm_vpp27"]),
   ],
   "vp_faq": [
     ("Kommer der fjernvarme til Hostrup, St. Restrup eller Nr. Kongerslev?", "Ifølge Aalborg Kommunes varmeplan (opdateret december 2025) gennemføres kun konverteringen af Ajstrup, og der vurderes ikke at være mulighed for yderligere udbygning lige nu.", ["aal_fv"]),
@@ -222,7 +224,7 @@ CITIES = {
   ],
   "vp_faq": [
     ("Kommer der fjernvarme til Spentrup?", "Ja. Ifølge TV2 Østjylland er Verdo i gang med at grave. Over 580 husstande har tilmeldt sig, de første tilslutninger ventes i november, og transmissionsledningen forventes færdig i efteråret 2027.", ["ran_fv"]),
-    ("Kan jeg få tilskud til varmepumpe i Randers Kommune?", "Ja, hvis din bolig ligger uden for fjernvarmeområder og områder med planlagt fjernvarme, og du skifter fra olie, gas, el eller biokedel. Tilskuddet er 27.000 kr., og puljen lukker senest 30. november 2026.", ["vpp_faq"]),
+    ("Kan jeg få tilskud til varmepumpe i Randers Kommune?", "Ikke lige nu. Varmepumpepuljen 2026 gav tilskud, når boligen lå uden for fjernvarmeområder og områder med planlagt fjernvarme, og du skiftede fra olie, gas, el eller biokedel. Puljen er lukket, og den forlænges i 2027.", ["vpp_faq", "se_vpp_luk", "kefm_vpp27"]),
   ],
  },
  "horsens": {
@@ -242,11 +244,11 @@ CITIES = {
   "vp_facts": [
     ("Fjernvarme Horsens er gået fra <strong>8.200 til 22.400 kunder</strong> fra 2015 til 2025 og har lagt 470 km nye ledninger. De sidste kunder i det store udbygningsprojekt kunne tilslutte sig i 2023.", ["hor_fv"]),
     ("Selskabet forventer at nå 25.000 kunder i 2030, heriblandt flere erhvervskunder.", ["hor_fv"]),
-    ("Står dit hus stadig med olie, gas eller elvarme uden for fjernvarmeområdet, er en luft til vand-varmepumpe det typiske valg, og så kan du søge tilskud fra Varmepumpepuljen.", ["vpp_faq", "se_vp"]),
+    ("Står dit hus stadig med olie, gas eller elvarme uden for fjernvarmeområdet, er en luft til vand-varmepumpe det typiske valg. Varmepumpepuljen 2026 er lukket og forlænges i 2027.", ["vpp_faq", "se_vp", "se_vpp_luk", "kefm_vpp27"]),
   ],
   "vp_faq": [
     ("Kan jeg stadig få fjernvarme i Horsens?", "Fjernvarme Horsens har udbygget kraftigt og forventer 25.000 kunder i 2030. Kontakt selskabet eller tjek Plandata.dk for at se, om din adresse ligger i et fjernvarmeområde.", ["hor_fv", "plandata"]),
-    ("Hvad koster en luft til vand-varmepumpe i Horsens?", "SparEnergi angiver typisk 100.000-130.000 kr. at etablere. Uden for fjernvarmeområder kan du søge 27.000 kr. i tilskud, før du skriver under.", ["se_vp", "vpp_faq"]),
+    ("Hvad koster en luft til vand-varmepumpe i Horsens?", "SparEnergi angiver typisk 100.000-130.000 kr. at etablere. Uden for fjernvarmeområder gav Varmepumpepuljen 27.000 kr. i 2026. Den er lukket nu og forlænges i 2027.", ["se_vp", "vpp_faq", "se_vpp_luk", "kefm_vpp27"]),
   ],
  },
  "aarhus": {
@@ -298,7 +300,7 @@ CITIES = {
   ],
   "vp_faq": [
     ("Kommer der fjernvarme til mit gasområde i Viborg?", "Se Viborg Varmes projektliste på slipgassen.dk. Planetkvarteret er i gang, Liseborgvej etape 1 starter i november 2026, og fx Engbakkevej/Nørresøvej Nord, Engelsborg og Lupinmarken er planlagt fra 2027 til 2030. Uden for projekterne kan du tjekke kommunens varmeplan på Minimap.", ["vib_slip", "vib_vp"]),
-    ("Kan jeg få tilskud til varmepumpe i Viborg Kommune?", "Ja, hvis boligen ligger uden for fjernvarme og planlagt fjernvarme, og du skifter olie, gas, el eller biokedel ud. Tilskuddet er 27.000 kr., og puljen lukker senest 30. november 2026.", ["se_vpp", "vpp_faq"]),
+    ("Kan jeg få tilskud til varmepumpe i Viborg Kommune?", "Ikke lige nu. Varmepumpepuljen 2026 gav tilskud, når boligen lå uden for fjernvarme og planlagt fjernvarme, og du skiftede olie, gas, el eller biokedel ud. Puljen er lukket, og den forlænges i 2027.", ["se_vpp", "vpp_faq", "se_vpp_luk", "kefm_vpp27"]),
   ],
  },
 }
@@ -323,7 +325,7 @@ SOL_GENERAL_FAQ = [
   ("Er I selv solcelleinstallatør?", "Nej. Vi er en formidlingstjeneste. Med dit samtykke sender vi din henvendelse til én udvalgt installatør i dit område, og det er installatøren, der giver tilbud og udfører arbejdet. Du får en e-mail med firmaets navn og CVR-nummer, så snart vi har sendt dine oplysninger.", []),
 ]
 VP_GENERAL_FAQ = [
-  ("Hvor meget kan jeg få i tilskud til en luft til vand-varmepumpe?", "Varmepumpepuljen giver 27.000 kr. til en helårsbolig, der skifter olie-, gas-, el- eller biokedel ud. Boligen må ikke ligge i et fjernvarmeområde eller et område med planlagt fjernvarme. Puljen er åben til 30. november 2026, eller til midlerne er brugt.", ["vpp_faq", "vpp_ens"]),
+  ("Hvor meget kan jeg få i tilskud til en luft til vand-varmepumpe?", "Ingenting lige nu. Varmepumpepuljen gav 27.000 kr. i 2026 til en helårsbolig uden for fjernvarme, der skiftede olie-, gas-, el- eller biokedel ud. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr. Hvornår den åbner, og hvor stort tilskuddet bliver, er ikke oplyst endnu.", ["vpp_faq", "se_vpp_luk", "kefm_vpp27"]),
   ("Må jeg indhente tilbud, før jeg søger tilskud?", "Ja. Energistyrelsen skriver, at du gerne må kontakte installatører og indhente tilbud før ansøgningen. Du må bare ikke indgå en bindende aftale, bestille materialer, betale eller gå i gang, før du har fået tilsagn.", ["vpp_ens"]),
   ("Kan jeg få håndværkerfradrag for en varmepumpe?", "Kun hvis du ikke får tilskud fra Varmepumpepuljen til den samme varmepumpe. SparEnergi skriver, at du ikke må få støtte til samme projekt fra andre offentlige ordninger, herunder det grønne håndværkerfradrag. Uden tilskud er installationen omfattet af håndværkerfradraget med op til 9.000 kr. pr. person i 2026 for arbejdslønnen.", ["vpp_faq", "hvfradrag"]),
   ("Er I selv VVS- eller varmepumpeinstallatør?", "Nej. Vi er en formidlingstjeneste. Med dit samtykke sender vi din henvendelse til én udvalgt installatør i dit område, og det er installatøren, der giver tilbud og udfører arbejdet. Du får en e-mail med firmaets navn og CVR-nummer, så snart vi har sendt dine oplysninger.", []),
@@ -393,7 +395,7 @@ CITIES["naestved"] = {
   ],
   "vp_faq": [
     ("Får jeg fjernvarme i Holsted i Næstved?", "Ikke i Holsted Vest og Holsted Syd, hvor projekterne er droppet efter 51 % og 13 % tilmelding. I Holsted Nord (bl.a. Fagotvej, Galaksevej, Kometvej og Maglebjerg Alle) var tilslutningen 8 % den 21. oktober 2026. Fristen er 30. november 2026, og der skal 60 % til.", ["nae_vest", "nae_syd", "nae_nord"]),
-    ("Kan jeg få tilskud til varmepumpe i Mogenstrup?", "Næstved Kommune skriver, at fjernvarme i Mogenstrup er undersøgt og ikke kan lade sig gøre. Skifter du olie, gas, el eller biokedel ud i en helårsbolig uden for fjernvarmeområder, kan du søge 27.000 kr. fra Varmepumpepuljen, der lukker senest 30. november 2026.", ["nae_fv", "se_vpp", "vpp_faq"]),
+    ("Kan jeg få tilskud til varmepumpe i Mogenstrup?", "Næstved Kommune skriver, at fjernvarme i Mogenstrup er undersøgt og ikke kan lade sig gøre. Skifter du olie, gas, el eller biokedel ud i en helårsbolig uden for fjernvarmeområder, er du ikke udelukket fra Varmepumpepuljen. Den gav 27.000 kr. i 2026, er lukket nu og forlænges i 2027.", ["nae_fv", "se_vpp", "se_vpp_luk", "kefm_vpp27"]),
   ],
 }
 CITIES["silkeborg"] = {
@@ -488,7 +490,7 @@ CITIES["slagelse"] = {
   ],
   "vp_faq": [
     ("Kommer der fjernvarme i Skælskør?", "Ikke foreløbig. Byrådet annullerede 26. maj 2025 projektet for det centrale Skælskør, fordi den forventede investering var steget fra under 300 til over 500 mio. kr. I august 2026 lå et nyt forslag om fjernvarme til ca. 1.600 kunder fra et andet selskab hos politikerne.", ["slg_fv", "sn_skae"]),
-    ("Kan jeg få tilskud til varmepumpe i Vemmelev eller Forlev?", "Ja, hvis du opfylder de øvrige krav. Byrådet annullerede fjernvarmeprojektet i august 2025, så området igen er udlagt til individuel opvarmning. Varmepumpepuljen lukker senest 30. november 2026.", ["slg_fv", "se_vpp", "vpp_faq"]),
+    ("Kan jeg få tilskud til varmepumpe i Vemmelev eller Forlev?", "Ja, hvis du opfylder de øvrige krav. Byrådet annullerede fjernvarmeprojektet i august 2025, så området igen er udlagt til individuel opvarmning. Varmepumpepuljen 2026 er lukket og forlænges i 2027.", ["slg_fv", "se_vpp", "se_vpp_luk", "kefm_vpp27"]),
   ],
 }
 CONTACTS["holbaek"] = {"sol": [("Holbæk Kommune, Byggesag", "72 36 36 36 · byggesag@holb.dk", "hol_sol")],
@@ -534,7 +536,7 @@ CITIES["roskilde"] = {
     ("Roskilde Kommune har i 2026 truffet endelig afgørelse om, at fjernvarmeprojekterne i <strong>Jyllinge, Viby-Dåstrup, Gadstrup-Snoldelev og Store Valby-Ågerup</strong> er bortfaldet, fordi der ikke var tilslutning nok.", ["ros_varme", "ros_jyl"]),
     ("Fors oplyste i marts 2026, at tilslutningen i de fire byer lå mellem 29 og 38 % og stod stille eller faldt svagt, bl.a. fordi flere havde valgt en individuel varmepumpe.", ["fors_ref"]),
     ("Fjernvarme bliver fortsat lagt ud i <strong>Veddelev</strong> (fra 2026), og udrulningen i <strong>Himmelev</strong> og <strong>Vindinge</strong> er i gang.", ["ros_varme", "fors_ved"]),
-    ("Boligejere i de aflyste områder kan søge Varmepumpepuljen, hvis de i øvrigt opfylder betingelserne.", ["ros_varme", "se_vpp"]),
+    ("Boligejere i de aflyste områder er ikke udelukket fra Varmepumpepuljen, hvis de i øvrigt opfylder betingelserne. Puljen for 2026 er lukket og forlænges i 2027.", ["ros_varme", "se_vpp", "se_vpp_luk", "kefm_vpp27"]),
   ],
   "vp_faq": [
     ("Kommer der fjernvarme i Jyllinge eller Viby?", "Nej, ikke efter de nuværende planer. Roskilde Kommune traf 5. august 2026 afgørelse om, at projektgodkendelserne er bortfaldet, fordi den forudsatte tilslutning på 70 % ikke kunne nås. Områderne er dermed igen udlagt til naturgas.", ["ros_jyl", "ros_varme"]),
@@ -636,7 +638,7 @@ CITIES["svendborg"] = {
   "vp_facts": [
     ("Luft til luft- og luft til vand-varmepumper kan sættes op <strong>uden tilladelse</strong> fra Svendborg Kommune, men servitutter og lokalplaner kan have retningslinjer.", ["svb_vp"]),
     ("Udedelen må højst støje <strong>35 dB</strong> ind mod naboen i nattetimerne, og den må ikke stå inde i et skur eller en garage.", ["svb_vp"]),
-    ("Ollerup, Vester Skerninge og Ulbølle er ikke længere udlagt til fjernvarme, og i Lundeborg blev fjernvarmeprojektet annulleret i november 2025. Her kan du søge tilskud fra Varmepumpepuljen.", ["svb_oll", "svb_lund"]),
+    ("Ollerup, Vester Skerninge og Ulbølle er ikke længere udlagt til fjernvarme, og i Lundeborg blev fjernvarmeprojektet annulleret i november 2025. Her er du ikke udelukket fra Varmepumpepuljen, der er lukket for 2026 og forlænges i 2027.", ["svb_oll", "svb_lund", "se_vpp_luk", "kefm_vpp27"]),
     ("I områder med <strong>vedtaget fjernvarme</strong> i Varmeplan 2030 kan du ikke få tilskud fra Varmepumpepuljen.", ["svb_vp2030", "se_vpp"]),
   ],
   "vp_faq": [
@@ -862,7 +864,7 @@ CITIES["holte"] = {
     ("Skifter du kun olie- eller gasfyret til en varmepumpe, <strong>udløser det ikke tilslutningspligt</strong> til fjernvarme, og du skal ikke søge dispensation.", ["rud_fjv"]),
   ],
   "vp_faq": [
-    ("Får Holte fjernvarme?", "Ikke foreløbig. Projektforslaget for Holte og Øverød og forslaget for Gl. Holte, Nærum, Søllerød, Trørød og Skodsborg er trukket tilbage, fordi Norfors ikke har fundet placeringer til de nødvendige lokale varmepumpeanlæg. Kommunen henviser til varmepumpe og andre varmekilder, og Varmepumpepuljen er åbnet igen.", ["rud_fjv"]),
+    ("Får Holte fjernvarme?", "Ikke foreløbig. Projektforslaget for Holte og Øverød og forslaget for Gl. Holte, Nærum, Søllerød, Trørød og Skodsborg er trukket tilbage, fordi Norfors ikke har fundet placeringer til de nødvendige lokale varmepumpeanlæg. Kommunen henviser til varmepumpe og andre varmekilder. Varmepumpepuljen 2026 er lukket og forlænges i 2027.", ["rud_fjv", "se_vpp_luk", "kefm_vpp27"]),
     ("Skal jeg have byggetilladelse til en varmepumpe i Rudersdal Kommune?", "Som udgangspunkt nej. Ligger huset i et værdifuldt kulturmiljø, er det omfattet af en bevarende lokalplan, fredet eller bevaringsværdigt med værdi 1-3, skal du søge Byplan om tilladelse, og står udedelen for tæt på skel i forhold til højden, kræver den byggetilladelse.", ["rud_solvp"]),
   ],
 }
@@ -1674,7 +1676,7 @@ CITIES["assens"] = {
     ("Kommunens kort viser for hver adresse, om fjernvarme er vedtaget, undersøges, eller om der <strong>ingen planer</strong> er.", ["ass_vplan"]),
   ],
   "vp_faq": [
-    ("Kan jeg få tilskud til varmepumpe i Assens Kommune?", "Fra Varmepumpepuljen, hvis du ejer og bor i en helårsbolig med olie-, gas-, el- eller biokedel, og huset ikke ligger i et område med fjernvarme eller planlagt fjernvarme. Puljen dækker luft til vand og jordvarme, og du skal søge, før du indhenter et bindende tilbud.", ["ass_tilsk"]),
+    ("Kan jeg få tilskud til varmepumpe i Assens Kommune?", "Fra Varmepumpepuljen, hvis du ejer og bor i en helårsbolig med olie-, gas-, el- eller biokedel, og huset ikke ligger i et område med fjernvarme eller planlagt fjernvarme. Puljen dækker luft til vand og jordvarme, og du skal søge, før du indhenter et bindende tilbud. Puljen for 2026 er lukket og forlænges i 2027.", ["ass_tilsk", "se_vpp_luk", "kefm_vpp27"]),
     ("Hvorfor fik husene langs transmissionsledningen ikke fjernvarme?", "Ifølge Assens Fjernvarme opnåede etapen ikke de krævede over 60 % tilslutning, og beregningerne viste, at fjernvarmen ville være 24 % dyrere end individuelle varmepumper. Kommunen godkendte reduktionen af forsyningsområdet i maj 2026, så borgerne kan søge midler til varmepumpe.", ["ass_nb"]),
   ],
 }

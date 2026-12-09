@@ -47,7 +47,7 @@ VP_BORROW = {c: None for c in CITIES}  # VP-bysider får i stedet en lokal fjern
 NAT_CORE = {"solceller": [("/solceller/pris/", "Solceller pris 2026", "Pris pr. kWp og m², ekstraposter og tilbagebetaling."),
                            ("/solceller/med-batteri/", "Solceller med batteri", "Hvad et batteri koster, og hvornår det kan betale sig.")],
              "varmepumpe": [("/varmepumpe/pris/", "Luft til vand-varmepumpe pris", "Pris inkl. montering, drift pr. år og tilskud."),
-                            ("/varmepumpe/tilskud/", "Varmepumpepuljen 2026", "Status, de 5 krav og fristen.")]}
+                            ("/varmepumpe/tilskud/", "Varmepumpepuljen", "Lukket i 2026, forlænges i 2027.")]}
 # v7: alle guides (kerne + nye emnesider). NAT_CORE bruges i bysidernes guides-blok for at holde ligheden lav.
 NAT_LINKS = {svc: NAT_CORE[svc] + [(u, t, d) for u, t, d, _ in TOPIC_NAV[svc]] for svc in NAT_CORE}
 CALC = ("/beregner/", "Beregner: kan det betale sig?", "Regn selv på tilbagebetalingen for solceller og varmepumpe.")
@@ -978,7 +978,7 @@ def calc_page():
 {calc_el_today()}
 {calc_field("serv", "Service pr. år", "0", "kr.", ["bolius_varme"], step="100", help_="Sat til 0, fordi varmeudgiften ovenfor heller ikke har service med. Bolius anslår ca. 2.000 kr. for en varmepumpe.")}
 {calc_field("pris", "Pris inkl. montering", "110000", "kr.", ["es_vp", "se_vp"], step="1000", help_="Luft til vand: typisk 90.000-150.000 kr.")}
-<label class="cf cf-chk"><span class="cf-l"><input type="checkbox" name="tils"> Jeg regner med tilskud fra Varmepumpepuljen</span><span class="cf-h">Puljen havde frist 30. november 2026 og krævede bl.a., at huset ligger uden for fjernvarme. Sæt kun flueben, hvis du har fået tilsagn. {src_links(["se_vpp", "vpp_faq"])}</span></label>
+<label class="cf cf-chk"><span class="cf-l"><input type="checkbox" name="tils"> Jeg regner med tilskud fra Varmepumpepuljen</span><span class="cf-h">Puljen for 2026 er lukket og forlænges i 2027. Den krævede bl.a., at huset ligger uden for fjernvarme. Sæt kun flueben, hvis du har fået tilsagn. {src_links(["se_vpp", "vpp_faq"])}</span></label>
 {calc_field("tilsk", "Tilskud", "27000", "kr.", ["se_vpp"], step="1000")}
 </div>
 <div class="cres" aria-live="polite"><p class="cres-h">Resultat</p><dl>

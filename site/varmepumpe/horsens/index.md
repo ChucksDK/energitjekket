@@ -35,7 +35,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (27.932 i 
 
 - Fjernvarme Horsens er gået fra **8.200 til 22.400 kunder** fra 2015 til 2025 og har lagt 470 km nye ledninger. De sidste kunder i det store udbygningsprojekt kunne tilslutte sig i 2023. (Kilde: [Dansk Fjernvarme 17/3 2026: 10 års rejse til grøn forsyningssikkerhed (Fjernvarme Horsens)](https://danskfjernvarme.dk/aktuelt/nyheder/2026/10-aars-rejse-til-groen-forsyningssikkerhed))
 - Selskabet forventer at nå 25.000 kunder i 2030, heriblandt flere erhvervskunder. (Kilde: [Dansk Fjernvarme 17/3 2026: 10 års rejse til grøn forsyningssikkerhed (Fjernvarme Horsens)](https://danskfjernvarme.dk/aktuelt/nyheder/2026/10-aars-rejse-til-groen-forsyningssikkerhed))
-- Står dit hus stadig med olie, gas eller elvarme uden for fjernvarmeområdet, er en luft til vand-varmepumpe det typiske valg, og så kan du søge tilskud fra Varmepumpepuljen. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge))
+- Står dit hus stadig med olie, gas eller elvarme uden for fjernvarmeområdet, er en luft til vand-varmepumpe det typiske valg. Varmepumpepuljen 2026 er lukket og forlænges i 2027. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 **Hvem kan svare på spørgsmål om din adresse i Horsens?**
 
@@ -64,7 +64,7 @@ Fjernvarme Horsens har udbygget kraftigt og forventer 25.000 kunder i 2030. Kont
 
 ### Hvad koster en luft til vand-varmepumpe i Horsens?
 
-SparEnergi angiver typisk 100.000-130.000 kr. at etablere. Uden for fjernvarmeområder kan du søge 27.000 kr. i tilskud, før du skriver under. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+SparEnergi angiver typisk 100.000-130.000 kr. at etablere. Uden for fjernvarmeområder gav Varmepumpepuljen 27.000 kr. i 2026. Den er lukket nu og forlænges i 2027. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Hvor mange huse i Horsens Kommune har varmepumpe?
 
@@ -82,6 +82,8 @@ Når huset ligger uden for fjernvarmeområdet og i dag varmes op med olie, gas e
 - [Dansk Fjernvarme 17/3 2026: 10 års rejse til grøn forsyningssikkerhed (Fjernvarme Horsens)](https://danskfjernvarme.dk/aktuelt/nyheder/2026/10-aars-rejse-til-groen-forsyningssikkerhed)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
+- [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)

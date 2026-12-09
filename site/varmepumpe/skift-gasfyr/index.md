@@ -1,8 +1,8 @@
 # Skift gasfyr til varmepumpe: start med varmeplanen
 
-URL: https://energitjekket.dk/varmepumpe/skift-gasfyr/ · Opdateret: 2026-11-16 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/varmepumpe/skift-gasfyr/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 16. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 Hvad koster udskiftning af gasfyr til varmepumpe? Typisk 90.000-150.000 kr. for en luft til vand-varmepumpe inkl. montering, før tilskud. Men mange gasområder skal have fjernvarme i de kommende år. Ligger dit hus i et af dem, kan du ikke få tilskud til en varmepumpe, og fjernvarmen kan være det billigste valg. Derfor er det første skridt at tjekke kommunens varmeplan. Her er rækkefølgen, tallene og afkoblingen fra gasnettet.
 
@@ -23,7 +23,7 @@ Et planlagt projekt kan også blive opgivet. Næstved Fjernvarme droppede Holste
 
 (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/))
 
-Med 27.000 kr. fra Varmepumpepuljen regner Energisparer.dk med en nettopris på 68.000-113.000 kr. og en tilbagebetalingstid på ca. 6-11 år fra gas. Prisen afhænger af husets størrelse og varmebehov, og om der skal skiftes radiatorer, buffertank eller eltavle, så indhent flere tilbud. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+Med 27.000 kr. fra Varmepumpepuljen 2026 regnede Energisparer.dk med en nettopris på 68.000-113.000 kr. og en tilbagebetalingstid på ca. 6-11 år fra gas. Puljen er lukket nu, og tilskuddet i 2027 er ikke fastsat endnu. Prisen afhænger af husets størrelse og varmebehov, og om der skal skiftes radiatorer, buffertank eller eltavle, så indhent flere tilbud. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 Fjernvarme er ofte billigere i drift end gas, men prisen svinger meget mellem værkerne. Ligger din adresse i et planlagt fjernvarmeområde, kan du ikke få tilskud til en varmepumpe – se derfor trin 1 først. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Statens tilskudspuljer: Varmepumpepuljen (redigeret 4/8 2026)](https://www.statens-tilskudspuljer.dk/klima-energi-og-forsyningsministeriet/energistyrelsen/42))
 
@@ -42,11 +42,11 @@ Energisparer.dk regner med en tilbagebetalingstid på ca. 6-11 år fra gas for l
 
 ## Trin 3: Tilskud og afkobling fra gasnettet
 
-- Varmepumpepuljen giver 27.000 kr. til luft til vand eller jordvarme. Du skal have tilsagn, før du indgår en bindende aftale. Puljen lukker senest 30. november 2026. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+- Varmepumpepuljen gav 27.000 kr. til luft til vand eller jordvarme i 2026, og du skulle have tilsagn, før du indgik en bindende aftale. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 - Afkoblingspuljen dækker Evidas gebyr for at blive koblet af gasnettet, hvis du har et årligt forbrug på 100-6.000 m³. 2026-puljen er den sidste i ordningen. (Kilde: [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/))
 - Det er datoen, hvor Evida modtager din opsigelse, der tæller, og opsigelsen er bindende. Du kan ikke få andel i puljen med tilbagevirkende kraft. (Kilde: [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/))
 
-Overvej rækkefølgen: få tilsagn om tilskud, skriv kontrakt med installatøren, og opsig gassen, mens Afkoblingspuljen stadig har penge. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/))
+Overvej rækkefølgen: afklar tilskuddet, skriv kontrakt med installatøren, og opsig gassen, mens Afkoblingspuljen stadig har penge. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/))
 
 ## Det skal tilbuddet indeholde
 
@@ -62,7 +62,7 @@ En luft til vand-varmepumpe koster typisk 100.000-130.000 kr. inkl. montering if
 
 ### Kan jeg få tilskud til at skifte gasfyr til varmepumpe?
 
-Ja, 27.000 kr., hvis huset ligger uden for fjernvarme og planlagt fjernvarme, og du har tilsagn, før du skriver under. Puljen lukker senest 30. november 2026. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+Ikke lige nu. Varmepumpepuljen 2026 gav 27.000 kr., hvis huset lå uden for fjernvarme og planlagt fjernvarme, men den er lukket. Den forlænges i 2027 med knap 267,5 mio. kr. Åbningsdato og tilskud pr. bolig er ikke oplyst endnu. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Hvad koster det at blive koblet af gasnettet?
 
@@ -76,7 +76,7 @@ Se kommunens varmeplan på Plandata.dk, eller brug SparEnergis adresseopslag, so
 
 Med Bolius' tal koster gas 18.433 kr. om året for et 130 m² hus, mens luft til vand med radiatorer koster 9.386 kr. i drift. (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-Faktatjekket 16. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+Faktatjekket 9. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 
@@ -87,6 +87,7 @@ Faktatjekket 16. november 2026. Priser er vejledende spænd fra de angivne kilde
 - [TV2 Øst: Næstved Fjernvarme dropper fjernvarme i Holsted Syd](https://www.tv2east.dk/naestved/fjernvarme-droppes-efter-for-lav-tilmelding-8e89b)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/)

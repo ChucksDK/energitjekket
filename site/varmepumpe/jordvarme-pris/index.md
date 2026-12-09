@@ -1,8 +1,8 @@
 # Jordvarme pris 2026: hvad koster det at få jordvarme?
 
-URL: https://energitjekket.dk/varmepumpe/jordvarme-pris/ · Opdateret: 2026-11-05 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/varmepumpe/jordvarme-pris/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 Jordvarme er den dyreste varmepumpe at etablere, fordi der skal graves jordslanger ned eller bores. Til gengæld har den den laveste driftsudgift. Her er prisspændene fra to kilder, hvad grunden skal kunne, og hvilken tilladelse du skal have fra kommunen.
 
@@ -17,7 +17,7 @@ Jordvarme er den dyreste varmepumpe at etablere, fordi der skal graves jordslang
 
 Energisparer.dk forklarer prisforskellen med, at der skal graves eller bores til jordslangen. En vandret jordslange kræver et stort haveareal, mens lodrette boringer er dyrere, men fylder mindre. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/))
 
-Med 27.000 kr. fra Varmepumpepuljen giver Energisparer.dk's eksempel på et jordvarmeanlæg til ca. 150.000 kr. en nettopris på ca. 123.000 kr. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/))
+Med 27.000 kr. fra Varmepumpepuljen 2026 gav Energisparer.dk's eksempel på et jordvarmeanlæg til ca. 150.000 kr. en nettopris på ca. 123.000 kr. Puljen er lukket nu, og tilskuddet i 2027 er ikke fastsat endnu. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ## Hvad koster jordvarme om året?
 
@@ -37,14 +37,14 @@ Tallene er Bolius' driftsudgifter for et standardhus på 130 m² med et varmebeh
 
 ## Priseksempel: jordvarme til et hus med oliefyr eller gasfyr
 
-Et regneeksempel med tallene ovenfor: Energisparer.dk's eksempel på et jordvarmeanlæg til ca. **150.000 kr.** koster ca. **123.000 kr.** efter 27.000 kr. fra Varmepumpepuljen. I Bolius' standardhus på 130 m² med radiatorer koster driften af jordvarmen 8.725 kr. om året. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+Et regneeksempel med tallene ovenfor: Energisparer.dk's eksempel på et jordvarmeanlæg til ca. **150.000 kr.** koster ca. **123.000 kr.** med de 27.000 kr., Varmepumpepuljen gav i 2026. I Bolius' standardhus på 130 m² med radiatorer koster driften af jordvarmen 8.725 kr. om året. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 | Skifter du fra | Drift i dag pr. år | Jordvarme med radiatorer | Lavere driftsudgift pr. år | Simpel tilbagebetaling af 123.000 kr. |
 |---|---|---|---|---|
 | Oliefyr | 32.388 kr. | 8.725 kr. | 23.663 kr. | ca. 5 år |
 | Gasfyr | 18.433 kr. | 8.725 kr. | 9.708 kr. | ca. 13 år |
 
-(Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))Vores egen udregning ud fra Energisparer.dk's anlægspris og Bolius' driftstal. Den simple tilbagebetaling medregner ikke rente, service og afskrivning, som Bolius samlet regner til 19.530-20.750 kr. om året for jordvarme. Tilskuddet forudsætter, at Varmepumpepuljen stadig er åben (senest til 30. november 2026). Få et konkret tilbud på dit hus, før du regner videre. (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+(Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))Vores egen udregning ud fra Energisparer.dk's anlægspris og Bolius' driftstal. Den simple tilbagebetaling medregner ikke rente, service og afskrivning, som Bolius samlet regner til 19.530-20.750 kr. om året for jordvarme. Puljen for 2026 er lukket, så regn også uden tilskud, indtil tilskuddet i 2027 er fastsat. Få et konkret tilbud på dit hus, før du regner videre. (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ## Kan din grund bruges til jordvarme?
 
@@ -62,7 +62,7 @@ Jordslangerne skal efterses efter første driftsår. Har varmepumpen mere end 1 
 
 ## Tilskud og fradrag
 
-Varmepumpepuljen giver 27.000 kr. til jordvarme, det samme som til luft til vand, hvis du skifter olie, gas, elvarme eller biokedel ud i en helårsbolig uden for fjernvarme. Puljen lukker senest 30. november 2026 eller når pengene er brugt. Du kan ikke få håndværkerfradrag for samme varmepumpe, når du får tilskud. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+Varmepumpepuljen gav i 2026 27.000 kr. til jordvarme, det samme som til luft til vand, når en helårsbolig uden for fjernvarme skiftede olie, gas, elvarme eller biokedel ud. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr. Du kan ikke få håndværkerfradrag for samme varmepumpe, når du får tilskud. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ## Ofte stillede spørgsmål
 
@@ -86,13 +86,14 @@ Ja. Kommunen skal give tilladelse, men ikke-industrielle terrænnære anlæg ude
 
 SparEnergi skriver mindst 300 m² ubebygget grund, medmindre du vælger vertikal jordvarme med boringer. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge))
 
-Faktatjekket 5. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+Faktatjekket 9. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
+- [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
-- [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
 - [Miljøstyrelsen: jordvarmeanlæg (tilladelse og anmeldelse)](https://mst.dk/erhverv/groen-produktion-og-affald/industri/regulering-af-saerlige-brancher-og-aktiviteter/jordvarmeanlaeg)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)

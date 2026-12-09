@@ -62,7 +62,7 @@ Assens, Aarup, Glamsbjerg, Haarby og Tommerup har fjernvarme. Langs transmission
 
 ### Kan jeg få tilskud til varmepumpe i Assens Kommune?
 
-Fra Varmepumpepuljen, hvis du ejer og bor i en helårsbolig med olie-, gas-, el- eller biokedel, og huset ikke ligger i et område med fjernvarme eller planlagt fjernvarme. Puljen dækker luft til vand og jordvarme, og du skal søge, før du indhenter et bindende tilbud. (Kilde: [Assens Kommune: tilskudsordninger til varme (læst 17/11 2026)](https://www.assens.dk/borger/bolig-og-byggeri/varme/tilskudsordninger))
+Fra Varmepumpepuljen, hvis du ejer og bor i en helårsbolig med olie-, gas-, el- eller biokedel, og huset ikke ligger i et område med fjernvarme eller planlagt fjernvarme. Puljen dækker luft til vand og jordvarme, og du skal søge, før du indhenter et bindende tilbud. Puljen for 2026 er lukket og forlænges i 2027. (Kilde: [Assens Kommune: tilskudsordninger til varme (læst 17/11 2026)](https://www.assens.dk/borger/bolig-og-byggeri/varme/tilskudsordninger); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Hvorfor fik husene langs transmissionsledningen ikke fjernvarme?
 
@@ -87,5 +87,7 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
+- [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)

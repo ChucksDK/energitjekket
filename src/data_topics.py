@@ -36,7 +36,7 @@ T["/varmepumpe/jordvarme-pris/"] = {
   "svc": "varmepumpe", "crumb": "Jordvarme pris", "updated": ("5. november 2026", "2026-11-05"),
   "kw": "jordvarme pris / jordvarme pris inkl montering",
   "title": "Jordvarme pris 2026: hvad koster jordvarme inkl. montering?",
-  "desc": "Jordvarme koster typisk 120.000-200.000 kr. inkl. montering. Se drift pr. år, tilskud på 27.000 kr., krav til grunden og tilladelse fra kommunen.",
+  "desc": "Jordvarme koster typisk 120.000-200.000 kr. inkl. montering. Se drift pr. år, status på tilskud, krav til grunden og tilladelse fra kommunen.",
   "h1": "Jordvarme pris 2026: hvad koster det at få jordvarme?",
   "intro": "Jordvarme er den dyreste varmepumpe at etablere, fordi der skal graves jordslanger ned eller bores. Til gengæld har den den laveste driftsudgift. Her er prisspændene fra to kilder, hvad grunden skal kunne, og hvilken tilladelse du skal have fra kommunen.",
   "sections": [
@@ -44,7 +44,7 @@ T["/varmepumpe/jordvarme-pris/"] = {
      ("table", ["Kilde", "Jordvarme inkl. montering", "Til sammenligning: luft til vand"],
       [["SparEnergi", "typisk 130.000-200.000 kr.", "typisk 100.000-130.000 kr."], ["Energisparer.dk (okt. 2026)", "ca. 120.000-180.000 kr.", "ca. 90.000-150.000 kr."]], ["se_vp", "es_vp"]),
      ("p", "Energisparer.dk forklarer prisforskellen med, at der skal graves eller bores til jordslangen. En vandret jordslange kræver et stort haveareal, mens lodrette boringer er dyrere, men fylder mindre.", ["es_vp"]),
-     ("p", "Med 27.000 kr. fra Varmepumpepuljen giver Energisparer.dk's eksempel på et jordvarmeanlæg til ca. 150.000 kr. en nettopris på ca. 123.000 kr.", ["es_vp"]),
+     ("p", "Med 27.000 kr. fra Varmepumpepuljen 2026 gav Energisparer.dk's eksempel på et jordvarmeanlæg til ca. 150.000 kr. en nettopris på ca. 123.000 kr. Puljen er lukket nu, og tilskuddet i 2027 er ikke fastsat endnu.", ["es_vp", "se_vpp_luk", "kefm_vpp27"]),
    ]),
    ("Hvad koster jordvarme om året?", [
      ("table", ["Opvarmning af 130 m² hus", "Drift pr. år"],
@@ -52,10 +52,10 @@ T["/varmepumpe/jordvarme-pris/"] = {
      ("p", "Tallene er Bolius' driftsudgifter for et standardhus på 130 m² med et varmebehov på 18.100 kWh (ajourført 9. september 2026). Det er driften alene. Med afskrivning, service og rente regner Bolius 19.530-20.750 kr. om året for jordvarme, fordi anlægget er dyrt at etablere.", ["bolius_varme"]),
    ]),
    ("Priseksempel: jordvarme til et hus med oliefyr eller gasfyr", [
-     ("p", "Et regneeksempel med tallene ovenfor: Energisparer.dk's eksempel på et jordvarmeanlæg til ca. <strong>150.000 kr.</strong> koster ca. <strong>123.000 kr.</strong> efter 27.000 kr. fra Varmepumpepuljen. I Bolius' standardhus på 130 m² med radiatorer koster driften af jordvarmen 8.725 kr. om året.", ["es_vp", "bolius_varme"]),
+     ("p", "Et regneeksempel med tallene ovenfor: Energisparer.dk's eksempel på et jordvarmeanlæg til ca. <strong>150.000 kr.</strong> koster ca. <strong>123.000 kr.</strong> med de 27.000 kr., Varmepumpepuljen gav i 2026. I Bolius' standardhus på 130 m² med radiatorer koster driften af jordvarmen 8.725 kr. om året.", ["es_vp", "bolius_varme"]),
      ("table", ["Skifter du fra", "Drift i dag pr. år", "Jordvarme med radiatorer", "Lavere driftsudgift pr. år", "Simpel tilbagebetaling af 123.000 kr."],
       [["Oliefyr", "32.388 kr.", "8.725 kr.", "23.663 kr.", "ca. 5 år"], ["Gasfyr", "18.433 kr.", "8.725 kr.", "9.708 kr.", "ca. 13 år"]], ["es_vp", "bolius_varme"]),
-     ("note", "Vores egen udregning ud fra Energisparer.dk's anlægspris og Bolius' driftstal. Den simple tilbagebetaling medregner ikke rente, service og afskrivning, som Bolius samlet regner til 19.530-20.750 kr. om året for jordvarme. Tilskuddet forudsætter, at Varmepumpepuljen stadig er åben (senest til 30. november 2026). Få et konkret tilbud på dit hus, før du regner videre.", ["bolius_varme", "se_vpp"]),
+     ("note", "Vores egen udregning ud fra Energisparer.dk's anlægspris og Bolius' driftstal. Den simple tilbagebetaling medregner ikke rente, service og afskrivning, som Bolius samlet regner til 19.530-20.750 kr. om året for jordvarme. Puljen for 2026 er lukket, så regn også uden tilskud, indtil tilskuddet i 2027 er fastsat. Få et konkret tilbud på dit hus, før du regner videre.", ["bolius_varme", "se_vpp_luk", "kefm_vpp27"]),
    ]),
    ("Kan din grund bruges til jordvarme?", [
      ("ul", [("SparEnergi skriver, at jordvarme kræver mindst 300 m² ubebygget grund, medmindre du får vertikal jordvarme (boringer).", ["se_vp"]),
@@ -68,7 +68,7 @@ T["/varmepumpe/jordvarme-pris/"] = {
      ("note", "Jordslangerne skal efterses efter første driftsår. Har varmepumpen mere end 1 kg kølemiddel, kræver Arbejdstilsynet desuden et årligt eftersyn.", ["mst_jv"]),
    ]),
    ("Tilskud og fradrag", [
-     ("p", "Varmepumpepuljen giver 27.000 kr. til jordvarme, det samme som til luft til vand, hvis du skifter olie, gas, elvarme eller biokedel ud i en helårsbolig uden for fjernvarme. Puljen lukker senest 30. november 2026 eller når pengene er brugt. Du kan ikke få håndværkerfradrag for samme varmepumpe, når du får tilskud.", ["se_vpp", "vpp_faq"]),
+     ("p", "Varmepumpepuljen gav i 2026 27.000 kr. til jordvarme, det samme som til luft til vand, når en helårsbolig uden for fjernvarme skiftede olie, gas, elvarme eller biokedel ud. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr. Du kan ikke få håndværkerfradrag for samme varmepumpe, når du får tilskud.", ["se_vpp", "vpp_faq", "se_vpp_luk", "kefm_vpp27"]),
    ]),
   ],
   "faq": [
@@ -107,7 +107,7 @@ T["/varmepumpe/luft-til-luft-pris/"] = {
    ]),
    ("Ingen tilskud fra Varmepumpepuljen", [
      ("p", "Varmepumpepuljen giver kun tilskud til luft til vand og væske til vand (jordvarme). En luft til luft-varmepumpe er ikke omfattet.", ["se_vpp"]),
-     ("p", "Har du radiatorer eller gulvvarme med vand og varmer op med olie eller gas, kan en luft til vand-varmepumpe overtage både rumvarme og varmt vand. Den er dyrere, men kan give 27.000 kr. i tilskud, hvis du opfylder kravene. Se forskellen i guiden til <a href=\"/varmepumpe/luft-til-luft/\">luft til luft varmepumpe</a>.", ["se_vp", "se_vpp"]),
+     ("p", "Har du radiatorer eller gulvvarme med vand og varmer op med olie eller gas, kan en luft til vand-varmepumpe overtage både rumvarme og varmt vand. Den er dyrere, men er omfattet af Varmepumpepuljen, der gav 27.000 kr. i 2026 og forlænges i 2027. Se forskellen i guiden til <a href=\"/varmepumpe/luft-til-luft/\">luft til luft varmepumpe</a>.", ["se_vp", "se_vpp", "kefm_vpp27"]),
    ]),
    ("Krav til selve varmepumpen", [
      ("ul", [("Energimærke A+ opfylder EU's ecodesignkrav. Har kølemidlet en lav klimapåvirkning (GWP under 150), er energimærke A tilladt. SparEnergi anbefaler A+++ for den største besparelse.", ["se_l2l"]),
@@ -127,7 +127,7 @@ T["/varmepumpe/skift-oliefyr/"] = {
   "svc": "varmepumpe", "crumb": "Skift oliefyr", "updated": UPD,
   "kw": "skift oliefyr til varmepumpe / udskiftning af oliefyr",
   "title": "Skift oliefyr til varmepumpe: pris, tilskud og olietank",
-  "desc": "Sådan skifter du oliefyret ud med en varmepumpe: hvad du sparer om året, tilskud på 27.000 kr. (frist 30/11 2026), og hvad du skal gøre med olietanken.",
+  "desc": "Sådan skifter du oliefyret ud med en varmepumpe: hvad du sparer om året, status på tilskud, og hvad du skal gøre med olietanken.",
   "h1": "Skift oliefyr til varmepumpe: økonomi, tilskud og olietanken",
   "intro": "Oliefyret er den dyreste måde at varme et hus op på i Bolius' sammenligning. Derfor er skiftet til en varmepumpe ofte det, der tjener sig hurtigst hjem. Her er tallene, rækkefølgen du skal gøre tingene i, og reglerne for den gamle olietank.",
   "sections": [
@@ -138,10 +138,10 @@ T["/varmepumpe/skift-oliefyr/"] = {
    ]),
    ("Rækkefølgen: tilbud, tilsagn, kontrakt", [
      ("ul", [("Indhent gerne uforpligtende tilbud først. Du må bare ikke indgå en bindende aftale, før du har tilsagn om tilskud.", ["vpp_ens", "vpp_faq"]),
-             ("Søg Varmepumpepuljen på SparEnergi.dk med MitID. Tilskuddet er 27.000 kr. til luft til vand eller jordvarme.", ["se_vpp"]),
+             ("Varmepumpepuljen søges på SparEnergi.dk med MitID. I 2026 var tilskuddet 27.000 kr. til luft til vand eller jordvarme.", ["se_vpp"]),
              ("Boligen skal være en helårsbolig, du selv ejer, og den må ikke ligge i et område med fjernvarme eller planlagt fjernvarme.", ["se_vpp"]),
              ("Når varmepumpen er installeret, skal du selv søge om udbetaling, senest 1 år efter tilsagnet.", ["vpp_faq"])]),
-     ("note", "Puljen lukker senest 30. november 2026 eller tidligere, hvis pengene slipper op. Se <a href=\"/varmepumpe/tilskud/\">status på Varmepumpepuljen</a>.", ["vpp_faq"]),
+     ("note", "Varmepumpepuljen 2026 er lukket, fordi alle midler er givet som tilsagn. Den forlænges i 2027 med knap 267,5 mio. kr., men åbningsdato og tilskud pr. bolig er ikke oplyst endnu. Se <a href=\"/varmepumpe/tilskud/\">status på Varmepumpepuljen</a>.", ["se_vpp_luk", "kefm_vpp27"]),
    ]),
    ("Hvad skal der ske med olietanken?", [
      ("p", "Når olietanken tages varigt ud af brug, fx fordi du får en varmepumpe, skal den sløjfes. Tanken tømmes for restindhold og fjernes helt, eller påfyldningsstuds og udluftningsrør afmonteres, så den er afblændet og ikke kan fyldes igen.", ["mst_olie"]),
@@ -157,7 +157,7 @@ T["/varmepumpe/skift-oliefyr/"] = {
   ],
   "faq": [
    ("Hvor meget sparer jeg ved at skifte oliefyr til varmepumpe?", "Med Bolius' tal for et 130 m² hus koster olie 32.388 kr. om året i drift, mens luft til vand med radiatorer koster 9.386 kr.", ["bolius_varme"]),
-   ("Kan jeg få tilskud til at skifte oliefyret?", "Ja, 27.000 kr. fra Varmepumpepuljen til luft til vand eller jordvarme, hvis boligen opfylder de 5 krav, og du har tilsagn, før du skriver under. Puljen lukker senest 30. november 2026.", ["se_vpp", "vpp_faq"]),
+   ("Kan jeg få tilskud til at skifte oliefyret?", "Ikke lige nu. Varmepumpepuljen 2026 gav 27.000 kr. til luft til vand eller jordvarme, men den er lukket, fordi alle midler er givet som tilsagn. Den forlænges i 2027 med knap 267,5 mio. kr. Åbningsdato og tilskud pr. bolig er ikke oplyst endnu.", ["se_vpp", "se_vpp_luk", "kefm_vpp27"]),
    ("Skal olietanken fjernes?", "Den skal sløjfes: tømmes og enten fjernes eller afblændes, så den ikke kan fyldes igen. Du skal give kommunen besked.", ["mst_olie"]),
    ("Hvem kan sløjfe olietanken?", "Randers Kommune nævner fx kloakservicefirmaer og vognmænd med speciale i tømning og rensning af olietanke, autoriserede VVS-installatører, smedemestre, oliefyrsmontører og entreprenører.", ["ran_olie"]),
   ],
@@ -167,7 +167,7 @@ T["/varmepumpe/skift-gasfyr/"] = {
   "svc": "varmepumpe", "crumb": "Skift gasfyr", "updated": ("16. november 2026", "2026-11-16"),
   "kw": "skift gasfyr til varmepumpe / gasfyr til varmepumpe / udskiftning af gasfyr til varmepumpe pris",
   "title": "Udskiftning af gasfyr til varmepumpe: pris, tilskud og fjernvarme",
-  "desc": "Før du skifter gasfyret ud: tjek kommunens varmeplan for fjernvarme, tilskud på 27.000 kr. og gratis afkobling fra gasnettet i 2026. Se pris og besparelse.",
+  "desc": "Før du skifter gasfyret ud: tjek kommunens varmeplan for fjernvarme, status på tilskud og gratis afkobling fra gasnettet i 2026. Se pris og besparelse.",
   "h1": "Skift gasfyr til varmepumpe: start med varmeplanen",
   "intro": "Hvad koster udskiftning af gasfyr til varmepumpe? Typisk 90.000-150.000 kr. for en luft til vand-varmepumpe inkl. montering, før tilskud. Men mange gasområder skal have fjernvarme i de kommende år. Ligger dit hus i et af dem, kan du ikke få tilskud til en varmepumpe, og fjernvarmen kan være det billigste valg. Derfor er det første skridt at tjekke kommunens varmeplan. Her er rækkefølgen, tallene og afkoblingen fra gasnettet.",
   "sections": [
@@ -179,7 +179,7 @@ T["/varmepumpe/skift-gasfyr/"] = {
    ("Hvad koster udskiftning af gasfyr til varmepumpe?", [
      ("table", ["Luft til vand-varmepumpe inkl. montering", "Pris før tilskud"],
       [["SparEnergi", "typisk 100.000-130.000 kr."], ["Energisparer.dk (okt. 2026)", "ca. 90.000-150.000 kr."]], ["se_vp", "es_vp"]),
-     ("p", "Med 27.000 kr. fra Varmepumpepuljen regner Energisparer.dk med en nettopris på 68.000-113.000 kr. og en tilbagebetalingstid på ca. 6-11 år fra gas. Prisen afhænger af husets størrelse og varmebehov, og om der skal skiftes radiatorer, buffertank eller eltavle, så indhent flere tilbud.", ["es_vp", "se_vpp"]),
+     ("p", "Med 27.000 kr. fra Varmepumpepuljen 2026 regnede Energisparer.dk med en nettopris på 68.000-113.000 kr. og en tilbagebetalingstid på ca. 6-11 år fra gas. Puljen er lukket nu, og tilskuddet i 2027 er ikke fastsat endnu. Prisen afhænger af husets størrelse og varmebehov, og om der skal skiftes radiatorer, buffertank eller eltavle, så indhent flere tilbud.", ["es_vp", "se_vpp", "se_vpp_luk", "kefm_vpp27"]),
      ("p", "Fjernvarme er ofte billigere i drift end gas, men prisen svinger meget mellem værkerne. Ligger din adresse i et planlagt fjernvarmeområde, kan du ikke få tilskud til en varmepumpe – se derfor trin 1 først.", ["ft_pris", "vpp_puljer"]),
    ]),
    ("Trin 2: Hvad er billigst for dig?", [
@@ -188,10 +188,10 @@ T["/varmepumpe/skift-gasfyr/"] = {
      ("p", "Energisparer.dk regner med en tilbagebetalingstid på ca. 6-11 år fra gas for luft til vand med en nettopris efter tilskud på 68.000-113.000 kr. Fjernvarmeprisen svinger meget mellem værkerne, så se prisen hos dit lokale værk.", ["es_vp", "ft_pris"]),
    ]),
    ("Trin 3: Tilskud og afkobling fra gasnettet", [
-     ("ul", [("Varmepumpepuljen giver 27.000 kr. til luft til vand eller jordvarme. Du skal have tilsagn, før du indgår en bindende aftale. Puljen lukker senest 30. november 2026.", ["se_vpp", "vpp_faq"]),
+     ("ul", [("Varmepumpepuljen gav 27.000 kr. til luft til vand eller jordvarme i 2026, og du skulle have tilsagn, før du indgik en bindende aftale. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr.", ["se_vpp", "vpp_faq", "se_vpp_luk", "kefm_vpp27"]),
              ("Afkoblingspuljen dækker Evidas gebyr for at blive koblet af gasnettet, hvis du har et årligt forbrug på 100-6.000 m³. 2026-puljen er den sidste i ordningen.", ["evida_afk"]),
              ("Det er datoen, hvor Evida modtager din opsigelse, der tæller, og opsigelsen er bindende. Du kan ikke få andel i puljen med tilbagevirkende kraft.", ["evida_afk"])]),
-     ("note", "Overvej rækkefølgen: få tilsagn om tilskud, skriv kontrakt med installatøren, og opsig gassen, mens Afkoblingspuljen stadig har penge.", ["vpp_faq", "evida_afk"]),
+     ("note", "Overvej rækkefølgen: afklar tilskuddet, skriv kontrakt med installatøren, og opsig gassen, mens Afkoblingspuljen stadig har penge.", ["vpp_faq", "evida_afk"]),
    ]),
    ("Det skal tilbuddet indeholde", [
      ("ul", [("Nedtagning af gasfyret og hvem der tager sig af afkoblingen hos Evida.", ["es_vp", "evida_afk"]),
@@ -201,7 +201,7 @@ T["/varmepumpe/skift-gasfyr/"] = {
   ],
   "faq": [
    ("Hvad koster det at udskifte et gasfyr med en varmepumpe?", "En luft til vand-varmepumpe koster typisk 100.000-130.000 kr. inkl. montering ifølge SparEnergi og ca. 90.000-150.000 kr. ifølge Energisparer.dk. Efter 27.000 kr. i tilskud regner Energisparer.dk med 68.000-113.000 kr. Afkoblingen fra gasnettet kan dækkes af Afkoblingspuljen i 2026.", ["se_vp", "es_vp", "evida_afk"]),
-   ("Kan jeg få tilskud til at skifte gasfyr til varmepumpe?", "Ja, 27.000 kr., hvis huset ligger uden for fjernvarme og planlagt fjernvarme, og du har tilsagn, før du skriver under. Puljen lukker senest 30. november 2026.", ["se_vpp", "vpp_faq"]),
+   ("Kan jeg få tilskud til at skifte gasfyr til varmepumpe?", "Ikke lige nu. Varmepumpepuljen 2026 gav 27.000 kr., hvis huset lå uden for fjernvarme og planlagt fjernvarme, men den er lukket. Den forlænges i 2027 med knap 267,5 mio. kr. Åbningsdato og tilskud pr. bolig er ikke oplyst endnu.", ["se_vpp", "se_vpp_luk", "kefm_vpp27"]),
    ("Hvad koster det at blive koblet af gasnettet?", "I 2026 kan Afkoblingspuljen dække Evidas gebyr for private husholdninger med et årligt forbrug på 100-6.000 m³. Det er den sidste pulje.", ["evida_afk"]),
    ("Hvordan ser jeg, om der kommer fjernvarme?", "Se kommunens varmeplan på Plandata.dk, eller brug SparEnergis adresseopslag, som bygger på BBR og Plandata.", ["plandata", "se_vpp"]),
    ("Er en varmepumpe billigere end gas?", "Med Bolius' tal koster gas 18.433 kr. om året for et 130 m² hus, mens luft til vand med radiatorer koster 9.386 kr. i drift.", ["bolius_varme"]),
@@ -322,11 +322,11 @@ T["/varmepumpe/tilbud/"] = {
   "title": "Tilbud på varmepumpe: få et uforpligtende tilbud",
   "desc": "Få et uforpligtende tilbud på en luft til vand-varmepumpe fra en installatør i dit område. Se hvad tilbuddet skal vise, og hvornår du må skrive under.",
   "h1": "Få tilbud på luft til vand-varmepumpe",
-  "intro": "Udfyld formularen, så sender vi din forespørgsel til én udvalgt installatør, der dækker dit område. Søger du tilskud, må du gerne få tilbud nu, men du må ikke skrive under, før du har tilsagn.",
+  "intro": "Udfyld formularen, så sender vi din forespørgsel til én udvalgt installatør, der dækker dit område. Vil du søge Varmepumpepuljen, når den forlænges i 2027, må du gerne få tilbud nu, men skriv ikke under, før du har tilsagn.",
   "sections": [
    ("Tilbud før tilskud: sådan gør du", [
      ("ul", [("Du må gerne indhente tilbud, før du søger Varmepumpepuljen, men ikke indgå en bindende aftale eller gå i gang, før du har tilsagn.", ["vpp_ens", "vpp_faq"]),
-             ("Tilskuddet er 27.000 kr. til luft til vand og jordvarme. Puljen lukker senest 30. november 2026 eller når midlerne er brugt.", ["se_vpp", "vpp_faq"]),
+             ("Tilskuddet var 27.000 kr. til luft til vand og jordvarme i 2026. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr.", ["se_vpp", "se_vpp_luk", "kefm_vpp27"]),
              ("Ligger huset i et område med fjernvarme eller planlagt fjernvarme, kan du ikke få tilskud. Se status i <a href=\"/varmepumpe/\">din by</a>.", ["se_vpp"])]),
    ]),
    ("Hvad koster det typisk?", [
@@ -376,7 +376,7 @@ T["/varmepumpe/luft-til-luft/"] = {
    ]),
    ("Luft til luft eller luft til vand?", [
      ("table", ["", "Luft til luft", "Luft til vand"],
-      [["Varmer", "Luften i ét eller få rum", "Hele huset via radiatorer eller gulvvarme, og brugsvandet"], ["Pris inkl. montering", "ca. 12.000-40.000 kr.", "ca. 90.000-150.000 kr."], ["Tilskud fra Varmepumpepuljen", "Nej", "27.000 kr. (lukker senest 30/11 2026)"], ["Besparelse ift. el eller gas", "op til 40 %", "op til 70 %"]], ["se_l2l", "se_vp", "es_vp", "se_vpp"]),
+      [["Varmer", "Luften i ét eller få rum", "Hele huset via radiatorer eller gulvvarme, og brugsvandet"], ["Pris inkl. montering", "ca. 12.000-40.000 kr.", "ca. 90.000-150.000 kr."], ["Tilskud fra Varmepumpepuljen", "Nej", "27.000 kr. i 2026 (lukket, forlænges i 2027)"], ["Besparelse ift. el eller gas", "op til 40 %", "op til 70 %"]], ["se_l2l", "se_vp", "es_vp", "se_vpp", "se_vpp_luk", "kefm_vpp27"]),
      ("p", "Har du olie- eller gasfyr og radiatorer med vand, er <a href=\"/varmepumpe/luft-til-vand/\">en luft til vand varmepumpe</a> som regel det rigtige valg, fordi den kan erstatte fyret helt. Har du elpaneler og ingen vandbåren varme, er luft til luft det billigste sted at starte.", ["se_vp", "se_l2l"]),
    ]),
    ("Støj og placering af udedelen", [
@@ -402,7 +402,7 @@ T["/varmepumpe/luft-til-vand/"] = {
   "svc": "varmepumpe", "crumb": "Luft til vand", "updated": UPD2,
   "kw": "luft til vand varmepumpe (9.900/md.) + varmepumpe pris (880/md.), DataForSEO 31/10 2026",
   "title": "Luft til vand varmepumpe: pris, tilskud og tilbud",
-  "desc": "Luft til vand varmepumpe: sådan virker den, pris for et hus på 150 og 200 m², tilskud på 27.000 kr. (frist 30/11 2026), støjregler og tilbagebetalingstid.",
+  "desc": "Luft til vand varmepumpe: sådan virker den, pris for et hus på 150 og 200 m², status på tilskud, støjregler og tilbagebetalingstid.",
   "h1": "Luft til vand varmepumpe – det skal du vide før du køber",
   "intro": "En luft til vand varmepumpe kan erstatte et olie- eller gasfyr helt, fordi den varmer både radiatorer, gulvvarme og det varme brugsvand. Den er dyrere end en luft til luft-varmepumpe, men giver adgang til tilskud og den største besparelse. Her er hvordan den virker, hvad den koster til dit hus, tilskud og fradrag, reglerne for støj, og hvor hurtigt den tjener sig hjem.",
   "sections": [
@@ -411,14 +411,14 @@ T["/varmepumpe/luft-til-vand/"] = {
      ("p", "Pumpen arbejder bedst ved lav fremløbstemperatur. Gulvvarme er derfor ideelt, men radiatorer fungerer også, og jo større radiatorflader, jo bedre økonomi. Den kræver vandbåren varme, så har du elpaneler, skal der enten etableres radiatorer eller gulvvarme, eller også er <a href=\"/varmepumpe/luft-til-luft/\">en luft til luft varmepumpe</a> det billigere valg.", ["es_l2v", "se_vp"]),
    ]),
    ("Pris for 150 og 200 m² hus", [
-     ("table", ["Boligens areal", "Typisk effekt", "Pris inkl. installation", "Efter 27.000 kr. i tilskud"],
+     ("table", ["Boligens areal", "Typisk effekt", "Pris inkl. installation", "Med 2026-tilskuddet på 27.000 kr."],
       [["Under 130 m²", "6-8 kW", "90.000-110.000 kr.", "63.000-83.000 kr."], ["130-180 m² (fx 150 m²)", "8-12 kW", "110.000-135.000 kr.", "83.000-108.000 kr."], ["Over 180 m² (fx 200 m²)", "12-16 kW", "135.000-150.000 kr.", "108.000-123.000 kr."]], ["es_l2v"]),
      ("p", "Tabellen er Energisparer.dk's tommelfingerregel. Husets varmetab, isolering og vinduer betyder mindst lige så meget som antallet af kvadratmeter, så bed installatøren om en varmetabsberegning. SparEnergi angiver typisk 100.000-130.000 kr. for en luft til vand-varmepumpe uden at opdele efter husstørrelse.", ["es_l2v", "se_vp"]),
      ("p", "Se hele prisoverblikket med ekstraposter og driftsudgift i guiden til <a href=\"/varmepumpe/pris/\">varmepumpe pris 2026</a>.", []),
    ]),
    ("Tilskud og fradrag i 2026", [
-     ("p", "Varmepumpepuljen giver 27.000 kr., når en helårsbolig, du selv ejer, skifter olie, gas, elvarme eller biokedel ud med luft til vand eller jordvarme. Huset må ikke ligge i et område med fjernvarme eller planlagt fjernvarme, og du må ikke have indgået en bindende aftale, før du har tilsagn.", ["se_vpp"]),
-     ("note", "SparEnergi skriver, at puljen er åben og lukker, når der er søgt for alle midlerne, dog senest 30. november 2026 (siden er opdateret 29. oktober 2026). Se <a href=\"/varmepumpe/tilskud/\">status på Varmepumpepuljen</a>.", ["se_vpp", "vpp_faq"]),
+     ("p", "Varmepumpepuljen gav i 2026 27.000 kr., når en helårsbolig, du selv ejer, skiftede olie, gas, elvarme eller biokedel ud med luft til vand eller jordvarme. Huset måtte ikke ligge i et område med fjernvarme eller planlagt fjernvarme, og du måtte ikke have indgået en bindende aftale, før du havde tilsagn.", ["se_vpp"]),
+     ("note", "SparEnergi skriver, at puljen er lukket for ansøgninger, fordi der er givet tilsagn om tilskud for alle midlerne (siden er sidst opdateret 30. november 2026). Puljen forlænges i 2027 med knap 267,5 mio. kr. Se <a href=\"/varmepumpe/tilskud/\">status på Varmepumpepuljen</a>.", ["se_vpp_luk", "kefm_vpp27"]),
      ("p", "Får du tilskud, kan du ikke også få det grønne håndværkerfradrag for samme varmepumpe. Søger du ikke tilskud, kan arbejdslønnen give håndværkerfradrag på op til 9.000 kr. pr. person i 2026.", ["vpp_faq", "hvfradrag"]),
    ]),
    ("Støj, placering og regler", [
@@ -438,7 +438,7 @@ T["/varmepumpe/luft-til-vand/"] = {
   "faq": [
    ("Hvad koster en luft til vand varmepumpe til et hus på 150 m²?", "Energisparer.dk angiver 110.000-135.000 kr. inkl. installation for et hus på 130-180 m², eller 83.000-108.000 kr. efter tilskud. Husets varmetab afgør den endelige størrelse.", ["es_l2v"]),
    ("Hvad koster en luft til vand varmepumpe til et hus på 200 m²?", "Energisparer.dk angiver 135.000-150.000 kr. inkl. installation for huse over 180 m², typisk med en effekt på 12-16 kW.", ["es_l2v"]),
-   ("Kan jeg få tilskud til en luft til vand varmepumpe?", "Ja, 27.000 kr. fra Varmepumpepuljen, hvis huset opfylder de 5 krav, og du har tilsagn, før du skriver under. Puljen lukker senest 30. november 2026.", ["se_vpp", "vpp_faq"]),
+   ("Kan jeg få tilskud til en luft til vand varmepumpe?", "Ikke lige nu. Varmepumpepuljen 2026 gav 27.000 kr., men den er lukket, fordi alle midler er givet som tilsagn. Den forlænges i 2027 med knap 267,5 mio. kr. Åbningsdato og tilskud pr. bolig er ikke oplyst endnu.", ["se_vpp", "se_vpp_luk", "kefm_vpp27"]),
    ("Hvor meget må en luft til vand varmepumpe støje?", "Normalt højst 35 dB hos naboen om natten i parcelhus- og sommerhusområder efter Miljøstyrelsens vejledende grænser.", ["mst_stoej"]),
   ],
 }
@@ -522,7 +522,7 @@ _l2v["intro"] = "En luft til vand varmepumpe henter varmen i udeluften og afleve
 _l2v["sections"] = [("Luft til vand varmepumpe kort fortalt", [
     ("ul", [("<strong>Effektivitet:</strong> Energisparer.dk angiver typisk SCOP 3,5-5,1, dvs. 3,5-5,1 kWh varme for hver kWh strøm over et år.", ["es_l2v"]),
             ("<strong>Pris:</strong> SparEnergi angiver typisk 100.000-130.000 kr.; Energisparer.dk ca. 90.000-150.000 kr. inkl. installation afhængigt af husets størrelse.", ["se_vp", "es_l2v"]),
-            ("<strong>Tilskud:</strong> Varmepumpepuljen giver 27.000 kr. ved skift til luft til vand-varmepumpe, når kravene er opfyldt.", ["se_vpp"]),
+            ("<strong>Tilskud:</strong> Varmepumpepuljen gav 27.000 kr. ved skift til luft til vand-varmepumpe i 2026. Puljen er lukket og forlænges i 2027.", ["se_vpp", "se_vpp_luk", "kefm_vpp27"]),
             ("<strong>Støj:</strong> normalt højst 35 dB hos naboen om natten i parcelhus- og sommerhusområder.", ["mst_stoej"]),
             ("<strong>Udbredelse:</strong> ca. 205.500 af Danmarks ca. 1,6 mio. beboede parcel- og rækkehuse er registreret med varmepumpe (Danmarks Statistik, 2026).", ["dst_bol102"])]),
   ])] + _l2v["sections"]
@@ -555,7 +555,7 @@ T["/varmepumpe/traepiller-til-kwh/"] = {
    ("Hvad betyder det, hvis du skifter til varmepumpe?", [
      ("p", "Bolius regner med et varmebehov på 18.100 kWh om året for et standardhus på 130 m². Det svarer til brændværdien i ca. 3,7 ton træpiller – og et træpillefyr skal bruge lidt mere, fordi kedlen har et tab.", ["bolius_varme", "ens_bv"]),
      ("p", "En luft til vand-varmepumpe har ifølge Energisparer.dk typisk en SCOP på 3,5-5,1. Til de samme 18.100 kWh varme skal den derfor bruge ca. 3.550-5.170 kWh strøm om året (vores egen udregning).", ["es_l2v", "bolius_varme"]),
-     ("p", "Varmepumpepuljen giver 27.000 kr. til en luft til vand- eller jordvarmepumpe, når du skifter olie, gas, elvarme eller biokedel ud i en helårsbolig uden for fjernvarme. Puljen lukker senest 30. november 2026 eller når pengene er brugt.", ["se_vpp"]),
+     ("p", "Varmepumpepuljen gav i 2026 27.000 kr. til en luft til vand- eller jordvarmepumpe, når du skiftede olie, gas, elvarme eller biokedel ud i en helårsbolig uden for fjernvarme. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr.", ["se_vpp", "se_vpp_luk", "kefm_vpp27"]),
      ("p", "I Danmarks Statistiks opgørelse for 2026 har 83.745 beboede parcel- og rækkehuse centralvarme fra en anden kilde end olie og gas, fx træpiller.", ["dst_bol102"]),
    ]),
   ],
@@ -566,3 +566,8 @@ T["/varmepumpe/traepiller-til-kwh/"] = {
   ],
 }
 NAV["varmepumpe"].insert(4, ("/varmepumpe/traepiller-til-kwh/", "Træpiller til kWh", "Omregning af kg og ton træpiller.", "flame"))
+
+# 9/12 2026: Varmepumpepuljen 2026 er lukket (SparEnergi) og forlænges i 2027 (KEFM 14/11 2026). Teksterne er rettet.
+for _k in ("/varmepumpe/jordvarme-pris/", "/varmepumpe/luft-til-luft-pris/", "/varmepumpe/skift-oliefyr/", "/varmepumpe/skift-gasfyr/",
+           "/varmepumpe/tilbud/", "/varmepumpe/luft-til-luft/", "/varmepumpe/luft-til-vand/", "/varmepumpe/traepiller-til-kwh/"):
+    T[_k]["updated"] = ("9. december 2026", "2026-12-09")

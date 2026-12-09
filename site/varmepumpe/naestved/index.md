@@ -68,7 +68,7 @@ Ikke i Holsted Vest og Holsted Syd, hvor projekterne er droppet efter 51 % og 13
 
 ### Kan jeg få tilskud til varmepumpe i Mogenstrup?
 
-Næstved Kommune skriver, at fjernvarme i Mogenstrup er undersøgt og ikke kan lade sig gøre. Skifter du olie, gas, el eller biokedel ud i en helårsbolig uden for fjernvarmeområder, kan du søge 27.000 kr. fra Varmepumpepuljen, der lukker senest 30. november 2026. (Kilde: [Næstved Kommune: spørgsmål og svar om fjernvarme (Varmeplan 2022-2030, opdateret 26/6 2025)](https://www.naestved.dk/bolig-og-miljoe/byg/varme/fjernvarme); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+Næstved Kommune skriver, at fjernvarme i Mogenstrup er undersøgt og ikke kan lade sig gøre. Skifter du olie, gas, el eller biokedel ud i en helårsbolig uden for fjernvarmeområder, er du ikke udelukket fra Varmepumpepuljen. Den gav 27.000 kr. i 2026, er lukket nu og forlænges i 2027. (Kilde: [Næstved Kommune: spørgsmål og svar om fjernvarme (Varmeplan 2022-2030, opdateret 26/6 2025)](https://www.naestved.dk/bolig-og-miljoe/byg/varme/fjernvarme); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Hvor mange huse i Næstved Kommune har gasfyr eller elvarme?
 
@@ -85,4 +85,4 @@ Danmarks Statistik registrerer 8.900 beboede parcel- og rækkehuse med naturgas,
 - [Næstved Fjernvarme 21/10 2026: tilslutningsprocent for område 50, Holsted Nord](https://naestvedfjernvarme.dk/nyheder/tilslutningsprocent-for-omraade-50-holsted-nord-21-10-2026)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)

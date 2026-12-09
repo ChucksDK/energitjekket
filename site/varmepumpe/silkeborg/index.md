@@ -78,7 +78,7 @@ Ja. Silkeborg Kommune skriver, at du skal søge tilladelse eller anmelde jordvar
 
 ### Hvad koster jordvarme i Silkeborg?
 
-Vi har ikke fundet kilder med en særlig Silkeborg-pris. Energisparer.dk angiver ca. 120.000-180.000 kr. inkl. montering for jordvarme og ca. 93.000-153.000 kr. efter Varmepumpepuljens 27.000 kr. – som kun gælder uden for områder med fjernvarme eller planlagt fjernvarme. Har din ejendom tilslutningspligt i lokalplanen, kan du kun få dispensation til jordvarme, hvis huset opføres som lavenergibyggeri. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Silkeborg Kommune: jordvarmeanlæg (læst 19/11 2026)](https://silkeborg.dk/borger/klima-og-energi/jordvarmeanlaeg))
+Vi har ikke fundet kilder med en særlig Silkeborg-pris. Energisparer.dk angiver ca. 120.000-180.000 kr. inkl. montering for jordvarme og ca. 93.000-153.000 kr. med de 27.000 kr., Varmepumpepuljen gav i 2026 uden for områder med fjernvarme eller planlagt fjernvarme. Puljen er lukket nu og forlænges i 2027. Har din ejendom tilslutningspligt i lokalplanen, kan du kun få dispensation til jordvarme, hvis huset opføres som lavenergibyggeri. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da); [Silkeborg Kommune: jordvarmeanlæg (læst 19/11 2026)](https://silkeborg.dk/borger/klima-og-energi/jordvarmeanlaeg))
 
 ### Hvor mange i Silkeborg Kommune har allerede varmepumpe?
 
@@ -106,6 +106,7 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering for en luft til va
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Silkeborg Kommune: sammen om grøn omstilling – energirenoveringer (læst 9/11 2026)](https://silkeborg.dk/borger/klima-og-energi/sammen-om-groen-omstilling)
 - [SparEnergi: gratis og uvildig energirådgivning til private (læst 9/11 2026)](https://sparenergi.dk/privat/raadgivningen)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)

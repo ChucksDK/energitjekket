@@ -57,13 +57,13 @@ Sammenlign med [de andre værker omkring Holte](https://energitjekket.dk/varmepu
 
 (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-Bor du i Holte, Øverød, Gl. Holte, Nærum, Trørød, Søllerød eller Skodsborg, kommer fjernvarmen ikke foreløbig. Skifter du kun gasfyret ud med en varmepumpe, udløser det ikke tilslutningspligt, og du kan søge Varmepumpepuljen.
+Bor du i Holte, Øverød, Gl. Holte, Nærum, Trørød, Søllerød eller Skodsborg, kommer fjernvarmen ikke foreløbig. Skifter du kun gasfyret ud med en varmepumpe, udløser det ikke tilslutningspligt, og du er ikke udelukket fra Varmepumpepuljen, der er lukket for 2026 og forlænges i 2027.
 
 ## Ofte stillede spørgsmål om luft til vand-varmepumpe i Holte
 
 ### Får Holte fjernvarme?
 
-Ikke foreløbig. Projektforslaget for Holte og Øverød og forslaget for Gl. Holte, Nærum, Søllerød, Trørød og Skodsborg er trukket tilbage, fordi Norfors ikke har fundet placeringer til de nødvendige lokale varmepumpeanlæg. Kommunen henviser til varmepumpe og andre varmekilder, og Varmepumpepuljen er åbnet igen. (Kilde: [Rudersdal Kommune: status på fjernvarme i Rudersdal (læst 2/11 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/status-paa-fjernvarme-i-rudersdal))
+Ikke foreløbig. Projektforslaget for Holte og Øverød og forslaget for Gl. Holte, Nærum, Søllerød, Trørød og Skodsborg er trukket tilbage, fordi Norfors ikke har fundet placeringer til de nødvendige lokale varmepumpeanlæg. Kommunen henviser til varmepumpe og andre varmekilder. Varmepumpepuljen 2026 er lukket og forlænges i 2027. (Kilde: [Rudersdal Kommune: status på fjernvarme i Rudersdal (læst 2/11 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/status-paa-fjernvarme-i-rudersdal); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Skal jeg have byggetilladelse til en varmepumpe i Rudersdal Kommune?
 
@@ -81,3 +81,5 @@ Som udgangspunkt nej. Ligger huset i et værdifuldt kulturmiljø, er det omfatte
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
+- [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)

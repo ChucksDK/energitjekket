@@ -119,7 +119,7 @@ Skriv ikke under, før du har tilsagn om tilskud, hvis du søger Varmepumpepulje
 
 ### Hvor meget kan jeg få i tilskud til en luft til vand-varmepumpe?
 
-Varmepumpepuljen giver 27.000 kr. til en helårsbolig, der skifter olie-, gas-, el- eller biokedel ud. Boligen må ikke ligge i et fjernvarmeområde eller et område med planlagt fjernvarme. Puljen er åben til 30. november 2026, eller til midlerne er brugt. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [Energistyrelsen: Varmepumpepuljen åbner igen (2. juli 2026)](https://ens.dk/presse/varmepumpepuljen-aabner-igen-200-mio-kr-skal-hjaelpe-flere-vaek-fra-olie-og-gas))
+Ingenting lige nu. Varmepumpepuljen gav 27.000 kr. i 2026 til en helårsbolig uden for fjernvarme, der skiftede olie-, gas-, el- eller biokedel ud. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr. Hvornår den åbner, og hvor stort tilskuddet bliver, er ikke oplyst endnu. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Må jeg indhente tilbud, før jeg søger tilskud?
 
@@ -138,4 +138,6 @@ Nej. Vi er en formidlingstjeneste. Med dit samtykke sender vi din henvendelse ti
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energistyrelsen: Varmepumpepuljen åbner igen (2. juli 2026)](https://ens.dk/presse/varmepumpepuljen-aabner-igen-200-mio-kr-skal-hjaelpe-flere-vaek-fra-olie-og-gas)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
+- [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)

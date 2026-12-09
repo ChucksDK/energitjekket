@@ -1,8 +1,8 @@
 # Luft til luft varmepumpe – pris og hvad du sparer
 
-URL: https://energitjekket.dk/varmepumpe/luft-til-luft/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/varmepumpe/luft-til-luft/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 En luft til luft varmepumpe henter varme fra udeluften og blæser den ind i huset som varm luft. Den er hurtig at sætte op og koster en brøkdel af en luft til vand-varmepumpe, men den kan ikke lave varmt vand og når sjældent hele huset. Her er hvad den er, hvad den koster, hvad du kan spare, og hvornår du hellere skal vælge luft til vand.
 
@@ -36,10 +36,10 @@ Den største besparelse får du, hvor du i dag varmer op med elpaneler, og hvor 
 |---|---|---|
 | Varmer | Luften i ét eller få rum | Hele huset via radiatorer eller gulvvarme, og brugsvandet |
 | Pris inkl. montering | ca. 12.000-40.000 kr. | ca. 90.000-150.000 kr. |
-| Tilskud fra Varmepumpepuljen | Nej | 27.000 kr. (lukker senest 30/11 2026) |
+| Tilskud fra Varmepumpepuljen | Nej | 27.000 kr. i 2026 (lukket, forlænges i 2027) |
 | Besparelse ift. el eller gas | op til 40 % | op til 70 % |
 
-(Kilde: [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen); [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+(Kilde: [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen); [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 Har du olie- eller gasfyr og radiatorer med vand, er [en luft til vand varmepumpe](https://energitjekket.dk/varmepumpe/luft-til-vand/) som regel det rigtige valg, fordi den kan erstatte fyret helt. Har du elpaneler og ingen vandbåren varme, er luft til luft det billigste sted at starte. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen))
 
@@ -75,7 +75,7 @@ Ja, håndværkerfradrag for arbejdslønnen til installation, service og reparati
 
 Mange kommuner bruger Miljøstyrelsens vejledende grænse på 35 dB(A) i skel til naboen om natten. (Kilde: [SparEnergi: støjberegner til varmepumper](https://sparenergi.dk/noise-calculator))
 
-Faktatjekket 31. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+Faktatjekket 9. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 
@@ -86,5 +86,6 @@ Faktatjekket 31. oktober 2026. Priser er vejledende spænd fra de angivne kilder
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
 - [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
 - [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [SparEnergi: støjberegner til varmepumper](https://sparenergi.dk/noise-calculator)
 - [Skattestyrelsen: betingelser for håndværkerfradrag](https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser)

@@ -10,7 +10,7 @@ Luft til vand-varmepumpe i Aalborg: Aalborg Kommune har meldt klart ud om, hvor 
 
 - I varmeplanen fra 2022 blev **21 områder** screenet for fjernvarme. Fire havde potentiale (Ajstrup, Hostrup, St. Restrup og Nr. Kongerslev), men ved udgangen af 2025 gennemføres kun konverteringen af Ajstrup. (Kilde: [Aalborg Kommune: varmeplan (opdateret 17/12 2025)](https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/))
 - Kommunen skriver, at der på nuværende tidspunkt ikke er mulighed for yderligere udbygning med fjernvarme, og at borgere i områderne bør overveje andre grønne opvarmningsformer, fx varmepumper. (Kilde: [Aalborg Kommune: varmeplan (opdateret 17/12 2025)](https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/))
-- Står du uden for fjernvarmen med olie, gas eller elvarme, kan du søge 27.000 kr. fra Varmepumpepuljen, så længe der er midler, dog senest 30. november 2026. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [Energistyrelsen: Varmepumpepuljen åbner igen (2. juli 2026)](https://ens.dk/presse/varmepumpepuljen-aabner-igen-200-mio-kr-skal-hjaelpe-flere-vaek-fra-olie-og-gas))
+- Står du uden for fjernvarmen med olie, gas eller elvarme, er du ikke udelukket fra Varmepumpepuljen. Den gav 27.000 kr. i 2026, er lukket nu og forlænges i 2027. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 **Hvem kan svare på spørgsmål om din adresse i Aalborg?**
 
@@ -76,7 +76,8 @@ SparEnergi angiver typisk 100.000-130.000 kr. for en luft til vand-varmepumpe, o
 
 - [Aalborg Kommune: varmeplan (opdateret 17/12 2025)](https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
-- [Energistyrelsen: Varmepumpepuljen åbner igen (2. juli 2026)](https://ens.dk/presse/varmepumpepuljen-aabner-igen-200-mio-kr-skal-hjaelpe-flere-vaek-fra-olie-og-gas)
+- [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)

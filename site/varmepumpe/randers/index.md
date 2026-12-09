@@ -68,7 +68,7 @@ Ja. Ifølge TV2 Østjylland er Verdo i gang med at grave. Over 580 husstande har
 
 ### Kan jeg få tilskud til varmepumpe i Randers Kommune?
 
-Ja, hvis din bolig ligger uden for fjernvarmeområder og områder med planlagt fjernvarme, og du skifter fra olie, gas, el eller biokedel. Tilskuddet er 27.000 kr., og puljen lukker senest 30. november 2026. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+Ikke lige nu. Varmepumpepuljen 2026 gav tilskud, når boligen lå uden for fjernvarmeområder og områder med planlagt fjernvarme, og du skiftede fra olie, gas, el eller biokedel. Puljen er lukket, og den forlænges i 2027. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Kan jeg skifte gas- eller oliefyret ud med fjernvarme i Randers?
 
@@ -87,3 +87,5 @@ Fjernvarmen dækker 53 % af husene i kommunen, mod 54 % på landsplan (Danmarks 
 - [Randers Kommune: bæredygtige boliger (BedreBolig-rådgivere)](https://www.randers.dk/udvikling-by-og-land/klima-og-energi/klimaliga/borgere-i-klimaliga/baeredygtige-boliger/)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
+- [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)

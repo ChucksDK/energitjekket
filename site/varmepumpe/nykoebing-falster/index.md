@@ -44,7 +44,7 @@ Sammenlign med [de andre værker omkring Nykøbing Falster](https://energitjekke
 
 (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-Har du oliefyr eller elvarme i en landsby uden fjernvarme, så hør først, om der er et energifællesskab på vej. Ellers anbefaler kommunen en individuel grøn løsning, og Varmepumpepuljen kan give tilskud til at skifte oliefyr eller elvarme ud.
+Har du oliefyr eller elvarme i en landsby uden fjernvarme, så hør først, om der er et energifællesskab på vej. Ellers anbefaler kommunen en individuel grøn løsning, og Varmepumpepuljen, der er lukket for 2026 og forlænges i 2027, giver tilskud til at skifte oliefyr eller elvarme ud.
 
 ## Fjernvarme eller varmepumpe i Nykøbing Falster?
 

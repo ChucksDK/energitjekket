@@ -1,8 +1,8 @@
 # Luft til vand varmepumpe: sådan virker den, pris og tilskud
 
-URL: https://energitjekket.dk/varmepumpe/luft-til-vand/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/varmepumpe/luft-til-vand/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 En luft til vand varmepumpe henter varmen i udeluften og afleverer den til husets radiatorer, gulvvarme og varme brugsvand – derfor kan den erstatte et olie- eller gasfyr helt. Den er dyrere end en luft til luft-varmepumpe, men giver adgang til tilskud og den største besparelse. Her er hvordan den virker, hvad den koster til dit hus, tilskud og fradrag, reglerne for støj, og hvor hurtigt den tjener sig hjem.
 
@@ -10,7 +10,7 @@ En luft til vand varmepumpe henter varmen i udeluften og afleverer den til huset
 
 - **Effektivitet:** Energisparer.dk angiver typisk SCOP 3,5-5,1, dvs. 3,5-5,1 kWh varme for hver kWh strøm over et år. (Kilde: [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/))
 - **Pris:** SparEnergi angiver typisk 100.000-130.000 kr.; Energisparer.dk ca. 90.000-150.000 kr. inkl. installation afhængigt af husets størrelse. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/))
-- **Tilskud:** Varmepumpepuljen giver 27.000 kr. ved skift til luft til vand-varmepumpe, når kravene er opfyldt. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+- **Tilskud:** Varmepumpepuljen gav 27.000 kr. ved skift til luft til vand-varmepumpe i 2026. Puljen er lukket og forlænges i 2027. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 - **Støj:** normalt højst 35 dB hos naboen om natten i parcelhus- og sommerhusområder. (Kilde: [Energistyrelsen/Miljøstyrelsen: Styr på støjen, guide til installation af luft til vand-varmepumper (PDF)](https://mst.dk/media/hvue1rh5/ens-styr-paa-stoejen-guide-til-installation-af-luft-til-vandvarmepumper.pdf))
 - **Udbredelse:** ca. 205.500 af Danmarks ca. 1,6 mio. beboede parcel- og rækkehuse er registreret med varmepumpe (Danmarks Statistik, 2026). (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
@@ -24,7 +24,7 @@ Pumpen arbejder bedst ved lav fremløbstemperatur. Gulvvarme er derfor ideelt, m
 
 Kort sagt: SparEnergi angiver typisk 100.000-130.000 kr. for en luft til vand varmepumpe, og Energisparer.dk ca. 90.000-150.000 kr. inkl. installation afhængigt af husets størrelse og varmetab – før et eventuelt tilskud. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/))
 
-| Boligens areal | Typisk effekt | Pris inkl. installation | Efter 27.000 kr. i tilskud |
+| Boligens areal | Typisk effekt | Pris inkl. installation | Med 2026-tilskuddet på 27.000 kr. |
 |---|---|---|---|
 | Under 130 m² | 6-8 kW | 90.000-110.000 kr. | 63.000-83.000 kr. |
 | 130-180 m² (fx 150 m²) | 8-12 kW | 110.000-135.000 kr. | 83.000-108.000 kr. |
@@ -38,9 +38,9 @@ Se hele prisoverblikket med ekstraposter og driftsudgift i guiden til [varmepump
 
 ## Tilskud og fradrag i 2026
 
-Varmepumpepuljen giver 27.000 kr., når en helårsbolig, du selv ejer, skifter olie, gas, elvarme eller biokedel ud med luft til vand eller jordvarme. Huset må ikke ligge i et område med fjernvarme eller planlagt fjernvarme, og du må ikke have indgået en bindende aftale, før du har tilsagn. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+Varmepumpepuljen gav i 2026 27.000 kr., når en helårsbolig, du selv ejer, skiftede olie, gas, elvarme eller biokedel ud med luft til vand eller jordvarme. Huset måtte ikke ligge i et område med fjernvarme eller planlagt fjernvarme, og du måtte ikke have indgået en bindende aftale, før du havde tilsagn. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
 
-SparEnergi skriver, at puljen er åben og lukker, når der er søgt for alle midlerne, dog senest 30. november 2026 (siden er opdateret 29. oktober 2026). Se [status på Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/). (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+SparEnergi skriver, at puljen er lukket for ansøgninger, fordi der er givet tilsagn om tilskud for alle midlerne (siden er sidst opdateret 30. november 2026). Puljen forlænges i 2027 med knap 267,5 mio. kr. Se [status på Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/). (Kilde: [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 Får du tilskud, kan du ikke også få det grønne håndværkerfradrag for samme varmepumpe. Søger du ikke tilskud, kan arbejdslønnen give håndværkerfradrag på op til 9.000 kr. pr. person i 2026. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje); [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag))
 
@@ -83,19 +83,20 @@ Energisparer.dk angiver 135.000-150.000 kr. inkl. installation for huse over 180
 
 ### Kan jeg få tilskud til en luft til vand varmepumpe?
 
-Ja, 27.000 kr. fra Varmepumpepuljen, hvis huset opfylder de 5 krav, og du har tilsagn, før du skriver under. Puljen lukker senest 30. november 2026. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+Ikke lige nu. Varmepumpepuljen 2026 gav 27.000 kr., men den er lukket, fordi alle midler er givet som tilsagn. Den forlænges i 2027 med knap 267,5 mio. kr. Åbningsdato og tilskud pr. bolig er ikke oplyst endnu. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Hvor meget må en luft til vand varmepumpe støje?
 
 Normalt højst 35 dB hos naboen om natten i parcelhus- og sommerhusområder efter Miljøstyrelsens vejledende grænser. (Kilde: [Energistyrelsen/Miljøstyrelsen: Styr på støjen, guide til installation af luft til vand-varmepumper (PDF)](https://mst.dk/media/hvue1rh5/ens-styr-paa-stoejen-guide-til-installation-af-luft-til-vandvarmepumper.pdf))
 
-Faktatjekket 17. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+Faktatjekket 9. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 
 - [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Energistyrelsen/Miljøstyrelsen: Styr på støjen, guide til installation af luft til vand-varmepumper (PDF)](https://mst.dk/media/hvue1rh5/ens-styr-paa-stoejen-guide-til-installation-af-luft-til-vandvarmepumper.pdf)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)

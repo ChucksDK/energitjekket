@@ -1,8 +1,8 @@
 # Skift oliefyr til varmepumpe: økonomi, tilskud og olietanken
 
-URL: https://energitjekket.dk/varmepumpe/skift-oliefyr/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/varmepumpe/skift-oliefyr/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 Oliefyret er den dyreste måde at varme et hus op på i Bolius' sammenligning. Derfor er skiftet til en varmepumpe ofte det, der tjener sig hurtigst hjem. Her er tallene, rækkefølgen du skal gøre tingene i, og reglerne for den gamle olietank.
 
@@ -21,11 +21,11 @@ Energisparer.dk regner en tilbagebetalingstid på ca. 3-5 år fra olie efter til
 ## Rækkefølgen: tilbud, tilsagn, kontrakt
 
 - Indhent gerne uforpligtende tilbud først. Du må bare ikke indgå en bindende aftale, før du har tilsagn om tilskud. (Kilde: [Energistyrelsen: Varmepumpepuljen åbner igen (2. juli 2026)](https://ens.dk/presse/varmepumpepuljen-aabner-igen-200-mio-kr-skal-hjaelpe-flere-vaek-fra-olie-og-gas); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
-- Søg Varmepumpepuljen på SparEnergi.dk med MitID. Tilskuddet er 27.000 kr. til luft til vand eller jordvarme. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+- Varmepumpepuljen søges på SparEnergi.dk med MitID. I 2026 var tilskuddet 27.000 kr. til luft til vand eller jordvarme. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
 - Boligen skal være en helårsbolig, du selv ejer, og den må ikke ligge i et område med fjernvarme eller planlagt fjernvarme. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
 - Når varmepumpen er installeret, skal du selv søge om udbetaling, senest 1 år efter tilsagnet. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
 
-Puljen lukker senest 30. november 2026 eller tidligere, hvis pengene slipper op. Se [status på Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/). (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+Varmepumpepuljen 2026 er lukket, fordi alle midler er givet som tilsagn. Den forlænges i 2027 med knap 267,5 mio. kr., men åbningsdato og tilskud pr. bolig er ikke oplyst endnu. Se [status på Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/). (Kilde: [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ## Hvad skal der ske med olietanken?
 
@@ -50,7 +50,7 @@ Med Bolius' tal for et 130 m² hus koster olie 32.388 kr. om året i drift, mens
 
 ### Kan jeg få tilskud til at skifte oliefyret?
 
-Ja, 27.000 kr. fra Varmepumpepuljen til luft til vand eller jordvarme, hvis boligen opfylder de 5 krav, og du har tilsagn, før du skriver under. Puljen lukker senest 30. november 2026. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+Ikke lige nu. Varmepumpepuljen 2026 gav 27.000 kr. til luft til vand eller jordvarme, men den er lukket, fordi alle midler er givet som tilsagn. Den forlænges i 2027 med knap 267,5 mio. kr. Åbningsdato og tilskud pr. bolig er ikke oplyst endnu. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ### Skal olietanken fjernes?
 
@@ -60,7 +60,7 @@ Den skal sløjfes: tømmes og enten fjernes eller afblændes, så den ikke kan f
 
 Randers Kommune nævner fx kloakservicefirmaer og vognmænd med speciale i tømning og rensning af olietanke, autoriserede VVS-installatører, smedemestre, oliefyrsmontører og entreprenører. (Kilde: [Randers Kommune: sløjfning af olietank (opdateret 13/3 2026)](https://www.randers.dk/erhverv/affald-og-miljoe/miljoe/olie-og-kemikalier/olietanke/sloejfning/))
 
-Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+Faktatjekket 9. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 
@@ -69,5 +69,6 @@ Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder
 - [Energistyrelsen: Varmepumpepuljen åbner igen (2. juli 2026)](https://ens.dk/presse/varmepumpepuljen-aabner-igen-200-mio-kr-skal-hjaelpe-flere-vaek-fra-olie-og-gas)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
+- [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Miljøstyrelsen: olietanke (sløjfning)](https://mst.dk/borger/hjem-og-have/haven-og-udendoers-miljoe/olietanke)
 - [Randers Kommune: sløjfning af olietank (opdateret 13/3 2026)](https://www.randers.dk/erhverv/affald-og-miljoe/miljoe/olie-og-kemikalier/olietanke/sloejfning/)

@@ -551,7 +551,7 @@ NATIONAL["/varmepumpe/pris/"] = {
      ("table", ["Type", "Pris inkl. montering", "Kilde"],
       [["Luft til vand", "typisk 100.000-130.000 kr.", "SparEnergi"], ["Luft til vand", "ca. 90.000-150.000 kr.", "Energisparer.dk"], ["Jordvarme", "ca. 120.000-180.000 kr.", "Energisparer.dk"], ["Luft til luft (supplement)", "ca. 12.000-25.000 kr.", "Energisparer.dk"]], ["se_vp", "es_vp"]),
      ("p", "Energisparer.dk omregner til ca. 9.000-15.000 kr. pr. kW, fra ca. 90.000 kr. for 6 kW til ca. 150.000 kr. for 16 kW. Hvor mange kW dit hus skal bruge, afhænger af varmetabet, ikke kun af antallet af kvadratmeter. Derfor bør installatøren dimensionere anlægget. Se typiske priser for et hus på 150 og 200 m² i guiden til <a href=\"/varmepumpe/luft-til-vand/\">luft til vand varmepumpe</a>.", ["es_vp", "es_l2v"]),
-     ("p", "<strong>Efter tilskud:</strong> Energisparer.dk regner en luft til vand-varmepumpe til ca. 63.000-123.000 kr. inkl. montering, når de 27.000 kr. fra Varmepumpepuljen er trukket fra, og jordvarme til ca. 93.000-153.000 kr. Prisspændene gælder <em>standardmontering</em>. Rørføring og gennemføringer over lange afstande, buffertank eller ny varmtvandsbeholder, fundament og opgradering af eltavlen er ikke altid med i grundprisen – bed om en specificeret pris, der viser, hvad der er inkluderet.", ["es_vp", "vpp_faq"]),
+     ("p", "<strong>Med 2026-tilskuddet:</strong> Energisparer.dk regnede en luft til vand-varmepumpe til ca. 63.000-123.000 kr. inkl. montering, når de 27.000 kr. fra Varmepumpepuljen var trukket fra, og jordvarme til ca. 93.000-153.000 kr. Puljen er lukket nu, og tilskuddet i 2027 er ikke fastsat endnu. Prisspændene gælder <em>standardmontering</em>. Rørføring og gennemføringer over lange afstande, buffertank eller ny varmtvandsbeholder, fundament og opgradering af eltavlen er ikke altid med i grundprisen – bed om en specificeret pris, der viser, hvad der er inkluderet.", ["es_vp", "vpp_faq"]),
    ]),
    ("Pris inkl. montering på Sjælland og i Nordjylland", [
      ("p", "Prisspændene ovenfor er landsdækkende. Vi har ikke fundet offentlige kilder, der viser, at montering koster mere eller mindre i Nordjylland eller på Sjælland. Forskellen ligger i driften: Energisparer.dk regner med ca. 7.500 kr. om året i Vestdanmark og ca. 8.000 kr. i Østdanmark ved en SCOP på 3,5, fordi elprisen er forskellig i de to prisområder.", ["es_vp"]),
@@ -569,8 +569,8 @@ NATIONAL["/varmepumpe/pris/"] = {
      ("p", "Bolius' tal bygger på et hus på 130 m² med et forbrug på 18.100 kWh og gennemsnitspriser for de seneste 12 måneder. Energisparer.dk regner med en driftsudgift på ca. 7.500 kr. om året i Vestdanmark og ca. 8.000 kr. i Østdanmark ved en SCOP på 3,5.", ["bolius_varme", "es_vp"]),
    ]),
    ("Tilskud eller håndværkerfradrag", [
-     ("p", "Du kan søge <strong>27.000 kr.</strong> fra Varmepumpepuljen, når en helårsbolig uden for fjernvarme skifter olie, gas, el eller biokedel ud. Puljen lukker senest 30. november 2026 eller når midlerne er brugt. Får du tilskud, kan du <strong>ikke</strong> også få håndværkerfradrag for samme varmepumpe.", ["vpp_faq"]),
-     ("example", "<strong>Regneeksempel (vores illustration, ikke et tilbud):</strong> En luft til vand-varmepumpe til 115.000 kr. (midt i SparEnergis spænd) minus 27.000 kr. i tilskud giver 88.000 kr. Det forudsætter, at boligen opfylder puljens krav, og at du har tilsagn, før du skriver under. Håndværkerfradrag kan ikke lægges oveni.", ["se_vp", "vpp_faq"]),
+     ("p", "Varmepumpepuljen gav <strong>27.000 kr.</strong> i 2026, når en helårsbolig uden for fjernvarme skiftede olie, gas, el eller biokedel ud. Puljen er lukket, fordi alle midler er givet som tilsagn, og den forlænges i 2027 med knap 267,5 mio. kr. Får du tilskud, kan du <strong>ikke</strong> også få håndværkerfradrag for samme varmepumpe.", ["vpp_faq", "se_vpp_luk", "kefm_vpp27"]),
+     ("example", "<strong>Regneeksempel (vores illustration, ikke et tilbud):</strong> En luft til vand-varmepumpe til 115.000 kr. (midt i SparEnergis spænd) minus 27.000 kr. i tilskud giver 88.000 kr. Det forudsætter, at puljen er åben med samme tilskud, at boligen opfylder kravene, og at du har tilsagn, før du skriver under. Håndværkerfradrag kan ikke lægges oveni.", ["se_vp", "vpp_faq"]),
    ]),
   ],
   "faq": [
@@ -582,48 +582,47 @@ NATIONAL["/varmepumpe/pris/"] = {
   ],
 }
 NATIONAL["/varmepumpe/tilskud/"] = {
-  "svc": "varmepumpe", "crumb": "Tilskud", "updated": ("25. oktober 2026", "2026-10-25"),
+  "svc": "varmepumpe", "crumb": "Tilskud", "updated": ("9. december 2026", "2026-12-09"),
   "kw": "varmepumpepuljen 2026 / varmepumpe tilskud",
   "evidence": "Autocomplete 'varmepumpepuljen': '2026', '2027', 'status', 'opbrugt', 'ansøgning', 'udbetaling'. 'varmepumpe tilskud': '2026', '2027', 'og håndværkerfradrag'. PAA: 'Er varmepumpepuljen 2026 opbrugt?', 'Hvornår kan man søge varmepumpepuljen?', 'Er varmepumpepuljen stadig åben?', 'Er der stadig midler i varmepumpepuljen?'. Også 'udfasning af gasfyr' og 'gasfyr til varmepumpe'.",
-  "title": "Varmepumpepuljen 2026: status, krav og frist 30. november",
-  "desc": "Varmepumpepuljen 2026 giver 27.000 kr. til luft til vand og jordvarme. Status 25/10: puljen er åben, lukker senest 30/11. Se de 5 krav og afkoblingspuljen.",
-  "h1": "Varmepumpepuljen 2026: status, krav og frist",
-  "intro": "Varmepumpepuljen giver 27.000 kr. til at skifte olie, gas, el eller biokedel ud med en luft til vand-varmepumpe eller jordvarme. Pengene er ved at slippe op, og puljens fremtid efter 2026 er uafklaret. Her er status, kravene og hvad det betyder lokalt.",
+  "title": "Varmepumpepuljen 2026 er lukket: status og pulje i 2027",
+  "desc": "Varmepumpepuljen 2026 er lukket, fordi alle midler er givet som tilsagn. Den forlænges i 2027 med knap 267,5 mio. kr. Se status, krav og hvad du gør nu.",
+  "h1": "Varmepumpepuljen: lukket i 2026, forlænges i 2027",
+  "intro": "Varmepumpepuljen gav 27.000 kr. til at skifte olie, gas, el eller biokedel ud med en luft til vand-varmepumpe eller jordvarme. Puljen for 2026 er lukket, fordi der er givet tilsagn for alle midlerne, og den forlænges i 2027. Her er status, de krav der gjaldt i 2026, og hvad det betyder for dig.",
   "sections": [
-   ("Status pr. 25. oktober 2026", [
-     ("note", "<strong>Puljen er åben, men lukker senest mandag 30. november 2026</strong>, og tidligere, hvis pengene slipper op inden. Når der er søgt for alle midlerne, lukker SparEnergi ansøgningsportalen. Der er ingen garanti for en ny pulje i 2027, så vent ikke til sidste uge.", ["vpp_faq", "se_vpp", "vpp_tekniq"]),
-     ("ul", [("SparEnergi skriver (siden er sidst opdateret 23. oktober 2026), at puljen er åben og lukker, når der er ansøgt for alle midlerne, dog senest 30. november 2026. Tilskud gives efter først til mølle.", ["se_vpp", "vpp_faq"]),
-             ("Der var afsat 116,9 mio. kr. i 2026, og puljen fik tilført 200 mio. kr. ekstra. Ansøgningsvinduerne i 2026 er 5. februar-11. maj og 2. juli-30. november.", ["vpp_puljer"]),
-             ("Det seneste offentlige beløb, vi har fundet, er fra TEKNIQ 13. oktober 2026: over 19.000 havde fået tilsagn for i alt 460 mio. kr., og der var <strong>knap 44 mio. kr. tilbage</strong>. Installatør bragte samme tal 14. oktober. Med 27.000 kr. pr. tilsagn svarede det til omkring 1.600 tilsagn mere (vores omregning). Der er søgt siden, så det reelle restbeløb er lavere.", ["vpp_tekniq", "installator"]),
-             ("Regeringens finanslovsudspil for 2027 lægger op til at omprioritere de 185 mio. kr. om året, der var afsat til varmepumper i 2027-2029, til en bredere elektrificeringsramme. Det er derfor uvist, om der kommer en pulje i 2027.", ["vpp_tekniq"])]),
-     ("p", "Status ændrer sig fra dag til dag. Tjek altid SparEnergi.dk, før du regner med tilskuddet. Vi har senest tjekket kilderne 25. oktober 2026.", ["se_vpp"]),
+   ("Status pr. 9. december 2026", [
+     ("note", "<strong>Puljen er lukket for ansøgninger.</strong> SparEnergi skriver, at der er givet tilsagn om tilskud for alle midler i puljen. Siden er sidst opdateret 30. november 2026.", ["se_vpp_luk"]),
+     ("ul", [("Varmepumpepuljen forlænges i 2027 med knap 267,5 mio. kr., inklusive administration og afledt afgiftstab. Det skriver Klima-, Energi- og Forsyningsministeriet 14. november 2026. Hvornår puljen åbner, og hvor stort tilskuddet bliver pr. bolig, er ikke oplyst endnu.", ["kefm_vpp27"]),
+             ("Der var afsat 116,9 mio. kr. i 2026, og puljen fik tilført 200 mio. kr. ekstra. Ansøgningsvinduerne i 2026 var 5. februar-11. maj og 2. juli-30. november.", ["vpp_puljer"]),
+             ("TEKNIQ skrev 13. oktober 2026, at over 19.000 havde fået tilsagn for i alt 460 mio. kr.", ["vpp_tekniq"])]),
+     ("p", "Har du allerede tilsagn, gælder det stadig. Tilskuddet udbetales, når projektet er afsluttet, og du har søgt om udbetaling med den rigtige dokumentation inden for fristen. Vi har senest tjekket kilderne 9. december 2026.", ["se_vpp_luk"]),
    ]),
-   ("De 5 krav", [
+   ("De 5 krav i 2026-puljen", [
      ("ul", [("Huset er en helårsbolig, og du ejer det selv.", ["se_vpp"]), ("Det opvarmes i dag med oliefyr, gasfyr, elvarme eller biokedel.", ["se_vpp"]),
              ("Det ligger <strong>ikke</strong> i et område med fjernvarme eller planlagt fjernvarme.", ["se_vpp"]),
              ("Du er ikke allerede i gang. Du må fx ikke have indgået en bindende aftale.", ["se_vpp"]), ("Du skifter til luft til vand eller jordvarme.", ["se_vpp"])]),
-     ("p", "Tilskuddet er 27.000 kr. Er du momsregistreret og trækker momsen fra, er det 21.600 kr. Tilskuddet er skattefrit for private boligejere.", ["vpp_faq", "vpp_puljer"]),
+     ("p", "Tilskuddet var 27.000 kr. Var du momsregistreret og trak momsen fra, var det 21.600 kr. Tilskuddet er skattefrit for private boligejere. Vi har ikke fundet kravene til 2027-puljen endnu.", ["vpp_faq", "vpp_puljer", "kefm_vpp27"]),
      ("p", "En hyppig grund til afslag er forkerte oplysninger i BBR eller Plandata.dk. Plandata kan kun rettes af kommunen, så tjek dine oplysninger, før du søger.", ["vpp_faq"]),
    ]),
-   ("Fra ansøgning til udbetaling", [
+   ("Fra ansøgning til udbetaling i 2026", [
      ("ul", [("Du må gerne indhente tilbud før ansøgningen, men ikke indgå en bindende aftale eller gå i gang, før du har tilsagn.", ["vpp_ens", "vpp_faq"]),
              ("De fleste ansøgninger forventes at få svar inden for en uge. Sager, der behandles manuelt, kan tage op til 3 måneder.", ["vpp_puljer"]),
              ("Du skal søge om udbetaling senest 1 år efter tilsagnet og senest 30 dage efter, at varmepumpen er installeret. Behandlingen af udbetalingen kan tage op til 4 måneder.", ["vpp_faq"]),
              ("Du kan ikke få håndværkerfradrag for den samme varmepumpe, når du får tilskud.", ["vpp_faq"])]),
    ]),
    ("Hvor gælder puljen? Fjernvarmen i vores byer", [
-     ("p", "Det afgørende krav er, at boligen ligger uden for fjernvarme og planlagt fjernvarme. Status er meget forskellig fra by til by, fx udbygger Vejle frem til 2028 og Verdo i fire byer ved Randers, mens Aalborg Kommune ikke ser mulighed for mere fjernvarme ud over Ajstrup. Se din by under <em>Fjernvarme eller varmepumpe</em> nedenfor.", ["vej_fv", "verdo_omr", "aal_fv"]),
+     ("p", "Det afgørende krav i 2026 var, at boligen lå uden for fjernvarme og planlagt fjernvarme. Status er meget forskellig fra by til by, fx udbygger Vejle frem til 2028 og Verdo i fire byer ved Randers, mens Aalborg Kommune ikke ser mulighed for mere fjernvarme ud over Ajstrup. Se din by under <em>Fjernvarme eller varmepumpe</em> nedenfor.", ["vej_fv", "verdo_omr", "aal_fv"]),
    ]),
    ("Skifter du fra gas? Afkoblingspuljen 2026", [
      ("p", "Afkoblingspuljen dækker Evidas gebyr for at blive koblet af gasnettet, hvis du har et årligt gasforbrug på 100-6.000 m³. 2026-puljen er den sidste. Det er datoen for din opsigelse, der tæller, og midlerne fordeles efter først til mølle.", ["evida_afk"]),
    ]),
   ],
   "faq": [
-   ("Er Varmepumpepuljen 2026 opbrugt?", "Ikke pr. 25. oktober 2026, hvor SparEnergi stadig skrev, at puljen er åben. 13. oktober var der ifølge TEKNIQ knap 44 mio. kr. tilbage. Puljen lukker, når midlerne er søgt, og senest 30. november 2026.", ["se_vpp", "vpp_tekniq", "vpp_faq"]),
-   ("Hvornår lukker Varmepumpepuljen?", "Senest 30. november 2026, eller før, hvis der er ansøgt for alle midlerne.", ["vpp_faq"]),
-   ("Kommer der en varmepumpepulje i 2027?", "Det er uvist. Regeringens finanslovsudspil for 2027 lægger op til at omprioritere de 185 mio. kr. om året, der var afsat til varmepumper i 2027-2029.", ["vpp_tekniq"]),
-   ("Kan jeg få tilskud, hvis der kommer fjernvarme i mit område?", "Nej. Boligen må hverken ligge i et område med fjernvarme eller planlagt fjernvarme.", ["se_vpp"]),
-   ("Hvor lang tid går der, før jeg får svar?", "De fleste forventes at få svar inden for en uge. Manuelle sager kan tage op til 3 måneder.", ["vpp_puljer"]),
+   ("Er Varmepumpepuljen 2026 opbrugt?", "Ja. SparEnergi skriver, at puljen er lukket for ansøgninger, fordi der er givet tilsagn om tilskud for alle midler i puljen.", ["se_vpp_luk"]),
+   ("Hvornår lukkede Varmepumpepuljen?", "Fristen var senest 30. november 2026. SparEnergis side om puljen er sidst opdateret 30. november 2026 og skriver, at den er lukket.", ["vpp_faq", "se_vpp_luk"]),
+   ("Kommer der en varmepumpepulje i 2027?", "Ja. Klima-, Energi- og Forsyningsministeriet skriver 14. november 2026, at Varmepumpepuljen forlænges i 2027 med knap 267,5 mio. kr. Hvornår den åbner, og hvor stort tilskuddet bliver pr. bolig, er ikke oplyst endnu.", ["kefm_vpp27"]),
+   ("Jeg har allerede tilsagn. Gælder det stadig?", "Ja. Tilskuddet udbetales, når projektet er afsluttet, og du har søgt om udbetaling med den rigtige dokumentation inden for fristen. I 2026 skulle du søge senest 1 år efter tilsagnet og senest 30 dage efter, at varmepumpen var installeret.", ["se_vpp_luk", "vpp_faq"]),
+   ("Kunne man få tilskud, hvis der kommer fjernvarme i området?", "Nej. I 2026 måtte boligen hverken ligge i et område med fjernvarme eller planlagt fjernvarme.", ["se_vpp"]),
   ],
 }
 
