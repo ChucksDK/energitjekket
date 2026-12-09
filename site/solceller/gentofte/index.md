@@ -8,7 +8,7 @@ Solceller i Gentofte: på en almindelig villa kræver solceller normalt ikke byg
 
 ## Næsten to ud af tre huse i Gentofte har tegltag
 
-63 % af parcel- og rækkehusene i Gentofte Kommune har **tegltag** – den næsthøjeste andel af de enogfirs byer, mod 26 % på landsplan – mens 14 % har tagpap med hældning og kun 10 % fibercement (den laveste andel på sitet). På bevaringsværdige huse kræver solceller altid tilladelse via en planmæssig forespørgsel. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Gentofte Kommune: Kræver dit byggeri en byggetilladelse? (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/kraever-dit-byggeri-en-byggetilladelse/); [Gentofte Kommune: Bevaringsværdige bygninger (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/bevaringsvaerdige-bygninger/))
+63 % af parcel- og rækkehusene i Gentofte Kommune har **tegltag** – den næsthøjeste andel af de treogfirs byer, mod 26 % på landsplan – mens 14 % har tagpap med hældning og kun 10 % fibercement (den laveste andel på sitet). På bevaringsværdige huse kræver solceller altid tilladelse via en planmæssig forespørgsel. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Gentofte Kommune: Kræver dit byggeri en byggetilladelse? (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/kraever-dit-byggeri-en-byggetilladelse/); [Gentofte Kommune: Bevaringsværdige bygninger (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/bevaringsvaerdige-bygninger/))
 
 | Tagtype | Gentofte Kommune | Hele landet |
 |---|---|---|
@@ -20,7 +20,7 @@ Solceller i Gentofte: på en almindelig villa kræver solceller normalt ikke byg
 
 ## Klassiske villaer før 1960 i Gentofte
 
-Gentofte Kommune tæller 12.680 beboede parcel- og rækkehuse, hvoraf 84 % er opført før 1960 (den næsthøjeste andel af de enogfirs byer, mod 34 % i hele landet). 92 % er ejerboliger, og 19 % er række-, kæde- eller dobbelthuse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Gentofte Kommune: Bevaringsværdige bygninger (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/bevaringsvaerdige-bygninger/))
+Gentofte Kommune tæller 12.680 beboede parcel- og rækkehuse, hvoraf 84 % er opført før 1960 (den næsthøjeste andel af de treogfirs byer, mod 34 % i hele landet). 92 % er ejerboliger, og 19 % er række-, kæde- eller dobbelthuse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Gentofte Kommune: Bevaringsværdige bygninger (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/bevaringsvaerdige-bygninger/))
 
 **Største byer i Gentofte Kommune** (indbyggere 1. januar 2026): Gentofte (kommunens del af hovedstadsområdet) 75.106. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

@@ -37,7 +37,7 @@ Bor du i Vemmelev, Boeslunde, Kirke Stillinge eller en af landsbyerne, så tjek 
 
 ## Luft til vand-varmepumpe i Slagelse: gas, olie og elvarme i kommunen
 
-30,4 % af de 23.356 beboede parcel- og rækkehuse i Slagelse Kommune har fjernvarme, mens 6.698 (28,7 %) har naturgas, 1.464 oliefyr og 1.834 elvarme. 4.097 huse (17,5 %) har allerede varmepumpe, den sekstendehøjeste andel af de enogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Slagelse Kommune: kan jeg få fjernvarme? (status pr. lokalområde)](https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/fjernvarme/))
+30,4 % af de 23.356 beboede parcel- og rækkehuse i Slagelse Kommune har fjernvarme, mens 6.698 (28,7 %) har naturgas, 1.464 oliefyr og 1.834 elvarme. 4.097 huse (17,5 %) har allerede varmepumpe, den sekstendehøjeste andel af de treogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Slagelse Kommune: kan jeg få fjernvarme? (status pr. lokalområde)](https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/fjernvarme/))
 
 ![Søjlediagram: opvarmning af huse i Slagelse Kommune mod hele landet. Fjernvarme 30,4 % mod 54,5 %; Naturgas 28,7 % mod 17,0 %; Oliefyr 6,3 % mod 5,1 %; Varmepumpe 17,5 % mod 12,6 %; Centralvarme, anden kilde 7,8 % mod 5,2 %; Elvarme 7,9 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-slagelse.svg)
 

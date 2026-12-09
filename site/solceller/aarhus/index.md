@@ -8,7 +8,7 @@ Solceller på dit hus i Aarhus: Aarhus Kommunes vejledning har konkrete grænser
 
 ## Rækkehuse og parcelhuse i Aarhus Kommune
 
-Aarhus Kommune har 70.889 beboede parcel- og rækkehuse, flest af de enogfirs kommuner på dette site, og 43 % af dem er række-, kæde- eller dobbelthuse. Bor du i et rækkehus, så tjek både lokalplanen og ejer- eller grundejerforeningens regler. Siden gælder hele kommunen, også Lystrup, Beder-Malling, Løgten, Mårslet og Solbjerg. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Aarhus Kommune har 70.889 beboede parcel- og rækkehuse, flest af de treogfirs kommuner på dette site, og 43 % af dem er række-, kæde- eller dobbelthuse. Bor du i et rækkehus, så tjek både lokalplanen og ejer- eller grundejerforeningens regler. Siden gælder hele kommunen, også Lystrup, Beder-Malling, Løgten, Mårslet og Solbjerg. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Aarhus Kommune** (indbyggere 1. januar 2026): Aarhus 305.227 · Lystrup 10.116 · Beder-Malling 9.492 · Løgten 8.623 · Mårslet 5.176 · Solbjerg 4.832 · Harlev 4.112 · Hjortshøj 3.579. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

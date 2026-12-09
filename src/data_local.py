@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -3484,6 +3484,94 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Norddjurs Kommune ({pct(B['før 1960'], t)}) er opført før 1960. Kommunen peger på, at du skal tjekke lokalplan, servitutter og fredning, før du sætter solceller på taget.", ["nd_sol"])
     return _reg_age_old38(c, kommune)
 
+# ---------- daglig by-rutine 9. dec. 2026: Odder (Odder Kommune) og Værløse (Furesø Kommune, kommunekode 190 delt med Farum) ----------
+_MN = ["januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober", "november", "december"]
+SOL_ORDER.update({
+ "odder": ["tage", "lokalt", "boliger", "produktion", "faq", "guides"],
+ "vaerloese": ["produktion", "boliger", "lokalt", "tage", "faq", "guides"],
+})
+VP_ORDER.update({
+ "odder": ["opvarmning", "lokale-byer", "pris", "lokalt", "faq", "guides"],
+ "vaerloese": ["lokale-byer", "opvarmning", "lokalt", "pris", "guides", "faq"],
+})
+FV_ORDER.update({
+ "odder": ["status", "priser", "andel", "varmekilder", "billigst", "faq"],
+ "vaerloese": ["priser", "status", "varmekilder", "andel", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "odder": ("Solceller i Odder: PVGIS-tal for Østjylland",
+  lambda: f"For Odders koordinater giver PVGIS 5.3 ca. {tal(PV['odder']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp svarer til ca. {tal(PV['odder']['syd']*6)} kWh. På et øst- eller vestvendt tag er det ca. {tal(PV['odder']['oest'])} og {tal(PV['odder']['vest'])} kWh pr. kWp, og den bedste hældning er {tal(PV['odder']['opt_angle'])}° med ca. {tal(PV['odder']['opt'])} kWh pr. kWp."),
+ "vaerloese": ("Solindstråling i Værløse: hvad giver 6 kWp?",
+  lambda: f"PVGIS 5.3 regner for Værløse med ca. {tal(PV['vaerloese']['syd'])} kWh pr. kWp om året for et sydvendt tag med 35° hældning, så 6 kWp giver ca. {tal(PV['vaerloese']['syd']*6)} kWh. Øst og vest giver ca. {tal(PV['vaerloese']['oest'])} og {tal(PV['vaerloese']['vest'])} kWh pr. kWp, og bedst er {tal(PV['vaerloese']['opt_angle'])}° hældning med ca. {tal(PV['vaerloese']['opt'])} kWh pr. kWp. Produktionen topper i {_MN[max(range(12), key=lambda i: PV['vaerloese']['months'][i])]} med ca. {tal(max(PV['vaerloese']['months']))} kWh pr. kWp og er lavest i {_MN[min(range(12), key=lambda i: PV['vaerloese']['months'][i])]} med ca. {tal(min(PV['vaerloese']['months']))}. Maj til juli giver tilsammen ca. {tal(sum(PV['vaerloese']['months'][4:7]))} kWh pr. kWp, mens november til januar kun giver ca. {tal(PV['vaerloese']['months'][10]+PV['vaerloese']['months'][11]+PV['vaerloese']['months'][0])}. Tallene er beregnet for Værløses koordinater, ikke for hele Furesø Kommune."),
+})
+SOL_PROD_SRC_NEW.update({"odder": ["pv_odder", "pvo_odder", "pvv_odder"], "vaerloese": ["pv_vaerloese", "pvo_vaerloese", "pvv_vaerloese"]})
+SOL_ROOF.update({
+ "odder": ("Hvert tredje tag i Odder Kommune er fibercement",
+  lambda: f"I Odder Kommune har {rp('odder','06')} af parcel- og rækkehusene <strong>fibercement inkl. asbest</strong> på taget, {rp('odder','10')} har <strong>tegl</strong> og {rp('odder','08')} <strong>cementsten</strong>. {rp('odder','04')} har tagpap med hældning og {rp('odder','02')} fladt tag, mens landet ligger på {rp('dk','06')} fibercement. Tallene gælder hele kommunen, ikke kun Odder by. Er taget fra før 1990 med fibercement, kan det indeholde asbest, og det skal der tages højde for, før der bores i taget. Kommunen anbefaler desuden, at du tjekker lokalplan, servitutter og andre tilladelser, før du bestiller.",
+  ["dst_bygb50", "bolius_asb", "odd_byg"]),
+ "vaerloese": ("Hvert syvende tag i Furesø Kommune er fladt",
+  lambda: f"I Furesø Kommune har {rp('vaerloese','02')} af parcel- og rækkehusene fladt tag, {rp('vaerloese','04')} tagpap med hældning, {rp('vaerloese','10')} tegl, {rp('vaerloese','08')} cementsten og {rp('vaerloese','06')} <strong>fibercement inkl. asbest</strong>. Landet ligger på {rp('dk','02')} fladt tag. Tallene gælder hele kommunen, ikke kun Værløse, og er de samme som på Farum-siden. Er taget fra før 1990 med fibercement, kan det indeholde asbest, og kommunen skriver, at lokalplaner og fredningsbestemmelser kan stille krav til tagets hældning og blankhed.",
+  ["dst_bygb50", "bolius_asb", "vae_sol"]),
+})
+SOL_HOMES.update({
+ "odder": lambda: f"Odder har {tal(TOWNS['odder'][0][1])} indbyggere ifølge Danmarks Statistik, og Hov {tal(town('odder','Hov'))}. Odder Kommune har {tal(STOCK['odder']['tot'])} beboede parcel- og rækkehuse, hvor {pct(STOCK['odder']['parcel'], STOCK['odder']['tot'])} er parcelhuse. {pct(STOCK['odder']['B']['før 1960'], STOCK['odder']['tot'])} er opført før 1960, {pct(STOCK['odder']['B']['1960-1979'], STOCK['odder']['tot'])} i 1960-79 og {pct(STOCK['odder']['B']['2000+'], STOCK['odder']['tot'])} i 2000 eller senere, og {pct(STOCK['odder']['ejer'], STOCK['odder']['tot'])} er ejerboliger.",
+ "vaerloese": lambda: f"Værløse har {tal(TOWNS['vaerloese'][0][1])} indbyggere ifølge Danmarks Statistik, og Farum {tal(town('vaerloese','Farum'))}. Furesø Kommune har {tal(STOCK['vaerloese']['tot'])} beboede parcel- og rækkehuse, hvoraf {pct(STOCK['vaerloese']['raekke'], STOCK['vaerloese']['tot'])} er række-, kæde- og dobbelthuse og {pct(STOCK['vaerloese']['parcel'], STOCK['vaerloese']['tot'])} parcelhuse. {pct(STOCK['vaerloese']['B']['1960-1979'], STOCK['vaerloese']['tot'])} er opført i 1960-79, {pct(STOCK['vaerloese']['B']['før 1960'], STOCK['vaerloese']['tot'])} før 1960 og {pct(STOCK['vaerloese']['B']['2000+'], STOCK['vaerloese']['tot'])} i 2000 eller senere. {pct(STOCK['vaerloese']['ejer'], STOCK['vaerloese']['tot'])} er ejerboliger, og med {tal(STOCK['vaerloese']['parcel'])} parcelhuse og {tal(STOCK['vaerloese']['raekke'])} række-, kæde- og dobbelthuse er de to typer næsten lige store. Tallene gælder hele kommunen.",
+})
+SOL_HOMES_SRC_NEW.update({"odder": ["dst_by3", "dst_bol101"], "vaerloese": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"odder": "Tre ud af fire huse i Odder Kommune er parcelhuse", "vaerloese": "Næsten hvert andet hus i Furesø Kommune er et rækkehus"})
+SOL_XFAQ.update({
+ "odder": [("Hvor mange bor i Odder?", lambda: f"Odder har {tal(TOWNS['odder'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). Kommunen har desuden bl.a. Hov med {tal(town('odder','Hov'))} og Saksild med {tal(town('odder','Saksild'))} indbyggere.", ["dst_by3"])],
+ "vaerloese": [("Hvor mange bor i Værløse?", lambda: f"Værløse har {tal(TOWNS['vaerloese'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). I Furesø Kommune bor der desuden {tal(town('vaerloese','Farum'))} i Farum og {tal(town('vaerloese','Kirke Værløse'))} i Kirke Værløse.", ["dst_by3"]),
+             ("Hvor mange parcelhuse og rækkehuse er der i Furesø Kommune?", lambda: f"Danmarks Statistik tæller {tal(STOCK['vaerloese']['tot'])} beboede parcel- og rækkehuse i Furesø Kommune i 2026: {tal(STOCK['vaerloese']['parcel'])} parcelhuse og {tal(STOCK['vaerloese']['raekke'])} række-, kæde- og dobbelthuse. {tal(STOCK['vaerloese']['ejer'])} er ejerboliger. Tallene gælder hele kommunen og ikke kun Værløse.", ["dst_bol101"]),
+             ("Hvornår på året giver solceller mest i Værløse?", lambda: f"Ifølge PVGIS giver et sydvendt anlæg mest i {_MN[max(range(12), key=lambda i: PV['vaerloese']['months'][i])]}, ca. {tal(max(PV['vaerloese']['months']))} kWh pr. kWp, og mindst i {_MN[min(range(12), key=lambda i: PV['vaerloese']['months'][i])]}, ca. {tal(min(PV['vaerloese']['months']))} kWh pr. kWp. Månedstallene er beregnet for Værløses koordinater.", ["pv_vaerloese"])],
+})
+VP_HEAT.update({
+ "odder": ("Fjernvarme i to ud af tre huse i Odder Kommune",
+  lambda: f"{tal(HEAT['odder']['FJ'])} af de {tal(hs('odder'))} beboede parcel- og rækkehuse i Odder Kommune ({hp('odder','FJ',1)}) har <strong>fjernvarme</strong>. {tal(HEAT['odder']['VP'])} ({hp('odder','VP',1)}) har varmepumpe, {tal(HEAT['odder']['CO'])} oliefyr, {tal(HEAT['odder']['ELV'])} elvarme og {tal(HEAT['odder']['CA'])} centralvarme fra anden kilde, mens kun {tal(HEAT['odder']['CN'])} huse er registreret med naturgas. Tallene gælder hele kommunen, ikke kun Odder by."),
+ "vaerloese": ("Naturgas i fire ud af ti huse i Furesø Kommune",
+  lambda: f"{tal(HEAT['vaerloese']['CN'])} af de {tal(hs('vaerloese'))} beboede parcel- og rækkehuse i Furesø Kommune ({hp('vaerloese','CN',1)}) fyrer med <strong>naturgas</strong>, og {tal(HEAT['vaerloese']['FJ'])} ({hp('vaerloese','FJ',1)}) har fjernvarme. {tal(HEAT['vaerloese']['VP'])} ({hp('vaerloese','VP',1)}) har varmepumpe, {tal(HEAT['vaerloese']['ELV'])} elvarme og {tal(HEAT['vaerloese']['CO'])} oliefyr. Det er kommunetal og gælder også Farum; Danmarks Statistik opgør ikke Værløse for sig."),
+})
+VP_HEAT_SRC_NEW.update({"odder": ["odd_vp", "dst_bol102"], "vaerloese": ["vae_fjv", "dst_bol102"]})
+VP_TOWNS.update({
+ "odder": [("Odder", "Odder Varmeværk; varme fra Kredsløb, kontrakten udløber 2030", ["odd_vv"]),
+           ("Saksild og Rørt", "Odder Varmeværk; udvidet i 2017, højere forbrugsbidrag", ["odd_vv", "odd_pris"]),
+           ("Gylling, Ørting og Falling", "Odder Varmeværk; varmepumpeanlæg til ca. 90 % af varmen", ["odd_vv"]),
+           ("Hundslund og Oldrup", "Odder Varmeværk siden 2024; halmfyr", ["odd_vv"]),
+           ("Boulstrup-Hou", "Boulstrup-Hou Kraftvarmeværk; selvstændigt værk", ["odd_kan", "odd_bh"])],
+ "vaerloese": [("Værløse", "Vestforbrænding udruller etape 1 i Værløse Syd; Værløse Varmeværk i mindre områder", ["vae_fjv"]),
+               ("Kirke Værløse og Laanshøj", "Etape 2: fjernvarme forventes etableret fra 2025 til 2028", ["vae_fjv"]),
+               ("Dalsø Park", "Etape 2; kommunen nævner særligt tryk på udrulningen i 2026", ["vae_fjv", "vae_tr"]),
+               ("Jonstrup", "Midt og Øst: forventet etableret fra uge 38 2026 til uge 52 2027", ["vae_fjv"])],
+})
+VP_TOWNS_NOTE.update({
+ "odder": "Bor du i Odder, Saksild, Rørt, Gylling, Ørting, Falling, Hundslund, Oldrup eller ved Boulstrup-Hou, så spørg værket, om din adresse kan tilsluttes, før du vælger varmepumpe. Ligger du uden for et forsyningsområde, peger kommunen på en luft til vand-varmepumpe. Opvarmningstallene er kommunetal for Odder Kommune.",
+ "vaerloese": "Bor du i Værløse, Kirke Værløse, Laanshøj, Dalsø Park eller Jonstrup, så find din adresse i Plandata og spørg Vestforbrænding eller Værløse Varmeværk, om og hvornår du kan tilsluttes, før du vælger varmepumpe. Kommunens tidsplaner er ikke dateret. Opvarmningstallene er kommunetal for Furesø Kommune.",
+})
+VP_XFAQ.update({
+ "odder": [("Hvor mange huse i Odder Kommune har varmepumpe?", lambda: f"{tal(HEAT['odder']['VP'])} af {tal(hs('odder'))} beboede parcel- og rækkehuse ({hp('odder','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['odder']['FJ'])} ({hp('odder','FJ',1)}) har fjernvarme og {tal(HEAT['odder']['CO'])} ({hp('odder','CO',1)}) oliefyr.", ["dst_bol102"])],
+ "vaerloese": [("Hvor mange huse i Furesø Kommune har naturgas?", lambda: f"{tal(HEAT['vaerloese']['CN'])} af {tal(hs('vaerloese'))} beboede parcel- og rækkehuse ({hp('vaerloese','CN',1)}) fyrer med naturgas ifølge Danmarks Statistik, 2026. Tallet gælder hele kommunen, ikke kun Værløse, og kommunen skriver, at olie og naturgas udfases som individuel energikilde senest i 2035.", ["dst_bol102", "vae_hf"])],
+})
+FV_SOURCES.update({
+ "odder": [("<strong>Hvem leverer:</strong> Odder Varmeværk forsyner Odder by, Saksild og Rørt med varme, der primært kommer fra Kredsløb. I Gylling, Ørting og Falling leverer et varmepumpeanlæg ca. 90 % af varmen til omkring 500 forbrugere, og i Hundslund og Oldrup leverer et halmfyr varme til omkring 200 forbrugere.", ["odd_vv"]),
+           ("<strong>Tilslutningspligt:</strong> kommunen skriver, at områder, der er godkendt til fjernvarme efter 1. januar 2019, ikke må omfatte tilslutningspligt. I ældre områder kan pligten stadig gælde, og du kan søge dispensation, fx hvis du bor i en lavenergibygning.", ["odd_kan"])],
+ "vaerloese": [("<strong>Hvem udruller:</strong> Kommunen skriver, at udrulningen i Værløse udføres af Vestforbrænding med Aarsleff som entreprenør, mens Værløse Varmeværk står for mindre områder. Kommunen har lejet tre arealer ud til entreprenørens midlertidige oplag ved Skovstien, Bavnestedet og Kirke Værløsevej/Dalsø Park.", ["vae_fjv"]),
+               ("<strong>Tilslutning:</strong> kommunen skriver, at du kan regne med fjernvarme inden for 5 år fra et projektforslags vedtagelse i byrådet, og at der senest i 2024/2025 skulle udarbejdes projektforslag for de områder, der skal konverteres fra naturgas. Bor du uden for et planlagt område, skal du finde en anden opvarmningsform.", ["vae_hf"])],
+})
+FV_SHARE.update({
+ "odder": lambda: f"I Odder Kommune har {hp('odder','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('odder','VP',1)} har varmepumpe og {hp('odder','CO',1)} oliefyr.",
+ "vaerloese": lambda: f"I Furesø Kommune har {hp('vaerloese','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('vaerloese','CN',1)} bruger naturgas og {hp('vaerloese','VP',1)} har varmepumpe.",
+})
+FV_SOURCES_H.update({"odder": "Odder Varmeværk og planen mod 2030", "vaerloese": "Vestforbrænding og Værløse Varmeværk"})
+_reg_age_old39 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "odder":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Odder Kommune ({pct(B['før 1960'], t)}) er opført før 1960. Kommunen anbefaler, at du undersøger lokalplan, servitutter og deklarationer, før du bestiller solceller.", ["odd_byg"])
+    if c == "vaerloese":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Furesø Kommune ({pct(B['1960-1979'], t)}) er opført i 1960-79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) er fra før 1960. Kommunen skriver, at lokalplaner og fredningsbestemmelser kan stille krav til tagets hældning og blankhed, så tjek planen for din adresse.", ["vae_sol"])
+    return _reg_age_old39(c, kommune)
+
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
@@ -3536,16 +3624,16 @@ CLAIMS = [
  ("Fredericia 86 pct. FJ, over otte ud af ti, næsten ingen gas (vp-intro, FV-intro, overskrift)", round(100 * HEAT["fredericia"]["FJ"] / hs("fredericia")) == 86 and HEAT["fredericia"]["CN"] / hs("fredericia") < 0.01),
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
- ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 40),  # løsnet 08/12 efter Korsør/Grenaa (Esbjerg nr. 40); løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
- ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 34),  # løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
+ ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 41),  # løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 41); løsnet 08/12 efter Korsør/Grenaa (Esbjerg nr. 40); løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
+ ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 35),  # løsnet 09/12 efter Odder/Værløse (Aalborg nr. 35); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 8),  # løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 8); løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
- ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 19),  # løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
+ ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 20),  # løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 20); løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg nr. 2 huse", rank(lambda c: STOCK[c]["tot"], "aalborg") == 2),
- ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 21),  # løsnet 07/12 efter Ikast/Lillerød (Horsens nr. 21); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
+ ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 22),  # løsnet 09/12 efter Odder/Værløse (Horsens nr. 22); løsnet 07/12 efter Ikast/Lillerød (Horsens nr. 21); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
- ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 16 and rank(_hf("CO"), "randers") <= 23),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
+ ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 16 and rank(_hf("CO"), "randers") <= 24),  # løsnet 09/12 efter Odder/Værløse (Randers nr. 24); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
  ("Næstved gas tæt på fjernvarme (overskrift)", abs(HEAT["naestved"]["CN"] - HEAT["naestved"]["FJ"]) / HEAT["naestved"]["FJ"] < 0.05),
  ("Sønderborg tre ud af fem FJ (overskrift)", 0.58 <= HEAT["soenderborg"]["FJ"] / hs("soenderborg") <= 0.62),
  ("Roskilde mere end hvert fjerde gas (overskrift)", HEAT["roskilde"]["CN"] / hs("roskilde") > 0.25),
@@ -3660,7 +3748,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 23),  # løsnet 07/12 efter Ikast/Lillerød (Helsinge nr. 23); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Helsinge nr. 22); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 24),  # løsnet 09/12 efter Odder/Værløse (Helsinge nr. 24); løsnet 07/12 efter Ikast/Lillerød (Helsinge nr. 23); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Helsinge nr. 22); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),
@@ -3707,6 +3795,13 @@ CLAIMS = [
  ("Grenaa/Norddjurs Kommune 62 pct. FJ, 12 pct. VP, 9 pct. olie, 8 pct. elvarme, 8 pct. anden centralvarme, ingen gas (vp-intro, vp-fakta, overskrift 'seks ud af ti')", round(100 * HEAT["grenaa"]["FJ"] / hs("grenaa")) == 62 and round(100 * HEAT["grenaa"]["VP"] / hs("grenaa")) == 12 and round(100 * HEAT["grenaa"]["CO"] / hs("grenaa")) == 9 and round(100 * HEAT["grenaa"]["ELV"] / hs("grenaa")) == 8 and round(100 * HEAT["grenaa"]["CA"] / hs("grenaa")) == 8 and HEAT["grenaa"]["CN"] == 0 and 0.58 <= HEAT["grenaa"]["FJ"] / hs("grenaa") < 0.66),
  ("Grenaa næsten hvert andet tag er fibercement (overskrift)", 0.46 <= ROOF["grenaa"]["T"]["06"] / ROOF["grenaa"]["tot"] < 0.50),
  ("Grenaa fire ud af ti huse er fra før 1960 (overskrift sol-homes)", 0.39 <= STOCK["grenaa"]["B"]["før 1960"] / STOCK["grenaa"]["tot"] < 0.43),
+# 09/12 2026: Odder og Værløse
+ ("Odder/Odder Kommune 67 pct. FJ, 14 pct. VP, 7 pct. olie, 6 pct. elvarme, 6 pct. anden centralvarme, 25 huse gas (vp-intro, vp-fakta, overskrift 'to ud af tre')", round(100 * HEAT["odder"]["FJ"] / hs("odder")) == 67 and round(100 * HEAT["odder"]["VP"] / hs("odder")) == 14 and round(100 * HEAT["odder"]["CO"] / hs("odder")) == 7 and round(100 * HEAT["odder"]["ELV"] / hs("odder")) == 6 and round(100 * HEAT["odder"]["CA"] / hs("odder")) == 6 and HEAT["odder"]["CN"] == 25 and 0.64 <= HEAT["odder"]["FJ"] / hs("odder") < 0.69),
+ ("Odder hvert tredje tag er fibercement (overskrift)", 0.31 <= ROOF["odder"]["T"]["06"] / ROOF["odder"]["tot"] < 0.35),
+ ("Odder tre ud af fire huse er parcelhuse (overskrift sol-homes)", 0.74 <= STOCK["odder"]["parcel"] / STOCK["odder"]["tot"] < 0.79),
+ ("Værløse/Furesø Kommune 43 pct. gas, 36 pct. FJ, 15 pct. VP, 3 pct. elvarme (vp-intro, vp-fakta, overskrift 'fire ud af ti')", round(100 * HEAT["vaerloese"]["CN"] / hs("vaerloese")) == 43 and round(100 * HEAT["vaerloese"]["FJ"] / hs("vaerloese")) == 36 and round(100 * HEAT["vaerloese"]["VP"] / hs("vaerloese")) == 15 and round(100 * HEAT["vaerloese"]["ELV"] / hs("vaerloese")) == 3 and 0.41 <= HEAT["vaerloese"]["CN"] / hs("vaerloese") < 0.45),
+ ("Værløse hvert syvende tag er fladt (overskrift)", 0.14 <= ROOF["vaerloese"]["T"]["02"] / ROOF["vaerloese"]["tot"] < 0.165),
+ ("Værløse næsten hvert andet hus er et rækkehus (overskrift sol-homes)", 0.46 <= STOCK["vaerloese"]["raekke"] / STOCK["vaerloese"]["tot"] < 0.50),
 ]
 _bad = [n for n, ok in CLAIMS if not ok]
 assert not _bad, f"Sammenlignende udsagn passer ikke længere: {_bad}"

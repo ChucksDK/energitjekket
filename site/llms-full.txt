@@ -99,6 +99,8 @@ Solceller i
 - [Lillerød](https://energitjekket.dk/solceller/lilleroed/)
 - [Korsør](https://energitjekket.dk/solceller/korsoer/)
 - [Grenaa](https://energitjekket.dk/solceller/grenaa/)
+- [Odder](https://energitjekket.dk/solceller/odder/)
+- [Værløse](https://energitjekket.dk/solceller/vaerloese/)
 
 Luft til vand-varmepumpe i
 
@@ -183,6 +185,8 @@ Luft til vand-varmepumpe i
 - [Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
 - [Korsør](https://energitjekket.dk/varmepumpe/korsoer/)
 - [Grenaa](https://energitjekket.dk/varmepumpe/grenaa/)
+- [Odder](https://energitjekket.dk/varmepumpe/odder/)
+- [Værløse](https://energitjekket.dk/varmepumpe/vaerloese/)
 
 Hver byside har kommunens regler, lokale kontakter og fjernvarmestatus, med kilder.
 
@@ -352,7 +356,11 @@ Hver by har sine egne regler, fjernvarmeplaner og kontakter. Vælg din by for at
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/)
 - **Grenaa**Norddjurs Kommune [Solceller Grenaa](https://energitjekket.dk/solceller/grenaa/)[Varmepumpe Grenaa](https://energitjekket.dk/varmepumpe/grenaa/)
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/)
-- **Bor du et andet sted?** Indtil videre har vi lokale sider for 81 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
+- **Odder**Odder Kommune [Solceller Odder](https://energitjekket.dk/solceller/odder/)[Varmepumpe Odder](https://energitjekket.dk/varmepumpe/odder/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/odder/fjernvarme-eller-varmepumpe/)
+- **Værløse**Furesø Kommune [Solceller Værløse](https://energitjekket.dk/solceller/vaerloese/)[Varmepumpe Værløse](https://energitjekket.dk/varmepumpe/vaerloese/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/vaerloese/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vaerloese/fjernvarme-eller-varmepumpe/)
+- **Bor du et andet sted?** Indtil videre har vi lokale sider for 83 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
 
 ## Hvem står bag?
 
@@ -453,6 +461,8 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Lillerød**](https://energitjekket.dk/solceller/lilleroed/) Som udgangspunkt ingen tilladelse til solceller, der ligger plant på taget. Kommunen skriver, at der kræves byggetilladelse, hvis byggerette… [Regler og byggetilladelse](https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/)
 - [**Solceller i Korsør**](https://energitjekket.dk/solceller/korsoer/) Tjek lokalplanen i Korsør by: kommunens administrationsgrundlag fra 2022 nævner, at der i Korsør by både findes en registrant, der hjælper t… [Regler og byggetilladelse](https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/)
 - [**Solceller i Grenaa**](https://energitjekket.dk/solceller/grenaa/) Ingen tilladelse på huset: solceller på enfamiliehuse, sommerhuse og sekundære bygninger kræver ikke byggetilladelse, når byggerettens regle… [Regler og byggetilladelse](https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/)
+- [**Solceller i Odder**](https://energitjekket.dk/solceller/odder/) Intet byggesagsgebyr til solceller: kommunen opkræver ikke gebyr for ansøgninger om vedvarende energianlæg, fx solcelleanlæg og solvarmeanlæ… [Regler og byggetilladelse](https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/)
+- [**Solceller i Værløse**](https://energitjekket.dk/solceller/vaerloese/) Hvad der normalt er tilladt: paneler direkte på tagfladen og mindst 2,5 meter fra skel på bl.a. rækkehuse og dobbelthuse, sommerhuse og seku… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vaerloese/regler-og-byggetilladelse/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
@@ -587,6 +597,8 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 - [**Varmepumpe i Lillerød**](https://energitjekket.dk/varmepumpe/lilleroed/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 60 % af de beboede parcel- og rækkehuse i Allerød Kommune naturgas, 21 % varmepumpe… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Korsør**](https://energitjekket.dk/varmepumpe/korsoer/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 30 % af de beboede parcel- og rækkehuse i Slagelse Kommune fjernvarme og 29 % naturgas… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Grenaa**](https://energitjekket.dk/varmepumpe/grenaa/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 62 % af de beboede parcel- og rækkehuse i Norddjurs Kommune fjernvarme og 12 % varm… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Odder**](https://energitjekket.dk/varmepumpe/odder/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 67 % af de beboede parcel- og rækkehuse i Odder Kommune fjernvarme og 14 % varmepum… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/odder/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Værløse**](https://energitjekket.dk/varmepumpe/vaerloese/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Furesø Kommune naturgas, 36 % fjernvarme og … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vaerloese/fjernvarme-eller-varmepumpe/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
@@ -2049,64 +2061,19 @@ Standardværdierne er tjekket 25. oktober 2026. Resultatet er et overslag, ikke 
 
 # Elprisen i dag og i morgen
 
-URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-08 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Data fra Energinet (Energi Data Service), hentet 8. december 2026 kl. 13:35. Energitjekket drives af ANGU ApS · CVR 40086560 · Opdateret 8. december 2026.
+> Data fra Energinet (Energi Data Service), hentet 8. december 2026 kl. 13:35. Energitjekket drives af ANGU ApS · CVR 40086560 · Opdateret 9. december 2026.
 
-Spotprisen og den anslåede samlede pris pr. kWh i Vest- og Østdanmark, kvarter for kvarter. Tirsdag 8. december 2026 er spotprisen i gennemsnit 1,89 kr. i DK1 og 1,74 kr. i DK2. Med nettarif, afgift og moms er det ca. 2,90 og 2,80 kr. pr. kWh.
+Spotprisen og den anslåede samlede pris pr. kWh i Vest- og Østdanmark, kvarter for kvarter. Onsdag 9. december 2026 er spotprisen i gennemsnit 1,44 kr. i DK1 og 1,61 kr. i DK2. Med nettarif, afgift og moms er det ca. 2,34 og 2,62 kr. pr. kWh.
 
-Priserne her er fra tirsdag 8. december 2026. Nyere priser kommer, når siden opdateres.
+Priserne her er fra onsdag 9. december 2026. Nyere priser kommer, når siden opdateres.
 
 ## Elpriser pr. prisområde
 
 ## Vestdanmark (DK1): Jylland og Fyn
 
-### I dag: tirsdag 8. december 2026
-
-**Spotpris, gennemsnit**
-1,89 kr.pr. kWh ekskl. moms
-
-**Anslået samlet pris, gennemsnit**
-2,90 kr.pr. kWh inkl. moms (N1)
-
-**Billigste time**
-kl. 01-021,66 kr. samlet · spot 1,11 kr.
-
-**Dyreste time**
-kl. 18-194,45 kr. samlet · spot 2,64 kr.
-
-_Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh. Vores grafik ud fra Energi Data Service._
-
-### Se alle timer 8. december 2026
-
-| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (N1) |
-|---|---|---|---|
-| kl. 00-01 | 1,12 | 1,07 til 1,15 | **1,66** |
-| kl. 01-02 | 1,11 | 1,08 til 1,16 | **1,66** |
-| kl. 02-03 | 1,12 | 1,09 til 1,14 | **1,66** |
-| kl. 03-04 | 1,13 | 1,11 til 1,16 | **1,68** |
-| kl. 04-05 | 1,21 | 1,19 til 1,23 | **1,77** |
-| kl. 05-06 | 1,26 | 1,17 til 1,39 | **1,84** |
-| kl. 06-07 | 1,29 | 1,13 til 1,45 | **2,10** |
-| kl. 07-08 | 1,56 | 1,40 til 1,70 | **2,44** |
-| kl. 08-09 | 2,00 | 1,89 til 2,20 | **2,99** |
-| kl. 09-10 | 2,22 | 2,13 til 2,26 | **3,26** |
-| kl. 10-11 | 2,32 | 2,29 til 2,35 | **3,38** |
-| kl. 11-12 | 2,27 | 2,24 til 2,31 | **3,31** |
-| kl. 12-13 | 2,24 | 2,22 til 2,27 | **3,28** |
-| kl. 13-14 | 2,24 | 2,23 til 2,24 | **3,28** |
-| kl. 14-15 | 2,33 | 2,17 til 2,50 | **3,39** |
-| kl. 15-16 | 2,46 | 2,27 til 2,59 | **3,55** |
-| kl. 16-17 | 2,54 | 2,40 til 2,68 | **3,65** |
-| kl. 17-18 | 2,59 | 2,56 til 2,63 | **4,37** |
-| kl. 18-19 | 2,64 | 2,62 til 2,66 | **4,45** |
-| kl. 19-20 | 2,50 | 2,42 til 2,57 | **4,27** |
-| kl. 20-21 | 2,27 | 2,07 til 2,44 | **3,98** |
-| kl. 21-22 | 1,87 | 1,62 til 2,13 | **2,82** |
-| kl. 22-23 | 1,64 | 1,58 til 1,78 | **2,53** |
-| kl. 23-00 | 1,51 | 1,39 til 1,63 | **2,37** |
-
-### I morgen: onsdag 9. december 2026
+### I dag: onsdag 9. december 2026
 
 **Spotpris, gennemsnit**
 1,44 kr.pr. kWh ekskl. moms
@@ -2151,54 +2118,11 @@ _Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh.
 | kl. 22-23 | 1,34 | 1,29 til 1,40 | **2,15** |
 | kl. 23-00 | 1,23 | 1,19 til 1,28 | **2,02** |
 
+Morgendagens priser er ikke offentliggjort endnu. De kommer normalt i løbet af eftermiddagen. Energinet anbefaler at hente dem mellem kl. 13 og 14. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
+
 ## Østdanmark (DK2): Sjælland, øerne og Bornholm
 
-### I dag: tirsdag 8. december 2026
-
-**Spotpris, gennemsnit**
-1,74 kr.pr. kWh ekskl. moms
-
-**Anslået samlet pris, gennemsnit**
-2,80 kr.pr. kWh inkl. moms (Radius)
-
-**Billigste time**
-kl. 04-050,69 kr. samlet · spot 0,32 kr.
-
-**Dyreste time**
-kl. 18-194,65 kr. samlet · spot 2,64 kr.
-
-_Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh. Vores grafik ud fra Energi Data Service._
-
-### Se alle timer 8. december 2026
-
-| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (Radius) |
-|---|---|---|---|
-| kl. 00-01 | 0,76 | 0,71 til 0,81 | **1,24** |
-| kl. 01-02 | 0,71 | 0,65 til 0,77 | **1,17** |
-| kl. 02-03 | 0,55 | 0,44 til 0,64 | **0,97** |
-| kl. 03-04 | 0,61 | 0,33 til 0,78 | **1,05** |
-| kl. 04-05 | 0,32 | 0,28 til 0,36 | **0,69** |
-| kl. 05-06 | 0,55 | 0,27 til 0,89 | **0,98** |
-| kl. 06-07 | 1,06 | 0,64 til 1,42 | **1,88** |
-| kl. 07-08 | 1,56 | 1,42 til 1,73 | **2,51** |
-| kl. 08-09 | 1,99 | 1,87 til 2,16 | **3,04** |
-| kl. 09-10 | 2,23 | 2,17 til 2,27 | **3,34** |
-| kl. 10-11 | 2,29 | 2,26 til 2,32 | **3,41** |
-| kl. 11-12 | 2,26 | 2,24 til 2,27 | **3,37** |
-| kl. 12-13 | 2,23 | 2,22 til 2,25 | **3,34** |
-| kl. 13-14 | 2,24 | 2,23 til 2,24 | **3,35** |
-| kl. 14-15 | 2,33 | 2,17 til 2,52 | **3,47** |
-| kl. 15-16 | 2,46 | 2,27 til 2,61 | **3,63** |
-| kl. 16-17 | 2,54 | 2,40 til 2,68 | **3,72** |
-| kl. 17-18 | 2,58 | 2,56 til 2,62 | **4,58** |
-| kl. 18-19 | 2,64 | 2,61 til 2,65 | **4,65** |
-| kl. 19-20 | 2,50 | 2,42 til 2,56 | **4,48** |
-| kl. 20-21 | 2,27 | 2,08 til 2,43 | **4,19** |
-| kl. 21-22 | 1,90 | 1,65 til 2,17 | **2,93** |
-| kl. 22-23 | 1,67 | 1,61 til 1,81 | **2,64** |
-| kl. 23-00 | 1,52 | 1,39 til 1,66 | **2,46** |
-
-### I morgen: onsdag 9. december 2026
+### I dag: onsdag 9. december 2026
 
 **Spotpris, gennemsnit**
 1,61 kr.pr. kWh ekskl. moms
@@ -2243,32 +2167,34 @@ _Anslået samlet pris inkl. moms Spotpris ekskl. moms. Pr. kvarter, kr. pr. kWh.
 | kl. 22-23 | 1,44 | 1,32 til 1,56 | **2,36** |
 | kl. 23-00 | 1,27 | 1,21 til 1,35 | **2,13** |
 
+Morgendagens priser er ikke offentliggjort endnu. De kommer normalt i løbet af eftermiddagen. Energinet anbefaler at hente dem mellem kl. 13 og 14. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
+
 Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % moms. Uden elselskabets tillæg og faste abonnementer. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 
-## Samlet pris hos forskellige netselskaber 8. december 2026
+## Samlet pris hos forskellige netselskaber 9. december 2026
 
 Nettariffen afhænger af, hvilket netselskab der ejer elnettet ved din adresse. Den er lavest kl. 00-06 og højest kl. 17-21 hos alle netselskaberne i tabellen. Her er dagens anslåede samlede pris hos 6 netselskaber, hvor prisområdet er entydigt. Dit netselskab står på elregningen.
 
 | Område | Netselskab | Nettarif C ekskl. moms | Samlet pris, gns. | Billigste time | Dyreste time |
 |---|---|---|---|---|---|
-| DK1 | N1 | 0,09 til 0,79 | 2,90 | kl. 01-02: 1,66 | kl. 18-19: 4,45 |
-| DK1 | Konstant | 0,05 til 0,45 | 2,74 | kl. 01-02: 1,61 | kl. 18-19: 4,01 |
-| DK1 | TREFOR El-net | 0,04 til 0,39 | 2,71 | kl. 01-02: 1,60 | kl. 18-19: 3,94 |
-| DK1 | Vores Elnet | 0,08 til 0,69 | 2,86 | kl. 01-02: 1,64 | kl. 18-19: 4,32 |
-| DK2 | Radius | 0,11 til 0,96 | 2,80 | kl. 04-05: 0,69 | kl. 18-19: 4,65 |
-| DK2 | Cerius | 0,12 til 1,04 | 2,84 | kl. 04-05: 0,70 | kl. 18-19: 4,75 |
+| DK1 | N1 | 0,09 til 0,79 | 2,34 | kl. 04-05: 1,74 | kl. 17-18: 3,17 |
+| DK1 | Konstant | 0,05 til 0,45 | 2,18 | kl. 04-05: 1,69 | kl. 17-18: 2,73 |
+| DK1 | TREFOR El-net | 0,04 til 0,39 | 2,15 | kl. 04-05: 1,69 | kl. 17-18: 2,66 |
+| DK1 | Vores Elnet | 0,08 til 0,69 | 2,30 | kl. 04-05: 1,73 | kl. 17-18: 3,04 |
+| DK2 | Radius | 0,11 til 0,96 | 2,62 | kl. 04-05: 1,76 | kl. 17-18: 3,67 |
+| DK2 | Cerius | 0,12 til 1,04 | 2,66 | kl. 04-05: 1,78 | kl. 17-18: 3,78 |
 
 Nettarif C er tariffen for almindelige husstande på 0,4 kV-nettet. (Kilde: [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 ## Hvad er strømmen fra solceller værd i dag?
 
-Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gennem en produktionselleverandør, afregnes typisk til spotprisen minus et gebyr. (Kilde: [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)) I dag mellem kl. 10 og 16 er den anslåede samlede pris i gennemsnit **3,37 kr.** i DK1 og **3,43 kr.** i DK2, mens spotprisen er 2,31 og 2,30 kr. pr. kWh. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gennem en produktionselleverandør, afregnes typisk til spotprisen minus et gebyr. (Kilde: [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)) I dag mellem kl. 10 og 16 er den anslåede samlede pris i gennemsnit **2,40 kr.** i DK1 og **2,80 kr.** i DK2, mens spotprisen er 1,53 og 1,80 kr. pr. kWh. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 Derfor betyder egetforbruget mest for, om solceller kan betale sig. Læs [kan solceller betale sig](https://energitjekket.dk/solceller/kan-det-betale-sig/), regn på dit eget hus i [beregneren](https://energitjekket.dk/beregner/#solceller), eller [få tilbud på solceller](https://energitjekket.dk/solceller/tilbud/).
 
 ## Hvornår er strømmen billigst til varmepumpen?
 
-Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag kl. 00-03 (gns. 1,66 kr.) i DK1 og kl. 02-05 (gns. 0,90 kr.) i DK2, målt på samlet pris. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag kl. 03-06 (gns. 1,76 kr.) i DK1 og kl. 03-06 (gns. 1,78 kr.) i DK2, målt på samlet pris. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 Se [skift fra gasfyr](https://energitjekket.dk/varmepumpe/skift-gasfyr/), [skift fra oliefyr](https://energitjekket.dk/varmepumpe/skift-oliefyr/), regn på driften i [beregneren](https://energitjekket.dk/beregner/#varmepumpe), eller [få tilbud på en varmepumpe](https://energitjekket.dk/varmepumpe/tilbud/).
 
@@ -2367,6 +2293,8 @@ Vores bysider viser dagens elpris for byens prisområde.
 - Lillerød (DK2)[Solceller i Lillerød](https://energitjekket.dk/solceller/lilleroed/)[Varmepumpe i Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
 - Korsør (DK2)[Solceller i Korsør](https://energitjekket.dk/solceller/korsoer/)[Varmepumpe i Korsør](https://energitjekket.dk/varmepumpe/korsoer/)
 - Grenaa (DK1)[Solceller i Grenaa](https://energitjekket.dk/solceller/grenaa/)[Varmepumpe i Grenaa](https://energitjekket.dk/varmepumpe/grenaa/)
+- Odder (DK1)[Solceller i Odder](https://energitjekket.dk/solceller/odder/)[Varmepumpe i Odder](https://energitjekket.dk/varmepumpe/odder/)
+- Værløse (DK2)[Solceller i Værløse](https://energitjekket.dk/solceller/vaerloese/)[Varmepumpe i Værløse](https://energitjekket.dk/varmepumpe/vaerloese/)
 
 ## Ofte stillede spørgsmål om elprisen
 
@@ -2384,7 +2312,7 @@ Elafgiften er sat ned til 0,8 øre pr. kWh ekskl. moms (0,01 kr. inkl. moms) i 2
 
 ### Hvad koster 1000 kWh strøm?
 
-Med den gennemsnitlige samlede pris den 8. december 2026 koster 1000 kWh ca. 2.904 kr. i DK1 (Vestdanmark) og ca. 2.795 kr. i DK2 (Østdanmark), inkl. nettarif C, Energinets tariffer, elafgift og moms. Elselskabets tillæg og faste abonnementer er ikke med. Prisen skifter hver dag og hvert kvarter, så bruger du strømmen i de billige timer, bliver 1000 kWh billigere. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
+Med den gennemsnitlige samlede pris den 9. december 2026 koster 1000 kWh ca. 2.343 kr. i DK1 (Vestdanmark) og ca. 2.625 kr. i DK2 (Østdanmark), inkl. nettarif C, Energinets tariffer, elafgift og moms. Elselskabets tillæg og faste abonnementer er ikke med. Prisen skifter hver dag og hvert kvarter, så bruger du strømmen i de billige timer, bliver 1000 kWh billigere. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 
 ### Hvorfor er min elregning højere end spotprisen?
 
@@ -3042,6 +2970,27 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [Norddjurs Kommune: Den gode udvikling i byggesagsbehandlingen fortsætter (9. april 2026, læst 8/12 2026)](https://norddjurs.dk/nyheder/2026/april/den-gode-udvikling-i-byggesagsbehandlingen-fortsaetter-i-norddjurs-kommune)
 - [Norddjurs Kommune: Kollektiv varmeforsyning – pligter, forbud og fjernvarmeværker (læst 8/12 2026)](https://norddjurs.dk/borger-og-selvbetjening/natur-vand-og-miljoe/varmeforsyning/kollektiv-varmeforsyning)
 - [Grenaa Varmeværk: Takstblad 2026 (PDF, vedtaget 10/12 2025, læst 8/12 2026)](https://www.grenaa-varmevaerk.dk/p/Grenaa%20Varmev%C3%A6rk/%C3%98konomi/Takstblad-2026.pdf)
+- [Odder Kommune: Byggesagsgebyr og priser for byggetilladelser (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/byggesagsgebyr)
+- [Odder Kommune: Odder Kommune fjerner byggesagsgebyret for projekter til vedvarende energi (27/4 2026, læst 9/12 2026)](https://odder.dk/nyheder/2026/apr/intet-gebyr-paa-ve-anlaeg)
+- [Odder Kommune: Søg byggetilladelse – Byg & Miljø (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser)
+- [Odder Kommune: Ofte stillede spørgsmål om byggeri (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/ofte-stillede-spoergsmaal)
+- [Odder Kommune: Forhåndsdialog om byggetilladelse (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/forhaandsdialog-om-byggetilladelse)
+- [Odder Kommune: Varmeplanlægning (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/planlaegning/varmeplanlaegning)
+- [Odder Kommune: Jeg har modtaget et brev, hvor der står, at jeg kan få fjernvarme (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/planlaegning/varmeplanlaegning/jeg-har-modtaget-et-brev-hvor-der-staar-at-jeg-kan-faa-fjernvarme)
+- [Odder Kommune: Jeg har modtaget et brev, hvor der står, at jeg ikke kan få fjernvarme (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/planlaegning/varmeplanlaegning/jeg-har-modtaget-et-brev-hvor-der-staar-at-jeg-ikke-kan-faa-fjernvarme)
+- [Odder Varmeværk: firmaprofil (læst 9/12 2026)](https://odderforsyning.dk/odder-varmevaerk)
+- [Odder Varmeværk: prisblad gældende pr. 1. januar 2026 (PDF, læst 9/12 2026)](https://odderforsyning.dk/p/Odder%20Forsyningsselskab/Varme/Prisblade/prisblad-pr-1-januar-2026.pdf)
+- [Odder Varmeværk: Odder Varmeværks priser for 2026 er fastlagt (22/1 2026, læst 9/12 2026)](https://odderforsyning.dk/nyheder/odder-varmevaerks-priser-for-2026-er-fastlagt)
+- [Odder Varmeværk: Nyt varmeværk 2030 (læst 9/12 2026)](https://odderforsyning.dk/nyt-varmevaerk-2030)
+- [Boulstrup-Hou Kraftvarmeværk: Priser (læst 9/12 2026)](https://www.bhkv.dk/oekonomi/priser/)
+- [Furesø Kommune: Andre faste konstruktioner – herunder solceller (læst 9/12 2026)](https://www.furesoe.dk/borger/byggeri-og-projekter/andre-faste-konstruktioner-herunder-solceller)
+- [Furesø Kommune: Takster i Furesø – byggesagsgebyr (læst 9/12 2026)](https://www.furesoe.dk/borger/borgerservice/oekonomi/takster-i-furesoe)
+- [Furesø Kommune: Værløse og omegn – fjernvarme (læst 9/12 2026)](https://www.furesoe.dk/borger/bolig/ejerbolig/varme-og-energi/fjernvarme/kan-jeg-faa-fjernvarme-i-mit-omraade/vaerloese-og-omegn)
+- [Furesø Kommune: Hele Furesø – fjernvarmeplaner og Plandata (læst 9/12 2026)](https://www.furesoe.dk/borger/bolig/ejerbolig/varme-og-energi/fjernvarme/kan-jeg-faa-fjernvarme-i-mit-omraade/hele-furesoe)
+- [Furesø Kommune: Om trafik og fjernvarme i Furesø Kommune (11/9 2026, læst 9/12 2026)](https://www.furesoe.dk/nyheder-samlet/nyheder-energi-og-klima/om-trafik-og-fjernvarme-i-furesoe-kommune)
+- [Vestforbrænding: Priser og gebyrer – takstblad for fjernvarme (læst 9/12 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer)
+- [Værløse Varmeværk: takstblad 2026 (PDF, læst 9/12 2026)](https://www.v-v-v.dk/p/V%C3%A6rl%C3%B8se%20Varmev%C3%A6rk/Filer/Priser/Kopi-af-V%C3%A6rl%C3%B8se-takstblad-2026.pdf)
+- [Værløse Varmeværk: forside og kontakt (læst 9/12 2026)](https://www.v-v-v.dk/)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
@@ -3302,6 +3251,12 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [PVGIS 5.3-beregning for Grenaa (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4153&lon=10.8776&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3-beregning for Grenaa (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4153&lon=10.8776&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
 - [PVGIS 5.3-beregning for Grenaa (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4153&lon=10.8776&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
+- [PVGIS 5.3-beregning for Odder (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9733&lon=10.1517&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
+- [PVGIS 5.3-beregning for Odder (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9733&lon=10.1517&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
+- [PVGIS 5.3-beregning for Odder (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9733&lon=10.1517&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
+- [PVGIS 5.3-beregning for Værløse (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7867&lon=12.3556&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
+- [PVGIS 5.3-beregning for Værløse (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7867&lon=12.3556&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
+- [PVGIS 5.3-beregning for Værløse (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7867&lon=12.3556&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen)
 - [SparEnergi: energiløsning, luft-luft-varmepumpe (PDF, jan. 2024)](https://sparenergi.dk/sites/default/files/media/documents/2024-01/Luft-luftvarmepumpe_OK.pdf)
 - [Miljøstyrelsen: jordvarmeanlæg (tilladelse og anmeldelse)](https://mst.dk/erhverv/groen-produktion-og-affald/industri/regulering-af-saerlige-brancher-og-aktiviteter/jordvarmeanlaeg)

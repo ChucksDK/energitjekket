@@ -8,7 +8,7 @@ Solceller i Nakskov: Lolland Kommune skriver, at det afhænger af monteringen, o
 
 ## Næsten mest sol af byerne på sitet
 
-PVGIS beregner ca. 1.123 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Nakskov – den næsthøjeste værdi af de enogfirs byer. Et 6 kWp-anlæg giver dermed ca. 6.738 kWh om året, heraf ca. 918 kWh i maj og kun 120 kWh i december. Mod vest giver hver kWp ca. 878 kWh, mod øst ca. 845. (Kilde: [PVGIS 5.3-beregning for Nakskov (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.8306&lon=11.1366&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Nakskov (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.8306&lon=11.1366&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Nakskov (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.8306&lon=11.1366&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
+PVGIS beregner ca. 1.123 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Nakskov – den næsthøjeste værdi af de treogfirs byer. Et 6 kWp-anlæg giver dermed ca. 6.738 kWh om året, heraf ca. 918 kWh i maj og kun 120 kWh i december. Mod vest giver hver kWp ca. 878 kWh, mod øst ca. 845. (Kilde: [PVGIS 5.3-beregning for Nakskov (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.8306&lon=11.1366&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Nakskov (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.8306&lon=11.1366&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Nakskov (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.8306&lon=11.1366&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -49,7 +49,7 @@ Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Fibercement på to ud af fem tage i Lolland Kommune
 
-39 % af parcel- og rækkehusene i Lolland Kommune har **fibercement**, 29 % tegl og 20 % cementsten. Kun 3 % har fladt tag eller tagpap – den fjerdelaveste andel af de enogfirs byer. Mange huse er gamle, og bølgeplader fra før 1984 kan indeholde asbest, så få taget vurderet – kommunen beder dig også tjekke, om taget kan bære vægten. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Lolland Kommune: solcelleanlæg (læst 17/11 2026)](https://www.lolland.dk/borger/bolig-og-byggeri/varme-energi-og-energibesparelse/solcelleanlaeg); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+39 % af parcel- og rækkehusene i Lolland Kommune har **fibercement**, 29 % tegl og 20 % cementsten. Kun 3 % har fladt tag eller tagpap – den fjerdelaveste andel af de treogfirs byer. Mange huse er gamle, og bølgeplader fra før 1984 kan indeholde asbest, så få taget vurderet – kommunen beder dig også tjekke, om taget kan bære vægten. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Lolland Kommune: solcelleanlæg (læst 17/11 2026)](https://www.lolland.dk/borger/bolig-og-byggeri/varme-energi-og-energibesparelse/solcelleanlaeg); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Lolland Kommune | Hele landet |
 |---|---|---|
@@ -61,7 +61,7 @@ Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Mange gamle huse: boligerne i Lolland Kommune
 
-Lolland Kommune har 16.610 beboede parcel- og rækkehuse, og 58 % er bygget før 1960 – den ottendehøjeste andel af de enogfirs byer og mod 34 % på landsplan. Kun 6 % er fra 2000 eller senere. Nakskov har 11.969 indbyggere, Maribo 5.783 og Rødby 1.927. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+Lolland Kommune har 16.610 beboede parcel- og rækkehuse, og 58 % er bygget før 1960 – den ottendehøjeste andel af de treogfirs byer og mod 34 % på landsplan. Kun 6 % er fra 2000 eller senere. Nakskov har 11.969 indbyggere, Maribo 5.783 og Rødby 1.927. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 **Største byer i Lolland Kommune** (indbyggere 1. januar 2026): Nakskov 11.969 · Maribo 5.783 · Rødby 1.927 · Rødbyhavn 1.445 · Holeby 1.352 · Søllested 1.347 · Horslunde 573 · Nørreballe 456. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

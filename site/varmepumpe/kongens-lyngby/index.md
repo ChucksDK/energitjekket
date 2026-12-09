@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Kongens Lyngby: to ud af tre huse i Lyngby-Taarbæk K
 
 ## To ud af tre huse fyrer med gas: varmen i Kongens Lyngby
 
-7.414 af de 11.278 beboede parcel- og rækkehuse i Lyngby-Taarbæk Kommune (65,7 %) har naturgas – den næsthøjeste andel af de enogfirs byer og mod 17,0 % på landsplan. Kun 18,0 % har fjernvarme, og 1.126 (10,0 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+7.414 af de 11.278 beboede parcel- og rækkehuse i Lyngby-Taarbæk Kommune (65,7 %) har naturgas – den næsthøjeste andel af de treogfirs byer og mod 17,0 % på landsplan. Kun 18,0 % har fjernvarme, og 1.126 (10,0 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Lyngby-Taarbæk Kommune mod hele landet. Fjernvarme 18,0 % mod 54,5 %; Naturgas 65,7 % mod 17,0 %; Oliefyr 3,7 % mod 5,1 %; Varmepumpe 10,0 % mod 12,6 %; Centralvarme, anden kilde 0,5 % mod 5,2 %; Elvarme 1,7 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-kongens-lyngby.svg)
 

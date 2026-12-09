@@ -8,7 +8,7 @@ Solceller i Vordingborg: på huse, sommerhuse, garager og udhuse kan anlægget s
 
 ## Meget sol ved Storstrømmen: produktion i Vordingborg
 
-PVGIS beregner ca. 1.075 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Vordingborg – den femtehøjeste af de enogfirs byer på dette site. Et 6 kWp-anlæg giver ca. 6.450 kWh om året og ca. 882 kWh i juni. Vender taget mod vest, giver det ca. 849 kWh pr. kWp, mod øst ca. 813. (Kilde: [PVGIS 5.3-beregning for Vordingborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.0086&lon=11.9108&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Vordingborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.0086&lon=11.9108&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json); [PVGIS 5.3-beregning for Vordingborg (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.0086&lon=11.9108&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json))
+PVGIS beregner ca. 1.075 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Vordingborg – den femtehøjeste af de treogfirs byer på dette site. Et 6 kWp-anlæg giver ca. 6.450 kWh om året og ca. 882 kWh i juni. Vender taget mod vest, giver det ca. 849 kWh pr. kWp, mod øst ca. 813. (Kilde: [PVGIS 5.3-beregning for Vordingborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.0086&lon=11.9108&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Vordingborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.0086&lon=11.9108&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json); [PVGIS 5.3-beregning for Vordingborg (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.0086&lon=11.9108&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -36,7 +36,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Ældre huse fra Vordingborg til Præstø og Stege
 
-Vordingborg Kommune har 16.629 beboede parcel- og rækkehuse, og 49 % er bygget før 1960 – næsten hvert andet hus og den tiendehøjeste andel af de enogfirs byer. Vordingborg by har 11.850 indbyggere, Præstø 4.028, Stege 3.811 og Nyråd 2.563. Siden gælder hele kommunen, også Møn. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Vordingborg Kommune har 16.629 beboede parcel- og rækkehuse, og 49 % er bygget før 1960 – næsten hvert andet hus og den tiendehøjeste andel af de treogfirs byer. Vordingborg by har 11.850 indbyggere, Præstø 4.028, Stege 3.811 og Nyråd 2.563. Siden gælder hele kommunen, også Møn. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Vordingborg Kommune** (indbyggere 1. januar 2026): Vordingborg 11.850 · Præstø 4.028 · Stege 3.811 · Nyråd 2.563 · Ørslev 2.023 · Stensved 1.504 · Mern 961 · Køng 915. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

@@ -4113,3 +4113,106 @@ FV_PAGE["grenaa"] = {
     ("Kan kommunen tvinge mig til at tilslutte mig fjernvarme?", "Kommunen skriver, at ny bebyggelse kan have tilslutningspligt, typisk fastsat i en lokalplan, og at eksisterende bebyggelse kan pålægges pligten med 9 års varsel. Pligten skal tinglyses på ejendommen.", ["nd_kvarme"]),
   ],
 }
+
+# ---------- 9. dec. 2026: Odder og Værløse ----------
+# Forsyningstilsynets CSV (aug. 2026): Odder har to værker med postnr. 8300; Værløse Varmeværk (3500) er byens eget værk. Farum bruger samme række.
+FV_PRICES["odder"] = [
+  ("Odder Varmeværk A.m.b.A. (aug. 2026)", "8300", "19.786", "862"),
+  ("Boulstrup-Hou Kraftvarmeværk A.m.b.A. (aug. 2026)", "8300", "20.025", "875"),
+]
+FV_PRICES["vaerloese"] = [("Værløse Varmeværk (aug. 2026)", "3500", "17.876", "526")]
+SOL_REG["odder"] = {
+  "kw": "solceller odder / byggetilladelse solceller odder kommune / byggesagsgebyr solceller odder",
+  "evidence": "Odder Kommunes sider om byggetilladelse, byggesagsgebyr, ofte stillede spørgsmål om byggeri og forhåndsdialog samt kommunens nyhed om gebyrfritagelse for vedvarende energi (tjekket 9/12 2026).",
+  "intro": "Odder Kommune har ikke en særskilt solcelleside, men opkræver ikke byggesagsgebyr for solcelleanlæg, og den første time forhåndsdialog er gratis. Før du bestiller, skal du tjekke lokalplan, servitutter og eventuelle andre tilladelser. Her er reglerne, gebyret og hvem du kontakter.",
+  "sections": [
+    ("Hvornår skal du søge?", [
+      ("ul", [
+        ("<strong>Ikke nævnt som tilladelsespligtigt:</strong> kommunens FAQ om byggeri opregner udvidelse af boligarealet, udvidelse af erhvervsarealet og ændret anvendelse som sager, der kræver tilladelse, og skriver, at andre byggeprojekter også kan, afhængigt af størrelse, placering og reglerne for ejendommen. Solceller er ikke nævnt, og vi har ikke fundet en solcelleside på kommunens hjemmeside.", ["odd_faq"]),
+        ("<strong>Lokalplan, servitut og deklaration:</strong> kommunen anbefaler, at du undersøger, om der gælder en lokalplan eller byplanvedtægt, om projektet overholder områdets bestemmelser, og om der er tinglyste servitutter eller deklarationer.", ["odd_byg"]),
+        ("<strong>Landzone og dispensation:</strong> kræver projektet andre tilladelser, fx landzonetilladelse eller dispensation, skal du afklare det før opsætningen. Kræver projektet både bygge- og landzonetilladelse, søger du gennem Byg & Miljø; kræver det ikke byggetilladelse, sender du ansøgningen til byggeri@odder.dk.", ["odd_byg", "odd_faq"]),
+      ]),
+    ]),
+    ("Gebyr", [
+      ("p", "Byggesagsgebyret beregnes efter tidsforbrug, og timeprisen er 1.050 kr. for ansøgninger modtaget fra 11. juni 2025. Der opkræves dog ikke gebyr for ansøgninger om vedvarende energianlæg, fx solcelleanlæg og solvarmeanlæg, modtaget efter 1. april 2026. Kommunens nyhed fra 27. april 2026 oplyser, at det gælder både store og små anlæg, også til private. Er du i tvivl om, hvorvidt dit projekt er omfattet, kan du kontakte Team Byggeri.", ["odd_gebyr", "odd_nyhed"]),
+    ]),
+    ("Gratis forhåndsdialog", [
+      ("p", "Kommunen tilbyder en forhåndsdialog om dit projekt, hvor den første time er gratis; varer mødet længere, opkræves gebyr for resten af tiden. Du booker ved at skrive til byggeri@odder.dk med adresse, type af projekt og eventuelle spørgsmål og gerne tegninger eller fotos. Dialogen er vejledende, erstatter ikke en tilladelse, og det er fortsat dit ansvar, at projektet overholder reglerne.", ["odd_for"]),
+    ]),
+    ("Ansøg og kontakt", [
+      ("p", "Kræver dit projekt tilladelse, søger du digitalt via Byg & Miljø. Team Byggeri kan kontaktes på 87 80 36 07 eller byggeri@odder.dk. Telefontiderne er mandag, tirsdag og torsdag 10-14 og fredag 10-12, mens onsdag er lukket.", ["odd_gebyr"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster en byggesag til solceller i Odder Kommune?", "Intet i byggesagsgebyr, hvis ansøgningen er modtaget efter 1. april 2026, for kommunen opkræver ikke gebyr for vedvarende energianlæg som solceller. Til andre byggesager er timeprisen 1.050 kr. for ansøgninger modtaget fra 11. juni 2025.", ["odd_gebyr", "odd_nyhed"]),
+    ("Hvordan søger jeg byggetilladelse i Odder Kommune?", "Digitalt via Byg & Miljø. Vedlæg tegninger, beskrivelser og nødvendig dokumentation; en ansøgning, der er fyldestgørende fra start, kan ofte behandles hurtigere, og manglende materiale kan forlænge sagsbehandlingen.", ["odd_byg", "odd_gebyr"]),
+    ("Hvornår kan jeg ringe til Team Byggeri i Odder?", "Telefon 87 80 36 07 er åben mandag, tirsdag og torsdag 10-14 og fredag 10-12. Onsdag er lukket. Du kan også skrive til byggeri@odder.dk.", ["odd_gebyr"]),
+  ],
+}
+FV_PAGE["odder"] = {
+  "kw": "fjernvarme odder / odder varmeværk pris / varmepumpe odder",
+  "evidence": "Odder Kommunes sider om varmeplanlægning, Odder Varmeværks firmaprofil, prisblad for 2026, nyhed om priserne og side om det nye varmeværk, Boulstrup-Hou Kraftvarmeværks prisside samt Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 9/12 2026).",
+  "intro": "Fjernvarmen i Odder leveres af Odder Varmeværk, og 67 % af husene i Odder Kommune har fjernvarme. Værkets forbrugsbidrag er 862,50 kr. pr. MWh inkl. moms i 2026, og Forsyningstilsynet opgjorde standardhuset til 19.786 kr. om året. Her er status, taksterne og hvad det betyder for en varmepumpe.",
+  "status": [
+    ("<strong>Leverandør:</strong> Odder Varmeværk er et forbrugerejet andelsselskab, der startede i 1957 og i dag har ca. 5.500 andelshavere. Forsyningsområdet blev udvidet med Saksild og Rørt i 2017, og værket fusionerede i 2020 med Gylling Ørting Falling Kraftvarmeværk og i sommeren 2024 med Hundslund Oldrup Kraftvarmeværk.", ["odd_vv"]),
+    ("<strong>Takst 2026 (inkl. moms):</strong> forbrugsbidraget er 862,50 kr. pr. MWh i Odder, Gylling, Ørting, Falling, Hundslund og Oldrup og 925 kr. i Saksild og Rørt. De faste bidrag er et abonnement på 1.250 kr. om året og et effektbidrag på 22,50 kr. pr. m² afregningsareal. I områder, der er markeret med grønt i værkets takstzoner, betales desuden et grønt omstillingsbidrag på 3.750 kr. om året for fritliggende enfamiliehuse og 1.875 kr. for øvrige boliger.", ["odd_pris"]),
+    ("<strong>Ændring i 2026:</strong> værket skriver, at de faste bidrag var uændrede i forhold til 2025, mens det variable steg med 40 kr. pr. MWh inkl. moms, hvilket for et standardhus svarer til en merudgift på 536 kr. om året.", ["odd_pn"]),
+    ("<strong>Tilslutning (inkl. moms):</strong> investeringsbidraget er 24.812,50 kr. for et fritliggende enfamiliehus, 16.500 kr. for et kæde- eller rækkehus og 12.375 kr. for en etagebolig. Stikledningen til og med dimension DN 25 koster 2.000 kr. pr. meter.", ["odd_pris"]),
+    ("<strong>Hou:</strong> Boulstrup-Hou Kraftvarmeværk er et selvstændigt værk i kommunen. Det lå i Forsyningstilsynets statistik pr. 31. august 2026 på 20.025 kr. om året for standardhuset og 875 kr. pr. MWh, og kundeadministrationen sker gennem Odder Forsyning.", ["ft_aug26", "odd_bh"]),
+    ("<strong>Fremtid:</strong> kontrakten med Kredsløb udløber i 2030, og Odder Varmeværk planlægger et nyt varmeværk med egen produktion. Projektet er stadig i planlægningsfasen.", ["odd_nv"]),
+  ],
+  "local_take": "Priserne i tabellen er Forsyningstilsynets standardhuspriser for de to værker i Odder Kommune, som statistikken knytter til postnummer 8300. Har du fjernvarme fra Odder Varmeværk, er en varmepumpe sjældent økonomisk oplagt. Ligger din adresse uden for et forsyningsområde, peger kommunen på en luft til vand-varmepumpe som det oplagte alternativ, så spørg først værket, om der er fjernvarme ved din vej.",
+  "contact": ("Odder Forsyning (Odder Varmeværk)", "86 56 10 20 · info@odderforsyning.dk", "odd_vv"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Odder Varmeværk?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 19.786 kr. om året og en varmepris på 862 kr. pr. MWh inkl. moms. Prisbladet for 2026 har et forbrugsbidrag på 862,50 kr. pr. MWh, et abonnement på 1.250 kr. om året og et effektbidrag på 22,50 kr. pr. m², alt inkl. moms.", ["ft_aug26", "odd_pris"]),
+    ("Hvad koster det at blive tilsluttet Odder Varmeværk?", "Prisbladet for 2026 har et investeringsbidrag på 24.812,50 kr. inkl. moms til et fritliggende enfamiliehus, 16.500 kr. til et kæde- eller rækkehus og 12.375 kr. til en etagebolig. Stikledningen til og med DN 25 koster 2.000 kr. pr. meter inkl. moms.", ["odd_pris"]),
+    ("Hvad sker der med fjernvarmen i Odder, når kontrakten med Kredsløb udløber i 2030?", "Odder Varmeværk skriver, at kontrakten udløber i 2030, og at værket planlægger at etablere sin egen produktion med bl.a. en stor luft til vand-varmepumpe, et biomasseanlæg og en elkedel. Værket håber at starte etableringen i 2027, og projektet er stadig i planlægningsfasen.", ["odd_nv"]),
+  ],
+}
+SOL_REG["vaerloese"] = {
+  "kw": "solceller værløse / byggetilladelse solceller furesø kommune / dispensation solceller lokalplan værløse",
+  "evidence": "Furesø Kommunes side om solceller og andre faste konstruktioner og kommunens takstside for byggesagsgebyr (tjekket 9/12 2026).",
+  "intro": "Furesø Kommune, hvor Værløse ligger, lader dig normalt sætte solceller direkte på tagfladen uden byggetilladelse, hvis de holder mindst 2,5 meter til skel. Lokalplanen kan dog kræve en dispensation først. Her er rækkefølgen, gebyret og kontakten.",
+  "sections": [
+    ("Hvad koster det?", [
+      ("p", "Kommunens takstside nævner en timepris for byggesagsbehandling på 1.062 kr., men sætter den under 2025-overskriften, så spørg efter den gældende sats. Regningen følger medgået tid og kommer i to rater, den første til og med byggetilladelsen og den anden fra tilladelsen til færdigmelding eller ibrugtagning. En forespørgsel uden ansøgning og et afslag er gebyrfrie.", ["vae_gebyr"]),
+    ]),
+    ("Tre spørgsmål, før du bestiller", [
+      ("ul", [
+        ("<strong>Sidder anlægget direkte på taget?</strong> Så er det normalt tilladelsesfrit, hvis huset er et enfamilie-, dobbelt- eller rækkehus, et sommerhus eller en sekundær bygning, og panelerne holder mindst 2,5 meter til skel.", ["vae_sol"]),
+        ("<strong>Skal det stå frit?</strong> Et fritstående anlæg ser kommunen som en konstruktion under byggeloven, og den kræver normalt byggetilladelse, på samme måde som skilte.", ["vae_sol"]),
+        ("<strong>Siger planen noget om taget?</strong> En lokalplan eller en fredning kan fastsætte tagets hældning og blankhed, og så kræves der ofte dispensation. Kommunen opfordrer dig til at kontakte den, hvis det gælder dit hus.", ["vae_sol"]),
+      ]),
+    ]),
+    ("Hvor henvender du dig?", [
+      ("p", "Plan og Byg sidder på Stiager 2 i Værløse og har telefon 72 35 40 00. Telefontiderne er mandag til onsdag 10-14, torsdag 10-17 og fredag 10-14, og du kan skrive via digital post.", ["vae_sol"]),
+    ]),
+    ("Ansøgningen og naboerne", [
+      ("p", "En dispensationsansøgning består af en produktbeskrivelse med oplysninger om panelerne og en facadetegning, der viser, hvor de sidder, og hvor stort et areal de dækker, gerne i m². Naboerne får mindst 14 dage til at kommentere, før kommunen afgør sagen, og eksempelbilleder af solceller på et tag kan gøre det lettere at bedømme udtrykket. Panelerne må ikke blænde de omkringboende.", ["vae_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvilke huse i Værløse må få solceller på taget uden byggetilladelse?", "Kommunens liste er enfamiliehuse, dobbelthuse, rækkehuse, sommerhuse og sekundære bygninger, når panelerne ligger direkte på tagfladen og mindst 2,5 meter fra skel. Står anlægget frit, skal du normalt søge tilladelse.", ["vae_sol"]),
+    ("Hvor længe er naboerne inddraget i en dispensationssag?", "I mindst 14 dage. Først derefter kan kommunen afgøre, om du må afvige fra fx lokalplanen, og solcellerne må ikke give generende refleksioner.", ["vae_sol"]),
+    ("Hvad koster byggesagsbehandling i Furesø Kommune?", "Takstsiden viser 1.062 kr. i timen under overskriften 2025, afregnet efter medgået tid i to rater. Kommunen tager ikke gebyr for forespørgsler uden ansøgning eller for afslag.", ["vae_gebyr"]),
+  ],
+}
+FV_PAGE["vaerloese"] = {
+  "kw": "fjernvarme værløse / værløse varmeværk pris / varmepumpe værløse",
+  "evidence": "Furesø Kommunes sider om fjernvarme i Værløse og omegn og i hele Furesø, Værløse Varmeværks takstblad og forside, Vestforbrændings takstblad samt Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 9/12 2026).",
+  "intro": "Fjernvarmen i Værløse kommer fra to forsyninger, Værløse Varmeværk og Vestforbrænding, og begge har en variabel varmepris på 526,19 kr. pr. MWh inkl. moms i 2026. Forsyningstilsynet opgjorde Værløse Varmeværk til 17.876 kr. om året for standardhuset. Her er status, taksterne og hvad det betyder for en varmepumpe.",
+  "status": [
+    ("<strong>Værløse Varmeværk:</strong> takstbladet for 2026 har en variabel varmepris på 526,19 kr. pr. MWh inkl. moms, en fast varmepris på 329,20 kr. pr. MWh af prognosen for de første 799 MWh (263,36 kr. fra 800 MWh) og et tillæg til drift og service på 118,75 kr. pr. MWh. Værket har kontor på Klostergårdsvej 59 i Værløse, og det åbner efter aftale.", ["vae_vvt", "vae_vv"]),
+    ("<strong>Tilslutning til værket (inkl. moms):</strong> tilslutningsafgiften er 62,50 kr. pr. m² efter BBR, og stikledningsbidraget er et grundbeløb på 18.750 kr. plus 1.875 kr. pr. meter, målt fra skel. Ved større udvidelser, hvor tilslutningen sker, mens der graves, er kampagneprisen 15.000 kr. for en stikledning på højst 50 meter.", ["vae_vvt"]),
+    ("<strong>Vestforbrænding:</strong> udrulningen i Værløse udføres af Vestforbrænding, hvis takstblad for 2026 har samme variable pris, 526,19 kr. pr. MWh. Stikledningsbidraget er 45.000 kr. inkl. moms op til 50 meter fra skel (65.000 kr. fra 1. januar 2027), med en kampagnepris på 15.000 kr., og merprisen er 2.500 kr. pr. meter ud over 50 meter.", ["vae_fjv", "vae_vf"]),
+    ("<strong>Udbygning:</strong> kommunen deler Værløse Syd i fem distrikter med anlægsperioder fra 2024 til 2027, og Kirke Værløse, Laanshøj og Dalsø Park er nævnt som etape 2 fra 2025 til 2028. Siden er ikke dateret, så spørg Vestforbrænding, hvor langt din adresse er.", ["vae_fjv"]),
+    ("<strong>Fra værket selv:</strong> Værløse Varmeværk skriver på sin forside, at Vestforbrænding har varslet en ekstraordinær engangsopkrævning for fjernvarme, baseret på det variable forbrug i 2025 og til betaling i efteråret 2026, og at bestyrelsen mener, at opkrævningen ikke følger samarbejdsaftalen, hvilket den har meddelt Vestforbrænding.", ["vae_vv"]),
+  ],
+  "local_take": "Priserne i tabellen er Forsyningstilsynets standardhuspris for Værløse Varmeværk, som er det værk i Værløse, statistikken viser en pris for. Ligger din adresse i et område, som Vestforbrænding bygger ud, gælder Vestforbrændings takstblad og tilslutningspris. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Fyrer du med gas, så find først ud af, om din vej er med i en etape; ellers er en luft til vand-varmepumpe det naturlige alternativ til gasfyret.",
+  "contact": ("Værløse Varmeværk", "44 48 25 47 · info@v-v-v.dk", "vae_vv"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Værløse Varmeværk?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 17.876 kr. om året. Takstbladet for 2026 har en variabel varmepris på 526,19 kr. pr. MWh og en fast varmepris på 329,20 kr. pr. MWh af prognosen for de første 799 MWh, begge inkl. moms.", ["ft_aug26", "vae_vvt"]),
+    ("Hvad koster det at blive tilsluttet Værløse Varmeværk?", "Takstbladet for 2026 har en tilslutningsafgift på 62,50 kr. pr. m², et stikledningsbidrag på 18.750 kr. og 1.875 kr. pr. meter fra skel, alt inkl. moms. Ved større udvidelser er kampagneprisen 15.000 kr. for en stikledning på højst 50 meter, hvis du tilsluttes, mens der graves.", ["vae_vvt"]),
+    ("Hvem leverer fjernvarme i Værløse?", "Både Værløse Varmeværk og Vestforbrænding. Kommunen skriver, at udrulningen i Værløse udføres af Vestforbrænding med Aarsleff som entreprenør, mens mindre områder, bl.a. Drengevejene, Mosegård Park, Fiskebækvej og Sækkedamsvej, hører under Værløse Varmeværk.", ["vae_fjv"]),
+  ],
+}

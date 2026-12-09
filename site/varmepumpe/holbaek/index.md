@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Holbæk: under hvert tiende hus i kommunen har fjernv
 
 ## Mange gasfyr og meget lidt fjernvarme i Holbæk
 
-10.255 beboede parcel- og rækkehuse i Holbæk Kommune (43,5 %) har naturgas, den femtendehøjeste andel af de enogfirs byer, og kun 9,0 % har fjernvarme. Samtidig har 5.914 huse (25,1 %) allerede varmepumpe, den næsthøjeste andel på sitet, mod 12,6 % på landsplan. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Holbæk Kommune: fjernvarmeplaner (opdateret 25/3 2026)](https://holbaek.dk/service-og-selvbetjening/teknik-og-miljoe/klima-og-energi-/opvarmning-/fjernvarmeplaner))
+10.255 beboede parcel- og rækkehuse i Holbæk Kommune (43,5 %) har naturgas, den femtendehøjeste andel af de treogfirs byer, og kun 9,0 % har fjernvarme. Samtidig har 5.914 huse (25,1 %) allerede varmepumpe, den næsthøjeste andel på sitet, mod 12,6 % på landsplan. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Holbæk Kommune: fjernvarmeplaner (opdateret 25/3 2026)](https://holbaek.dk/service-og-selvbetjening/teknik-og-miljoe/klima-og-energi-/opvarmning-/fjernvarmeplaner))
 
 ![Søjlediagram: opvarmning af huse i Holbæk Kommune mod hele landet. Fjernvarme 9,0 % mod 54,5 %; Naturgas 43,5 % mod 17,0 %; Oliefyr 6,2 % mod 5,1 %; Varmepumpe 25,1 % mod 12,6 %; Centralvarme, anden kilde 6,1 % mod 5,2 %; Elvarme 8,7 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-holbaek.svg)
 

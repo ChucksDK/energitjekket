@@ -8,7 +8,7 @@ Solceller i Hobro: i Mariagerfjord Kommune kræver et solcelleanlæg, der følge
 
 ## Næsten hvert andet tag er fibercement i Mariagerfjord
 
-47 % af parcel- og rækkehusene i Mariagerfjord Kommune har tag af **fibercement** – den femtehøjeste andel af de enogfirs byer. 20 % har cementsten og 17 % tegl. Følger anlægget tagets hældning og afgrænsning, kræver det som udgangspunkt ikke byggetilladelse – men et ældre fibercementtag bør vurderes for asbest og bæreevne, før der monteres solceller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Mariagerfjord Kommune: administrationsgrundlag for etablering af solcelleanlæg (PDF)](https://www.mariagerfjord.dk/media/igihmdd2/solcelle-administrationsgrundlag-hjemmeside_final_tilg_a.pdf); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+47 % af parcel- og rækkehusene i Mariagerfjord Kommune har tag af **fibercement** – den femtehøjeste andel af de treogfirs byer. 20 % har cementsten og 17 % tegl. Følger anlægget tagets hældning og afgrænsning, kræver det som udgangspunkt ikke byggetilladelse – men et ældre fibercementtag bør vurderes for asbest og bæreevne, før der monteres solceller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Mariagerfjord Kommune: administrationsgrundlag for etablering af solcelleanlæg (PDF)](https://www.mariagerfjord.dk/media/igihmdd2/solcelle-administrationsgrundlag-hjemmeside_final_tilg_a.pdf); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Mariagerfjord Kommune | Hele landet |
 |---|---|---|

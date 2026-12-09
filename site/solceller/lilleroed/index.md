@@ -37,6 +37,8 @@ Lillerød har 16.894 indbyggere ifølge Danmarks Statistik, og Lynge 4.425. Alle
 
 **Største byer i Allerød Kommune** (indbyggere 1. januar 2026): Lillerød 16.894 · Lynge 4.425 · Blovstrød 3.019 · Nymølle 357. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
+Bor du i en ejer- eller andelsboligforening i Lillerød, og skal solceller på foreningens tag? Se også [ejendomsadministration i Lillerød](https://administratortjekket.dk/ejendomsadministration/alleroed/) på Administratortjekket.
+
 ## Hvor meget sol får et tag i Lillerød? PVGIS pr. kWp
 
 For Lillerød giver PVGIS 5.3 ca. 998 kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp svarer til ca. 5.988 kWh. Mod øst og vest er det ca. 774 og 786 kWh pr. kWp, og den bedste hældning er 41° med ca. 1.002 kWh pr. kWp. (Kilde: [PVGIS 5.3-beregning for Lillerød (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Lillerød (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Lillerød (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))

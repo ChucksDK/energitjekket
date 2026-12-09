@@ -8,7 +8,7 @@ Solceller i Roskilde: sætter du panelerne på det eksisterende tag på dit enfa
 
 ## Ejerboliger fra Roskilde til Jyllinge
 
-79 % af de 24.133 beboede parcel- og rækkehuse i Roskilde Kommune er ejerboliger, den syttendehøjeste andel af de enogfirs kommuner på sitet, og 35 % er bygget i 1960-1979. Siden gælder også Jyllinge, Viby, Svogerslev, Vindinge og Gundsømagle. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+79 % af de 24.133 beboede parcel- og rækkehuse i Roskilde Kommune er ejerboliger, den syttendehøjeste andel af de treogfirs kommuner på sitet, og 35 % er bygget i 1960-1979. Siden gælder også Jyllinge, Viby, Svogerslev, Vindinge og Gundsømagle. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Roskilde Kommune** (indbyggere 1. januar 2026): Roskilde 53.897 · Jyllinge 10.920 · Viby 5.227 · Svogerslev 4.316 · Vindinge 3.219 · Gundsømagle 2.877 · Gadstrup 2.019 · Ågerup 1.764. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -16,7 +16,7 @@ Bor du i en ejer- eller andelsboligforening i Roskilde, og skal solceller på fo
 
 ## Solproduktion ved Roskilde Fjord
 
-PVGIS beregner ca. 1.027 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Roskilde, den fireogtyvendehøjeste af de enogfirs byer på dette site. Ved den optimale hældning på 41° bliver det ca. 1.031 kWh. Et 6 kWp-anlæg mod syd giver ca. 6.162 kWh om året. (Kilde: [PVGIS 5.3-beregning for Roskilde (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6415&lon=12.0803&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
+PVGIS beregner ca. 1.027 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Roskilde, den femogtyvendehøjeste af de treogfirs byer på dette site. Ved den optimale hældning på 41° bliver det ca. 1.031 kWh. Et 6 kWp-anlæg mod syd giver ca. 6.162 kWh om året. (Kilde: [PVGIS 5.3-beregning for Roskilde (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6415&lon=12.0803&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|

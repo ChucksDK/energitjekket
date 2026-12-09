@@ -8,7 +8,7 @@ Solceller i Slagelse: ligger huset uden for en lokalplan, og overholder anlægge
 
 ## Solceller i Slagelse: produktion på Vestsjælland
 
-PVGIS beregner ca. **1.043 kWh pr. kWp om året** for et sydvendt tag med 35° hældning i Slagelse, den femtendehøjeste af de enogfirs byer på dette site. Et 6 kWp-anlæg giver ca. 6.258 kWh om året, heraf ca. 858 kWh i juni og kun ca. 102 kWh i december. (Kilde: [PVGIS 5.3-beregning for Slagelse (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4028&lon=11.3546&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
+PVGIS beregner ca. **1.043 kWh pr. kWp om året** for et sydvendt tag med 35° hældning i Slagelse, den femtendehøjeste af de treogfirs byer på dette site. Et 6 kWp-anlæg giver ca. 6.258 kWh om året, heraf ca. 858 kWh i juni og kun ca. 102 kWh i december. (Kilde: [PVGIS 5.3-beregning for Slagelse (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4028&lon=11.3546&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -36,7 +36,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Tegl og eternit i Slagelse Kommune
 
-37 % af parcel- og rækkehusene i Slagelse Kommune har fibercement og 30 % tegl, den tyvendehøjeste tegl-andel af de enogfirs kommuner på sitet. Kræver lokalplanen røde teglsten, skal du søge dispensation, og kommunen vil have anlægget placeret, så tagmaterialet kan ses hele vejen rundt om det. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
+37 % af parcel- og rækkehusene i Slagelse Kommune har fibercement og 30 % tegl, den tyvendehøjeste tegl-andel af de treogfirs kommuner på sitet. Kræver lokalplanen røde teglsten, skal du søge dispensation, og kommunen vil have anlægget placeret, så tagmaterialet kan ses hele vejen rundt om det. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
 
 | Tagtype | Slagelse Kommune | Hele landet |
 |---|---|---|
@@ -61,7 +61,7 @@ Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Gamle bykerner i Slagelse, Korsør og Skælskør
 
-39 % af de 23.356 beboede parcel- og rækkehuse i Slagelse Kommune er bygget før 1960, den femogtyvendestørste andel af de enogfirs byer. I de bevarende lokalplaner i Slagelse, Korsør og Skælskør vurderer kommunen hver solcellesag konkret. Siden gælder også Korsør, Skælskør, Forlev, Svenstrup og Dalmose. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
+39 % af de 23.356 beboede parcel- og rækkehuse i Slagelse Kommune er bygget før 1960, den femogtyvendestørste andel af de treogfirs byer. I de bevarende lokalplaner i Slagelse, Korsør og Skælskør vurderer kommunen hver solcellesag konkret. Siden gælder også Korsør, Skælskør, Forlev, Svenstrup og Dalmose. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
 
 **Største byer i Slagelse Kommune** (indbyggere 1. januar 2026): Slagelse 36.140 · Korsør 14.290 · Skælskør 6.334 · Forlev 2.555 · Svenstrup 1.811 · Sørbymagle 1.112 · Slots Bjergby 1.026 · Dalmose 983. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

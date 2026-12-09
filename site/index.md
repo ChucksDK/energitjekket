@@ -93,6 +93,8 @@ Solceller i
 - [Lillerød](https://energitjekket.dk/solceller/lilleroed/)
 - [Korsør](https://energitjekket.dk/solceller/korsoer/)
 - [Grenaa](https://energitjekket.dk/solceller/grenaa/)
+- [Odder](https://energitjekket.dk/solceller/odder/)
+- [Værløse](https://energitjekket.dk/solceller/vaerloese/)
 
 Luft til vand-varmepumpe i
 
@@ -177,6 +179,8 @@ Luft til vand-varmepumpe i
 - [Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/)
 - [Korsør](https://energitjekket.dk/varmepumpe/korsoer/)
 - [Grenaa](https://energitjekket.dk/varmepumpe/grenaa/)
+- [Odder](https://energitjekket.dk/varmepumpe/odder/)
+- [Værløse](https://energitjekket.dk/varmepumpe/vaerloese/)
 
 Hver byside har kommunens regler, lokale kontakter og fjernvarmestatus, med kilder.
 
@@ -346,7 +350,11 @@ Hver by har sine egne regler, fjernvarmeplaner og kontakter. Vælg din by for at
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/)
 - **Grenaa**Norddjurs Kommune [Solceller Grenaa](https://energitjekket.dk/solceller/grenaa/)[Varmepumpe Grenaa](https://energitjekket.dk/varmepumpe/grenaa/)
 [Regler og byggetilladelse](https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/)
-- **Bor du et andet sted?** Indtil videre har vi lokale sider for 81 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
+- **Odder**Odder Kommune [Solceller Odder](https://energitjekket.dk/solceller/odder/)[Varmepumpe Odder](https://energitjekket.dk/varmepumpe/odder/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/odder/fjernvarme-eller-varmepumpe/)
+- **Værløse**Furesø Kommune [Solceller Værløse](https://energitjekket.dk/solceller/vaerloese/)[Varmepumpe Værløse](https://energitjekket.dk/varmepumpe/vaerloese/)
+[Regler og byggetilladelse](https://energitjekket.dk/solceller/vaerloese/regler-og-byggetilladelse/)[Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vaerloese/fjernvarme-eller-varmepumpe/)
+- **Bor du et andet sted?** Indtil videre har vi lokale sider for 83 byer. De nationale guides gælder for hele landet. [Solceller: overblik](https://energitjekket.dk/solceller/)[Varmepumpe: overblik](https://energitjekket.dk/varmepumpe/)[Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/)
 
 ## Hvem står bag?
 

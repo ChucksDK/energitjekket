@@ -89,6 +89,8 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Lillerød**](https://energitjekket.dk/solceller/lilleroed/) Som udgangspunkt ingen tilladelse til solceller, der ligger plant på taget. Kommunen skriver, at der kræves byggetilladelse, hvis byggerette… [Regler og byggetilladelse](https://energitjekket.dk/solceller/lilleroed/regler-og-byggetilladelse/)
 - [**Solceller i Korsør**](https://energitjekket.dk/solceller/korsoer/) Tjek lokalplanen i Korsør by: kommunens administrationsgrundlag fra 2022 nævner, at der i Korsør by både findes en registrant, der hjælper t… [Regler og byggetilladelse](https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/)
 - [**Solceller i Grenaa**](https://energitjekket.dk/solceller/grenaa/) Ingen tilladelse på huset: solceller på enfamiliehuse, sommerhuse og sekundære bygninger kræver ikke byggetilladelse, når byggerettens regle… [Regler og byggetilladelse](https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/)
+- [**Solceller i Odder**](https://energitjekket.dk/solceller/odder/) Intet byggesagsgebyr til solceller: kommunen opkræver ikke gebyr for ansøgninger om vedvarende energianlæg, fx solcelleanlæg og solvarmeanlæ… [Regler og byggetilladelse](https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/)
+- [**Solceller i Værløse**](https://energitjekket.dk/solceller/vaerloese/) Hvad der normalt er tilladt: paneler direkte på tagfladen og mindst 2,5 meter fra skel på bl.a. rækkehuse og dobbelthuse, sommerhuse og seku… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vaerloese/regler-og-byggetilladelse/)
 
 ## Tjekliste: det skal et godt tilbud indeholde
 

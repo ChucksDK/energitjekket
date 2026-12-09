@@ -21,7 +21,7 @@ Kommunen kan dispensere, hvis det ikke strider mod lokalplanens principper. Der 
 
 Vil du sætte solceller på terræn eller på driftsbygninger i landzone, skal du søge landzonetilladelse og bagefter byggetilladelse. Ansøgninger sendes via Byg og Miljø, og afdelingen Byg kan kontaktes på byggesager@fredensborg.dk. Kommunen går også gerne i dialog med grundejerforeninger i områder, hvor der opleves barrierer for solceller. (Kilde: [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
 
-Kun 2.458 af de beboede huse i Fredensborg Kommune (18 %) er bygget før 1960 – den ellevtelaveste andel af de enogfirs byer. Bevaringsværdige bygninger kan ses på kommunens kort, og ved SAVE 1-4 gives der som udgangspunkt ikke tilladelse til solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
+Kun 2.458 af de beboede huse i Fredensborg Kommune (18 %) er bygget før 1960 – den tolvtelaveste andel af de treogfirs byer. Bevaringsværdige bygninger kan ses på kommunens kort, og ved SAVE 1-4 gives der som udgangspunkt ikke tilladelse til solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
 
 Faktatjekket 16. november 2026 på Fredensborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
 

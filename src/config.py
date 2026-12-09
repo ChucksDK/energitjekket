@@ -41,7 +41,8 @@ FP_ANALYTICS_SITE = "energitjekket.dk"
 # Krydslinks til administratortjekket.dk (samme ejer). Kun bysider, der svarede 200 live uden noindex (curl), tjekket 27/10 2026.
 # Bruges som én inline-tekstlink i "boliger"-afsnittet på solcelle-bysiden. Tilføj en by først, når siden er live.
 CROSS_SITE_URL = "https://administratortjekket.dk"
-CROSS_CITY_LINKS = {"korsoer": "/ejendomsadministration/slagelse/", "grenaa": "/ejendomsadministration/norddjurs/",  # 08/12 2026 (live 200 uden noindex, curl; Korsør peger på Slagelse-siden, samme kommune)
+CROSS_CITY_LINKS = {"vaerloese": "/ejendomsadministration/furesoe/", "lilleroed": "/ejendomsadministration/alleroed/",  # 09/12 2026 (live 200 uden noindex, curl; Værløse peger på Furesø-siden, samme kommune som Farum; Lillerød peger på Allerød-siden, live 9/12; Odder: AT-siden findes ikke)
+    "korsoer": "/ejendomsadministration/slagelse/", "grenaa": "/ejendomsadministration/norddjurs/",  # 08/12 2026 (live 200 uden noindex, curl; Korsør peger på Slagelse-siden, samme kommune)
     "ikast": "/ejendomsadministration/ikast-brande/",  # 07/12 2026 (live 200 uden noindex, curl; Lillerød: Allerød-siden på administratortjekket.dk er ikke live endnu, så intet link)
     "nyborg": "/ejendomsadministration/nyborg/", "hedehusene": "/ejendomsadministration/hoeje-taastrup/",  # 06/12 2026 (live 200 uden noindex, curl; Hedehusene peger på Høje-Taastrup-siden, samme kommune)
     "hilleroed": "/ejendomsadministration/hilleroed/",  # 30/11 2026 (Herlev: målsiden på administratortjekket.dk er ikke live endnu)

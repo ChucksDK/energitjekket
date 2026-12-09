@@ -5900,5 +5900,77 @@
    "707-70017 Fjellerup Strand",
    0
   ]
+ ],
+ "vaerloese": [
+  [
+   "190-10237 Farum",
+   20558
+  ],
+  [
+   "190-11048 Værløse",
+   13197
+  ],
+  [
+   "190-01100 Furesø (del af Hovedstadsområdet)",
+   3888
+  ],
+  [
+   "190-10223 Smørumnedre (del af flere kommuner)",
+   2420
+  ],
+  [
+   "190-10221 Kirke Værløse",
+   985
+  ],
+  [
+   "190-18839 Laanshøj",
+   972
+  ],
+  [
+   "190-10241 Birkerød (del af flere kommuner)",
+   4
+  ]
+ ],
+ "odder": [
+  [
+   "727-10102 Odder",
+   13644
+  ],
+  [
+   "727-10101 Hov",
+   1778
+  ],
+  [
+   "727-10243 Saksild",
+   910
+  ],
+  [
+   "727-10104 Ørting",
+   654
+  ],
+  [
+   "727-10173 Gylling",
+   640
+  ],
+  [
+   "727-10103 Hundslund",
+   535
+  ],
+  [
+   "727-14904 Bovlstrup",
+   287
+  ],
+  [
+   "727-10168 Torrild",
+   214
+  ],
+  [
+   "727-16471 Neder Randlev",
+   201
+  ],
+  [
+   "727-70325 Kysing Næs",
+   0
+  ]
  ]
 }

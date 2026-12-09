@@ -8,7 +8,7 @@ Solceller i Hjørring: følger panelerne tagets hældning eller sidder parallelt
 
 ## Næsten halvdelen af tagene i Hjørring er fibercement
 
-49,5 % af parcel- og rækkehusene i Hjørring Kommune har tag af **fibercement**, den tredjehøjeste andel af de enogfirs byer, mod 33,1 % i hele landet. 19 % har tegl og 17 % cementsten. Ifølge Bolius indeholder bølge- og kunstskiferplader fra før 1984 næsten altid asbest, så få taget vurderet, før panelerne skrues fast. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+49,5 % af parcel- og rækkehusene i Hjørring Kommune har tag af **fibercement**, den tredjehøjeste andel af de treogfirs byer, mod 33,1 % i hele landet. 19 % har tegl og 17 % cementsten. Ifølge Bolius indeholder bølge- og kunstskiferplader fra før 1984 næsten altid asbest, så få taget vurderet, før panelerne skrues fast. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Hjørring Kommune | Hele landet |
 |---|---|---|
@@ -20,7 +20,7 @@ Solceller i Hjørring: følger panelerne tagets hældning eller sidder parallelt
 
 ## Lyse sommernætter, mørk vinter: produktion i Hjørring
 
-PVGIS beregner ca. 1.019 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Hjørring. Juni giver ca. 864 kWh fra et 6 kWp-anlæg mod syd, den ellevtehøjeste junital af de enogfirs byer, mens december kun giver ca. 84 kWh. Ved den optimale hældning på 43° bliver det ca. 6.156 kWh om året. (Kilde: [PVGIS 5.3-beregning for Hjørring (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.4636&lon=9.9822&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
+PVGIS beregner ca. 1.019 kWh pr. kWp om året for et sydvendt tag med 35° hældning i Hjørring. Juni giver ca. 864 kWh fra et 6 kWp-anlæg mod syd, den ellevtehøjeste junital af de treogfirs byer, mens december kun giver ca. 84 kWh. Ved den optimale hældning på 43° bliver det ca. 6.156 kWh om året. (Kilde: [PVGIS 5.3-beregning for Hjørring (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.4636&lon=9.9822&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -61,7 +61,7 @@ Faktatjekket 2. november 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 ## Ældre huse fra Hjørring til Hirtshals og Løkken
 
-Hjørring Kommune har 24.066 beboede parcel- og rækkehuse, og kun 12 % er bygget i 2000 eller senere, den attendelaveste andel af de enogfirs byer. 38 % er fra før 1960. Hjørring by har 25.794 indbyggere, og siden gælder også Hirtshals (5.265), Sindal (3.032), Vrå, Tårs og Løkken. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Hjørring Kommune har 24.066 beboede parcel- og rækkehuse, og kun 12 % er bygget i 2000 eller senere, den attendelaveste andel af de treogfirs byer. 38 % er fra før 1960. Hjørring by har 25.794 indbyggere, og siden gælder også Hirtshals (5.265), Sindal (3.032), Vrå, Tårs og Løkken. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Hjørring Kommune** (indbyggere 1. januar 2026): Hjørring 25.794 · Hirtshals 5.265 · Sindal 3.032 · Vrå 2.662 · Tårs 1.825 · Løkken 1.674 · Tornby 1.001 · Bindslev 963. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

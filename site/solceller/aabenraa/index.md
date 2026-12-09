@@ -8,7 +8,7 @@ Solceller i Aabenraa: Aabenraa Kommune beder dig undersøge byggelovgivningen og
 
 ## Metaltage, eternit og tegl i Aabenraa Kommune
 
-5,9 % af parcel- og rækkehusene i Aabenraa Kommune har tag af **metalplader**, den tredjestørste andel af de enogfirs byer. 31 % har fibercement, 25 % cementsten og 25 % tegl, mens 3,8 % har fladt tag. Monteringen afhænger af tagtypen, så få installatøren til at se taget, før du får et tilbud. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+5,9 % af parcel- og rækkehusene i Aabenraa Kommune har tag af **metalplader**, den tredjestørste andel af de treogfirs byer. 31 % har fibercement, 25 % cementsten og 25 % tegl, mens 3,8 % har fladt tag. Monteringen afhænger af tagtypen, så få installatøren til at se taget, før du får et tilbud. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 | Tagtype | Aabenraa Kommune | Hele landet |
 |---|---|---|

@@ -3218,3 +3218,92 @@ CONTACTS["grenaa"] = {
   "sol": [("Norddjurs Kommune, Byggegruppen", "89 59 11 68 · byggesag@norddjurs.dk", "nd_sol")],
   "vp": [("Grenaa Varmeværk", "86 32 17 44 · adm@grenaavarme.dk", "gvv_takst")],
 }
+
+# ---------- daglig by-rutine 9. dec. 2026: Odder (Odder Kommune, vp_page True) og Værløse (Furesø Kommune, kommunekode 190 delt med Farum, vp_page True) ----------
+S.update({
+ "odd_gebyr": ("Odder Kommune: Byggesagsgebyr og priser for byggetilladelser (læst 9/12 2026)", "https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/byggesagsgebyr"),
+ "odd_nyhed": ("Odder Kommune: Odder Kommune fjerner byggesagsgebyret for projekter til vedvarende energi (27/4 2026, læst 9/12 2026)", "https://odder.dk/nyheder/2026/apr/intet-gebyr-paa-ve-anlaeg"),
+ "odd_byg": ("Odder Kommune: Søg byggetilladelse – Byg & Miljø (læst 9/12 2026)", "https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser"),
+ "odd_faq": ("Odder Kommune: Ofte stillede spørgsmål om byggeri (læst 9/12 2026)", "https://odder.dk/borger/teknik-and-miljoe/byggeri/ofte-stillede-spoergsmaal"),
+ "odd_for": ("Odder Kommune: Forhåndsdialog om byggetilladelse (læst 9/12 2026)", "https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/forhaandsdialog-om-byggetilladelse"),
+ "odd_vp": ("Odder Kommune: Varmeplanlægning (læst 9/12 2026)", "https://odder.dk/borger/teknik-and-miljoe/planlaegning/varmeplanlaegning"),
+ "odd_kan": ("Odder Kommune: Jeg har modtaget et brev, hvor der står, at jeg kan få fjernvarme (læst 9/12 2026)", "https://odder.dk/borger/teknik-and-miljoe/planlaegning/varmeplanlaegning/jeg-har-modtaget-et-brev-hvor-der-staar-at-jeg-kan-faa-fjernvarme"),
+ "odd_ikke": ("Odder Kommune: Jeg har modtaget et brev, hvor der står, at jeg ikke kan få fjernvarme (læst 9/12 2026)", "https://odder.dk/borger/teknik-and-miljoe/planlaegning/varmeplanlaegning/jeg-har-modtaget-et-brev-hvor-der-staar-at-jeg-ikke-kan-faa-fjernvarme"),
+ "odd_vv": ("Odder Varmeværk: firmaprofil (læst 9/12 2026)", "https://odderforsyning.dk/odder-varmevaerk"),
+ "odd_pris": ("Odder Varmeværk: prisblad gældende pr. 1. januar 2026 (PDF, læst 9/12 2026)", "https://odderforsyning.dk/p/Odder%20Forsyningsselskab/Varme/Prisblade/prisblad-pr-1-januar-2026.pdf"),
+ "odd_pn": ("Odder Varmeværk: Odder Varmeværks priser for 2026 er fastlagt (22/1 2026, læst 9/12 2026)", "https://odderforsyning.dk/nyheder/odder-varmevaerks-priser-for-2026-er-fastlagt"),
+ "odd_nv": ("Odder Varmeværk: Nyt varmeværk 2030 (læst 9/12 2026)", "https://odderforsyning.dk/nyt-varmevaerk-2030"),
+ "odd_bh": ("Boulstrup-Hou Kraftvarmeværk: Priser (læst 9/12 2026)", "https://www.bhkv.dk/oekonomi/priser/"),
+ "vae_sol": ("Furesø Kommune: Andre faste konstruktioner – herunder solceller (læst 9/12 2026)", "https://www.furesoe.dk/borger/byggeri-og-projekter/andre-faste-konstruktioner-herunder-solceller"),
+ "vae_gebyr": ("Furesø Kommune: Takster i Furesø – byggesagsgebyr (læst 9/12 2026)", "https://www.furesoe.dk/borger/borgerservice/oekonomi/takster-i-furesoe"),
+ "vae_fjv": ("Furesø Kommune: Værløse og omegn – fjernvarme (læst 9/12 2026)", "https://www.furesoe.dk/borger/bolig/ejerbolig/varme-og-energi/fjernvarme/kan-jeg-faa-fjernvarme-i-mit-omraade/vaerloese-og-omegn"),
+ "vae_hf": ("Furesø Kommune: Hele Furesø – fjernvarmeplaner og Plandata (læst 9/12 2026)", "https://www.furesoe.dk/borger/bolig/ejerbolig/varme-og-energi/fjernvarme/kan-jeg-faa-fjernvarme-i-mit-omraade/hele-furesoe"),
+ "vae_tr": ("Furesø Kommune: Om trafik og fjernvarme i Furesø Kommune (11/9 2026, læst 9/12 2026)", "https://www.furesoe.dk/nyheder-samlet/nyheder-energi-og-klima/om-trafik-og-fjernvarme-i-furesoe-kommune"),
+ "vae_vf": ("Vestforbrænding: Priser og gebyrer – takstblad for fjernvarme (læst 9/12 2026)", "https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer"),
+ "vae_vvt": ("Værløse Varmeværk: takstblad 2026 (PDF, læst 9/12 2026)", "https://www.v-v-v.dk/p/V%C3%A6rl%C3%B8se%20Varmev%C3%A6rk/Filer/Priser/Kopi-af-V%C3%A6rl%C3%B8se-takstblad-2026.pdf"),
+ "vae_vv": ("Værløse Varmeværk: forside og kontakt (læst 9/12 2026)", "https://www.v-v-v.dk/"),
+})
+CITIES["odder"] = {
+  "name": "Odder", "kommune": "Odder Kommune", "updated": ("9. december 2026", "2026-12-09"),
+  "vp_page": True, "price_area": "DK1",
+  "sol_intro": "Solceller i Odder: kommunen har ingen særskilt solcelleside, men opkræver ikke byggesagsgebyr til solcelleanlæg, og den første time forhåndsdialog er gratis. Tjek lokalplan og servitutter, før du bestiller. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Intet byggesagsgebyr til solceller:</strong> kommunen opkræver ikke gebyr for ansøgninger om vedvarende energianlæg, fx solcelleanlæg og solvarmeanlæg, modtaget efter 1. april 2026, og nyheden fra april oplyser, at det også gælder små anlæg og private. Øvrige byggesager koster 1.050 kr. i timen for ansøgninger modtaget fra 11. juni 2025.", ["odd_gebyr", "odd_nyhed"]),
+    ("<strong>Ingen solcellevejledning:</strong> vi har ikke fundet en særskilt side om solceller på kommunens hjemmeside. Kommunens FAQ om byggeri nævner ikke solceller blandt de sager, der kræver tilladelse, men skriver, at andre projekter også kan det, afhængigt af størrelse, placering og reglerne for ejendommen.", ["odd_faq"]),
+    ("<strong>Tjek, før du bestiller:</strong> kommunen anbefaler, at du undersøger, om der gælder en lokalplan eller byplanvedtægt, om projektet overholder områdets bestemmelser, om der er servitutter eller deklarationer, og om der kræves andre tilladelser som landzonetilladelse eller dispensation.", ["odd_byg"]),
+    ("<strong>Gratis forhåndsdialog:</strong> den første time er uden gebyr, og du booker den ved at skrive til byggeri@odder.dk med adresse og en beskrivelse af projektet. Dialogen er vejledende og erstatter ikke en tilladelse.", ["odd_for"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller på taget i Odder?", "Kommunen har ikke en særskilt solcelleside, og dens FAQ opregner ikke solceller blandt de sager, der altid kræver tilladelse. Andre projekter kan kræve det, afhængigt af størrelse, placering og reglerne for ejendommen. Send adresse og en skitse til byggeri@odder.dk, og tjek lokalplan og servitutter først.", ["odd_faq", "odd_byg"]),
+    ("Koster det noget at søge byggetilladelse til solceller i Odder Kommune?", "Ikke i byggesagsgebyr: kommunen opkræver ikke gebyr for ansøgninger om vedvarende energianlæg, herunder solcelleanlæg, modtaget efter 1. april 2026. Er du i tvivl om, om dit projekt er omfattet, kan du kontakte Team Byggeri.", ["odd_gebyr", "odd_nyhed"]),
+    ("Kan jeg få hjælp, før jeg søger i Odder Kommune?", "Ja. Kommunen tilbyder en forhåndsdialog, hvor den første time er gratis. Her kan du få afklaret, hvilke tilladelser der kan være nødvendige, og hvilke tegninger og oplysninger du skal indsende. Dialogen er vejledende.", ["odd_for"]),
+  ],
+  "vp_intro": "Varmepumpe i Odder: 67 % af parcel- og rækkehusene i Odder Kommune har fjernvarme, og 14 % har varmepumpe. Odder Varmeværk køber størstedelen af varmen til byen fra Kredsløb, men kontrakten udløber i 2030, og værket planlægger sin egen produktion. Her er status og det, du bør spørge om.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 67 % af de beboede parcel- og rækkehuse i Odder Kommune fjernvarme og 14 % varmepumpe, mens 7 % har oliefyr, 6 % elvarme og 6 % centralvarme fra anden kilde, fx træpiller. Kun 25 huse er registreret med naturgas. Tallene gælder hele kommunen, ikke kun Odder by.", ["dst_bol102"]),
+    ("<strong>Odder Varmeværk:</strong> et forbrugerejet andelsselskab med ca. 5.500 andelshavere. Varmen til Odder by, Saksild og Rørt kommer primært fra Kredsløb, og værket skriver, at kontrakten udløber i 2030, og at Studstrupværket lukkes efter 2030.", ["odd_vv", "odd_nv"]),
+    ("<strong>Nyt varmeværk:</strong> værket håber at begynde etableringen i 2027 og have det færdigt ved udgangen af 2030, men projektet er stadig i planlægningsfasen. Planen nævner bl.a. en luft til vand-varmepumpe på 17-20 MW og et biomasseanlæg på 10-14 MW.", ["odd_nv"]),
+    ("<strong>Ingen gasområde:</strong> kommunen skriver, at den ikke har et decideret gasforsynet område, men at flere ejendomme er koblet på gasledningen mellem kraftvarmeværkerne i den sydlige del. Har du fået at vide, at du ikke kan få fjernvarme, peger kommunen på en luft til vand-varmepumpe som det oplagte alternativ.", ["odd_vp", "odd_ikke"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Odder?", "Ligger din adresse i et godkendt forsyningsområde, kan du bede det værk, der forsyner området, om at tilslutte dig. Kommunens liste nævner Odder Varmeværk, Hundslund-Oldrup Kraftvarmeværk og Boulstrup-Hou Kraftvarmeværk. I områder, hvor værkerne har vurderet investeringen for stor, kommer der ikke fjernvarme.", ["odd_kan", "odd_ikke"]),
+    ("Er der tilslutningspligt til fjernvarme i Odder Kommune?", "Ikke i områder, der er godkendt efter 1. januar 2019. Bor du i et område, der blev godkendt før, kan pligten stadig gælde, og du kan søge dispensation fra den, fx hvis huset er en lavenergibygning.", ["odd_kan"]),
+  ],
+}
+CONTACTS["odder"] = {
+  "sol": [("Odder Kommune, Team Byggeri", "87 80 36 07 · byggeri@odder.dk", "odd_gebyr")],
+  "vp": [("Odder Forsyning (Odder Varmeværk)", "86 56 10 20 · info@odderforsyning.dk", "odd_vv")],
+}
+CITIES["vaerloese"] = {
+  "name": "Værløse", "kommune": "Furesø Kommune", "updated": ("9. december 2026", "2026-12-09"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Furesø",
+  "reg_title": "Solceller Værløse: regler og byggetilladelse | Energitjekket",  # unik titel: Værløse deler kommune med Farum
+  "sol_intro": "Solceller i Værløse: ligger panelerne direkte på tagfladen og mindst 2,5 meter fra skel, siger Furesø Kommune normalt ja uden byggetilladelse, men lokalplanen kan alligevel kræve en dispensation. Her er det, du skal tjekke, og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Hvad der normalt er tilladt:</strong> paneler direkte på tagfladen og mindst 2,5 meter fra skel på bl.a. rækkehuse og dobbelthuse, sommerhuse og sekundære bygninger kræver normalt ikke byggetilladelse. Står anlægget frit, er det en konstruktion efter byggeloven og kræver normalt tilladelse.", ["vae_sol"]),
+    ("<strong>Planen går forud:</strong> kommunen skriver, at tagsolceller ofte kræver dispensation fra fx en lokalplan, som kan fastsætte tagets hældning og blankhed, og opfordrer dig til at kontakte den, hvis det gælder dit hus.", ["vae_sol"]),
+    ("<strong>Papirer og nabohøring:</strong> send produktbeskrivelse og facadetegning med placering og areal. Naboerne skal høres i mindst 14 dage, og panelerne må ikke blænde de omkringboende.", ["vae_sol"]),
+    ("<strong>Pris:</strong> byggesagsbehandling koster 1.062 kr. i timen ifølge takstsiden, der opfører satsen som 2025-sats. Du betaler efter medgået tid i to rater, og et afslag er gebyrfrit.", ["vae_gebyr"]),
+  ],
+  "sol_faq": [
+    ("Kræver solceller på et rækkehus i Værløse byggetilladelse?", "Normalt ikke, hvis panelerne ligger direkte på tagfladen og mindst 2,5 meter fra skel. Rækkehuse står på kommunens liste, men en lokalplan kan alligevel kræve dispensation, så læs den for din adresse.", ["vae_sol"]),
+    ("Hvem behandler solcellesager i Værløse?", "Plan og Byg i Furesø Kommune på Stiager 2 i Værløse. Du kan ringe på 72 35 40 00 eller skrive via digital post.", ["vae_sol"]),
+    ("Hvad skal jeg vedlægge, hvis jeg søger dispensation?", "En produktbeskrivelse, oplysninger om solcellerne og en facadetegning med placering og omfang, gerne i m². Kommunen foreslår også eksempelbilleder af solceller på et tag.", ["vae_sol"]),
+  ],
+  "vp_intro": "Varmepumpe i Værløse: 43 % af parcel- og rækkehusene i Furesø Kommune fyrer med naturgas, 36 % har fjernvarme, og 15 % har varmepumpe. I Værløse udrulles fjernvarmen primært af Vestforbrænding, mens Værløse Varmeværk står for mindre områder. Her er status og hvad det betyder for dit valg.",
+  "vp_facts": [
+    ("<strong>Kommunetal, ikke bytal:</strong> ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Furesø Kommune naturgas, 36 % fjernvarme og 15 % varmepumpe, mens 3 % har elvarme. Danmarks Statistik opgør ikke Værløse for sig, så tallene gælder hele kommunen, inklusive Farum, og er de samme som på Farum-siden.", ["dst_bol102"]),
+    ("<strong>To forsyninger:</strong> kommunen skriver, at udrulningen i Værløse udføres af Vestforbrænding med Aarsleff som entreprenør, mens mindre områder er Værløse Varmeværks ansvar. Drengevejene og Mosegård Park har allerede fået fjernvarme, og Fiskebækvej og Sækkedamsvej var under udrulning.", ["vae_fjv"]),
+    ("<strong>Værløse Syd:</strong> kommunens side deler etape 1 i fem distrikter. De tre sidste har anlægsperioder i 2026-27: Kollekollevej Vest, Kirke Værløsevej Syd og Kirke Værløsevej Nord. Tidsplanerne stammer fra Vestforbrændings plan og er ikke dateret på kommunens side, så tjek med Vestforbrænding for din adresse.", ["vae_fjv"]),
+    ("<strong>Etape 2 og trykket nu:</strong> Kirke Værløse, Laanshøj og Dalsø Park er nævnt som etape 2 med fjernvarme fra 2025 til 2028. Kommunen skrev 11. september 2026, at der er ekstraordinært tryk på udrulningen, bl.a. i Jonstrup, Dalsø Park, Blomsterkvarteret og Hareskov By.", ["vae_fjv", "vae_tr"]),
+    ("<strong>Gas og tilskud:</strong> kommunen skriver, at olie og naturgas udfases som individuel energikilde senest i 2035. Der kan ikke opnås tilskud til varmepumpe i de områder i Plandata, hvor et projektforslag om fjernvarme er vedtaget, mens det kan i de øvrige.", ["vae_hf"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Værløse?", "Ligger din adresse i et eksisterende fjernvarmeområde, kan du få fjernvarme. I områder med et vedtaget projektforslag kan du ifølge kommunen regne med fjernvarme inden for 5 år fra forslagets vedtagelse. Se din adresse i Plandata, hvor de grønne områder viser vedtaget fjernvarme.", ["vae_hf"]),
+    ("Kan jeg få tilskud til varmepumpe i Værløse?", "Ikke i de grønt skraverede områder i Plandata, hvor der er vedtaget et projektforslag om fjernvarme. I de lilla og de uskraverede områder kan man ifølge kommunen godt få tilskud.", ["vae_hf"]),
+  ],
+}
+CONTACTS["vaerloese"] = {
+  "sol": [("Furesø Kommune, Plan og Byg", "72 35 40 00", "vae_sol")],
+  "vp": [("Værløse Varmeværk", "44 48 25 47 · info@v-v-v.dk", "vae_vv")],
+}
