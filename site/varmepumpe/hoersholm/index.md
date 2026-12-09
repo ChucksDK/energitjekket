@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hoersholm/ · Opdateret: 2026-11-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. november 2026.
 
 Varmepumpe i Hørsholm: over halvdelen af parcel- og rækkehusene fyrer med naturgas, og kun 24 % har fjernvarme fra Norfors. Norfors har trukket projektforslaget om nye fjernvarmeområder tilbage, så mange gasfyrsejere må finde en anden løsning. Her er status, priser og regler.
 
@@ -52,7 +52,7 @@ Hørsholm-byområdet strækker sig ind i Rudersdal og Fredensborg Kommune. Danma
 
 **Hvem kan svare på spørgsmål om din adresse i Hørsholm?**
 
-- Norfors, kundeservice: 45 16 05 00 · norfors@norfors.dk (Kilde: [Norfors: Fjernvarme – tilslutning og takster (læst 26/11 2026)](https://norfors.dk/borger/fjernvarme))
+- Norfors, kundeservice: 45 16 05 00, norfors@norfors.dk (Kilde: [Norfors: Fjernvarme – tilslutning og takster (læst 26/11 2026)](https://norfors.dk/borger/fjernvarme))
 
 Faktatjekket 26. november 2026. Regler og puljer kan ændre sig, så tjek altid Hørsholm Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Ja, ifølge kommunen kan du fortsat varme op med olie- og gasfyr. Regeringens ø
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Hørsholm Kommune: Solceller og varmepumper (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/solceller-og-varmepumper)
 - [Norfors: Fjernvarme – tilslutning og takster (læst 26/11 2026)](https://norfors.dk/borger/fjernvarme)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hoersholm/#lead-form

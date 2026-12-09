@@ -2,18 +2,18 @@
 
 URL: https://energitjekket.dk/varmepumpe/koebenhavn/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 94 % af parcel- og rækkehusene i Københavns Kommune har fjernvarme, og HOFOR er i gang med at sænke temperaturen i nettet, så store varmepumper kan overtage mere af varmen. Enfamiliehuse må frit vælge en varmepumpe, men effektbidraget følger matriklen. Her er status, prisen og regnestykket.
 
 ## Status for fjernvarmen i København
 
-- **Tilslutningspligt:** gælder i København. Enfamiliehuse og ejendomme under 250 kW må vælge fx en varmepumpe, men betaler fortsat effektbidrag til HOFOR, hvis matriklen har tinglyst tilslutningspligt. (Kilde: [Københavns Kommune: tilslutningspligt til fjernvarme og dispensationsmuligheder (læst 10/11 2026)](https://www.kk.dk/borger/affald-og-miljoe/vand-varme-og-solceller/tilslutningspligt-til-fjernvarme-og-dispensationsmuligheder))
-- **Lavere temperatur:** HOFOR tester fremtidens fjernvarme fra 2026 og sænker gradvist temperaturen bydel for bydel fra 2027. Hele byen forventes omstillet i 2033. (Kilde: [HOFOR: spørgsmål og svar om at blive varmeklar (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/bliv-varmeklar/spoergsmaal-og-svar-til-at-blive-varmeklar/))
-- **Dit anlæg:** ca. 70 % af de ca. 32.000 anlæg fungerer fint efter en mindre justering, ca. 25 % ligger i en gråzone, og ca. 5 % – især i ejendomme fra før 1950 – kan kræve større opgraderinger. Ejeren betaler selv. (Kilde: [HOFOR: spørgsmål og svar om at blive varmeklar (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/bliv-varmeklar/spoergsmaal-og-svar-til-at-blive-varmeklar/))
-- **Nordhavn:** en 24 MW havvandsvarmepumpe installeres fra efteråret 2026 og skal i drift i løbet af vinteren 2027/2028. (Kilde: [HOFOR: stor varmepumpe i Sundkrogsgade (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/store-varmepumper/stor-varmepumpe-i-sundkrogsgade/))
+- Tilslutningspligt:Gælder i København. Enfamiliehuse og ejendomme under 250 kW må vælge fx en varmepumpe, men betaler fortsat effektbidrag til HOFOR, hvis matriklen har tinglyst tilslutningspligt. (Kilde: [Københavns Kommune: tilslutningspligt til fjernvarme og dispensationsmuligheder (læst 10/11 2026)](https://www.kk.dk/borger/affald-og-miljoe/vand-varme-og-solceller/tilslutningspligt-til-fjernvarme-og-dispensationsmuligheder))
+- Lavere temperatur:HOFOR tester fremtidens fjernvarme fra 2026 og sænker gradvist temperaturen bydel for bydel fra 2027. Hele byen forventes omstillet i 2033. (Kilde: [HOFOR: spørgsmål og svar om at blive varmeklar (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/bliv-varmeklar/spoergsmaal-og-svar-til-at-blive-varmeklar/))
+- Dit anlæg:Ca. 70 % af de ca. 32.000 anlæg fungerer fint efter en mindre justering, ca. 25 % ligger i en gråzone, og ca. 5 % – især i ejendomme fra før 1950 – kan kræve større opgraderinger. Ejeren betaler selv. (Kilde: [HOFOR: spørgsmål og svar om at blive varmeklar (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/bliv-varmeklar/spoergsmaal-og-svar-til-at-blive-varmeklar/))
+- Nordhavn:En 24 MW havvandsvarmepumpe installeres fra efteråret 2026 og skal i drift i løbet af vinteren 2027/2028. (Kilde: [HOFOR: stor varmepumpe i Sundkrogsgade (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/store-varmepumper/stor-varmepumpe-i-sundkrogsgade/))
 
-**Spørgsmål om din adresse:** HOFOR, kundeservice: 33 95 33 95 (hverdage kl. 8.30-14.30) · kundeservice@hofor.dk (Kilde: [HOFOR: spørgsmål og svar om at blive varmeklar (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/bliv-varmeklar/spoergsmaal-og-svar-til-at-blive-varmeklar/))
+**Spørgsmål om din adresse:** HOFOR, kundeservice: 33 95 33 95 (hverdage kl. 8.30-14.30), kundeservice@hofor.dk (Kilde: [HOFOR: spørgsmål og svar om at blive varmeklar (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/bliv-varmeklar/spoergsmaal-og-svar-til-at-blive-varmeklar/))
 
 ## Over ni ud af ti huse har fjernvarme i København
 
@@ -36,14 +36,14 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (24.524 i 
 
 ## Fjernvarmepriser i og omkring København
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | HOFOR Fjernvarme | 2300 | 18.417 kr. | 785 kr. | +9.031 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Luft til vand-varmepumpe i København: tilskud og varmeplan
 
@@ -62,16 +62,9 @@ Faktatjekket 18. november 2026. Tjek altid Københavns Kommunes egne sider og Pl
 
 ## Fjernvarme eller varmepumpe i København: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Fjernvarme: HOFOR Fjernvarme | 18.417 kr. |
-| Gasfyr | 18.433 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** HOFOR Fjernvarme er nr. 223 af 374 værker i Forsyningstilsynets statistik og ligger lidt over landsgennemsnittet. Fordi effektbidraget skal betales, selvom du skifter til varmepumpe, er der sjældent penge i at forlade fjernvarmen i København. Varmepumpen er mest relevant for de få huse med olie, elvarme eller anden opvarmning – og for at få det fulde udbytte af fjernvarmen bør du først tjekke, om dit anlæg er klar til lavere temperatur.
+**Vores vurdering (egen læsning af tallene):** HOFOR Fjernvarme er nr. 223 af 374 værker i Forsyningstilsynets statistik og ligger lidt over landsgennemsnittet. Fordi effektbidraget skal betales, selvom du skifter til varmepumpe, er der sjældent penge i at forlade fjernvarmen i København. Varmepumpen er mest relevant for de få huse med olie, elvarme eller anden opvarmning – og for at få det fulde udbytte af fjernvarmen bør du først tjekke, om dit anlæg er klar til lavere temperatur.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -114,12 +107,12 @@ Ikke nødvendigvis. HOFOR tester fra 2026 og sænker gradvist temperaturen bydel
 
 Ca. 1.523 af 24.524 beboede parcel- og rækkehuse (6,2 %) ifølge Danmarks Statistik, 2026. Heraf har 391 varmepumpe, 531 elvarme og 280 oliefyr. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
+Uden for fjernvarmen i København? Se [prisen på en luft til vand-varmepumpe](https://energitjekket.dk/varmepumpe/pris/), [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/) og [solceller i København](https://energitjekket.dk/solceller/koebenhavn/).
+
 ## Havvand, affald og Amagerværket
 
 - HOFOR installerer en **24 MW havvandsvarmepumpe** i energicentralen i Nordhavn, som skal kunne forsyne ca. 12.500 husstande. Den skal i drift i løbet af vinteren 2027/2028. (Kilde: [HOFOR: stor varmepumpe i Sundkrogsgade (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/store-varmepumper/stor-varmepumpe-i-sundkrogsgade/))
 - Fjernvarmen kommer i dag fra affaldsforbrænding, kraftvarmeværker, varmepumper, spidslastanlæg og vekslerstationer. Varmen fra bl.a. Amagerværket føres op i tunnelen i Adelgade og ved Fredens Park. (Kilde: [HOFOR: spørgsmål og svar om at blive varmeklar (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/bliv-varmeklar/spoergsmaal-og-svar-til-at-blive-varmeklar/))
-
-Uden for fjernvarmen i København? Se [prisen på en luft til vand-varmepumpe](https://energitjekket.dk/varmepumpe/pris/), [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/) og [solceller i København](https://energitjekket.dk/solceller/koebenhavn/).
 
 ## Kilder på siden
 
@@ -127,11 +120,9 @@ Uden for fjernvarmen i København? Se [prisen på en luft til vand-varmepumpe](h
 - [HOFOR: spørgsmål og svar om at blive varmeklar (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/bliv-varmeklar/spoergsmaal-og-svar-til-at-blive-varmeklar/)
 - [HOFOR: stor varmepumpe i Sundkrogsgade (læst 10/11 2026)](https://www.hofor.dk/baeredygtige-byer/fremtidens-fjernvarme/store-varmepumper/stor-varmepumpe-i-sundkrogsgade/)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/koebenhavn/fjernvarme-eller-varmepumpe/#lead-form

@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/glostrup/regler-og-byggetilladelse/ · Opdateret: 2026-12-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. december 2026.
 
-I Glostrup Kommune kræver solceller på enfamiliehuse, dobbelthuse og rækkehuse som udgangspunkt ikke byggetilladelse, men anlægget skal indberettes til BBR, overholde bygningsreglementet og lokalplanen og holde mindst 2,5 meter til skel. Her er hvad du skal tjekke, og hvad en byggesag koster.
+Her er hvad du skal tjekke, og hvad en byggesag koster.
+
+Kræver solceller tilladelse i Glostrup Kommune?
+
+I Glostrup Kommune kræver solceller på enfamiliehuse, dobbelthuse og rækkehuse som udgangspunkt ikke byggetilladelse, men anlægget skal indberettes til BBR, overholde bygningsreglementet og lokalplanen og holde mindst 2,5 meter til skel.
+
+Læs reglerne
 
 ## Hvornår skal du søge byggetilladelse?
 
@@ -20,10 +26,6 @@ Er din ejendom omfattet af en lokalplan, byplanvedtægt eller servitut, skal anl
 
 En byggetilladelse til bl.a. enfamiliehuse, dobbelthuse og rækkehuse koster et fast gebyr på 1.210 kr., som opkræves, når afgørelsen udstedes, og kommunen opkræver ét gebyr pr. sag. Kommunen oplyser ca. 5-6 uger for byggetilladelser, ca. 6-8 uger for plansager og ca. 6-12 uger for dispensationer, regnet fra et fuldt oplyst ansøgningsmateriale. Sagsbehandlingstiden øges, hvis sagen kræver dispensation eller partshøring. (Kilde: [Glostrup Kommune: Byggesagsbehandling og gebyr (læst 1/12 2026)](https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/byggesagsbehandling-og-gebyr))
 
-1.465 af de beboede parcel- og rækkehuse i Glostrup Kommune (34 %) er bygget før 1960, og 1.183 (27 %) er fra 1960–79. Er din ejendom omfattet af en lokalplan, byplanvedtægt eller servitut, skal anlægget leve op til kravene dér, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Glostrup Kommune: Solenergianlæg – byggeri (læst 1/12 2026)](https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/solenergianlaeg); [Glostrup Kommune: Solenergi – retningslinjer og anbefalinger (læst 1/12 2026)](https://www.glostrup.dk/borger/miljoe-energi-og-affald/varme-og-energi/solenergi-))
-
-Faktatjekket 1. december 2026 på Glostrup Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Glostrup
 
 ### Hvem kontakter jeg om byggesag i Glostrup?
@@ -34,7 +36,11 @@ Team Byg kan kontaktes på byg@glostrup.dk eller 43 23 61 71. Telefontiden er ma
 
 Kommunen oplyser ca. 5-6 uger for byggetilladelser og ca. 6-12 uger for dispensationer, regnet fra komplet materiale. Tiden kan variere henover året, og i sommerferien eller det tidlige forår kan den blive forlænget. (Kilde: [Glostrup Kommune: Byggesagsbehandling og gebyr (læst 1/12 2026)](https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/byggesagsbehandling-og-gebyr))
 
-Se også [solceller i Glostrup](https://energitjekket.dk/solceller/glostrup/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+1.465 af de beboede parcel- og rækkehuse i Glostrup Kommune (34 %) er bygget før 1960, og 1.183 (27 %) er fra 1960–79. Er din ejendom omfattet af en lokalplan, byplanvedtægt eller servitut, skal anlægget leve op til kravene dér, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Glostrup Kommune: Solenergianlæg – byggeri (læst 1/12 2026)](https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/solenergianlaeg); [Glostrup Kommune: Solenergi – retningslinjer og anbefalinger (læst 1/12 2026)](https://www.glostrup.dk/borger/miljoe-energi-og-affald/varme-og-energi/solenergi-))
+
+Faktatjekket 1. december 2026 på Glostrup Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Glostrup](https://energitjekket.dk/solceller/glostrup/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -42,5 +48,3 @@ Se også [solceller i Glostrup](https://energitjekket.dk/solceller/glostrup/), [
 - [Glostrup Kommune: Solenergi – retningslinjer og anbefalinger (læst 1/12 2026)](https://www.glostrup.dk/borger/miljoe-energi-og-affald/varme-og-energi/solenergi-)
 - [Glostrup Kommune: Byggesagsbehandling og gebyr (læst 1/12 2026)](https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/byggesagsbehandling-og-gebyr)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/glostrup/regler-og-byggetilladelse/#lead-form

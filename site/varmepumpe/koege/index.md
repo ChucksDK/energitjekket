@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/koege/ · Opdateret: 2026-10-30 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 30. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 30. oktober 2026.
 
 Luft til vand-varmepumpe i Køge: halvdelen af husene i kommunen varmes op med naturgas, og i oktober 2026 bad Køge Fjernvarme om at annullere fjernvarmeprojektet for kvartererne omkring midtbyen. I Bjæverskov er et nyt fjernvarmeværk derimod åbnet. Her er status, priserne og tilskudsreglerne.
 
@@ -34,7 +34,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (18.564 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Køge?**
 
-- Køge Kommune, Plan (naturgas og varmeplan): 56 67 21 11 · plan@koege.dk (Kilde: [Køge Kommune: energikilder og opvarmning (solenergi, varmepumpe, naturgas, oliefyr)](https://www.koege.dk/borger/bolig-og-byggeri/energi-varme-og-miljoe/energikilder-og-opvarmning))
+- Køge Kommune, Plan (naturgas og varmeplan): 56 67 21 11, plan@koege.dk (Kilde: [Køge Kommune: energikilder og opvarmning (solenergi, varmepumpe, naturgas, oliefyr)](https://www.koege.dk/borger/bolig-og-byggeri/energi-varme-og-miljoe/energikilder-og-opvarmning))
 
 Faktatjekket 30. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Køge Kommunes egne sider, før du skriver under.
 
@@ -84,5 +84,3 @@ Danmarks Statistik registrerer 9.205 beboede parcel- og rækkehuse med naturgas 
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/koege/#lead-form

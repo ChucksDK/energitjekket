@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/kongens-lyngby/ · Opdateret: 2026-11-13 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 13. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 13. november 2026.
 
 Solceller i Kongens Lyngby: Lyngby-Taarbæks kommuneplan tillader solceller på alle bygninger – men ikke på bevaringsværdige huse, hvis det påvirker bevaringsværdien, og i rækkehus- og dobbelthusområder kun efter ensartede retningslinjer. Mere end halvdelen af husene har tegltag. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -99,5 +99,3 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 - [PVGIS 5.3-beregning for Kongens Lyngby (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7704&lon=12.5038&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/kongens-lyngby/#lead-form

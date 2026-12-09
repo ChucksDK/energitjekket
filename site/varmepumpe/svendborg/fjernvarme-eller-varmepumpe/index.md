@@ -2,18 +2,18 @@
 
 URL: https://energitjekket.dk/varmepumpe/svendborg/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-10-30 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 30. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 30. oktober 2026.
 
 I Svendborg Kommune har kun hvert fjerde hus fjernvarme, som produceres på værkerne i Svendborg, Skårup og Stenstrup. Svendborg Fjernvarme vil udbygge i flere bydele, men først skal en ny stor varmepumpe i drift. Her er status, de tre værkers priser og regnestykket mod en varmepumpe.
 
 ## Status for fjernvarmen i Svendborg
 
-- **Ny produktion på Bodøvej:** en 25 MW varmepumpe, en 25 MW elkedel og en ny akkumuleringstank ventes i fuld drift fra midten af 2028. Svendborg Fjernvarme skriver, at det er en forudsætning for at udbrede fjernvarmen. (Kilde: [Dansk Fjernvarme 8/5 2026: elektrificering gør Svendborg klar til fremtiden](https://danskfjernvarme.dk/aktuelt/nyheder/2026/elektrificering-goer-svendborg-klar-til-fremtiden))
-- **Svendborg by:** planen omfatter boliger i Nordøst (ca. 576), Sydøst (ca. 432), Tved (ca. 411), Øst og Christiansminde (ca. 445) samt Ryttermarken, Frederiksø og Kogtved. Selskabet regner med omkring fem år i alt. (Kilde: [Svendborg Fjernvarme: få fjernvarme (plan for nye områder)](https://svendborgfjernvarme.dk/faa-fjernvarme))
-- **Ollerup, Vester Skerninge og Ulbølle:** ikke længere udlagt til fjernvarme, fordi projektet blev langt dyrere end ventet. Området er nu individuel varmeforsyning. (Kilde: [Svendborg Kommune: Ollerup, Vester Skerninge og Ulbølle ikke længere udlagt til fjernvarme](https://www.svendborg.dk/nyheder/nu-kan-du-soege-tilskud-til-varmepumpe-i-ollerup-vester-skerninge-og-ulboelle/))
-- **Lundeborg:** fjernvarmeprojektet fra maj 2024 blev annulleret i november 2025, og området er udlagt til individuel varmeforsyning. (Kilde: [Svendborg Kommune 26/11 2025: afgørelse om individuel varmeforsyning i Lundeborg](https://www.svendborg.dk/hoeringer-og-afgoerelser/individuel-varmeforsyning-i-lundeborg/))
+- Ny produktion på Bodøvej:En 25 MW varmepumpe, en 25 MW elkedel og en ny akkumuleringstank ventes i fuld drift fra midten af 2028. Svendborg Fjernvarme skriver, at det er en forudsætning for at udbrede fjernvarmen. (Kilde: [Dansk Fjernvarme 8/5 2026: elektrificering gør Svendborg klar til fremtiden](https://danskfjernvarme.dk/aktuelt/nyheder/2026/elektrificering-goer-svendborg-klar-til-fremtiden))
+- Svendborg by:Planen omfatter boliger i Nordøst (ca. 576), Sydøst (ca. 432), Tved (ca. 411), Øst og Christiansminde (ca. 445) samt Ryttermarken, Frederiksø og Kogtved. Selskabet regner med omkring fem år i alt. (Kilde: [Svendborg Fjernvarme: få fjernvarme (plan for nye områder)](https://svendborgfjernvarme.dk/faa-fjernvarme))
+- Ollerup, Vester Skerninge og Ulbølle:Ikke længere udlagt til fjernvarme, fordi projektet blev langt dyrere end ventet. Området er nu individuel varmeforsyning. (Kilde: [Svendborg Kommune: Ollerup, Vester Skerninge og Ulbølle ikke længere udlagt til fjernvarme](https://www.svendborg.dk/nyheder/nu-kan-du-soege-tilskud-til-varmepumpe-i-ollerup-vester-skerninge-og-ulboelle/))
+- Lundeborg:Fjernvarmeprojektet fra maj 2024 blev annulleret i november 2025, og området er udlagt til individuel varmeforsyning. (Kilde: [Svendborg Kommune 26/11 2025: afgørelse om individuel varmeforsyning i Lundeborg](https://www.svendborg.dk/hoeringer-og-afgoerelser/individuel-varmeforsyning-i-lundeborg/))
 
-**Spørgsmål om din adresse:** Svendborg Fjernvarme: 62 21 33 21 · info@svendborgfjernvarme.dk (Kilde: [Svendborg Fjernvarme: få fjernvarme (plan for nye områder)](https://svendborgfjernvarme.dk/faa-fjernvarme))
+**Spørgsmål om din adresse:** Svendborg Fjernvarme: 62 21 33 21, info@svendborgfjernvarme.dk (Kilde: [Svendborg Fjernvarme: få fjernvarme (plan for nye områder)](https://svendborgfjernvarme.dk/faa-fjernvarme))
 
 ## Varmepumper, elkedler og gas i Svendborg
 
@@ -26,31 +26,22 @@ I Svendborg Kommune har kun hvert fjerde hus fjernvarme, som produceres på vær
 
 ## Fjernvarmepriser i og omkring Svendborg
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Svendborg Fjernvarme | 5700 | 16.486 kr. | 735 kr. | +7.100 kr. |
 | Stenstrup Fjernvarme | 5771 | 14.097 kr. | 570 kr. | +4.711 kr. |
 | Skårup Fjernvarme | 5881 | 26.627 kr. | 1.150 kr. | +17.241 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
-
 ## Fjernvarme eller varmepumpe i Svendborg: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Stenstrup Fjernvarme | 14.097 kr. |
-| Fjernvarme: Svendborg Fjernvarme | 16.486 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Skårup Fjernvarme | 26.627 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Stenstrup Fjernvarme hører til de 20 % billigste værker i landet, og Svendborg Fjernvarme ligger under landsgennemsnittet, mens Skårup Fjernvarme er blandt de 5 % dyreste. Bor du i en af de bydele, Svendborg Fjernvarme vil udbygge til, kan det betale sig at vente på tilbuddet. Bor du i Ollerup, Vester Skerninge, Ulbølle eller Lundeborg, er en luft til vand-varmepumpe med tilskud det oplagte valg.
+**Vores vurdering (egen læsning af tallene):** Stenstrup Fjernvarme hører til de 20 % billigste værker i landet, og Svendborg Fjernvarme ligger under landsgennemsnittet, mens Skårup Fjernvarme er blandt de 5 % dyreste. Bor du i en af de bydele, Svendborg Fjernvarme vil udbygge til, kan det betale sig at vente på tilbuddet. Bor du i Ollerup, Vester Skerninge, Ulbølle eller Lundeborg, er en luft til vand-varmepumpe med tilskud det oplagte valg.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -77,9 +68,7 @@ Uden for fjernvarmen? Se [varmepumpe i Svendborg](https://energitjekket.dk/varme
 - [Svendborg Kommune: Ollerup, Vester Skerninge og Ulbølle ikke længere udlagt til fjernvarme](https://www.svendborg.dk/nyheder/nu-kan-du-soege-tilskud-til-varmepumpe-i-ollerup-vester-skerninge-og-ulboelle/)
 - [Svendborg Kommune 26/11 2025: afgørelse om individuel varmeforsyning i Lundeborg](https://www.svendborg.dk/hoeringer-og-afgoerelser/individuel-varmeforsyning-i-lundeborg/)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/svendborg/fjernvarme-eller-varmepumpe/#lead-form

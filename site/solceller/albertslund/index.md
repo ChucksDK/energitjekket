@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/albertslund/ · Opdateret: 2026-12-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. december 2026.
 
 Solceller i Albertslund: næsten otte ud af ti parcel- og rækkehuse er rækkehuse, og tre ud af fire er fra 1960'erne og 70'erne, så lokalplan og grundejerforening betyder ofte mere end byggeloven. Her er reglerne, gebyret og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Albertslund: næsten otte ud af ti parcel- og rækkehuse er rækkehu
 
 **Hvem kan svare på spørgsmål om din adresse i Albertslund?**
 
-- Albertslund Kommune, byggesag: 43 68 68 68 · byggesag@albertslund.dk (Kilde: [Albertslund Kommune: Skal du bygge? – byggetilladelse, gebyr og sagsbehandlingstid (læst 1/12 2026)](https://albertslund.dk/by-og-bolig/byggeri/skal-du-bygge))
+- Albertslund Kommune, byggesag: 43 68 68 68, byggesag@albertslund.dk (Kilde: [Albertslund Kommune: Skal du bygge? – byggetilladelse, gebyr og sagsbehandlingstid (læst 1/12 2026)](https://albertslund.dk/by-og-bolig/byggeri/skal-du-bygge))
 
 Faktatjekket 1. december 2026. Regler og puljer kan ændre sig, så tjek altid Albertslund Kommunes egne sider, før du skriver under.
 
@@ -102,5 +102,3 @@ Lokalplan 4.10 for rækkehusene i Albertslund Syd siger, at der kan etableres so
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Albertslund Kommune: Bygnings- og boligregistret (BBR) (læst 1/12 2026)](https://albertslund.dk/by-og-bolig/byggeri/bygnings-og-boligregistret-bbr)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/albertslund/#lead-form

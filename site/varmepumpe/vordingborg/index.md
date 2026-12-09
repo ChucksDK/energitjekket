@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/vordingborg/ · Opdateret: 2026-11-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. november 2026.
 
 Luft til vand-varmepumpe i Vordingborg: kun hvert tredje hus i kommunen har fjernvarme, og andelen med elvarme og med oliefyr er blandt de højeste af byerne på Energitjekket. Kommunen forventer, at de fleste naturgasområder går over til individuel opvarmning, mens fjernvarmen udbygges i Nyråd, Stensved og dele af Præstø. Her er status, priserne og tilskudsreglerne.
 
@@ -47,7 +47,7 @@ Bor du i Nyråd, Stensved eller Præstø, så tjek fjernvarmen først. I resten 
 
 **Hvem kan svare på spørgsmål om din adresse i Vordingborg?**
 
-- Vordingborg Forsyning: 55 35 37 00 · kontakt@vordingborgforsyning.dk (Kilde: [Vordingborg Forsyning: fjernvarme til Nyråd, status (læst 9/11 2026)](https://vordingborgforsyning.dk/projekter/@7/fjernvarme-til-nyr%C3%A5d))
+- Vordingborg Forsyning: 55 35 37 00, kontakt@vordingborgforsyning.dk (Kilde: [Vordingborg Forsyning: fjernvarme til Nyråd, status (læst 9/11 2026)](https://vordingborgforsyning.dk/projekter/@7/fjernvarme-til-nyr%C3%A5d))
 
 Faktatjekket 9. november 2026. Regler og puljer kan ændre sig, så tjek altid Vordingborg Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Sammenlign med [de andre værker omkring Vordingborg](https://energitjekket.dk/v
 - [Vordingborg Forsyning: fjernvarme til Nyråd, status (læst 9/11 2026)](https://vordingborgforsyning.dk/projekter/@7/fjernvarme-til-nyr%C3%A5d)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/vordingborg/#lead-form

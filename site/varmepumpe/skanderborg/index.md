@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/skanderborg/ · Opdateret: 2026-11-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. november 2026.
 
 Luft til vand-varmepumpe i Skanderborg: to ud af tre huse i kommunen har fjernvarme, men i landsbyer som Herskind, Låsby og Skovby syd er fjernvarmeprojekter stoppet på grund af for få tilmeldinger. Kommunens varmeplan peger på varmepumper og fælles løsninger uden for nettet. Her er status, priserne og tilskudsreglerne.
 
@@ -28,7 +28,7 @@ Bor du i en landsby, hvor fjernvarmen er stoppet eller ikke er potentiel, er en 
 
 **Hvem kan svare på spørgsmål om din adresse i Skanderborg?**
 
-- Skanderborg-Hørning Fjernvarme: 87 93 29 29 · cafe@skfj.dk (Kilde: [Skanderborg Kommune: varme i din bolig og strategisk varmeplan (læst 9/11 2026)](https://www.skanderborg.dk/borger/flytte-bo-og-bygge/varme-i-din-bolig))
+- Skanderborg-Hørning Fjernvarme: 87 93 29 29, cafe@skfj.dk (Kilde: [Skanderborg Kommune: varme i din bolig og strategisk varmeplan (læst 9/11 2026)](https://www.skanderborg.dk/borger/flytte-bo-og-bygge/varme-i-din-bolig))
 
 Faktatjekket 9. november 2026. Regler og puljer kan ændre sig, så tjek altid Skanderborg Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Sammenlign med [de andre værker omkring Skanderborg](https://energitjekket.dk/v
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/skanderborg/#lead-form

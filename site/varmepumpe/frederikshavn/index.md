@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/frederikshavn/ · Opdateret: 2026-11-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. november 2026.
 
 Luft til vand-varmepumpe i Frederikshavn: næsten to ud af tre huse i Frederikshavn Kommune har fjernvarme, men byer som Ålbæk, Jerup, Kvissel og Ravnshøj er udlagt til naturgas, og kommunens varmescreening fra 2022 fandt ingen økonomi i at føre fjernvarme dertil. Her er status, priserne og tilskudsreglerne.
 
@@ -49,7 +49,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (22.478 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Frederikshavn?**
 
-- Frederikshavn Forsyning, Varme: 98 29 90 00 · varme@forsyningen.dk (Kilde: [Frederikshavn Forsyning: få fjernvarme (tilslutningspris)](https://www.forsyningen.dk/varme/faa-fjernvarme/faa-fjernvarme))
+- Frederikshavn Forsyning, Varme: 98 29 90 00, varme@forsyningen.dk (Kilde: [Frederikshavn Forsyning: få fjernvarme (tilslutningspris)](https://www.forsyningen.dk/varme/faa-fjernvarme/faa-fjernvarme))
 
 Faktatjekket 4. november 2026. Regler og puljer kan ændre sig, så tjek altid Frederikshavn Kommunes egne sider, før du skriver under.
 
@@ -83,5 +83,3 @@ Frederikshavn Forsyning skriver, at affaldskraftvarmeværket står for ca. 30 % 
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Frederikshavn Forsyning: fjernvarme og varmekilder](https://www.forsyningen.dk/varme)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/frederikshavn/#lead-form

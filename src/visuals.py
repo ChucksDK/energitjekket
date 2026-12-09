@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_B = os.path.join(HERE, "fonts", "DejaVuSans-Bold.ttf")
 FONT_R = os.path.join(HERE, "fonts", "DejaVuSans.ttf")
-G, G2, Y, INK, MINT = (11, 79, 67), (15, 107, 85), (245, 183, 0), (19, 32, 29), (207, 229, 221)
+G, G2, Y, INK, MINT = (11, 79, 67), (15, 107, 85), (245, 197, 24), (19, 32, 29), (207, 229, 221)
 
 def _wrap(draw, text, font, width):
     words, lines, cur = text.split(), [], ""

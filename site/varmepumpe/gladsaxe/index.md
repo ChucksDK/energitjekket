@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/gladsaxe/ · Opdateret: 2026-11-13 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 13. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 13. november 2026.
 
 Luft til vand-varmepumpe i Gladsaxe: næsten halvdelen af husene i kommunen har stadig naturgas, men fjernvarmen er på vej til stort set hele kommunen frem mod 2029. Før du vælger en varmepumpe, er det vigtigste derfor, hvornår fjernvarmen når din vej. Her er status, priserne og reglerne.
 
@@ -15,7 +15,7 @@ Luft til vand-varmepumpe i Gladsaxe: næsten halvdelen af husene i kommunen har 
 
 **Hvem kan svare på spørgsmål om din adresse i Gladsaxe?**
 
-- Gladsaxe Fjernvarme (Gentofte Gladsaxe Fjernvarme): 70 20 58 50 · info@ggfjernvarme.dk (Kilde: [Gladsaxe Fjernvarme: se, om og hvornår du kan få fjernvarme (læst 13/11 2026)](https://gladsaxefjernvarme.dk/privat/jeg-overvejer-at-faa-fjernvarme/se-straks-om-dit-hus-kan-faa-fjernvarme/))
+- Gladsaxe Fjernvarme (Gentofte Gladsaxe Fjernvarme): 70 20 58 50, info@ggfjernvarme.dk (Kilde: [Gladsaxe Fjernvarme: se, om og hvornår du kan få fjernvarme (læst 13/11 2026)](https://gladsaxefjernvarme.dk/privat/jeg-overvejer-at-faa-fjernvarme/se-straks-om-dit-hus-kan-faa-fjernvarme/))
 
 Faktatjekket 13. november 2026. Regler og puljer kan ændre sig, så tjek altid Gladsaxe Kommunes egne sider, før du skriver under.
 
@@ -80,5 +80,3 @@ Fjernvarmen er planlagt til stort set hele kommunen, så for de fleste gasfyr ha
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/gladsaxe/#lead-form

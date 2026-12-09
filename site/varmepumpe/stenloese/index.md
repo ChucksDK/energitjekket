@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/stenloese/ · Opdateret: 2026-11-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. november 2026.
 
 Luft til vand-varmepumpe i Stenløse: næsten fire ud af ti huse i Egedal Kommune har stadig naturgas, flere end der har fjernvarme. Egedal Fjernvarme udbygger i Ølstykke og Stenløse i etape 11-20, og tilmelder du dig i tide, kan tilslutningen i 2027 koste 15.000 kr. i stedet for 45.000 kr. Her er status, priserne og tilskudsreglerne.
 
@@ -15,7 +15,7 @@ Luft til vand-varmepumpe i Stenløse: næsten fire ud af ti huse i Egedal Kommun
 
 **Hvem kan svare på spørgsmål om din adresse i Stenløse?**
 
-- Egedal Fjernvarme: 30 20 10 19 · adm@egedalfjernvarme.dk (Kilde: [Egedal Fjernvarme: fjernvarme i Ølstykke og Stenløse, etape 11-20 (læst 6/11 2026)](https://www.egedalfjernvarme.dk/vil-du-have-fjernvarme/igangvaerende-projekter/etape-11-20-oelstykke-og-stenloese))
+- Egedal Fjernvarme: 30 20 10 19, adm@egedalfjernvarme.dk (Kilde: [Egedal Fjernvarme: fjernvarme i Ølstykke og Stenløse, etape 11-20 (læst 6/11 2026)](https://www.egedalfjernvarme.dk/vil-du-have-fjernvarme/igangvaerende-projekter/etape-11-20-oelstykke-og-stenloese))
 
 Faktatjekket 6. november 2026. Regler og puljer kan ændre sig, så tjek altid Egedal Kommunes egne sider, før du skriver under.
 
@@ -78,5 +78,3 @@ Danmarks Statistik registrerer 6.166 beboede parcel- og rækkehuse med naturgas 
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/stenloese/#lead-form

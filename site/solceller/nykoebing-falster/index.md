@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/nykoebing-falster/ · Opdateret: 2026-11-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. november 2026.
 
 Solceller i Nykøbing Falster: på et parcel-, række- eller dobbelthus kræver solceller ikke byggetilladelse i Guldborgsund Kommune, når de følger tagets hældning og ikke øger lasten på taget med 5 % eller mere. Fladt tag, terræn og landzone kræver derimod tilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -38,7 +38,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 57 % af de 22.377 beboede parcel- og rækkehuse i Guldborgsund Kommune er bygget før 1960, den niendehøjeste andel af de treogfirs byer, og kun 8 % er fra 2000 eller senere. Nykøbing F. har 16.656 indbyggere, og siden gælder også Sakskøbing (4.580), Sundby (3.236), Nørre Alslev, Stubbekøbing og Nysted. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Guldborgsund Kommune** (indbyggere 1. januar 2026): Nykøbing F 16.656 · Sakskøbing 4.580 · Sundby 3.236 · Nørre Alslev 2.324 · Stubbekøbing 2.204 · Nordbyen 1.999 · Væggerløse 1.292 · Nysted 1.237. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Guldborgsund Kommune** (indbyggere 1. januar 2026): Nykøbing F 16.656, Sakskøbing 4.580, Sundby 3.236, Nørre Alslev 2.324, Stubbekøbing 2.204, Nordbyen 1.999, Væggerløse 1.292, Nysted 1.237. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Nykøbing Falster, og skal solceller på foreningens tag? Se også [ejendomsadministration i Guldborgsund Kommune](https://administratortjekket.dk/ejendomsadministration/guldborgsund/) på Administratortjekket.
 
@@ -99,5 +99,3 @@ Nej. Guldborgsund Kommune kræver byggetilladelse til solceller på fladt tag. (
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
 - [PVGIS 5.3-beregning for Aarhus (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1572&lon=10.2107&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3-beregning for Herning (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1366&lon=8.9764&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/nykoebing-falster/#lead-form

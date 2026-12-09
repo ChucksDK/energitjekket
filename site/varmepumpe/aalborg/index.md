@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/aalborg/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Luft til vand-varmepumpe i Aalborg: Aalborg Kommune har meldt klart ud om, hvor fjernvarmen ikke kommer. Bor du uden for fjernvarmen, er en varmepumpe det oplagte næste skridt. Her er tilskud, priser og tilbud.
 
@@ -14,7 +14,7 @@ Luft til vand-varmepumpe i Aalborg: Aalborg Kommune har meldt klart ud om, hvor 
 
 **Hvem kan svare på spørgsmål om din adresse i Aalborg?**
 
-- Aalborg Kommune, Teknik og Miljø (varmeplan): 99 31 20 00 · teknik.miljoe@aalborg.dk (Kilde: [Aalborg Kommune: varmeplan (opdateret 17/12 2025)](https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/))
+- Aalborg Kommune, Teknik og Miljø (varmeplan): 99 31 20 00, teknik.miljoe@aalborg.dk (Kilde: [Aalborg Kommune: varmeplan (opdateret 17/12 2025)](https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/))
 
 Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Aalborg Kommunes egne sider, før du skriver under.
 
@@ -84,5 +84,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. for en luft til vand-varmepumpe, o
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/aalborg/#lead-form

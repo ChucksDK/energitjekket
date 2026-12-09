@@ -2,22 +2,24 @@
 
 URL: https://energitjekket.dk/varmepumpe/ebeltoft/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 23. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
 I Syddjurs Kommune spænder fjernvarmeprisen for et standardhus fra 14.566 kr. i Ebeltoft til over 20.000 kr. i Hornslet. Og der er ingen huse med naturgas – alternativet til fjernvarme er en varmepumpe. Her er status, priserne og regnestykket.
 
 ## Status for fjernvarmen i Ebeltoft
 
-- **Ebeltoft Fjernvarme 2026:** administrationsbidrag 1.325,26 kr. pr. måler, fast bidrag 24,75 kr. pr. m² og forbrugsbidrag 0,5532 kr. pr. kWh (inkl. moms). (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
-- **Tilslutning i Ebeltoft:** investeringsbidrag 87,50 kr. pr. m² plus stikledning 1.345,13 kr. pr. meter. Huse uden vandbåret anlæg betaler samlet 12.500 kr. inkl. 10 m stik. (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
-- **Rønde:** byrådet prioriterede 24. juni 2026 en udvidelse af Rønde Fjernvarmeværk; planlægningen går i gang, når der frigøres kapacitet i kommunens planportefølje. (Kilde: [Syddjurs Kommune: Syddjurs sætter retning for fremtidens energianlæg (byrådsmødet 24/6 2026)](https://www.syddjurs.dk/nyheder/pressemeddelelser/syddjurs-saetter-retning-for-fremtidens-energianlaeg))
-- **Tilslutningspligt:** gælder kun, hvor kommunen pålagde den før 1. januar 2019. (Kilde: [Syddjurs Kommune: fjernvarme og tilslutningspligt (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/bolig/opvarmning-af-bolig/fjernvarme))
+- Ebeltoft Fjernvarme 2026:Administrationsbidrag 1.325,26 kr. pr. måler, fast bidrag 24,75 kr. pr. m² og forbrugsbidrag 0,5532 kr. pr. kWh (inkl. moms). (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
+- Tilslutning i Ebeltoft:Investeringsbidrag 87,50 kr. pr. m² plus stikledning 1.345,13 kr. pr. meter. Huse uden vandbåret anlæg betaler samlet 12.500 kr. inkl. 10 m stik. (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
+- Rønde:Byrådet prioriterede 24. juni 2026 en udvidelse af Rønde Fjernvarmeværk; planlægningen går i gang, når der frigøres kapacitet i kommunens planportefølje. (Kilde: [Syddjurs Kommune: Syddjurs sætter retning for fremtidens energianlæg (byrådsmødet 24/6 2026)](https://www.syddjurs.dk/nyheder/pressemeddelelser/syddjurs-saetter-retning-for-fremtidens-energianlaeg))
+- Tilslutningspligt:Gælder kun, hvor kommunen pålagde den før 1. januar 2019. (Kilde: [Syddjurs Kommune: fjernvarme og tilslutningspligt (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/bolig/opvarmning-af-bolig/fjernvarme))
 
-**Spørgsmål om din adresse:** Ebeltoft Fjernvarme: 86 34 26 55 · mail@ebeltoftfjernvarme.dk (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
+**Spørgsmål om din adresse:** Ebeltoft Fjernvarme: 86 34 26 55, mail@ebeltoftfjernvarme.dk (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
 
 ## Fjernvarmepriser i og omkring Ebeltoft
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Ebeltoft Fjernvarmeværk | 8400 | 14.566 kr. | 553 kr. | +5.180 kr. |
 | Rønde Fjernvarmeværk | 8410 | 17.072 kr. | 662 kr. | +7.686 kr. |
@@ -27,11 +29,9 @@ I Syddjurs Kommune spænder fjernvarmeprisen for et standardhus fra 14.566 kr. i
 | Kolind Fjernvarmeværk | 8560 | 19.679 kr. | 715 kr. | +10.293 kr. |
 | Hornslet Fjernvarmeselskab | 8543 | 20.287 kr. | 937 kr. | +10.901 kr. |
 | Nimtofte – NOFF takstområde 1 | 8550 | 22.904 kr. | 715 kr. | +13.518 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Flis, røggas og egen strøm: her kommer varmen fra
 
@@ -56,41 +56,25 @@ Ebeltoft Fjernvarme skriver, at værket står over for investeringer for omkring
 
 Tilslutningsbidraget består af et investeringsbidrag på 87,50 kr. pr. m² (BBR-areal) og et stikledningsbidrag på 1.345,13 kr. pr. meter fra skel. Ejendomme uden vandbåret anlæg betaler samlet 12.500 kr. inkl. 10 m stikledning. Alle priser er inkl. moms. (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
 
+Uden for fjernvarmen? Se [varmepumpe i Ebeltoft](https://energitjekket.dk/varmepumpe/ebeltoft/), [priser](https://energitjekket.dk/varmepumpe/pris/) og [tilskud](https://energitjekket.dk/varmepumpe/tilskud/).
+
 ## Fjernvarme eller varmepumpe i Ebeltoft: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Ebeltoft Fjernvarmeværk | 14.566 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Fjernvarme: Rønde Fjernvarmeværk | 17.072 kr. |
-| Fjernvarme: Thorsager Fjernvarmeværk | 17.808 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Ryomgård Fjernvarmeværk | 18.619 kr. |
-| Fjernvarme: Mørke Fjernvarmeselskab | 19.370 kr. |
-| Fjernvarme: Kolind Fjernvarmeværk | 19.679 kr. |
-| Fjernvarme: Hornslet Fjernvarmeselskab | 20.287 kr. |
-| Fjernvarme: Nimtofte – NOFF takstområde 1 | 22.904 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Ebeltoft Fjernvarmeværk er nr. 68 af 374 værker i Forsyningstilsynets statistik regnet fra det billigste og ca. 2.400 kr. under landsgennemsnittet for et standardhus, mens Hornslet Fjernvarmeselskab er nr. 291 og ca. 3.300 kr. over. Har du fjernvarme i Ebeltoft, er der sjældent penge i at skifte. Har du elvarme i Ebeltoft, kan tilslutningen til 12.500 kr. være værd at regne på. Bor du uden for fjernvarmeområderne – fx på Mols – er en varmepumpe det oplagte valg, fordi der ikke er noget gasnet.
+**Vores vurdering (egen læsning af tallene):** Ebeltoft Fjernvarmeværk er nr. 68 af 374 værker i Forsyningstilsynets statistik regnet fra det billigste og ca. 2.400 kr. under landsgennemsnittet for et standardhus, mens Hornslet Fjernvarmeselskab er nr. 291 og ca. 3.300 kr. over. Har du fjernvarme i Ebeltoft, er der sjældent penge i at skifte. Har du elvarme i Ebeltoft, kan tilslutningen til 12.500 kr. være værd at regne på. Bor du uden for fjernvarmeområderne – fx på Mols – er en varmepumpe det oplagte valg, fordi der ikke er noget gasnet.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
-
-Uden for fjernvarmen? Se [varmepumpe i Ebeltoft](https://energitjekket.dk/varmepumpe/ebeltoft/), [priser](https://energitjekket.dk/varmepumpe/pris/) og [tilskud](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Kilder på siden
 
 - [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/)
 - [Syddjurs Kommune: Syddjurs sætter retning for fremtidens energianlæg (byrådsmødet 24/6 2026)](https://www.syddjurs.dk/nyheder/pressemeddelelser/syddjurs-saetter-retning-for-fremtidens-energianlaeg)
 - [Syddjurs Kommune: fjernvarme og tilslutningspligt (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/bolig/opvarmning-af-bolig/fjernvarme)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Ebeltoft Fjernvarme: prisstigning i 2026 (25/11 2025)](https://www.ebeltoftfjernvarme.dk/nyheder/prisstigning-i-2026/)
 - [Ebeltoft Fjernvarme: eget elværk i 2025 (18/12 2024)](https://www.ebeltoftfjernvarme.dk/nyheder/eget-elvaerk-i-2025/)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/ebeltoft/fjernvarme-eller-varmepumpe/#lead-form

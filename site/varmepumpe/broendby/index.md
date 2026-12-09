@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/broendby/ · Opdateret: 2026-11-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. november 2026.
 
 Varmepumpe i Brøndby: 65 % af parcel- og rækkehusene i kommunen har allerede fjernvarme, mens 25 % stadig fyrer med naturgas. Brøndby Fjernvarme udvider blandt andet i Brøndby Strand syd for banen. Her er status, priser og regler.
 
@@ -14,7 +14,7 @@ Varmepumpe i Brøndby: 65 % af parcel- og rækkehusene i kommunen har allerede f
 
 **Hvem kan svare på spørgsmål om din adresse i Brøndby?**
 
-- Brøndby Fjernvarme: 43 45 20 60 · info@b-fjv.dk (Kilde: [Brøndby Fjernvarme: Priser Brøndby (læst 29/11 2026)](https://brondbyfjernvarme.dk/oekonomi/broendby-fjernvarme/priser-broendby))
+- Brøndby Fjernvarme: 43 45 20 60, info@b-fjv.dk (Kilde: [Brøndby Fjernvarme: Priser Brøndby (læst 29/11 2026)](https://brondbyfjernvarme.dk/oekonomi/broendby-fjernvarme/priser-broendby))
 
 Faktatjekket 29. november 2026. Regler og puljer kan ændre sig, så tjek altid Brøndby Kommunes egne sider, før du skriver under.
 
@@ -78,5 +78,3 @@ En varmepumpe kan stadig være relevant, især hvis din adresse endnu ikke er ti
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/broendby/#lead-form

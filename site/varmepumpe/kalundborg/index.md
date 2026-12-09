@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/kalundborg/ · Opdateret: 2026-11-12 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 12. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 12. november 2026.
 
 Luft til vand-varmepumpe i Kalundborg: mere end hvert tiende hus i kommunen har elvarme, og fjernvarmeprojektet i Gørlev og Kirke Helsinge er opgivet. For de fleste uden for fjernvarmenettene er en varmepumpe derfor vejen væk fra olie, gas og elpaneler. Her er status, priserne og reglerne.
 
@@ -34,7 +34,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (18.422 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Kalundborg?**
 
-- Kalundborg Forsyning: 59 57 17 00 · kundecenter@kalfor.dk (Kilde: [Kalundborg Forsyning: om fjernvarme (læst 12/11 2026)](https://kalfor.dk/fjernvarme/om-fjernvarme))
+- Kalundborg Forsyning: 59 57 17 00, kundecenter@kalfor.dk (Kilde: [Kalundborg Forsyning: om fjernvarme (læst 12/11 2026)](https://kalfor.dk/fjernvarme/om-fjernvarme))
 
 Faktatjekket 12. november 2026. Regler og puljer kan ændre sig, så tjek altid Kalundborg Kommunes egne sider, før du skriver under.
 
@@ -80,5 +80,3 @@ Mindst én gang om året af en jordvarmesagkyndig. Finder kontrollen fejl, skal 
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/kalundborg/#lead-form

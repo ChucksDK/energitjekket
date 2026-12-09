@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/herlev/ · Opdateret: 2026-11-30 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 30. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 30. november 2026.
 
 Solceller i Herlev: på almindelige villaer kan anlægget som regel sættes op uden byggetilladelse og uden anmeldelse, men lokalplaner kan kræve refleksfri paneler, og over halvdelen af husene er rækkehuse. Her er reglerne, gebyret og vejen til tilbud.
 
@@ -26,7 +26,7 @@ Solceller i Herlev: på almindelige villaer kan anlægget som regel sættes op u
 
 **Hvem kan svare på spørgsmål om din adresse i Herlev?**
 
-- Herlev Kommune, Team Byg: 44 52 64 57 · byg@herlev.dk (Kilde: [Herlev Kommune: Byggeri – byggetilladelse, gebyrer og sagsbehandlingstid (læst 30/11 2026)](https://herlev.dk/borger/bolig-og-byggeri/byggeri))
+- Herlev Kommune, Team Byg: 44 52 64 57, byg@herlev.dk (Kilde: [Herlev Kommune: Byggeri – byggetilladelse, gebyrer og sagsbehandlingstid (læst 30/11 2026)](https://herlev.dk/borger/bolig-og-byggeri/byggeri))
 
 Faktatjekket 30. november 2026. Regler og puljer kan ændre sig, så tjek altid Herlev Kommunes egne sider, før du skriver under.
 
@@ -97,5 +97,3 @@ Hvis du alene har brug for en dispensation, sender du en mail med en begrundet a
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/herlev/#lead-form

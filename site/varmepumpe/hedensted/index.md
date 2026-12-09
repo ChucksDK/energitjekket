@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hedensted/ · Opdateret: 2026-11-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. november 2026.
 
 Luft til vand-varmepumpe i Hedensted: hvert femte hus i Hedensted Kommune har allerede varmepumpe, og hvert femte har stadig naturgas. Af de fire byområder, som kommunens varmeplan fra 2022 pegede på til fjernvarme, er tre siden taget ud igen. Her er status, priserne og tilskudsreglerne.
 
@@ -83,5 +83,3 @@ Danmarks Statistik registrerer 3.848 beboede parcel- og rækkehuse med varmepump
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Dansk Fjernvarme: Hedensted Fjernvarme kobler 330 nye forbrugere på (23/6 2025)](https://danskfjernvarme.dk/aktuelt/nyheder/2025/hedensted-fjernvarme-kobler-330-nye-forbrugere-paa-fjernvarmen)
 - [Hedensted Fjernvarme: priser og prisstigning pr. 1/11 2026](https://hedensted-fjernvarme.dk/oekonomi/priser)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hedensted/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/greve/ · Opdateret: 2026-11-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. november 2026.
 
 Solceller i Greve: på et skråt tag eller en facade af et parcel- eller rækkehus kræver solceller ikke byggetilladelse i Greve Kommune, når bygningsreglementets højder og afstande overholdes. Dækker anlægget mere end ca. 75 % af en tagflade, skal sagen behandles efter lokalplanen. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -63,7 +63,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 80 % af de 16.177 beboede parcel- og rækkehuse i Greve Kommune er ejerboliger, den trettendehøjeste andel af de treogfirs kommuner, og 58 % er bygget i 1960-1979, den fjerdestørste andel på sitet. Byområdet Greve Strand har 46.106 indbyggere ifølge Danmarks Statistik. Siden gælder også Tune (5.681), Greve Landsby og Kildebrønde. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Greve Kommune** (indbyggere 1. januar 2026): Greve Strand (del af Hovedstadsområdet) 46.106 · Tune 5.681 · Greve 725 · Kildebrønde 386. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Greve Kommune** (indbyggere 1. januar 2026): Greve Strand (del af Hovedstadsområdet) 46.106, Tune 5.681, Greve 725, Kildebrønde 386. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Greve, og skal solceller på foreningens tag? Se også [ejendomsadministration i Greve](https://administratortjekket.dk/ejendomsadministration/greve/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Over ca. 75 % af en enkelt tagflade skal sagen som udgangspunkt behandles efter 
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/greve/#lead-form

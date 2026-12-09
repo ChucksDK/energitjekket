@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/herning/ · Opdateret: 2026-11-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. november 2026.
 
 Solceller i Herning: monteres panelerne fladt på den eksisterende tagkonstruktion og øger lasten med højst 5 %, kræver de ikke tilladelse efter byggeloven i Herning Kommune. Lokalplaner, deklarationer og bygningsreglementet skal dog overholdes, og anlæg på jorden kræver altid tilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Herning: monteres panelerne fladt på den eksisterende tagkonstrukti
 
 **Hvem kan svare på spørgsmål om din adresse i Herning?**
 
-- Herning Kommune, Byggesag: 96 28 80 15 · byggesag@herning.dk (Kilde: [Herlev Kommune: Regler for solfangere og solceller (læst 30/11 2026)](https://herlev.dk/borger/bolig-og-byggeri/regler-for-solfangere-og-solceller))
+- Herning Kommune, Byggesag: 96 28 80 15, byggesag@herning.dk (Kilde: [Herlev Kommune: Regler for solfangere og solceller (læst 30/11 2026)](https://herlev.dk/borger/bolig-og-byggeri/regler-for-solfangere-og-solceller))
 
 Faktatjekket 1. november 2026. Regler og puljer kan ændre sig, så tjek altid Herning Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Fra Herning by (52.264 indbyggere) til Sunds (4.335) og Vildbjerg (4.169) tæller kommunen 28.491 beboede parcel- og rækkehuse. 40 % er fra 1960-1979 – den nittendestørste andel blandt de treogfirs byer. Aulum, Kibæk og Sønder Felding er også dækket af siden. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Herning Kommune** (indbyggere 1. januar 2026): Herning 52.264 · Sunds 4.335 · Vildbjerg 4.169 · Aulum 3.232 · Kibæk 2.640 · Gullestrup 1.914 · Sønder Felding 1.385 · Sørvad 1.104. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Herning Kommune** (indbyggere 1. januar 2026): Herning 52.264, Sunds 4.335, Vildbjerg 4.169, Aulum 3.232, Kibæk 2.640, Gullestrup 1.914, Sønder Felding 1.385, Sørvad 1.104. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Herning, og skal solceller på foreningens tag? Se også [ejendomsadministration i Herning](https://administratortjekket.dk/ejendomsadministration/herning/) på Administratortjekket.
 
@@ -95,5 +95,3 @@ I Byg og Miljø under 'Planmæssig forespørgsel'. Anlægget må højst stå 20 
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/herning/#lead-form

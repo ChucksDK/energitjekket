@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hedehusene/ · Opdateret: 2026-12-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. december 2026.
 
 Varmepumpe i Hedehusene: 76 % af parcel- og rækkehusene i Høje-Taastrup Kommune har fjernvarme, og Høje Taastrup Fjernvarme udbygger stadig, bl.a. i Hedehusene Vest, hvor en jernbanekrydsning skal på plads først. Her er status, og hvad det betyder for dit valg.
 
@@ -15,7 +15,7 @@ Varmepumpe i Hedehusene: 76 % af parcel- og rækkehusene i Høje-Taastrup Kommun
 
 **Hvem kan svare på spørgsmål om din adresse i Hedehusene?**
 
-- Høje Taastrup Fjernvarme: 43 55 30 10 · htf@htf.dk (Kilde: [Høje Taastrup Fjernvarme: Kort over nye områder – Hedehusene/Fløng og Sengeløse (læst 6/12 2026)](https://htf.dk/kunde/faa-fjernvarme/kort-over-nye-omraader/))
+- Høje Taastrup Fjernvarme: 43 55 30 10, htf@htf.dk (Kilde: [Høje Taastrup Fjernvarme: Kort over nye områder – Hedehusene/Fløng og Sengeløse (læst 6/12 2026)](https://htf.dk/kunde/faa-fjernvarme/kort-over-nye-omraader/))
 
 Faktatjekket 6. december 2026. Regler og puljer kan ændre sig, så tjek altid Høje-Taastrup Kommunes egne sider, før du skriver under.
 
@@ -80,5 +80,3 @@ Nej. 76,2 % med fjernvarme, 9,5 % med naturgas og 5,8 % med varmepumpe er tal fo
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Høje Taastrup Fjernvarme: Prisblad 2026 (PDF, læst 6/12 2026)](https://htf.dk/wp-content/uploads/2025/12/Prisblad-2026.pdf)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hedehusene/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/helsinge/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 Solceller i Helsinge: Gribskov Kommune har ingen særskilt solcelleside, men byggeretten i bygningsreglementets kapitel 8 og din lokalplan afgør, om du skal søge. Kommuneplan 2025-37 giver mulighed for solenergi på tagarealer. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -81,7 +81,7 @@ Ca. 6.252 kWh om året på et sydvendt tag med 35° hældning ifølge PVGIS 5.3.
 
 Gribskov Kommune har 14.386 beboede parcel- og rækkehuse. 38 % er bygget 1960-1979 – den fireogtyvendehøjeste andel af de treogfirs byer – og 75 % bebos af ejeren. Helsinge har 9.853 indbyggere, Gilleleje 6.598 og Græsted 3.596. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Gribskov Kommune** (indbyggere 1. januar 2026): Helsinge 9.853 · Gilleleje 6.598 · Græsted 3.596 · Annisse Nord 1.621 · Ramløse 1.551 · Hornbæk-Dronningmølle 1.460 · Esbønderup 1.416 · Tisvilde 1.341. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Gribskov Kommune** (indbyggere 1. januar 2026): Helsinge 9.853, Gilleleje 6.598, Græsted 3.596, Annisse Nord 1.621, Ramløse 1.551, Hornbæk-Dronningmølle 1.460, Esbønderup 1.416, Tisvilde 1.341. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Kilder på siden
 
@@ -98,5 +98,3 @@ Gribskov Kommune har 14.386 beboede parcel- og rækkehuse. 38 % er bygget 1960-1
 - [Gribskov Kommune: byggetilladelse trin for trin (læst 18/11 2026)](https://gribskov.dk/borger/flyt-bolig-og-byg/byggeri/byggetilladelse-trin-for-trin)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/helsinge/#lead-form

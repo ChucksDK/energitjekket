@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/soenderborg/ · Opdateret: 2026-10-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. oktober 2026.
 
 Luft til vand-varmepumpe i Sønderborg: tre ud af fem huse har allerede fjernvarme, og nettet bliver udbygget mod vest til Nybøl, Vester Sottrup, Avnbøl, Ullerup og Blans. I flere landsbyer på Nordals blev fjernvarmen droppet, og dér er en varmepumpe det oplagte valg. Her er status, priserne og tilskudsreglerne.
 
@@ -50,7 +50,7 @@ Bor du i Oksbøl, Broballe, Mjels, Elstrup eller en anden landsby, så tjek din 
 
 **Hvem kan svare på spørgsmål om din adresse i Sønderborg?**
 
-- Sønderborg Varme: 73 43 50 00 · post@sfjv.dk (Kilde: [ProjectZero: skift til grønnere varme (varmekilde og forsyningsselskab pr. by i Sønderborg Kommune)](https://projectzero.dk/skift-til-groen-varme-2/))
+- Sønderborg Varme: 73 43 50 00, post@sfjv.dk (Kilde: [ProjectZero: skift til grønnere varme (varmekilde og forsyningsselskab pr. by i Sønderborg Kommune)](https://projectzero.dk/skift-til-groen-varme-2/))
 
 Faktatjekket 29. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Sønderborg Kommunes egne sider, før du skriver under.
 
@@ -88,5 +88,3 @@ Danmarks Statistik registrerer 1.144 beboede parcel- og rækkehuse med oliefyr o
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [SønderborgNYT: grønt lys til fjernvarme i Blans](https://www.sonderborgnyt.dk/nu-er-der-groent-lys-til-fjernvarme-i-blans/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/soenderborg/#lead-form

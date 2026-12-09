@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/birkeroed/ · Opdateret: 2026-12-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. december 2026.
 
 Varmepumpe i Birkerød: 60 % af parcel- og rækkehusene i Rudersdal Kommune fyrer med naturgas, mens 15 % har fjernvarme. Norfors arbejder videre med fjernvarme til ca. 4.700 kunder i Birkerød og Bistrup, men kun hvis mindst 70 % tilmelder sig, og planforslagene er i høring til 15. december 2026. Her er status og hvad det betyder for dit valg.
 
@@ -46,7 +46,7 @@ Bor du i Birkerød eller Bistrup, kan du vente på Norfors' konkrete tilbud, men
 
 **Hvem kan svare på spørgsmål om din adresse i Birkerød?**
 
-- Norfors: 45 16 05 00 · norfors@norfors.dk (Kilde: [Rudersdal Kommune: Spørgsmål og svar til fjernvarmeprojekter (læst 4/12 2026)](https://rudersdal.dk/spoergsmaal-og-svar-til-fjernvarmeprojekter))
+- Norfors: 45 16 05 00, norfors@norfors.dk (Kilde: [Rudersdal Kommune: Spørgsmål og svar til fjernvarmeprojekter (læst 4/12 2026)](https://rudersdal.dk/spoergsmaal-og-svar-til-fjernvarmeprojekter))
 
 Faktatjekket 4. december 2026. Regler og puljer kan ændre sig, så tjek altid Rudersdal Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Nej. 59,6 % med naturgas, 18,4 % med varmepumpe og 15,0 % med fjernvarme er tal 
 - [Rudersdal Kommune: Høring af projekt og miljøkonsekvensrapport for fjernvarmeproducerende anlæg på Blokken i Birkerød (20/10 2026, læst 4/12 2026)](https://rudersdal.dk/politik-og-indflydelse/borgerdialog-og-hoeringer/hoeringer/hoering-af-projekt-og)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/birkeroed/#lead-form

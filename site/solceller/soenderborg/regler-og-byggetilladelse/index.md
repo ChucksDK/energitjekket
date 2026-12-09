@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/soenderborg/regler-og-byggetilladelse/ · Opdateret: 2026-10-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. oktober 2026.
 
-Sønderborg Kommune skelner mellem solceller direkte på tagfladen, som ikke kræver byggetilladelse, og anlæg på stativ, som altid kræver tilladelse. Om dit hus er berørt af lokalplan, bevaring, fredning, beskyttelseslinjer eller kirkelandskab, kan du se på kommunens kort. Her er reglerne og hvordan du søger.
+Om dit hus er berørt af lokalplan, bevaring, fredning, beskyttelseslinjer eller kirkelandskab, kan du se på kommunens kort. Her er reglerne og hvordan du søger.
+
+Kræver solceller tilladelse i Sønderborg Kommune?
+
+Sønderborg Kommune skelner mellem solceller direkte på tagfladen, som ikke kræver byggetilladelse, og anlæg på stativ, som altid kræver tilladelse.
+
+Læs reglerne
 
 ## Direkte på tagfladen: ingen byggetilladelse
 
@@ -29,10 +35,6 @@ Placerer du solcellerne eller solfangerne på **stativ**, fritstående eller på
 
 Ansøgningen skal indeholde adresse, anlæggets størrelse i m², effekt, en begrundelse for placeringen og en tegning af placeringen med angivelse af højde. Tegningen kan laves på kommunens digitale kort og sendes som pdf til byg-bolig@sonderborg.dk. (Kilde: [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
 
-8.974 af kommunens beboede huse (34 %) er bygget før 1960. Er bygningen fredet, kræver solceller tilladelse fra Kulturstyrelsen, og normalt kan det ikke lade sig gøre. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
-
-Faktatjekket 29. oktober 2026 på Sønderborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Sønderborg
 
 ### Kræver solceller byggetilladelse i Sønderborg Kommune?
@@ -47,11 +49,13 @@ Ved ukomplicerede sager forsøger kommunen at give svar inden for 2 uger. (Kilde
 
 Byg i Sønderborg Kommune (Kvik-Caféen) på 88 72 40 82. Ansøgninger kan sendes til byg-bolig@sonderborg.dk. (Kilde: [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
 
-Se også [solceller i Sønderborg](https://energitjekket.dk/solceller/soenderborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+8.974 af kommunens beboede huse (34 %) er bygget før 1960. Er bygningen fredet, kræver solceller tilladelse fra Kulturstyrelsen, og normalt kan det ikke lade sig gøre. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
+
+Faktatjekket 29. oktober 2026 på Sønderborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Sønderborg](https://energitjekket.dk/solceller/soenderborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/soenderborg/regler-og-byggetilladelse/#lead-form

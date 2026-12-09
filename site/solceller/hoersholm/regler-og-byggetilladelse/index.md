@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/hoersholm/regler-og-byggetilladelse/ · Opdateret: 2026-11-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. november 2026.
 
-I Hørsholm Kommune kræver solceller som udgangspunkt ikke byggetilladelse – men byggeretten skal være overholdt, lokalplanen kan stille krav til udseendet, og bevaringsværdige huse har egne regler. Her er hvad du skal tjekke, hvad en sag koster, og hvor lang tid den tager i øjeblikket.
+Her er hvad du skal tjekke, hvad en sag koster, og hvor lang tid den tager i øjeblikket.
+
+Kræver solceller tilladelse i Hørsholm Kommune?
+
+I Hørsholm Kommune kræver solceller som udgangspunkt ikke byggetilladelse – men byggeretten skal være overholdt, lokalplanen kan stille krav til udseendet, og bevaringsværdige huse har egne regler.
+
+Læs reglerne
 
 ## Tre betingelser for at undgå byggetilladelse
 
@@ -28,10 +34,6 @@ Kommunen har i øjeblikket forlængede sagsbehandlingstider: i gennemsnit 4–5 
 
 Kan byggeretten ikke overholdes, er der ikke tale om en dispensation, men om en helhedsvurdering efter faste kriterier, som i udgangspunktet indebærer forudgående partshøring af berørte naboer. Kommunens servicemål for dispensation og helhedsvurdering er 20 uger. (Kilde: [Hørsholm Kommune: Dispensationer og helhedsvurdering (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/dispensationer); [Hørsholm Kommune: Sagsbehandlingstider (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/sagsbehandlingstider))
 
-1.885 af de beboede parcel- og rækkehuse i Hørsholm Kommune (27 %) er bygget før 1960. På huse udpeget som bevaringsværdige i Temalokalplan 143 skal kommunen godkende ændringer af husets ydre, så spørg kommunen, før solceller kommer på et sådant tag. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Hørsholm Kommune: Bevaringsværdig eller fredet bygning (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/bevaringsvaerdig-eller-fredet-bygning))
-
-Faktatjekket 26. november 2026 på Hørsholm Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Hørsholm
 
 ### Kræver solceller byggetilladelse i Hørsholm?
@@ -42,7 +44,11 @@ Som udgangspunkt ikke, hvis byggeretten er overholdt, og anlægget følger de pr
 
 Ring til byggesagsvagten på 48 49 00 24 (mandag, tirsdag, torsdag og fredag 9–12.30, torsdag også 15–17), eller skriv til Team Plan og Byg på bom-post@horsholm.dk. (Kilde: [Hørsholm Kommune: Kontakt byggesagsvagten (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/kontakt-byggesagsvagten); [Hørsholm Kommune: Bevaringsværdig eller fredet bygning (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/bevaringsvaerdig-eller-fredet-bygning))
 
-Se også [solceller i Hørsholm](https://energitjekket.dk/solceller/hoersholm/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+1.885 af de beboede parcel- og rækkehuse i Hørsholm Kommune (27 %) er bygget før 1960. På huse udpeget som bevaringsværdige i Temalokalplan 143 skal kommunen godkende ændringer af husets ydre, så spørg kommunen, før solceller kommer på et sådant tag. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Hørsholm Kommune: Bevaringsværdig eller fredet bygning (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/bevaringsvaerdig-eller-fredet-bygning))
+
+Faktatjekket 26. november 2026 på Hørsholm Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Hørsholm](https://energitjekket.dk/solceller/hoersholm/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -51,7 +57,5 @@ Se også [solceller i Hørsholm](https://energitjekket.dk/solceller/hoersholm/),
 - [Hørsholm Kommune: Byggesagsgebyr – 920 kr. pr. time i 2026 (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/byggesagsgebyr)
 - [Hørsholm Kommune: Sagsbehandlingstider (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/sagsbehandlingstider)
 - [Hørsholm Kommune: Dispensationer og helhedsvurdering (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/dispensationer)
-- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Hørsholm Kommune: Kontakt byggesagsvagten (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/kontakt-byggesagsvagten)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hoersholm/regler-og-byggetilladelse/#lead-form
+- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)

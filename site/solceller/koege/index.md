@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/koege/ · Opdateret: 2026-10-30 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 30. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 30. oktober 2026.
 
 Solceller i Køge: Køge Kommune kræver som udgangspunkt ingen tilladelse til solceller eller solfangere på taget af et enfamiliehus. Lokalplanen og bygningsreglementet skal dog overholdes, og særlige forhold kan kræve dispensation eller landzonetilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Køge: Køge Kommune kræver som udgangspunkt ingen tilladelse til s
 
 **Hvem kan svare på spørgsmål om din adresse i Køge?**
 
-- Køge Kommune, Byggesag: 56 67 24 55 · byg@koege.dk (Kilde: [Køge Kommune: energikilder og opvarmning (solenergi, varmepumpe, naturgas, oliefyr)](https://www.koege.dk/borger/bolig-og-byggeri/energi-varme-og-miljoe/energikilder-og-opvarmning))
+- Køge Kommune, Byggesag: 56 67 24 55, byg@koege.dk (Kilde: [Køge Kommune: energikilder og opvarmning (solenergi, varmepumpe, naturgas, oliefyr)](https://www.koege.dk/borger/bolig-og-byggeri/energi-varme-og-miljoe/energikilder-og-opvarmning))
 
 Faktatjekket 30. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Køge Kommunes egne sider, før du skriver under.
 
@@ -23,7 +23,7 @@ Faktatjekket 30. oktober 2026. Regler og puljer kan ændre sig, så tjek altid K
 
 Køge Kommune har 18.564 beboede parcel- og rækkehuse, og 72 % er ejerboliger. 34 % er bygget i 1960-1979. Siden gælder også Borup (5.063 indbyggere), Bjæverskov, Ejby, Lellinge og Lille Skensved. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Køge Kommune** (indbyggere 1. januar 2026): Køge 38.840 · Borup 5.063 · Bjæverskov 3.279 · Ejby 3.148 · Vemmedrup 1.657 · Lille Skensved 1.630 · Algestrup 952 · Lellinge 769. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Køge Kommune** (indbyggere 1. januar 2026): Køge 38.840, Borup 5.063, Bjæverskov 3.279, Ejby 3.148, Vemmedrup 1.657, Lille Skensved 1.630, Algestrup 952, Lellinge 769. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Køge, og skal solceller på foreningens tag? Se også [ejendomsadministration i Køge](https://administratortjekket.dk/ejendomsadministration/koege/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Kun i mindre grad. Der kan ikke dispenseres fra lokalplanens principper. Du søg
 - [PVGIS 5.3-beregning for Køge (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.458&lon=12.1821&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/koege/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/thisted/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 23. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
 Varmepumpe i Thisted og Thy: seks ud af ti huse har fjernvarme, men 1.477 huse har stadig oliefyr, og fjernvarmeplanerne for fem landsbyer i Midtthy er trukket tilbage, fordi mange har valgt varmepumpe. Her er tallene, priserne og planerne – så du kan se, om varmepumpen er det rigtige valg for dit hus.
 
@@ -15,7 +15,7 @@ Varmepumpe i Thisted og Thy: seks ud af ti huse har fjernvarme, men 1.477 huse h
 
 **Hvem kan svare på spørgsmål om din adresse i Thisted?**
 
-- Thisted Varmeforsyning: 97 92 66 66 · post@t-vf.dk (Kilde: [Thisted Varmeforsyning: varsling af prisstigning 2026 (læst 23/11 2026)](https://thisted-varmeforsyning.dk/nyheder/varsling-af-prisstigning-2026))
+- Thisted Varmeforsyning: 97 92 66 66, post@t-vf.dk (Kilde: [Thisted Varmeforsyning: varsling af prisstigning 2026 (læst 23/11 2026)](https://thisted-varmeforsyning.dk/nyheder/varsling-af-prisstigning-2026))
 
 Faktatjekket 23. november 2026. Regler og puljer kan ændre sig, så tjek altid Thisted Kommunes egne sider, før du skriver under.
 
@@ -89,5 +89,3 @@ Sammenlign med [de andre værker omkring Thisted](https://energitjekket.dk/varme
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/thisted/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/jordvarme-pris/ · Opdateret: 2026-11-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. november 2026.
 
 Jordvarme er den dyreste varmepumpe at etablere, fordi der skal graves jordslanger ned eller bores. Til gengæld har den den laveste driftsudgift. Her er prisspændene fra to kilder, hvad grunden skal kunne, og hvilken tilladelse du skal have fra kommunen.
 
@@ -64,8 +64,6 @@ Jordslangerne skal efterses efter første driftsår. Har varmepumpen mere end 1 
 
 Varmepumpepuljen giver 27.000 kr. til jordvarme, det samme som til luft til vand, hvis du skifter olie, gas, elvarme eller biokedel ud i en helårsbolig uden for fjernvarme. Puljen lukker senest 30. november 2026 eller når pengene er brugt. Du kan ikke få håndværkerfradrag for samme varmepumpe, når du får tilskud. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
 
-Faktatjekket 5. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Har I et priseksempel på jordvarme?
@@ -88,6 +86,8 @@ Ja. Kommunen skal give tilladelse, men ikke-industrielle terrænnære anlæg ude
 
 SparEnergi skriver mindst 300 m² ubebygget grund, medmindre du vælger vertikal jordvarme med boringer. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge))
 
+Faktatjekket 5. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
@@ -96,5 +96,3 @@ SparEnergi skriver mindst 300 m² ubebygget grund, medmindre du vælger vertikal
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
 - [Miljøstyrelsen: jordvarmeanlæg (tilladelse og anmeldelse)](https://mst.dk/erhverv/groen-produktion-og-affald/industri/regulering-af-saerlige-brancher-og-aktiviteter/jordvarmeanlaeg)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/jordvarme-pris/#lead-form

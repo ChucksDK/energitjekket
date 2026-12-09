@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/taastrup/ · Opdateret: 2026-11-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. november 2026.
 
 Varmepumpe i Taastrup: i hele Høje-Taastrup Kommune har 76 % af parcel- og rækkehusene fjernvarme, mens 10 % stadig fyrer med naturgas. Tallene er kommunetal; indbyggertallet 38.328 og solindstrålingen gælder selve Taastrup. Her er status for nettet og priserne i 2026.
 
@@ -46,7 +46,7 @@ Indbyggertallet og PVGIS-koordinaterne gælder selve Taastrup, mens opvarmnings-
 
 **Hvem kan svare på spørgsmål om din adresse i Taastrup?**
 
-- Høje Taastrup Fjernvarme: 43 55 30 10 · htf@htf.dk (Kilde: [Høje Taastrup Fjernvarme: Gældende priser (læst 29/11 2026)](https://htf.dk/kunde/gaeldende-takster/))
+- Høje Taastrup Fjernvarme: 43 55 30 10, htf@htf.dk (Kilde: [Høje Taastrup Fjernvarme: Gældende priser (læst 29/11 2026)](https://htf.dk/kunde/gaeldende-takster/))
 
 Faktatjekket 29. november 2026. Regler og puljer kan ændre sig, så tjek altid Høje-Taastrup Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Nej. 76,2 % af de beboede parcel- og rækkehuse med fjernvarme er et kommunetal 
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Høje Taastrup Fjernvarme: Prisblad 2026 (PDF, læst 29/11 2026)](https://htf.dk/wp-content/uploads/2025/12/Prisblad-2026.pdf)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/taastrup/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/faaborg/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
 
 Solceller i Faaborg: på den eksisterende tagkonstruktion af et parcelhus, dobbelthus, rækkehus eller sommerhus kræver solceller ikke byggetilladelse i Faaborg-Midtfyn Kommune, så længe byggeretten overholdes. Lokalplaner, servitutter og strandbeskyttelseslinjen kan dog stille krav. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Faaborg: på den eksisterende tagkonstruktion af et parcelhus, dobbe
 
 42 % af de 21.725 beboede parcel- og rækkehuse i Faaborg-Midtfyn Kommune er bygget før 1960, den sekstendestørste andel af de treogfirs byer. Kommunens største by er Ringe med 6.852 indbyggere, tæt fulgt af Faaborg med 6.822. Siden gælder også Årslev, Nørre Lyndelse, Ryslinge og Kværndrup. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Faaborg-Midtfyn Kommune: el og varme (solenergianlæg, varmepumper, fjernvarmeselskaber)](https://www.fmk.dk/borger/natur-og-miljoe/energi-og-miljoe/el-og-varme/))
 
-**Største byer i Faaborg-Midtfyn Kommune** (indbyggere 1. januar 2026): Ringe 6.852 · Faaborg 6.822 · Årslev 4.427 · Nørre Lyndelse 2.340 · Ryslinge 2.009 · Kværndrup 1.673 · Nørre Broby 1.442 · Gislev 1.245. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Faaborg-Midtfyn Kommune** (indbyggere 1. januar 2026): Ringe 6.852, Faaborg 6.822, Årslev 4.427, Nørre Lyndelse 2.340, Ryslinge 2.009, Kværndrup 1.673, Nørre Broby 1.442, Gislev 1.245. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Faaborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Faaborg](https://administratortjekket.dk/ejendomsadministration/faaborg-midtfyn/) på Administratortjekket.
 
@@ -23,7 +23,7 @@ Bor du i en ejer- eller andelsboligforening i Faaborg, og skal solceller på for
 
 **Hvem kan svare på spørgsmål om din adresse i Faaborg?**
 
-- Faaborg-Midtfyn Kommune, BYG: 72 53 21 04 · byg@fmk.dk (Kilde: [Faaborg-Midtfyn Kommune: tilladelse til erhvervsbyggeri (kontakt BYG)](https://www.fmk.dk/erhverv/byggeri-og-erhvervsgrunde/tilladelse-til-erhvervsbyggeri/))
+- Faaborg-Midtfyn Kommune, BYG: 72 53 21 04, byg@fmk.dk (Kilde: [Faaborg-Midtfyn Kommune: tilladelse til erhvervsbyggeri (kontakt BYG)](https://www.fmk.dk/erhverv/byggeri-og-erhvervsgrunde/tilladelse-til-erhvervsbyggeri/))
 
 Faktatjekket 31. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Faaborg-Midtfyn Kommunes egne sider, før du skriver under.
 
@@ -96,5 +96,3 @@ Bl.a. hvis lokalplanen er bevarende, skal sikre et ensartet udtryk, eller kræve
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/faaborg/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/thisted/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 23. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
 Fjernvarmen i Thisted blev 27,4 % dyrere for et standardhus fra januar 2025 til januar 2026, men ligger stadig under landsgennemsnittet. I resten af Thy spænder priserne fra 13.270 kr. i Hanstholm til over 20.000 kr. i Vorupør og Vesløs. Her er status, priserne og regnestykket mod en varmepumpe.
 
@@ -13,7 +13,9 @@ Fjernvarmen i Thisted blev 27,4 % dyrere for et standardhus fra januar 2025 til 
 
 ## Fjernvarmepriser i og omkring Thisted
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Hanstholm Varmeværk | 7730 | 13.270 kr. | 450 kr. | +3.884 kr. |
 | Ræhr Fjernvarme | 7730 | 13.925 kr. | 500 kr. | +4.539 kr. |
@@ -25,42 +27,24 @@ Fjernvarmen i Thisted blev 27,4 % dyrere for et standardhus fra januar 2025 til 
 | Bedsted Fjernvarme | 7755 | 19.840 kr. | 837 kr. | +10.454 kr. |
 | Vorupør Kraftvarmeværk | 7700 | 20.665 kr. | 700 kr. | +11.279 kr. |
 | Vesløs Fjernvarme | 7742 | 20.872 kr. | 725 kr. | +11.486 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
-
 ## Status for fjernvarmen i Thisted
 
-- **Thisted Varmeforsyning 2026:** forbrugspris 656,25 kr. pr. MWh (tidligere 570 kr.), abonnement 750 kr. om året og effektbidrag 20 kr. pr. m² om året – ca. 96 kr. mere om måneden for et standardhus på 125 m². (Kilde: [Thisted Varmeforsyning: varsling af prisstigning 2026 (læst 23/11 2026)](https://thisted-varmeforsyning.dk/nyheder/varsling-af-prisstigning-2026))
-- **Midtthy:** fjernvarmeprojektet for Vilsund, Sundby, Koldby, Hørdum og Hundborg fra Snedsted er trukket tilbage på grund af manglende interesse. (Kilde: [KunThy: Fjernvarme-planer i Midtthy stilles i bero (13/10 2026)](https://kunmedierne.dk/thy/fjernvarme-planer-i-midtthy-stilles-i-bero-varmepumperne-har-holdt-deres-indtog/))
-- **Vestervig:** økonomiudvalget anbefaler en lokalplan for varmepumper, energioptagere og en ekstra akkumuleringstank; kommunalbestyrelsen beslutter 24. november 2026. (Kilde: [Dagbladet Thisted: Varmepumper og ny tank ved Vestervig Fjernvarme (20/11 2026)](https://dagbladetthisted.dk/article/varmepumper-og-ny-tank-ved-vestervig-fjernvarme---okonomiudvalget-anbefaler-kommunalbestyrelsen-har-sidste-ord-62959))
-- **Varmeplan:** udrulningen af fjernvarme til nye områder er beskrevet i Thisted Kommunes Varmeplan 2022. Spørgsmål om tilslutning skal stilles til det nærmeste værk. (Kilde: [Thisted Kommune: miljøvenlig varmeforsyning – fjernvarme, jordvarme og varmepumper (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/min-bolig/miljoevenlig-varmeforsyning))
+- Thisted Varmeforsyning 2026:Forbrugspris 656,25 kr. pr. MWh (tidligere 570 kr.), abonnement 750 kr. om året og effektbidrag 20 kr. pr. m² om året – ca. 96 kr. mere om måneden for et standardhus på 125 m². (Kilde: [Thisted Varmeforsyning: varsling af prisstigning 2026 (læst 23/11 2026)](https://thisted-varmeforsyning.dk/nyheder/varsling-af-prisstigning-2026))
+- Midtthy:Fjernvarmeprojektet for Vilsund, Sundby, Koldby, Hørdum og Hundborg fra Snedsted er trukket tilbage på grund af manglende interesse. (Kilde: [KunThy: Fjernvarme-planer i Midtthy stilles i bero (13/10 2026)](https://kunmedierne.dk/thy/fjernvarme-planer-i-midtthy-stilles-i-bero-varmepumperne-har-holdt-deres-indtog/))
+- Vestervig:Økonomiudvalget anbefaler en lokalplan for varmepumper, energioptagere og en ekstra akkumuleringstank; kommunalbestyrelsen beslutter 24. november 2026. (Kilde: [Dagbladet Thisted: Varmepumper og ny tank ved Vestervig Fjernvarme (20/11 2026)](https://dagbladetthisted.dk/article/varmepumper-og-ny-tank-ved-vestervig-fjernvarme---okonomiudvalget-anbefaler-kommunalbestyrelsen-har-sidste-ord-62959))
+- Varmeplan:Udrulningen af fjernvarme til nye områder er beskrevet i Thisted Kommunes Varmeplan 2022. Spørgsmål om tilslutning skal stilles til det nærmeste værk. (Kilde: [Thisted Kommune: miljøvenlig varmeforsyning – fjernvarme, jordvarme og varmepumper (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/min-bolig/miljoevenlig-varmeforsyning))
 
-**Spørgsmål om din adresse:** Thisted Varmeforsyning: 97 92 66 66 · post@t-vf.dk (Kilde: [Thisted Varmeforsyning: varsling af prisstigning 2026 (læst 23/11 2026)](https://thisted-varmeforsyning.dk/nyheder/varsling-af-prisstigning-2026))
+**Spørgsmål om din adresse:** Thisted Varmeforsyning: 97 92 66 66, post@t-vf.dk (Kilde: [Thisted Varmeforsyning: varsling af prisstigning 2026 (læst 23/11 2026)](https://thisted-varmeforsyning.dk/nyheder/varsling-af-prisstigning-2026))
 
 ## Fjernvarme eller varmepumpe i Thisted: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Hanstholm Varmeværk | 13.270 kr. |
-| Fjernvarme: Ræhr Fjernvarme | 13.925 kr. |
-| Fjernvarme: Vestervig Fjernvarme | 15.129 kr. |
-| Fjernvarme: Thisted Varmeforsyning | 15.228 kr. |
-| Fjernvarme: Frøstrup Fjernvarmeværk | 15.864 kr. |
-| Fjernvarme: Hurup Fjernvarme | 16.950 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Snedsted Varmeværk | 19.706 kr. |
-| Fjernvarme: Bedsted Fjernvarme | 19.840 kr. |
-| Fjernvarme: Vorupør Kraftvarmeværk | 20.665 kr. |
-| Fjernvarme: Vesløs Fjernvarme | 20.872 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Thisted Varmeforsyning er nr. 94 af 374 værker i Forsyningstilsynets statistik regnet fra det billigste og ca. 1.700 kr. under landsgennemsnittet for et standardhus, og Hanstholm Varmeværk er nr. 36. Snedsted (nr. 271), Bedsted (nr. 277) og Vorupør (nr. 297) ligger derimod 2.700-3.700 kr. over. Har du fjernvarme i Thisted eller Hanstholm, er der sjældent penge i at skifte. Bor du i en af landsbyerne i Midtthy, hvor fjernvarmen ikke kommer, er en luft til vand-varmepumpe det oplagte alternativ til olie- og gasfyret.
+**Vores vurdering (egen læsning af tallene):** Thisted Varmeforsyning er nr. 94 af 374 værker i Forsyningstilsynets statistik regnet fra det billigste og ca. 1.700 kr. under landsgennemsnittet for et standardhus, og Hanstholm Varmeværk er nr. 36. Snedsted (nr. 271), Bedsted (nr. 277) og Vorupør (nr. 297) ligger derimod 2.700-3.700 kr. over. Har du fjernvarme i Thisted eller Hanstholm, er der sjældent penge i at skifte. Bor du i en af landsbyerne i Midtthy, hvor fjernvarmen ikke kommer, er en luft til vand-varmepumpe det oplagte alternativ til olie- og gasfyret.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -87,14 +71,12 @@ Uden for fjernvarmen? Se [varmepumpe i Thisted](https://energitjekket.dk/varmepu
 ## Kilder på siden
 
 - [Thisted Varmeforsyning: produktion – anlæg og adresser (læst 23/11 2026)](https://www.thisted-varmeforsyning.dk/profil/produktion/)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Thisted Varmeforsyning: varsling af prisstigning 2026 (læst 23/11 2026)](https://thisted-varmeforsyning.dk/nyheder/varsling-af-prisstigning-2026)
 - [KunThy: Fjernvarme-planer i Midtthy stilles i bero (13/10 2026)](https://kunmedierne.dk/thy/fjernvarme-planer-i-midtthy-stilles-i-bero-varmepumperne-har-holdt-deres-indtog/)
 - [Dagbladet Thisted: Varmepumper og ny tank ved Vestervig Fjernvarme (20/11 2026)](https://dagbladetthisted.dk/article/varmepumper-og-ny-tank-ved-vestervig-fjernvarme---okonomiudvalget-anbefaler-kommunalbestyrelsen-har-sidste-ord-62959)
 - [Thisted Kommune: miljøvenlig varmeforsyning – fjernvarme, jordvarme og varmepumper (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/min-bolig/miljoevenlig-varmeforsyning)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/thisted/fjernvarme-eller-varmepumpe/#lead-form

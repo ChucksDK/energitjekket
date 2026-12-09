@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/kan-det-betale-sig/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Svaret afhænger mest af, hvor meget af strømmen du selv bruger. Strøm, du bruger selv, er værd omtrent dobbelt så meget som strøm, du sælger. Her er regnestykket med kilder, hvad elafgiften betyder i 2026-2028, og hvordan du selv kan regne på dit hus.
 
@@ -48,8 +48,6 @@ Brug vores [solcelleberegner](https://energitjekket.dk/beregner/#solceller), hvo
 
 Bor du i Horsens eller Kolding Kommune, giver kommunen gratis adgang til et uvildigt beregningsværktøj (SolarSim). Se [Horsens](https://energitjekket.dk/solceller/horsens/) og [Kolding](https://energitjekket.dk/solceller/kolding/). (Kilde: [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller); [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere))
 
-Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvor lang er tilbagebetalingstiden på solceller?
@@ -68,6 +66,8 @@ Først når du sælger for mere end 7.000 kr. om året pr. ejer. (Kilde: [SparEn
 
 Ifølge Energisparer.dk er tilbagebetalingen omtrent den samme med og uden batteri, men batteriet holder typisk 10-15 år. Se vores side om solceller med batteri. (Kilde: [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/))
 
+Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
@@ -76,5 +76,3 @@ Ifølge Energisparer.dk er tilbagebetalingen omtrent den samme med og uden batte
 - [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf)
 - [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller)
 - [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/kan-det-betale-sig/#lead-form

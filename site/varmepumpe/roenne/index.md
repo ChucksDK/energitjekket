@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/roenne/ · Opdateret: 2026-11-20 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 20. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 20. november 2026.
 
 Varmepumpe i Rønne og på Bornholm: næsten ingen huse har naturgas, men næsten hvert ottende hus har stadig elvarme, og fjernvarmen hos Bornholms Varme er blandt de dyreste i landet. Her er tallene, fjernvarmepriserne og reglerne for jordvarme – så du kan se, om varmepumpen er det rigtige valg for dit hus.
 
@@ -34,7 +34,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (17.099 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Rønne?**
 
-- Rønne Varme A/S (RVV): 56 91 04 04 · rvv@rvv.dk (Kilde: [Rønne Varme A/S: varmepriser 1/1-31/12 2026 (læst 20/11 2026)](https://rvv.dk/fjernvarme/varmepriser/))
+- Rønne Varme A/S (RVV): 56 91 04 04, rvv@rvv.dk (Kilde: [Rønne Varme A/S: varmepriser 1/1-31/12 2026 (læst 20/11 2026)](https://rvv.dk/fjernvarme/varmepriser/))
 
 Faktatjekket 20. november 2026. Regler og puljer kan ændre sig, så tjek altid Bornholms Regionskommunes egne sider, før du skriver under.
 
@@ -89,5 +89,3 @@ Sammenlign med [de andre værker omkring Rønne](https://energitjekket.dk/varmep
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/roenne/#lead-form

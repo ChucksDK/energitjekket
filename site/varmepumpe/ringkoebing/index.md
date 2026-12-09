@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/ringkoebing/ · Opdateret: 2026-11-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. november 2026.
 
 Luft til vand-varmepumpe i Ringkøbing: tre ud af fem huse i Ringkøbing-Skjern Kommune har fjernvarme, og flere af værkerne her er blandt landets billigste. Uden for byerne har mange stadig oliefyr, og kommunens strategiske varmeplan peger i store dele af landområderne på individuelle løsninger. Her er status, priserne og tilskudsreglerne.
 
@@ -82,5 +82,3 @@ Projektet krævede, at mindst 75 % af borgerne gav bindende tilsagn om tilslutni
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/ringkoebing/#lead-form

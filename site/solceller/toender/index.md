@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/toender/ · Opdateret: 2026-11-19 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 19. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 19. november 2026.
 
 Solceller i Tønder: på taget eller facaden af et enfamiliehus, rækkehus eller sommerhus kræver solceller som udgangspunkt ikke byggetilladelse i Tønder Kommune – medmindre byggeretten overskrides, huset er fredet eller bevaringsværdigt, eller en lokalplan eller servitut siger andet. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Tønder: på taget eller facaden af et enfamiliehus, rækkehus eller
 
 Tønder Kommune har 14.680 beboede parcel- og rækkehuse, og kun 6,6 % er bygget i 2000 eller senere – den femtelaveste andel af de treogfirs byer. 43 % er fra før 1960. Tønder har 7.481 indbyggere, Løgumkloster 3.458, Toftlund 3.252 og Skærbæk 3.217. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Tønder Kommune** (indbyggere 1. januar 2026): Tønder 7.481 · Løgumkloster 3.458 · Toftlund 3.252 · Skærbæk 3.217 · Bredebro 1.428 · Agerskov 1.159 · Højer 1.034 · Møgeltønder 732. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Tønder Kommune** (indbyggere 1. januar 2026): Tønder 7.481, Løgumkloster 3.458, Toftlund 3.252, Skærbæk 3.217, Bredebro 1.428, Agerskov 1.159, Højer 1.034, Møgeltønder 732. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Tønder, og skal solceller på foreningens tag? Se også [ejendomsadministration i Tønder](https://administratortjekket.dk/ejendomsadministration/toender/) på Administratortjekket.
 
@@ -81,7 +81,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Tønder?**
 
-- Tønder Kommune, Byggeri: 74 92 92 92 · toender@toender.dk (Kilde: [Tønder Kommune: byggetilladelse og byggesagsgebyr (opdateret 15/9 2026, læst 19/11 2026)](https://www.toender.dk/service-og-selvbetjening/bolig-byggeri-og-affald/byggeri/byggetilladelse/))
+- Tønder Kommune, Byggeri: 74 92 92 92, toender@toender.dk (Kilde: [Tønder Kommune: byggetilladelse og byggesagsgebyr (opdateret 15/9 2026, læst 19/11 2026)](https://www.toender.dk/service-og-selvbetjening/bolig-byggeri-og-affald/byggeri/byggetilladelse/))
 
 Faktatjekket 19. november 2026. Regler og puljer kan ændre sig, så tjek altid Tønder Kommunes egne sider, før du skriver under.
 
@@ -98,5 +98,3 @@ Faktatjekket 19. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 - [Tønder Kommune: byggetilladelse og byggesagsgebyr (opdateret 15/9 2026, læst 19/11 2026)](https://www.toender.dk/service-og-selvbetjening/bolig-byggeri-og-affald/byggeri/byggetilladelse/)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/toender/#lead-form

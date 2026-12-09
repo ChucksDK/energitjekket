@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/randers/regler-og-byggetilladelse/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
-Randers Kommune skriver, at solceller stort set altid kræver byggetilladelse. I praksis er de fleste anlæg på parcelhuse undtaget, men kun hvis du kender de præcise grænser. Her er de.
+I praksis er de fleste anlæg på parcelhuse undtaget, men kun hvis du kender de præcise grænser. Her er de.
+
+Kræver solceller tilladelse i Randers Kommune?
+
+Randers Kommune skriver, at solceller stort set altid kræver byggetilladelse.
+
+Læs reglerne
 
 ## Hvornår kræver solceller byggetilladelse i Randers?
 
@@ -31,10 +37,6 @@ Kan du ikke overholde lokalplanen, skal du søge dispensation. Det tager længer
 - Nær beskyttet natur kan det kræve dispensation. Spørgsmål sendes til naturbeskyttelse@randers.dk. I fredskov afgør Styrelsen for Grøn Arealomlægning og Vandmiljø sagen. (Kilde: [Randers Kommune: solceller og solfangere (opdateret 29/9 2026)](https://www.randers.dk/borger/bolig/byggeri/foer-du-bygger/hvad-skal-du-i-gang-med/solceller-og-solfangere/))
 - Randers Kommune har telefon 89 15 15 15, Laksetorvet 1. (Kilde: [Randers Kommune: solceller og solfangere (opdateret 29/9 2026)](https://www.randers.dk/borger/bolig/byggeri/foer-du-bygger/hvad-skal-du-i-gang-med/solceller-og-solfangere/))
 
-31 % af husene i Randers Kommune er bygget før 1960. Bor du i et ældre kvarter, så slå adressen op i kommunens lokalplaner. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
-
-Faktatjekket 23. oktober 2026 på Randers Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Randers
 
 ### Kræver solceller byggetilladelse i Randers?
@@ -49,11 +51,13 @@ Nej. Randers Kommune tillader ikke solceller på fredede bygninger. Ved bevaring
 
 En kort beskrivelse af størrelse, effekt og antal celler, en tegning af placeringen og en fuldmagt, hvis du ikke selv ejer huset. (Kilde: [Randers Kommune: solceller og solfangere (opdateret 29/9 2026)](https://www.randers.dk/borger/bolig/byggeri/foer-du-bygger/hvad-skal-du-i-gang-med/solceller-og-solfangere/))
 
-Se også [solceller i Randers](https://energitjekket.dk/solceller/randers/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+31 % af husene i Randers Kommune er bygget før 1960. Bor du i et ældre kvarter, så slå adressen op i kommunens lokalplaner. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+
+Faktatjekket 23. oktober 2026 på Randers Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Randers](https://energitjekket.dk/solceller/randers/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Randers Kommune: solceller og solfangere (opdateret 29/9 2026)](https://www.randers.dk/borger/bolig/byggeri/foer-du-bygger/hvad-skal-du-i-gang-med/solceller-og-solfangere/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/randers/regler-og-byggetilladelse/#lead-form

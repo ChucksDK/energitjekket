@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/nykoebing-falster/ · Opdateret: 2026-11-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. november 2026.
 
 Luft til vand-varmepumpe i Nykøbing Falster: Danmarks Statistik registrerer ingen huse med naturgas i Guldborgsund Kommune, men mange med oliefyr og elvarme. Kommunens forslag til Varmeplan 2025 vil udfase oliefyrene og anbefaler grønne individuelle løsninger, hvor fjernvarme ikke kan nå ud. Her er status, priserne og tilskudsreglerne.
 
@@ -55,7 +55,7 @@ Har du oliefyr eller elvarme i en landsby uden fjernvarme, så hør først, om d
 
 **Hvem kan svare på spørgsmål om din adresse i Nykøbing Falster?**
 
-- Guldborgsund Forsyning (Guldborgsund Varme): 72 44 12 12 · forbrug@guldborgsundforsyning.dk (Kilde: [Guldborgsund Forsyning: varme (forsyningsområde og kontakt)](https://www.guldborgsundforsyning.dk/varme/))
+- Guldborgsund Forsyning (Guldborgsund Varme): 72 44 12 12, forbrug@guldborgsundforsyning.dk (Kilde: [Guldborgsund Forsyning: varme (forsyningsområde og kontakt)](https://www.guldborgsundforsyning.dk/varme/))
 
 Faktatjekket 3. november 2026. Regler og puljer kan ændre sig, så tjek altid Guldborgsund Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Danmarks Statistik registrerer 2.403 beboede parcel- og rækkehuse med elvarme o
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Guldborgsund Kommune: høring om forslag til Varmeplan 2025 (frist 26/3 2026)](https://www.guldborgsund.dk/hoeringer/2026/hoering-forslag-til-varmeplan-2025)
 - [Guldborgsund Forsyning: varme (forsyningsområde og kontakt)](https://www.guldborgsundforsyning.dk/varme/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/nykoebing-falster/#lead-form

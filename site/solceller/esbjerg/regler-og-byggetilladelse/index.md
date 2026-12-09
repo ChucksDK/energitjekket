@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/esbjerg/regler-og-byggetilladelse/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
-Esbjerg Kommune har nogle af de mest konkrete regler i landet for, hvordan et solcelleanlæg skal se ud på taget. De står i kommuneplanens retningslinjer for vedvarende energi. Her er de oversat til almindeligt dansk.
+De står i kommuneplanens retningslinjer for vedvarende energi. Her er de oversat til almindeligt dansk.
+
+Kræver solceller tilladelse i Esbjerg Kommune?
+
+Esbjerg Kommune har nogle af de mest konkrete regler i landet for, hvordan et solcelleanlæg skal se ud på taget.
+
+Læs reglerne
 
 ## Sådan skal anlægget se ud på taget
 
@@ -27,10 +33,6 @@ Kommunen kræver antirefleksbehandling, hvor der er risiko for genskin for naboe
 
 Små anlæg på terræn under 1 ha kræver ofte landzonetilladelse, mens anlæg over 1 ha kræver lokalplan. Esbjerg Kommune foretrækker generelt, at anlæg placeres på tage frem for på jorden. Kommunens eneste kollektive solvarmeanlæg ligger ved Gørding Varmeværk. (Kilde: [Esbjerg Kommune: kommuneplan, vedvarende energi (VE 11-12)](https://kommuneplan.esbjerg.dk/hovedstruktur/sektorer/vedvarende-energi-ve/))
 
-Esbjerg Kommune har 14.242 huse fra 1960-1979, 39 % af alle beboede parcel- og rækkehuse. Ifølge Bolius har mange parcelhuse fra 1960'erne og 1970'erne asbestholdige bølgeplade- eller kunstskifertage, så få taget vurderet, før panelerne skrues fast. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
-
-Faktatjekket 23. oktober 2026 på Esbjerg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Esbjerg
 
 ### Hvor meget af taget skal holdes fri for solceller i Esbjerg?
@@ -45,12 +47,14 @@ Er huset SAVE 1-3 i et udpeget kulturmiljø, eller er der en bevarende lokalplan
 
 Teknik & Miljø på 76 16 16 16, Torvegade 74. Åbent mandag-onsdag kl. 10-15, torsdag kl. 10-17 og fredag kl. 10-12.30. (Kilde: [Esbjerg Kommune: kommuneplan, vedvarende energi (VE 11-12)](https://kommuneplan.esbjerg.dk/hovedstruktur/sektorer/vedvarende-energi-ve/))
 
-Se også [solceller i Esbjerg](https://energitjekket.dk/solceller/esbjerg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+Esbjerg Kommune har 14.242 huse fra 1960-1979, 39 % af alle beboede parcel- og rækkehuse. Ifølge Bolius har mange parcelhuse fra 1960'erne og 1970'erne asbestholdige bølgeplade- eller kunstskifertage, så få taget vurderet, før panelerne skrues fast. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+
+Faktatjekket 23. oktober 2026 på Esbjerg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Esbjerg](https://energitjekket.dk/solceller/esbjerg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Esbjerg Kommune: kommuneplan, vedvarende energi (VE 11-12)](https://kommuneplan.esbjerg.dk/hovedstruktur/sektorer/vedvarende-energi-ve/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/esbjerg/regler-og-byggetilladelse/#lead-form

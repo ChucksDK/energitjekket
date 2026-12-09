@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/ · Opdateret: 2026-12-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. december 2026.
 
-Vallensbæk Kommune nævner kun fritstående solceller som tilladelsespligtige og beder dig tjekke lokalplan, deklaration og grundejerforening for krav til hældning og blankhed. I Vallensbæk Landsby gælder en lokalplan, der forbyder blanke tagmaterialer. Her er reglerne, gebyret og hvem du kontakter.
+I Vallensbæk Landsby gælder en lokalplan, der forbyder blanke tagmaterialer. Her er reglerne, gebyret og hvem du kontakter.
+
+Kræver solceller tilladelse i Vallensbæk Kommune?
+
+Vallensbæk Kommune nævner kun fritstående solceller som tilladelsespligtige og beder dig tjekke lokalplan, deklaration og grundejerforening for krav til hældning og blankhed.
+
+Læs reglerne
 
 ## Hvornår skal du søge?
 
@@ -24,10 +30,6 @@ Byggesagsgebyret er 808 kr. i timen i 2026, mod 781 kr. i 2025. For en ansøgnin
 
 Du søger om byggetilladelse via Byg og Miljø, og en ansøgning om dispensation sendes til kommunen på cet@vallensbaek.dk. Rådhuset ligger på Vallensbæk Stationstorv 100, 2665 Vallensbæk Strand, telefon 47 97 40 00. (Kilde: [Vallensbæk Kommune: Byggeri og byggetilladelser – gebyr og sagsbehandlingstid (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/byggeri-og-byggetilladelser); [Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme))
 
-2.482 af de beboede parcel- og rækkehuse i Vallensbæk Kommune (66 %) er fra 1960-79. Kommunen beder dig tjekke lokalplan, deklaration og grundejerforeningens retningslinjer for tagets hældning og blankhed, og i Vallensbæk Landsby forbyder lokalplan nr. 73 blanke tagmaterialer. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Vallensbæk Kommune: Solceller og solfanger (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/varme/solceller-og-solfanger); [Sagsvagt: Dispensation til solcelleanlæg i Vallensbæk Landsby, Klima-, Teknik- og Miljøudvalget 15/9 2026 (læst 5/12 2026)](https://sagsvagt.dk/sag/vallensbaek-2026-09-15-klima-teknik-og-miljoeudvalget-6.html))
-
-Faktatjekket 5. december 2026 på Vallensbæk Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Vallensbæk
 
 ### Må jeg sætte solceller på taget i Vallensbæk uden at søge?
@@ -38,7 +40,11 @@ Kommunens side kræver kun byggetilladelse til fritstående anlæg, men du skal 
 
 Højst 4 uger fra kommunen har modtaget alt materiale. Sager med dispensation tager længere tid. (Kilde: [Vallensbæk Kommune: Byggeri og byggetilladelser – gebyr og sagsbehandlingstid (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/byggeri-og-byggetilladelser))
 
-Se også [solceller i Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+2.482 af de beboede parcel- og rækkehuse i Vallensbæk Kommune (66 %) er fra 1960-79. Kommunen beder dig tjekke lokalplan, deklaration og grundejerforeningens retningslinjer for tagets hældning og blankhed, og i Vallensbæk Landsby forbyder lokalplan nr. 73 blanke tagmaterialer. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Vallensbæk Kommune: Solceller og solfanger (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/varme/solceller-og-solfanger); [Sagsvagt: Dispensation til solcelleanlæg i Vallensbæk Landsby, Klima-, Teknik- og Miljøudvalget 15/9 2026 (læst 5/12 2026)](https://sagsvagt.dk/sag/vallensbaek-2026-09-15-klima-teknik-og-miljoeudvalget-6.html))
+
+Faktatjekket 5. december 2026 på Vallensbæk Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Vallensbæk](https://energitjekket.dk/solceller/vallensbaek/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -47,5 +53,3 @@ Se også [solceller i Vallensbæk](https://energitjekket.dk/solceller/vallensbae
 - [Sagsvagt: Dispensation til solcelleanlæg i Vallensbæk Landsby, Klima-, Teknik- og Miljøudvalget 15/9 2026 (læst 5/12 2026)](https://sagsvagt.dk/sag/vallensbaek-2026-09-15-klima-teknik-og-miljoeudvalget-6.html)
 - [Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/vallensbaek/regler-og-byggetilladelse/#lead-form

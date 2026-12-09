@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/med-batteri/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Et batteri gemmer dagens solstrøm til aftenen. Det hæver din selvforsyning markant, men det koster mange penge og holder kortere end panelerne. Her er tallene for 2026, og hvornår et batteri giver mening.
 
@@ -39,8 +39,6 @@ I to af vores byer kan du få en gratis, uvildig beregning med SolarSim: **Horse
 
 Punkterne uden kildehenvisning er vores egne anbefalinger til, hvordan tilbud kan sammenlignes.
 
-Faktatjekket 23. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Kan det betale sig at købe solceller med batteri?
@@ -59,11 +57,11 @@ Vi har ikke fundet en kilde med netop 5 kWp. Energisparer.dk angiver ca. 50.000-
 
 Vi rangerer ikke mærker. Sammenlign kapacitet, garanti, inverter og forventet effekt på dit eget forbrug, og bed flere installatører om tilbud på samme grundlag.
 
+Faktatjekket 23. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
 - [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller)
 - [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/med-batteri/#lead-form

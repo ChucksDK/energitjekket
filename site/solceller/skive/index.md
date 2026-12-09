@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/skive/ · Opdateret: 2026-11-12 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 12. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 12. november 2026.
 
 Solceller i Skive: på enfamiliehuse, sommerhuse, udhuse, carporte og garager kræver et anlæg på taget ikke byggetilladelse, så længe byggeretten er overholdt, og anlægget ikke ændrer bygningens højde- og afstandsforhold. Anlægget skal altid registreres i BBR. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -81,7 +81,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Skive Kommune har 16.402 beboede parcel- og rækkehuse, og 74 % bebos af ejeren, mod 73 % på landsplan. Kun 10 % er bygget i 2000 eller senere, mod 17 % i hele landet. Skive by har 20.092 indbyggere, Højslev Stationsby 2.791, Glyngøre 1.344, Roslev 1.285 og Balling 1.166. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Skive Kommune** (indbyggere 1. januar 2026): Skive 20.092 · Højslev Stationsby 2.791 · Glyngøre 1.344 · Roslev 1.285 · Balling 1.166 · Jebjerg 1.056 · Rødding 885 · Durup 884. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Skive Kommune** (indbyggere 1. januar 2026): Skive 20.092, Højslev Stationsby 2.791, Glyngøre 1.344, Roslev 1.285, Balling 1.166, Jebjerg 1.056, Rødding 885, Durup 884. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Skive, og skal solceller på foreningens tag? Se også [ejendomsadministration i Skive](https://administratortjekket.dk/ejendomsadministration/skive/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Bor du i en ejer- eller andelsboligforening i Skive, og skal solceller på foren
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/skive/#lead-form

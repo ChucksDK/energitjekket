@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/holte/ · Opdateret: 2026-11-02 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 2. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 2. november 2026.
 
 Solceller i Holte: i Rudersdal Kommune kræver solceller ikke tilladelse fra Byplan, når huset ikke er fredet eller bevaringsværdigt (værdi 1-3), og anlægget overholder lokalplan, servitutter og bygningsreglementet. Ældre lokalplaner fra tidligere Søllerød kan dog regulere solanlæg. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Holte: i Rudersdal Kommune kræver solceller ikke tilladelse fra Byp
 
 86 % af de 14.955 beboede parcel- og rækkehuse i Rudersdal Kommune er ejerboliger, den femtehøjeste andel af de treogfirs kommuner, og 39 % er bygget i 1960-1979. Ifølge Danmarks Statistik bor 20.267 i den del af Hovedstadsområdet, der ligger i kommunen, og 21.211 i Birkerød. Siden gælder hele Rudersdal Kommune, hvis rådhus ligger i Holte. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Rudersdal Kommune: status på fjernvarme i Rudersdal (læst 2/11 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/status-paa-fjernvarme-i-rudersdal))
 
-**Største byer i Rudersdal Kommune** (indbyggere 1. januar 2026): Birkerød 21.211 · Rudersdal (del af Hovedstadsområdet) 20.267 · Hørsholm-byområdet (delen i Rudersdal) 13.494 · Skodsborg 1.229 · Ravnsnæs 584 · Høsterkøb 315. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Rudersdal Kommune** (indbyggere 1. januar 2026): Birkerød 21.211, Rudersdal (del af Hovedstadsområdet) 20.267, Hørsholm-byområdet (delen i Rudersdal) 13.494, Skodsborg 1.229, Ravnsnæs 584, Høsterkøb 315. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Holte, og skal solceller på foreningens tag? Se også [ejendomsadministration i Rudersdal Kommune](https://administratortjekket.dk/ejendomsadministration/rudersdal/) på Administratortjekket.
 
@@ -23,7 +23,7 @@ Bor du i en ejer- eller andelsboligforening i Holte, og skal solceller på foren
 
 **Hvem kan svare på spørgsmål om din adresse i Holte?**
 
-- Rudersdal Kommune, Byplan: 46 11 25 00 · byplan@rudersdal.dk (Kilde: [Rudersdal Kommune: hvis du vil have solceller eller varmepumpe](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/hvis-du-vil-have-solceller-eller-varmepumpe))
+- Rudersdal Kommune, Byplan: 46 11 25 00, byplan@rudersdal.dk (Kilde: [Rudersdal Kommune: hvis du vil have solceller eller varmepumpe](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/hvis-du-vil-have-solceller-eller-varmepumpe))
 
 Faktatjekket 2. november 2026. Regler og puljer kan ændre sig, så tjek altid Rudersdal Kommunes egne sider, før du skriver under.
 
@@ -97,5 +97,3 @@ Slå adressen op via kommunens side. Oplysninger om fredning ligger under Ruders
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [PVGIS 5.3-beregning for Holte (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.816&lon=12.472&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/holte/#lead-form

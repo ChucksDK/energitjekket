@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/farum/ · Opdateret: 2026-12-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. december 2026.
 
 Solceller i Farum: i Furesø Kommune kræver solceller direkte på tagfladen og mindst 2,5 meter fra skel normalt ikke byggetilladelse på enfamilie-, dobbelt- og rækkehuse, men ofte en dispensation fra lokalplanen. Byggesager koster 1.062 kr. i timen. Her er reglerne og vejen til et tilbud.
 
@@ -22,7 +22,7 @@ I Furesø Kommune har 24 % af parcel- og rækkehusene tegl, 22 % cementsten, 19 
 
 Farum har 20.558 indbyggere, og Værløse 13.197. Furesø Kommune har 12.241 beboede parcel- og rækkehuse, og 49 % af dem er række-, kæde- eller dobbelthuse. 44 % er opført 1960-79, 21 % er fra 2000 eller senere, og 79 % er ejerboliger. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Furesø Kommune** (indbyggere 1. januar 2026): Farum 20.558 · Værløse 13.197 · Furesø (kommunens del af hovedstadsområdet) 3.888 · Smørumnedre-byområdet (delen i Furesø Kommune) 2.420 · Kirke Værløse 985 · Laanshøj 972. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Furesø Kommune** (indbyggere 1. januar 2026): Farum 20.558, Værløse 13.197, Furesø (kommunens del af hovedstadsområdet) 3.888, Smørumnedre-byområdet (delen i Furesø Kommune) 2.420, Kirke Værløse 985, Laanshøj 972. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Farum, og skal solceller på foreningens tag? Se også [ejendomsadministration i Farum](https://administratortjekket.dk/ejendomsadministration/furesoe/) på Administratortjekket.
 
@@ -102,5 +102,3 @@ En produktbeskrivelse og oplysninger om solcellerne samt en facadetegning, der v
 - [PVGIS 5.3-beregning for Farum (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.80858&lon=12.36066&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/farum/#lead-form

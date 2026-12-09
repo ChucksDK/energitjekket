@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/hobro/regler-og-byggetilladelse/ · Opdateret: 2026-11-20 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 20. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 20. november 2026.
 
-Mariagerfjord Kommune skelner skarpt mellem solceller, der følger taget, og alt andet. Følger anlægget tagets hældning og afgrænsning, kræver det som udgangspunkt ikke byggetilladelse; på et fladt tag, på terræn og på erhvervsbygninger gør det. Her er reglerne, og hvad kommunen selv skriver.
+Følger anlægget tagets hældning og afgrænsning, kræver det som udgangspunkt ikke byggetilladelse; på et fladt tag, på terræn og på erhvervsbygninger gør det. Her er reglerne, og hvad kommunen selv skriver.
+
+Kræver solceller tilladelse i Mariagerfjord Kommune?
+
+Mariagerfjord Kommune skelner skarpt mellem solceller, der følger taget, og alt andet.
+
+Læs reglerne
 
 ## Hvornår skal du ikke søge?
 
@@ -22,10 +28,6 @@ Mariagerfjord Kommune skelner skarpt mellem solceller, der følger taget, og alt
 
 Kræver dit anlæg byggetilladelse, søges den via Byg og Miljø. Mariagerfjord Kommune tager 768 kr. pr. time i 2026 (776 kr. i 2025), opkrævet i to rater: når tilladelsen gives, og når byggesagen afsluttes. Den aktuelle ventetid på byggesager er 8 uger fra modtagelsen af ansøgningen. (Kilde: [Mariagerfjord Kommune: sagsbehandlingstid og gebyr for byggesager (læst 20/11 2026)](https://www.mariagerfjord.dk/by-land-og-bolig/byggeri/sagsbehandlingstid-og-gebyr))
 
-6.331 af de beboede huse i Mariagerfjord Kommune (40 %) er bygget før 1960. Lokalplaner, byplanvedtægter og servitutter kan have krav til farve, materiale og blankhed på taget – også for solceller, der følger taghældningen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Mariagerfjord Kommune: solcelle- og solfangeranlæg (opdateret 1/7 2026, læst 20/11 2026)](https://www.mariagerfjord.dk/by-land-og-bolig/byggeri/solcelle-og-solfangeranlaeg))
-
-Faktatjekket 20. november 2026 på Mariagerfjord Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Hobro
 
 ### Kræver solceller byggetilladelse i Mariagerfjord Kommune?
@@ -36,7 +38,11 @@ Ikke hvis anlægget sidder på taget af et enfamiliehus, sommerhus eller rækkeh
 
 Byggesagsteamet i Mariagerfjord Kommune på byg@mariagerfjord.dk. Kommunen beder dig skrive, hvis du er i tvivl om, hvorvidt anlægget er omfattet af en beskyttelseslinje eller anden lovgivning. (Kilde: [Mariagerfjord Kommune: solcelle- og solfangeranlæg (opdateret 1/7 2026, læst 20/11 2026)](https://www.mariagerfjord.dk/by-land-og-bolig/byggeri/solcelle-og-solfangeranlaeg))
 
-Se også [solceller i Hobro](https://energitjekket.dk/solceller/hobro/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+6.331 af de beboede huse i Mariagerfjord Kommune (40 %) er bygget før 1960. Lokalplaner, byplanvedtægter og servitutter kan have krav til farve, materiale og blankhed på taget – også for solceller, der følger taghældningen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Mariagerfjord Kommune: solcelle- og solfangeranlæg (opdateret 1/7 2026, læst 20/11 2026)](https://www.mariagerfjord.dk/by-land-og-bolig/byggeri/solcelle-og-solfangeranlaeg))
+
+Faktatjekket 20. november 2026 på Mariagerfjord Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Hobro](https://energitjekket.dk/solceller/hobro/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -44,5 +50,3 @@ Se også [solceller i Hobro](https://energitjekket.dk/solceller/hobro/), [priser
 - [Mariagerfjord Kommune: administrationsgrundlag for etablering af solcelleanlæg (PDF)](https://www.mariagerfjord.dk/media/igihmdd2/solcelle-administrationsgrundlag-hjemmeside_final_tilg_a.pdf)
 - [Mariagerfjord Kommune: sagsbehandlingstid og gebyr for byggesager (læst 20/11 2026)](https://www.mariagerfjord.dk/by-land-og-bolig/byggeri/sagsbehandlingstid-og-gebyr)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hobro/regler-og-byggetilladelse/#lead-form

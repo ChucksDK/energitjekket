@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hobro/ · Opdateret: 2026-11-20 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 20. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 20. november 2026.
 
 Varmepumpe i Hobro og Mariagerfjord: lidt over halvdelen af husene har fjernvarme, men ca. 2.200 boliger med olie eller gas ligger uden for fjernvarmeområderne og kan ikke få fjernvarme, oplyser kommunen. Her er tallene, planerne og priserne – så du kan se, om varmepumpen er det rigtige valg for dit hus.
 
@@ -30,7 +30,7 @@ Hobro, Hadsund, Mariager, Arden, Assens og Als har hver deres fjernvarmeværk. U
 
 **Hvem kan svare på spørgsmål om din adresse i Hobro?**
 
-- Hobro Varmeværk: 98 52 18 25 · info@hobrovarme.dk (Kilde: [Hobro Varmeværk: spørgsmål og svar om tilslutning (læst 20/11 2026)](https://www.hobrovarme.dk/fjernvarme/spoergsmaal-og-svar/))
+- Hobro Varmeværk: 98 52 18 25, info@hobrovarme.dk (Kilde: [Hobro Varmeværk: spørgsmål og svar om tilslutning (læst 20/11 2026)](https://www.hobrovarme.dk/fjernvarme/spoergsmaal-og-svar/))
 
 Faktatjekket 20. november 2026. Regler og puljer kan ændre sig, så tjek altid Mariagerfjord Kommunes egne sider, før du skriver under.
 
@@ -91,5 +91,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 - [Mariagerfjord Kommune: har du et gammelt gas- eller oliefyr? (læst 20/11 2026)](https://www.mariagerfjord.dk/by-land-og-bolig/klima-og-forsyning/har-du-et-gammelt-gas-eller-oliefyr)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hobro/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/pris/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Der findes ingen officiel pris på solceller, og vi har ikke fundet kilder, der viser, at prisen afhænger af, om du bor i Kolding eller Aalborg. Det er tag, anlægsstørrelse og installatør, der flytter prisen. Her er de typiske priser for 2026 med kilder, og hvad du skal tjekke i et tilbud.
 
@@ -49,8 +49,6 @@ Elafgiften er nede på 0,8 øre pr. kWh (ekskl. moms) i 2026 og 2027, så den st
 - Har du både solceller og elbil, kan du fra 1. januar 2026 søge refusion af elafgift. (Kilde: [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller))
 - Anlægget skal installeres af en VE-godkendt installatør og registreres hos netselskabet. (Kilde: [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller))
 
-Faktatjekket 23. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvad koster solceller inkl. montering?
@@ -69,6 +67,8 @@ Ofte, hvis du bruger en stor del af strømmen selv. SparEnergi angiver en samlet
 
 Vi har ikke fundet kilder, der viser regionale prisforskelle. Prisen afhænger af tag, adgangsforhold, anlæg og installatør, så sammenlign flere tilbud.
 
+Faktatjekket 23. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
@@ -77,5 +77,3 @@ Vi har ikke fundet kilder, der viser regionale prisforskelle. Prisen afhænger a
 - [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf)
 - [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
 - [Skattestyrelsen: betingelser for håndværkerfradrag](https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/pris/#lead-form

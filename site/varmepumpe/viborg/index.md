@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/viborg/ · Opdateret: 2026-10-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. oktober 2026.
 
 Luft til vand-varmepumpe i Viborg: lidt over halvdelen af husene i kommunen har fjernvarme, og Viborg Varme konverterer gasområder i Viborg by kvarter for kvarter. Tjek derfor din adresse først. Her er status, priserne og tilskudsreglerne.
 
@@ -52,8 +52,8 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (34.597 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Viborg?**
 
-- Viborg Kommune, Teknik & Miljø, Strategi og Udvikling: 87 87 86 01 · strategiogudvikling@viborg.dk (Kilde: [Viborg Kommune: varmeplan (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/affald-energi-og-miljoe/energi/udfasning-af-olie-og-gas/varmeplan/))
-- Viborg Varme: 87 27 58 00 · post@viborgvarme.dk (Kilde: [Viborg Varme, Slip Gassen: projekter (status oktober 2026)](https://slipgassen.dk/projekter/))
+- Viborg Kommune, Teknik & Miljø, Strategi og Udvikling: 87 87 86 01, strategiogudvikling@viborg.dk (Kilde: [Viborg Kommune: varmeplan (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/affald-energi-og-miljoe/energi/udfasning-af-olie-og-gas/varmeplan/))
+- Viborg Varme: 87 27 58 00, post@viborgvarme.dk (Kilde: [Viborg Varme, Slip Gassen: projekter (status oktober 2026)](https://slipgassen.dk/projekter/))
 
 Faktatjekket 26. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Viborg Kommunes egne sider, før du skriver under.
 
@@ -96,5 +96,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/viborg/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/fredensborg/ · Opdateret: 2026-11-16 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 16. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 16. november 2026.
 
 Solceller i Fredensborg: et anlæg på dit private tag kræver som udgangspunkt ingen byggetilladelse, men på bevaringsværdige huse (SAVE 1-4) giver kommunen som udgangspunkt ikke lov, og nogle lokalplaner kræver dispensation. Over halvdelen af husene i kommunen er række-, kæde- eller dobbelthuse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Fredensborg: et anlæg på dit private tag kræver som udgangspunkt 
 
 Fredensborg Kommune har 13.294 beboede parcel- og rækkehuse, og 6.884 af dem (52 %) er række-, kæde- eller dobbelthuse – den fjerdehøjeste andel af de treogfirs byer og mod 28 % på landsplan. 48 % er bygget 1960-1979. De største byområder er Kokkedal-delen af Hørsholm-byområdet (10.470 indbyggere), Humlebæk (9.802), Fredensborg (8.941) og Nivå (8.816). (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Fredensborg Kommune** (indbyggere 1. januar 2026): Hørsholm-byområdet (delen i Fredensborg Kommune, Kokkedal) 10.470 · Humlebæk 9.802 · Fredensborg 8.941 · Nivå 8.816 · Sørup 558 · Karlebo 262. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Fredensborg Kommune** (indbyggere 1. januar 2026): Hørsholm-byområdet (delen i Fredensborg Kommune, Kokkedal) 10.470, Humlebæk 9.802, Fredensborg 8.941, Nivå 8.816, Sørup 558, Karlebo 262. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Tegl, tagpap og flade tage i Fredensborg
 
@@ -95,5 +95,3 @@ Matte, antirefleksbehandlede paneler, der fremstår sorte eller i tagets eksiste
 - [PVGIS 5.3-beregning for Fredensborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9756&lon=12.4031&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/fredensborg/#lead-form

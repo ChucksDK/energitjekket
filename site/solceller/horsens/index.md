@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/horsens/ · Opdateret: 2026-11-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. november 2026.
 
 Solceller i Horsens: Horsens Kommune giver lige nu gratis adgang til et uvildigt beregningsværktøj. Her er det, reglerne for dit tag og de typiske priser, så du kan sammenligne tilbud.
 
@@ -63,7 +63,7 @@ I Horsens Kommune er fibercement (31 %), betontagsten (26 %) og tegl (24 %) de t
 
 Horsens har den toogtyvendehøjeste andel ejerboliger af de treogfirs kommuner: 77 % af de 27.932 beboede parcel- og rækkehuse bebos af ejeren. 27 % er bygget i 2000 eller senere. Siden gælder også Brædstrup, Lund, Egebjerg, Østbirk og Gedved. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Horsens Kommune** (indbyggere 1. januar 2026): Horsens 65.037 · Brædstrup 3.917 · Lund 3.317 · Egebjerg 3.263 · Østbirk 2.652 · Gedved 2.475 · Hovedgård 2.335 · Hatting 2.132. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Horsens Kommune** (indbyggere 1. januar 2026): Horsens 65.037, Brædstrup 3.917, Lund 3.317, Egebjerg 3.263, Østbirk 2.652, Gedved 2.475, Hovedgård 2.335, Hatting 2.132. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Horsens, og skal solceller på foreningens tag? Se også [ejendomsadministration i Horsens](https://administratortjekket.dk/ejendomsadministration/horsens/) på Administratortjekket.
 
@@ -96,5 +96,3 @@ Ifølge Horsens Kommune kræver anlæg mere end 1 m over tagfladen byggetilladel
 - [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/horsens/#lead-form

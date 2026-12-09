@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
-Odder Kommune har ikke en særskilt solcelleside, men opkræver ikke byggesagsgebyr for solcelleanlæg, og den første time forhåndsdialog er gratis. Før du bestiller, skal du tjekke lokalplan, servitutter og eventuelle andre tilladelser. Her er reglerne, gebyret og hvem du kontakter.
+Før du bestiller, skal du tjekke lokalplan, servitutter og eventuelle andre tilladelser. Her er reglerne, gebyret og hvem du kontakter.
+
+Kræver solceller tilladelse i Odder Kommune?
+
+Odder Kommune har ikke en særskilt solcelleside, men opkræver ikke byggesagsgebyr for solcelleanlæg, og den første time forhåndsdialog er gratis.
+
+Læs reglerne
 
 ## Hvornår skal du søge?
 
@@ -24,10 +30,6 @@ Kommunen tilbyder en forhåndsdialog om dit projekt, hvor den første time er gr
 
 Kræver dit projekt tilladelse, søger du digitalt via Byg & Miljø. Team Byggeri kan kontaktes på 87 80 36 07 eller byggeri@odder.dk. Telefontiderne er mandag, tirsdag og torsdag 10-14 og fredag 10-12, mens onsdag er lukket. (Kilde: [Odder Kommune: Byggesagsgebyr og priser for byggetilladelser (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/byggesagsgebyr))
 
-2.778 af de beboede parcel- og rækkehuse i Odder Kommune (34 %) er opført før 1960. Kommunen anbefaler, at du undersøger lokalplan, servitutter og deklarationer, før du bestiller solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Odder Kommune: Søg byggetilladelse – Byg & Miljø (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser))
-
-Faktatjekket 9. december 2026 på Odder Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Odder
 
 ### Hvad koster en byggesag til solceller i Odder Kommune?
@@ -38,7 +40,11 @@ Intet i byggesagsgebyr, hvis ansøgningen er modtaget efter 1. april 2026, for k
 
 Telefon 87 80 36 07 er åben mandag, tirsdag og torsdag 10-14 og fredag 10-12. Onsdag er lukket. Du kan også skrive til byggeri@odder.dk. (Kilde: [Odder Kommune: Byggesagsgebyr og priser for byggetilladelser (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/byggesagsgebyr))
 
-Se også [solceller i Odder](https://energitjekket.dk/solceller/odder/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+2.778 af de beboede parcel- og rækkehuse i Odder Kommune (34 %) er opført før 1960. Kommunen anbefaler, at du undersøger lokalplan, servitutter og deklarationer, før du bestiller solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Odder Kommune: Søg byggetilladelse – Byg & Miljø (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser))
+
+Faktatjekket 9. december 2026 på Odder Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Odder](https://energitjekket.dk/solceller/odder/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -48,5 +54,3 @@ Se også [solceller i Odder](https://energitjekket.dk/solceller/odder/), [priser
 - [Odder Kommune: Odder Kommune fjerner byggesagsgebyret for projekter til vedvarende energi (27/4 2026, læst 9/12 2026)](https://odder.dk/nyheder/2026/apr/intet-gebyr-paa-ve-anlaeg)
 - [Odder Kommune: Forhåndsdialog om byggetilladelse (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/forhaandsdialog-om-byggetilladelse)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/#lead-form

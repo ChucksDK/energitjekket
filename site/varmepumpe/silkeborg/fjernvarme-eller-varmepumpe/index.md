@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/silkeborg/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-13 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 13. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 13. november 2026.
 
 Silkeborg Forsyning er i gang med at lægge fjernvarme ud til Virklund, Sejs-Svejbæk, Them, Salten og Voel, og et nyt varmepumpe- og biomasseanlæg blev indviet i september 2026. Hvert femte hus i kommunen har stadig naturgas. Her er status, priserne og hvornår en varmepumpe giver mening.
 
@@ -13,12 +13,12 @@ Silkeborg Forsyning er i gang med at lægge fjernvarme ud til Virklund, Sejs-Sve
 
 ## Status for fjernvarmen i Silkeborg
 
-- **Silkeborg Syd** (Virklund, Sejs-Svejbæk, Them og Salten): projektet blev sendt i EU-udbud med frist til slutningen af august 2026. Gravearbejdet i byerne forventes at begynde i slutningen af 2026, og alt ventes færdigt i første halvår af 2029. Omkring 2.500 husstande har tilmeldt sig. (Kilde: [Silkeborg Forsyning 10/4 2026: fjernvarme til byerne syd for Silkeborg](https://www.silkeborgforsyning.dk/nyheder/fjernvarme-til-silkeborg-syd-det-sker-der-lige-nu); [Silkeborg Forsyning 9/2 2026: Voel siger ja tak til fjernvarme](https://www.silkeborgforsyning.dk/nyheder/voel-siger-ja-tak-til-fjernvarme))
-- **Voel** nåede 59 % tilslutning i februar 2026 (målet var 55 %). Gravearbejdet forventes at begynde i andet halvår af 2026 og vare ca. to år. (Kilde: [Silkeborg Forsyning 9/2 2026: Voel siger ja tak til fjernvarme](https://www.silkeborgforsyning.dk/nyheder/voel-siger-ja-tak-til-fjernvarme))
-- **Resenbro og Skærbæk** sagde ja med 68 % i august 2024 og er under etablering. I Høje Kejlstrup kørte der tilmeldingskampagne i 2025/2026. Knudlund er udgået af Silkeborg Syd på grund af lav tilmelding. (Kilde: [Silkeborg Forsyning: spørgsmål og svar om fjernvarme](https://www.silkeborgforsyning.dk/fjernvarme/sp%C3%B8rgsm%C3%A5l-svar))
+- Silkeborg Syd (Virklund, Sejs-Svejbæk, Them og Salten)Projektet blev sendt i EU-udbud med frist til slutningen af august 2026. Gravearbejdet i byerne forventes at begynde i slutningen af 2026, og alt ventes færdigt i første halvår af 2029. Omkring 2.500 husstande har tilmeldt sig. (Kilde: [Silkeborg Forsyning 10/4 2026: fjernvarme til byerne syd for Silkeborg](https://www.silkeborgforsyning.dk/nyheder/fjernvarme-til-silkeborg-syd-det-sker-der-lige-nu); [Silkeborg Forsyning 9/2 2026: Voel siger ja tak til fjernvarme](https://www.silkeborgforsyning.dk/nyheder/voel-siger-ja-tak-til-fjernvarme))
+- VoelNåede 59 % tilslutning i februar 2026 (målet var 55 %). Gravearbejdet forventes at begynde i andet halvår af 2026 og vare ca. to år. (Kilde: [Silkeborg Forsyning 9/2 2026: Voel siger ja tak til fjernvarme](https://www.silkeborgforsyning.dk/nyheder/voel-siger-ja-tak-til-fjernvarme))
+- Resenbro og SkærbækSagde ja med 68 % i august 2024 og er under etablering. I Høje Kejlstrup kørte der tilmeldingskampagne i 2025/2026. Knudlund er udgået af Silkeborg Syd på grund af lav tilmelding. (Kilde: [Silkeborg Forsyning: spørgsmål og svar om fjernvarme](https://www.silkeborgforsyning.dk/fjernvarme/sp%C3%B8rgsm%C3%A5l-svar))
 - Bor du i et projektområde, kan du ikke få tilskud fra Varmepumpepuljen, fordi fjernvarmen er planlagt. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
 
-**Spørgsmål om din adresse:** Silkeborg Forsyning: 89 20 64 00 · Tietgensvej 3, 8600 Silkeborg (Kilde: [Silkeborg Forsyning: kontakt](https://www.silkeborgforsyning.dk/kontakt))
+**Spørgsmål om din adresse:** Silkeborg Forsyning: 89 20 64 00, Tietgensvej 3, 8600 Silkeborg (Kilde: [Silkeborg Forsyning: kontakt](https://www.silkeborgforsyning.dk/kontakt))
 
 ## Hvor mange huse har fjernvarme i Silkeborg Kommune?
 
@@ -26,33 +26,24 @@ Silkeborg Forsyning er i gang med at lægge fjernvarme ud til Virklund, Sejs-Sve
 
 ## Fjernvarme eller varmepumpe i Silkeborg: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Kjellerup Fjernvarme | 16.615 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Fjernvarme: Silkeborg Varme | 18.000 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Ans Fjernvarmeværk | 24.643 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Silkeborg Varme ligger lidt over landsgennemsnittet, Kjellerup lidt under, og Ans hører til de 10 % dyreste værker i landet. Har du gasfyr i Silkeborg Syd eller Voel, er fjernvarmen på vej, og kampagneprisen gælder kun, til gravemaskinerne er forbi din adresse. Ligger du uden for projekterne, fx i en landsby med oliefyr, er en luft til vand-varmepumpe med tilskud det oplagte valg.
+**Vores vurdering (egen læsning af tallene):** Silkeborg Varme ligger lidt over landsgennemsnittet, Kjellerup lidt under, og Ans hører til de 10 % dyreste værker i landet. Har du gasfyr i Silkeborg Syd eller Voel, er fjernvarmen på vej, og kampagneprisen gælder kun, til gravemaskinerne er forbi din adresse. Ligger du uden for projekterne, fx i en landsby med oliefyr, er en luft til vand-varmepumpe med tilskud det oplagte valg.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
 ## Fjernvarmepriser i og omkring Silkeborg
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Silkeborg Varme | 8600 | 18.000 kr. | 800 kr. | +8.614 kr. |
 | Kjellerup Fjernvarme | 8620 | 16.615 kr. | 676 kr. | +7.229 kr. |
 | Ans Fjernvarmeværk | 8643 | 24.643 kr. | 1.090 kr. | +15.257 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Spørgsmål om fjernvarme og varmepumpe i Silkeborg
 
@@ -83,5 +74,3 @@ Uden for fjernvarmen? Se [varmepumpe i Silkeborg](https://energitjekket.dk/varme
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/silkeborg/fjernvarme-eller-varmepumpe/#lead-form

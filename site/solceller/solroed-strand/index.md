@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/solroed-strand/ · Opdateret: 2026-12-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. december 2026.
 
 Solceller i Solrød Strand: Solrød Kommune skriver, at solceller på et eksisterende bygningstag som udgangspunkt ikke kræver tilladelse, men at lokalplanen kan kræve dispensation. En privat byggesag om én bolig koster fast 1.000 kr. i 2026. Her er reglerne og vejen til et tilbud.
 
@@ -43,7 +43,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Solrød Strand?**
 
-- Solrød Kommune, Center for By og Bæredygtighed: 56 18 20 00 · cbb@solrod.dk (Kilde: [Solrød Kommune: Gebyr for byggesagsbehandling (læst 5/12 2026)](https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/byggeri/gebyr-for-byggesagsbehandling))
+- Solrød Kommune, Center for By og Bæredygtighed: 56 18 20 00, cbb@solrod.dk (Kilde: [Solrød Kommune: Gebyr for byggesagsbehandling (læst 5/12 2026)](https://solrod.dk/service-og-selvbetjening/bolig-og-byggeri/byggeri/gebyr-for-byggesagsbehandling))
 
 Faktatjekket 5. december 2026. Regler og puljer kan ændre sig, så tjek altid Solrød Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ I Solrød Kommune har 34 % af parcel- og rækkehusene **cementsten** på taget o
 
 Solrød Strand har 17.964 indbyggere ifølge Danmarks Statistik, og Havdrup-byområdets del i kommunen 4.597. Solrød Kommune har 7.414 beboede parcel- og rækkehuse, hvor 68 % er parcelhuse og 32 % række-, kæde- eller dobbelthuse. 45 % er fra 1960-79, 20 % fra 2000 eller senere, og 85 % er ejerboliger. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Solrød Kommune** (indbyggere 1. januar 2026): Solrød Strand 17.964 · Havdrup-byområdet (delen i Solrød Kommune) 4.597 · Jersie 548 · Solrød 546. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Solrød Kommune** (indbyggere 1. januar 2026): Solrød Strand 17.964, Havdrup-byområdet (delen i Solrød Kommune) 4.597, Jersie 548, Solrød 546. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Ofte stillede spørgsmål om solceller i Solrød Strand
 
@@ -101,5 +101,3 @@ Et fast gebyr på 1.000 kr. for private byggesager om én boligenhed modtaget i 
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/solroed-strand/#lead-form

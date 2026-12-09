@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/glostrup/ · Opdateret: 2026-12-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. december 2026.
 
 Varmepumpe i Glostrup: 45 % af parcel- og rækkehusene i Glostrup Kommune fyrer med naturgas, 40 % har fjernvarme, og kun 8 % har varmepumpe. Glostrup Forsyning udbygger fjernvarmen til 2.700 ejendomme frem mod 2027. Her er status, priser og hvad det betyder for dit valg.
 
@@ -14,7 +14,7 @@ Varmepumpe i Glostrup: 45 % af parcel- og rækkehusene i Glostrup Kommune fyrer 
 
 **Hvem kan svare på spørgsmål om din adresse i Glostrup?**
 
-- Glostrup Forsyning: 43 20 80 20 · forsyning@glostrupforsyning.dk (Kilde: [Glostrup Forsyning: Fjernvarmepris 2026 – prisen holder sig stabil (26/11 2025)](https://glostrupforsyning.dk/nyheder/fjernvarmepris-2026-prisen-holder-sig-stabil))
+- Glostrup Forsyning: 43 20 80 20, forsyning@glostrupforsyning.dk (Kilde: [Glostrup Forsyning: Fjernvarmepris 2026 – prisen holder sig stabil (26/11 2025)](https://glostrupforsyning.dk/nyheder/fjernvarmepris-2026-prisen-holder-sig-stabil))
 
 Faktatjekket 1. december 2026. Regler og puljer kan ændre sig, så tjek altid Glostrup Kommunes egne sider, før du skriver under.
 
@@ -78,5 +78,3 @@ Det kommer an på, hvornår dit område står for tur. Ligger din adresse i et u
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Glostrup Forsyning: PLUS og BASIS (læst 1/12 2026)](https://glostrupforsyning.dk/varme/faa-fjernvarme-glostrup/plus-basis)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/glostrup/#lead-form

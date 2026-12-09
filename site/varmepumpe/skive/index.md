@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/skive/ · Opdateret: 2026-11-12 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 12. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 12. november 2026.
 
 Luft til vand-varmepumpe i Skive: hvert femte hus i kommunen har naturgas, og 8 % har stadig oliefyr. Skive Fjernvarme udvider i byen frem mod 2028, men i mange landsbyer er en varmepumpe eller et fælles termonet vejen væk fra fyret. Her er status, priserne og reglerne.
 
@@ -61,7 +61,7 @@ Ja. Ligger anlægget uden for områder med særlige drikkevandsinteresser og ind
 
 **Hvem kan svare på spørgsmål om din adresse i Skive?**
 
-- Skive Fjernvarme: 97 52 09 66 · skivefjernvarme@skivefjernvarme.dk (Kilde: [Skive Fjernvarme: ny kunde, udvidelsesområde og tidsplan (læst 12/11 2026)](https://www.skivefjernvarme.dk/ny-kunde))
+- Skive Fjernvarme: 97 52 09 66, skivefjernvarme@skivefjernvarme.dk (Kilde: [Skive Fjernvarme: ny kunde, udvidelsesområde og tidsplan (læst 12/11 2026)](https://www.skivefjernvarme.dk/ny-kunde))
 
 Faktatjekket 12. november 2026. Regler og puljer kan ændre sig, så tjek altid Skive Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Sammenlign med [de andre værker omkring Skive](https://energitjekket.dk/varmepu
 - [Skive Kommune: kollektiv varmeforsyning og termonet (læst 12/11 2026)](https://skive.dk/borger/natur-miljoe-og-klima/varmeforsyning/kollektiv-varmeforsyning/)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/skive/#lead-form

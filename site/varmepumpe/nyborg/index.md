@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/nyborg/ · Opdateret: 2026-12-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. december 2026.
 
 Varmepumpe i Nyborg: 61 % af parcel- og rækkehusene i Nyborg Kommune har fjernvarme, 14 % fyrer med naturgas, og 10 % har varmepumpe. Nyborg Forsyning udbygger i Ørbæk og Refsvindinge. Her er status, og hvad det betyder for dit valg.
 
@@ -34,7 +34,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (11.595 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Nyborg?**
 
-- Nyborg Forsyning & Service: 63 31 50 00 · nfs@nfs.as (Kilde: [Nyborg Forsyning & Service: Få fjernvarme (læst 6/12 2026)](https://www.nfs.as/faa-fjernvarme/))
+- Nyborg Forsyning & Service: 63 31 50 00, nfs@nfs.as (Kilde: [Nyborg Forsyning & Service: Få fjernvarme (læst 6/12 2026)](https://www.nfs.as/faa-fjernvarme/))
 
 Faktatjekket 6. december 2026. Regler og puljer kan ændre sig, så tjek altid Nyborg Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Selskabets projektside nævner som eksempel en standardtilslutning til 34.500 kr
 - [Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/nyborg/#lead-form

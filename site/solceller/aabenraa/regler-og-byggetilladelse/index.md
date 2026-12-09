@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/aabenraa/regler-og-byggetilladelse/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
 
-Aabenraa Kommune beder husejere undersøge byggelovgivningen og en eventuel lokalplan, før de sætter solceller op, og henviser til vejledningen 'Gode råd inden du opsætter solenergianlæg'. Kræver anlægget tilladelse, søger du i Byg og Miljø, som også viser bindinger på din grund. Her er reglerne og hvordan du søger.
+Kræver anlægget tilladelse, søger du i Byg og Miljø, som også viser bindinger på din grund. Her er reglerne og hvordan du søger.
+
+Kræver solceller tilladelse i Aabenraa Kommune?
+
+Aabenraa Kommune beder husejere undersøge byggelovgivningen og en eventuel lokalplan, før de sætter solceller op, og henviser til vejledningen 'Gode råd inden du opsætter solenergianlæg'.
+
+Læs reglerne
 
 ## Tjek byggelovgivning og lokalplan først
 
@@ -26,10 +32,6 @@ Under **Forhold på projektstedet** i Byg og Miljø kan du klikke dig gennem fir
 
 Elinstallationen skal altid udføres af en **autoriseret elinstallatør**. Kommunen gør desuden opmærksom på Sikkerhedsstyrelsens advarsel fra 2013 om brandfare ved solcellesystemet Scheuten Solar Multisol (typerne P6-48, P6-54, P6-60 og P6-66). (Kilde: [Aabenraa Kommune: solenergianlæg](https://aabenraa.dk/borger/flytning-bolig-og-byggeri/andre-anlaeg-og-konstruktioner/solenergianlaeg))
 
-7.333 af de beboede huse i Aabenraa Kommune (33 %) er bygget i 1960-1979. Tjek fanen med lokal- og kommuneplaner i Byg og Miljø for dit kvarter, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Aabenraa Kommune: vejledning til brug af Byg og Miljø (PDF)](https://aabenraa.dk/media/4ekpya0x/vejledning-til-brug-af-byg-og-miljoe.pdf))
-
-Faktatjekket 31. oktober 2026 på Aabenraa Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Aabenraa
 
 ### Kræver solceller byggetilladelse i Aabenraa Kommune?
@@ -44,7 +46,11 @@ Kommunen opkræver et byggesagsgebyr efter den tid, der bliver brugt på sagen. 
 
 Team Byg i Aabenraa Kommune på 73 76 73 47 eller byg@aabenraa.dk. (Kilde: [Aabenraa Kommune: solenergianlæg](https://aabenraa.dk/borger/flytning-bolig-og-byggeri/andre-anlaeg-og-konstruktioner/solenergianlaeg))
 
-Se også [solceller i Aabenraa](https://energitjekket.dk/solceller/aabenraa/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+7.333 af de beboede huse i Aabenraa Kommune (33 %) er bygget i 1960-1979. Tjek fanen med lokal- og kommuneplaner i Byg og Miljø for dit kvarter, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Aabenraa Kommune: vejledning til brug af Byg og Miljø (PDF)](https://aabenraa.dk/media/4ekpya0x/vejledning-til-brug-af-byg-og-miljoe.pdf))
+
+Faktatjekket 31. oktober 2026 på Aabenraa Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Aabenraa](https://energitjekket.dk/solceller/aabenraa/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -53,5 +59,3 @@ Se også [solceller i Aabenraa](https://energitjekket.dk/solceller/aabenraa/), [
 - [Aabenraa Kommune: vejledning til brug af Byg og Miljø (PDF)](https://aabenraa.dk/media/4ekpya0x/vejledning-til-brug-af-byg-og-miljoe.pdf)
 - [Aabenraa Kommune: søg om byggetilladelse og tilladelse til nedrivning](https://aabenraa.dk/borger/flytning-bolig-og-byggeri/byggeri-og-nedrivning/soeg-om-byggetilladelse)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/aabenraa/regler-og-byggetilladelse/#lead-form

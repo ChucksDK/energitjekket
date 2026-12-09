@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/silkeborg/regler-og-byggetilladelse/ · Opdateret: 2026-11-13 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 13. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 13. november 2026.
 
-Byggetilladelse i Silkeborg: Silkeborg Kommune lister præcis, hvornår solceller kræver byggetilladelse, og tager 700 kr. i timen for at behandle sagen. For de fleste parcelhuse er det lokalplanen, der afgør det. Her er de fire tilfælde, gebyret, sagsbehandlingstiden, kravene til tegningerne og et eksempel fra Planklagenævnet.
+For de fleste parcelhuse er det lokalplanen, der afgør det. Her er de fire tilfælde, gebyret, sagsbehandlingstiden, kravene til tegningerne og et eksempel fra Planklagenævnet.
+
+Kræver solceller tilladelse i Silkeborg Kommune?
+
+Byggetilladelse i Silkeborg: Silkeborg Kommune lister præcis, hvornår solceller kræver byggetilladelse, og tager 700 kr. i timen for at behandle sagen.
+
+Læs reglerne
 
 ## Byggetilladelse i Silkeborg Kommune kort fortalt
 
@@ -37,10 +43,6 @@ Eksempel: Lokalplan nr. 132.20 for boligområdet ved Øster Bordingvej siger, at
 
 Silkeborg Kommune skriver, at **solfangere** (vandbaserede anlæg) altid skal anmeldes til BBR med adresse og areal. Du retter selv BBR-oplysningerne på bbr.dk. (Kilde: [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
 
-9.087 af kommunens beboede huse er opført i 2000 eller senere. Mange nyere udstykninger har lokalplaner med krav til tagene, så tjek Silkeborglokalplaner.dk, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
-
-Faktatjekket 13. november 2026 på Silkeborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Silkeborg
 
 ### Skal jeg søge byggetilladelse til solceller på mit hus i Silkeborg?
@@ -59,7 +61,11 @@ Team Byg i Teknik- og Miljøafdelingen på 89 70 14 14 eller byg@silkeborg.dk. (
 
 700 kr. pr. time for behandlingen fra 1. januar 2026, opkrævet i to rater. For sekundær bebyggelse som carport, udhus eller overdækket terrasse ved et enfamiliehus er gebyret fast: 1.210 kr. Søger du solceller sammen med et nyt hus, tager kommunen ikke særskilt gebyr for solcellerne. (Kilde: [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
 
-Se også [solceller i Silkeborg](https://energitjekket.dk/solceller/silkeborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+9.087 af kommunens beboede huse er opført i 2000 eller senere. Mange nyere udstykninger har lokalplaner med krav til tagene, så tjek Silkeborglokalplaner.dk, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
+
+Faktatjekket 13. november 2026 på Silkeborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Silkeborg](https://energitjekket.dk/solceller/silkeborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -67,5 +73,3 @@ Se også [solceller i Silkeborg](https://energitjekket.dk/solceller/silkeborg/),
 - [Bygningsreglementet BR18 § 179 (gengivet på Jurabibliotek.dk)](https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179)
 - [Planklagenævnet: solcelleanlæg efter lokalplan nr. 132.20, Øster Bordingvej, Silkeborg (gengivet på Lovguiden.dk)](https://www.lovguiden.dk/dokument/planklagenaevnet/23-06894-afg%C3%B8relse-i-klagesag-om-silkeborg-kommunes-dispensation-fra-lokalplan-til-solcelleanl%C3%A6g-p%C3%A5-a1-silkeborg)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/silkeborg/regler-og-byggetilladelse/#lead-form

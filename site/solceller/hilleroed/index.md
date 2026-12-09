@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/hilleroed/ · Opdateret: 2026-11-30 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 30. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 30. november 2026.
 
 Solceller i Hillerød: på taget af et enfamiliehus kræver anlægget ikke byggetilladelse, hvis det ligger parallelt med tagfladen og overholder lokalplanen, men en byggesag koster 1.024 kr. i timen og tager mindst 80 dage. Her er reglerne, tallene for husene og vejen til tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Hillerød: på taget af et enfamiliehus kræver anlægget ikke bygge
 
 **Hvem kan svare på spørgsmål om din adresse i Hillerød?**
 
-- Hillerød Kommune, By og Miljø (Byg): 72 32 21 29 · byg@hillerod.dk (Kilde: [Hillerød Kommune: Nye energiløsninger – sol, vind og jordvarme (læst 30/11 2026)](https://www.hillerod.dk/service-og-selvbetjening/byggeri/sog-byggetilladelse/nye-energilosninger-sol-vind-og-jordvarme/))
+- Hillerød Kommune, By og Miljø (Byg): 72 32 21 29, byg@hillerod.dk (Kilde: [Hillerød Kommune: Nye energiløsninger – sol, vind og jordvarme (læst 30/11 2026)](https://www.hillerod.dk/service-og-selvbetjening/byggeri/sog-byggetilladelse/nye-energilosninger-sol-vind-og-jordvarme/))
 
 Faktatjekket 30. november 2026. Regler og puljer kan ændre sig, så tjek altid Hillerød Kommunes egne sider, før du skriver under.
 
@@ -23,7 +23,7 @@ Faktatjekket 30. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Hillerød Kommune har 13.871 beboede parcel- og rækkehuse; 82 % er ejerboliger, og 39 % er opført 1960–79. Mere end hvert femte hus (21 %) er bygget i 2000 eller senere. Tallene er kommunetal; Hillerød-byområdet har 36.863 indbyggere og går på tværs af flere kommuner. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Hillerød Kommune: Nye energiløsninger – sol, vind og jordvarme (læst 30/11 2026)](https://www.hillerod.dk/service-og-selvbetjening/byggeri/sog-byggetilladelse/nye-energilosninger-sol-vind-og-jordvarme/))
 
-**Største byer i Hillerød Kommune** (indbyggere 1. januar 2026): Hillerød-byområdet (på tværs af flere kommuner) 36.863 · Skævinge 2.964 · Nødebo 2.057 · Ny Hammersholt 1.259 · Gørløse 1.234 · Tulstrup 1.187 · Gadevang 1.135 · Uvelse 1.058. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Hillerød Kommune** (indbyggere 1. januar 2026): Hillerød-byområdet (på tværs af flere kommuner) 36.863, Skævinge 2.964, Nødebo 2.057, Ny Hammersholt 1.259, Gørløse 1.234, Tulstrup 1.187, Gadevang 1.135, Uvelse 1.058. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Hillerød, og skal solceller på foreningens tag? Se også [ejendomsadministration i Hillerød](https://administratortjekket.dk/ejendomsadministration/hilleroed/) på Administratortjekket.
 
@@ -99,5 +99,3 @@ Kommunen skriver, at du ikke kan forvente dispensation, hvis bygningen er fredet
 - [PVGIS 5.3-beregning for Hillerød (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.92791&lon=12.30081&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hilleroed/#lead-form

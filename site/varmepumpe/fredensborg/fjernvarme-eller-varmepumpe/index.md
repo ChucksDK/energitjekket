@@ -2,42 +2,35 @@
 
 URL: https://energitjekket.dk/varmepumpe/fredensborg/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-16 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 16. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 16. november 2026.
 
 36 % af husene i Fredensborg Kommune har fjernvarme fra Norfors, og lidt flere har naturgas. Efter byrådets annullering af projekterne i Fredensborg by i oktober 2026 er billedet delt: i Humlebæk og Kokkedal er nye områder godkendt, i Fredensborg og Nivå er der ingen konkrete planer for nye områder. Her er status, prisen og regnestykket mod en varmepumpe.
 
 ## Status for fjernvarmen i Fredensborg
 
-- **Humlebæk:** de nye områder, der blev godkendt i 2024, skal forsynes med varme fra Helsingør; Norfors forventede at kontakte boligejerne i 2026. (Kilde: [Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad)](https://www.monrad.app/agenda_items/5991))
-- **Kokkedal:** områderne godkendt i 2024 kan først tilbydes fjernvarme, når der er etableret nye varmeanlæg. (Kilde: [Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad)](https://www.monrad.app/agenda_items/5991))
-- **Fredensborg By og Fredensborg Øst:** projekterne med 316 bygninger blev annulleret af byrådet i oktober 2026. (Kilde: [Energy Supply 29/10 2026: Efter fem års ventetid: Fjernvarmeplaner falder til jorden](https://www.energy-supply.dk/article/view/1253741/efter_fem_ars_ventetid_fjernvarmeplaner_falder_til_jorden); [Humleborg Online: Byrådet annullerer fjernvarmeprojekter i Fredensborg (læst 16/11 2026)](https://humleborg.dk/kanaler/lokale-nyheder/byradet-annullerer-fjernvarmeprojekter-i-fredensborg))
-- **Nivå:** ingen planer om nye fjernvarmeområder ud over Nivå Bymidte, hvor den første sektion blev taget i brug 26. januar 2026. (Kilde: [Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad)](https://www.monrad.app/agenda_items/5991); [Norfors: Fremtidens fjernvarme rykker ind i Nivå Bymidte (læst 16/11 2026)](https://norfors.dk/fremtidens-fjernvarme-rykker-ind-i-nivaa-bymidte))
+- Humlebæk:De nye områder, der blev godkendt i 2024, skal forsynes med varme fra Helsingør; Norfors forventede at kontakte boligejerne i 2026. (Kilde: [Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad)](https://www.monrad.app/agenda_items/5991))
+- Kokkedal:Områderne godkendt i 2024 kan først tilbydes fjernvarme, når der er etableret nye varmeanlæg. (Kilde: [Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad)](https://www.monrad.app/agenda_items/5991))
+- Fredensborg By og Fredensborg Øst:Projekterne med 316 bygninger blev annulleret af byrådet i oktober 2026. (Kilde: [Energy Supply 29/10 2026: Efter fem års ventetid: Fjernvarmeplaner falder til jorden](https://www.energy-supply.dk/article/view/1253741/efter_fem_ars_ventetid_fjernvarmeplaner_falder_til_jorden); [Humleborg Online: Byrådet annullerer fjernvarmeprojekter i Fredensborg (læst 16/11 2026)](https://humleborg.dk/kanaler/lokale-nyheder/byradet-annullerer-fjernvarmeprojekter-i-fredensborg))
+- Nivå:Ingen planer om nye fjernvarmeområder ud over Nivå Bymidte, hvor den første sektion blev taget i brug 26. januar 2026. (Kilde: [Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad)](https://www.monrad.app/agenda_items/5991); [Norfors: Fremtidens fjernvarme rykker ind i Nivå Bymidte (læst 16/11 2026)](https://norfors.dk/fremtidens-fjernvarme-rykker-ind-i-nivaa-bymidte))
 
-**Spørgsmål om din adresse:** Norfors: 45 16 05 00 · norfors@norfors.dk (Kilde: [Norfors: fjernvarme i Fredensborg Kommune (læst 16/11 2026)](https://norfors.dk/borger/fjernvarme/fredensborg-kommune))
+**Spørgsmål om din adresse:** Norfors: 45 16 05 00, norfors@norfors.dk (Kilde: [Norfors: fjernvarme i Fredensborg Kommune (læst 16/11 2026)](https://norfors.dk/borger/fjernvarme/fredensborg-kommune))
 
 ## Fjernvarmepriser i og omkring Fredensborg
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | I/S Norfors - Norfors Fjernvarme | 2970 | 25.084 kr. | 937 kr. | +15.698 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
-
 ## Fjernvarme eller varmepumpe i Fredensborg: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: I/S Norfors - Norfors Fjernvarme | 25.084 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Norfors er nr. 361 af 374 værker i Forsyningstilsynets statistik, og et standardhus betaler ca. 8.100 kr. mere om året end landsgennemsnittet. Der kan ikke længere pålægges ny tilslutningspligt, så i nye fjernvarmeområder vælger du selv. Bor du i Fredensborg by eller i Nivå uden for det eksisterende net, er en luft til vand-varmepumpe det realistiske skifte fra gas – men tjek støjgrænsen på 35 dB, især i rækkehuse.
+**Vores vurdering (egen læsning af tallene):** Norfors er nr. 361 af 374 værker i Forsyningstilsynets statistik, og et standardhus betaler ca. 8.100 kr. mere om året end landsgennemsnittet. Der kan ikke længere pålægges ny tilslutningspligt, så i nye fjernvarmeområder vælger du selv. Bor du i Fredensborg by eller i Nivå uden for det eksisterende net, er en luft til vand-varmepumpe det realistiske skifte fra gas – men tjek støjgrænsen på 35 dB, især i rækkehuse.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -73,11 +66,9 @@ Uden for fjernvarmen? Se [varmepumpe i Fredensborg](https://energitjekket.dk/var
 - [Humleborg Online: Byrådet annullerer fjernvarmeprojekter i Fredensborg (læst 16/11 2026)](https://humleborg.dk/kanaler/lokale-nyheder/byradet-annullerer-fjernvarmeprojekter-i-fredensborg)
 - [Norfors: Fremtidens fjernvarme rykker ind i Nivå Bymidte (læst 16/11 2026)](https://norfors.dk/fremtidens-fjernvarme-rykker-ind-i-nivaa-bymidte)
 - [Norfors: fjernvarme i Fredensborg Kommune (læst 16/11 2026)](https://norfors.dk/borger/fjernvarme/fredensborg-kommune)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Fredensborg Kommune: fjernvarme (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/varme/fjernvarme)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/fredensborg/fjernvarme-eller-varmepumpe/#lead-form

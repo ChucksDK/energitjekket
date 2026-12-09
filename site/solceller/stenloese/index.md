@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/stenloese/ · Opdateret: 2026-11-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. november 2026.
 
 Solceller i Stenløse: Egedal Kommune skriver, at du selv skal sikre, at anlægget følger bygningsreglementet, lokalplanen og eventuelle deklarationer. Kræver lokalplanen eller en deklaration ikke-reflekterende tag, skal du søge dispensation. Anlæg på terræn kræver byggetilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -23,7 +23,7 @@ Faktatjekket 6. november 2026. Regler og puljer kan ændre sig, så tjek altid E
 
 Egedal Kommune har 15.655 beboede parcel- og rækkehuse, og 53 % af dem er bygget 1960-1979 – mere end hvert andet hus. Ølstykke-Stenløse har 23.904 indbyggere, Smørumnedre 10.835, Ganløse 2.872 og Veksø 1.786. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Egedal Kommune** (indbyggere 1. januar 2026): Ølstykke-Stenløse 23.904 · Smørumnedre 10.835 · Ganløse 2.872 · Veksø 1.786 · Slagslunde 933 · Ledøje 815 · Tangbjerg 603 · Buresø 453. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Egedal Kommune** (indbyggere 1. januar 2026): Ølstykke-Stenløse 23.904, Smørumnedre 10.835, Ganløse 2.872, Veksø 1.786, Slagslunde 933, Ledøje 815, Tangbjerg 603, Buresø 453. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Stenløse, og skal solceller på foreningens tag? Se også [ejendomsadministration i Stenløse](https://administratortjekket.dk/ejendomsadministration/egedal/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Begrundelse, evt. fuldmagt, facade- og tagplan med anlægget indtegnet, m² og k
 - [PVGIS 5.3-beregning for Stenløse (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7703&lon=12.1972&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/stenloese/#lead-form

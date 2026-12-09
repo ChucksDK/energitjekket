@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/nakskov/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
 Varmepumpe i Nakskov: lidt over halvdelen af husene i Lolland Kommune har fjernvarme, men andelen med oliefyr er den højeste af byerne på dette site, og ingen huse er registreret med naturgas. Uden for Lolland Varmes net i Nakskov, Søllested og Midtlolland er en luft til vand-varmepumpe det oplagte skifte fra olie og elvarme. Her er tallene, priserne og reglerne.
 
@@ -52,7 +52,7 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 
 **Hvem kan svare på spørgsmål om din adresse i Nakskov?**
 
-- Lolland Forsyning (Lolland Varme): 72 30 11 11 · forsyning@lollandforsyning.dk (Kilde: [Lolland Forsyning: din varme – forsyningsområde (læst 17/11 2026)](https://lollandforsyning.dk/kunde/varme/din-varme/))
+- Lolland Forsyning (Lolland Varme): 72 30 11 11, forsyning@lollandforsyning.dk (Kilde: [Lolland Forsyning: din varme – forsyningsområde (læst 17/11 2026)](https://lollandforsyning.dk/kunde/varme/din-varme/))
 
 Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid Lolland Kommunes egne sider, før du skriver under.
 
@@ -89,5 +89,3 @@ Sammenlign med [de andre værker omkring Nakskov](https://energitjekket.dk/varme
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/nakskov/#lead-form

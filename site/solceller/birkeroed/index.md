@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/birkeroed/ · Opdateret: 2026-12-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. december 2026.
 
 Solceller i Birkerød: kommunens Byplan kræver ikke tilladelse til anlæg, der overholder lokalplan, servitutter og bygningsreglement, men den ældre lokalplan nr. 81 fra tidligere Birkerød Kommune kan stille krav til tagbelægning eller solanlæg og kræve dispensation. Byggesager koster 963 kr. i timen. Her er reglerne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Birkerød: kommunens Byplan kræver ikke tilladelse til anlæg, der 
 
 **Hvem kan svare på spørgsmål om din adresse i Birkerød?**
 
-- Rudersdal Kommune, Byplan: 46 11 25 00 (telefontider) · byplan@rudersdal.dk (Kilde: [Rudersdal Kommune: Sagsbehandlingstider og gebyrer (læst 4/12 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/byggeri/sagsbehandlingstider-og-gebyrer))
+- Rudersdal Kommune, Byplan: 46 11 25 00 (telefontider), byplan@rudersdal.dk (Kilde: [Rudersdal Kommune: Sagsbehandlingstider og gebyrer (læst 4/12 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/byggeri/sagsbehandlingstider-og-gebyrer))
 
 Faktatjekket 4. december 2026. Regler og puljer kan ændre sig, så tjek altid Rudersdal Kommunes egne sider, før du skriver under.
 
@@ -35,7 +35,7 @@ I Rudersdal Kommune har 39 % af parcel- og rækkehusene **tegltag**, 17 % har fi
 
 Birkerød-byområdet har 21.211 indbyggere i den del, der ligger i Rudersdal Kommune. Boligtallene gælder hele kommunen: 14.955 beboede parcel- og rækkehuse, hvoraf 86 % er ejerboliger og 28 % er række-, kæde- eller dobbelthuse. 39 % er opført 1960-79, og 37 % er ældre end 1960. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Rudersdal Kommune** (indbyggere 1. januar 2026): Birkerød-byområdet (delen i Rudersdal Kommune) 21.211 · Rudersdal (kommunens del af hovedstadsområdet) 20.267 · Hørsholm-byområdet (delen i Rudersdal) 13.494 · Skodsborg 1.229 · Ravnsnæs 584 · Høsterkøb 315. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Rudersdal Kommune** (indbyggere 1. januar 2026): Birkerød-byområdet (delen i Rudersdal Kommune) 21.211, Rudersdal (kommunens del af hovedstadsområdet) 20.267, Hørsholm-byområdet (delen i Rudersdal) 13.494, Skodsborg 1.229, Ravnsnæs 584, Høsterkøb 315. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Birkerød, og skal solceller på foreningens tag? Se også [ejendomsadministration i Birkerød](https://administratortjekket.dk/ejendomsadministration/rudersdal/) på Administratortjekket.
 
@@ -102,5 +102,3 @@ Ja. Arkitektur- og Byplanudvalget vedtog i august 2024 principper for solceller 
 - [PVGIS 5.3-beregning for Birkerød (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.84759&lon=12.42791&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/birkeroed/#lead-form

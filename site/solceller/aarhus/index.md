@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/aarhus/ · Opdateret: 2026-10-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. oktober 2026.
 
 Solceller på dit hus i Aarhus: Aarhus Kommunes vejledning har konkrete grænser, fx 1 meter over flade tage og 1,8 meter for anlæg på jorden i byzone. Her er reglerne, priserne og vejen til et uforpligtende tilbud.
 
@@ -10,7 +10,7 @@ Solceller på dit hus i Aarhus: Aarhus Kommunes vejledning har konkrete grænser
 
 Aarhus Kommune har 70.889 beboede parcel- og rækkehuse, flest af de treogfirs kommuner på dette site, og 43 % af dem er række-, kæde- eller dobbelthuse. Bor du i et rækkehus, så tjek både lokalplanen og ejer- eller grundejerforeningens regler. Siden gælder hele kommunen, også Lystrup, Beder-Malling, Løgten, Mårslet og Solbjerg. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Aarhus Kommune** (indbyggere 1. januar 2026): Aarhus 305.227 · Lystrup 10.116 · Beder-Malling 9.492 · Løgten 8.623 · Mårslet 5.176 · Solbjerg 4.832 · Harlev 4.112 · Hjortshøj 3.579. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Aarhus Kommune** (indbyggere 1. januar 2026): Aarhus 305.227, Lystrup 10.116, Beder-Malling 9.492, Løgten 8.623, Mårslet 5.176, Solbjerg 4.832, Harlev 4.112, Hjortshøj 3.579. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Aarhus, og skal solceller på foreningens tag? Se også [ejendomsadministration i Aarhus](https://administratortjekket.dk/ejendomsadministration/aarhus/) på Administratortjekket.
 
@@ -23,7 +23,7 @@ Bor du i en ejer- eller andelsboligforening i Aarhus, og skal solceller på fore
 
 **Hvem kan svare på spørgsmål om din adresse i Aarhus?**
 
-- Aarhus Kommune, Byggeri: 89 40 22 13 (man-fre kl. 9.30-11.30) · byggesag@mtm.aarhus.dk (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
+- Aarhus Kommune, Byggeri: 89 40 22 13 (man-fre kl. 9.30-11.30), byggesag@mtm.aarhus.dk (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
 
 Faktatjekket 26. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Aarhus Kommunes egne sider, før du skriver under.
 
@@ -95,5 +95,3 @@ Aarhus Kommune læser kravet sådan, at panelerne på et eksisterende hus skal m
 - [PVGIS 5.3-beregning for Aarhus (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1572&lon=10.2107&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/aarhus/#lead-form

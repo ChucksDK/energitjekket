@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/smoerumnedre/ · Opdateret: 2026-12-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. december 2026.
 
 Varmepumpe i Smørumnedre: Smørum Kraftvarme forsyner ca. to tredjedele af bebyggelsen i Smørumnedre, men fjernvarmen er ikke på vej til de gasopvarmede områder, hvor udvidelsen er droppet. I hele Egedal Kommune har 39 % af husene naturgas, 35 % fjernvarme og 15 % varmepumpe. Her er status, priserne og tilskudsreglerne.
 
@@ -15,7 +15,7 @@ Varmepumpe i Smørumnedre: Smørum Kraftvarme forsyner ca. to tredjedele af beby
 
 **Hvem kan svare på spørgsmål om din adresse i Smørumnedre?**
 
-- Smørum Kraftvarme: 44 65 08 71 · admin@smkv.dk (Kilde: [Smørum Kraftvarme: Om os (læst 3/12 2026)](https://smoerumkraftvarme.dk/profil/om-os))
+- Smørum Kraftvarme: 44 65 08 71, admin@smkv.dk (Kilde: [Smørum Kraftvarme: Om os (læst 3/12 2026)](https://smoerumkraftvarme.dk/profil/om-os))
 
 Faktatjekket 3. december 2026. Regler og puljer kan ændre sig, så tjek altid Egedal Kommunes egne sider, før du skriver under.
 
@@ -80,5 +80,3 @@ Nej. 35,1 % med fjernvarme, 39,4 % med naturgas og 15,0 % med varmepumpe er tal 
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/smoerumnedre/#lead-form

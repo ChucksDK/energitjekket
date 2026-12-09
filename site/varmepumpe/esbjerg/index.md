@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/esbjerg/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Luft til vand-varmepumpe i Esbjerg: I Esbjerg by får de fleste fjernvarme fra DIN Forsyning, som selv kører store havvandsvarmepumper. Her kan du se, hvornår en varmepumpe i dit eget hus giver mening, og hvad den koster.
 
@@ -33,7 +33,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (36.263 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Esbjerg?**
 
-- DIN Forsyning (fjernvarme): 74 74 74 74 · post@dinforsyning.dk (Kilde: [DIN Forsyning: om vores varme](https://dinforsyning.dk/da-dk/varme/om-vores-varme))
+- DIN Forsyning (fjernvarme): 74 74 74 74, post@dinforsyning.dk (Kilde: [DIN Forsyning: om vores varme](https://dinforsyning.dk/da-dk/varme/om-vores-varme))
 
 Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Esbjerg Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Ca. 7.211 af 36.263 beboede parcel- og rækkehuse (20 %) ifølge Danmarks Statis
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/esbjerg/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/hoersholm/ · Opdateret: 2026-11-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. november 2026.
 
 Solceller i Hørsholm: solceller kræver som udgangspunkt ikke byggetilladelse, men næsten hvert andet hus har tegltag, og bevaringsværdige huse skal have kommunens godkendelse til ydre ændringer. Her er reglerne, byggetal og vejen til tilbud.
 
@@ -61,7 +61,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Hørsholm?**
 
-- Hørsholm Kommune, byggesagsvagten: 48 49 00 24 · bom-post@horsholm.dk (Kilde: [Hørsholm Kommune: Kontakt byggesagsvagten (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/kontakt-byggesagsvagten))
+- Hørsholm Kommune, byggesagsvagten: 48 49 00 24, bom-post@horsholm.dk (Kilde: [Hørsholm Kommune: Kontakt byggesagsvagten (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/kontakt-byggesagsvagten))
 
 Faktatjekket 26. november 2026. Regler og puljer kan ændre sig, så tjek altid Hørsholm Kommunes egne sider, før du skriver under.
 
@@ -98,5 +98,3 @@ I gennemsnit 4–5 måneder fra ansøgningen er indsendt, og 2–3 måneder for 
 - [Hørsholm Kommune: Byggesagsgebyr – 920 kr. pr. time i 2026 (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/byggesagsgebyr)
 - [Hørsholm Kommune: Sagsbehandlingstider (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/sagsbehandlingstider)
 - [Hørsholm Kommune: Kontakt byggesagsvagten (læst 26/11 2026)](https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/kontakt-byggesagsvagten)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hoersholm/#lead-form

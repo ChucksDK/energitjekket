@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/silkeborg/ · Opdateret: 2026-11-13 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 13. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 13. november 2026.
 
 Solceller i Silkeborg: Silkeborg Kommune nævner fire tilfælde, hvor du skal have byggetilladelse, bl.a. anlæg på terræn og anlæg, der står for højt i forhold til skel. Ellers handler det om lokalplanen. Sagsbehandlingen er lige nu lang, så tjek reglerne først. Her er de, og priserne.
 
@@ -15,7 +15,7 @@ Solceller i Silkeborg: Silkeborg Kommune nævner fire tilfælde, hvor du skal ha
 
 **Hvem kan svare på spørgsmål om din adresse i Silkeborg?**
 
-- Silkeborg Kommune, Team Byg: 89 70 14 14 · byg@silkeborg.dk (Kilde: [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
+- Silkeborg Kommune, Team Byg: 89 70 14 14, byg@silkeborg.dk (Kilde: [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
 
 Faktatjekket 13. november 2026. Regler og puljer kan ændre sig, så tjek altid Silkeborg Kommunes egne sider, før du skriver under.
 
@@ -35,7 +35,7 @@ I Silkeborg Kommune er betontagsten og fibercement næsten lige udbredt: 28 % og
 
 Silkeborg Kommune har 32.953 beboede parcel- og rækkehuse, og 28 % er bygget i 2000 eller senere, den højeste andel af de treogfirs byer. I nyere udstykninger regulerer lokalplanen ofte tagene, så slå adressen op på Silkeborglokalplaner.dk. Siden gælder også Kjellerup, Sejs-Svejbæk, Virklund, Them og Bryrup. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Silkeborg Kommune: ansøg om byggetilladelse, herunder solceller og gebyrer 2026](https://silkeborg.dk/borger/bolig-og-byggeri/byg-i-silkeborg/ansoeg-om-byggetilladelse))
 
-**Største byer i Silkeborg Kommune** (indbyggere 1. januar 2026): Silkeborg 53.058 · Kjellerup 5.295 · Sejs-Svejbæk 4.727 · Virklund 3.932 · Them 2.477 · Voel 1.995 · Ans 1.927 · Bryrup 1.651. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Silkeborg Kommune** (indbyggere 1. januar 2026): Silkeborg 53.058, Kjellerup 5.295, Sejs-Svejbæk 4.727, Virklund 3.932, Them 2.477, Voel 1.995, Ans 1.927, Bryrup 1.651. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Silkeborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Silkeborg](https://administratortjekket.dk/ejendomsadministration/silkeborg/) på Administratortjekket.
 
@@ -96,5 +96,3 @@ Fra 1. januar 2026 opkræver Silkeborg Kommune 700 kr. pr. time for byggesagsbeh
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [PVGIS 5.3-beregning for Silkeborg (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1697&lon=9.5451&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
 - [PVGIS 5.3-beregning for Silkeborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1697&lon=9.5451&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/silkeborg/#lead-form

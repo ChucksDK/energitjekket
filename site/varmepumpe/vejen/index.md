@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/vejen/ · Opdateret: 2026-11-10 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 10. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 10. november 2026.
 
 Luft til vand-varmepumpe i Vejen: kun 45 % af husene i kommunen har fjernvarme, og næsten hvert femte hus har stadig naturgas. I Jels er planerne om et nyt fjernvarmeselskab opgivet, så mange husejere i landsbyerne står med en individuel løsning. Her er status, priserne og tilskudsreglerne.
 
@@ -81,5 +81,3 @@ Sammenlign med [de andre værker omkring Vejen](https://energitjekket.dk/varmepu
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/vejen/#lead-form

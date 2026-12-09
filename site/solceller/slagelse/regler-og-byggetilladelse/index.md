@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/slagelse/regler-og-byggetilladelse/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
-Slagelse Kommune har sit eget administrationsgrundlag for solceller. Uden lokalplan er det byggeretten i bygningsreglementet, der afgør, om du skal søge. Med lokalplan eller i de bevarende bykerner kræver det ofte dispensation. Her er reglerne, SAVE-vurderingerne og hvordan du søger.
+Uden lokalplan er det byggeretten i bygningsreglementet, der afgør, om du skal søge. Med lokalplan eller i de bevarende bykerner kræver det ofte dispensation. Her er reglerne, SAVE-vurderingerne og hvordan du søger.
+
+Kræver solceller tilladelse i Slagelse Kommune?
+
+Slagelse Kommune har sit eget administrationsgrundlag for solceller.
+
+Læs reglerne
 
 ## Uden lokalplan: byggeretten afgør det
 
@@ -35,10 +41,6 @@ Kommunen vil have anlægget placeret symmetrisk, så tagmaterialet kan ses hele 
 
 Byggetilladelse søges på Byg og Miljø med målfast situationsplan med afstand til skel, plan og snit med målsatte højder og en beskrivelse af anlægget. Dispensation fra en lokalplan søges på teknik@slagelse.dk. Regn med mindst 6 ugers sagsbehandling. (Kilde: [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
 
-9.049 af kommunens beboede huse (39 %) er bygget før 1960. Ligger dit hus i en bevarende lokalplan, afhænger svaret af bygningens SAVE-værdi. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
-
-Faktatjekket 17. november 2026 på Slagelse Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Slagelse
 
 ### Kræver solceller byggetilladelse i Slagelse Kommune?
@@ -53,14 +55,16 @@ I byzone uden lokalplan ja, hvis byggeretten er overholdt, herunder 2,5 meter ti
 
 Byggeri i Slagelse Kommune på 58 57 37 37 eller teknik@slagelse.dk. Spørgsmål om dispensation fra lokalplaner sendes også til teknik@slagelse.dk. (Kilde: [Slagelse Kommune: få hjælp af en byggesagsbehandler](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/); [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
 
-Se også [solceller i Slagelse](https://energitjekket.dk/solceller/slagelse/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+9.049 af kommunens beboede huse (39 %) er bygget før 1960. Ligger dit hus i en bevarende lokalplan, afhænger svaret af bygningens SAVE-værdi. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
+
+Faktatjekket 17. november 2026 på Slagelse Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Slagelse](https://energitjekket.dk/solceller/slagelse/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf)
 - [Bygningsreglementet BR18 § 179 (gengivet på Jurabibliotek.dk)](https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179)
 - [Slagelse Kommune: vil du opsætte solcelleanlæg?](https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/solcelleanlaeg/)
-- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Slagelse Kommune: få hjælp af en byggesagsbehandler](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/slagelse/regler-og-byggetilladelse/#lead-form
+- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)

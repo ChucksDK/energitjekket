@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/aarhus/regler-og-byggetilladelse/ · Opdateret: 2026-10-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. oktober 2026.
 
-Aarhus Kommune skriver sine regler for solceller ud med tal: 2,5 meter til skel, 1 meter over et fladt tag, 1,8 meter for anlæg på jorden i byzone og 20 meter fra stuehuset i landzone. Her er de samlet, så du kan se, om dit anlæg kræver tilladelse.
+Her er de samlet, så du kan se, om dit anlæg kræver tilladelse.
+
+Kræver solceller tilladelse i Aarhus Kommune?
+
+Aarhus Kommune skriver sine regler for solceller ud med tal: 2,5 meter til skel, 1 meter over et fladt tag, 1,8 meter for anlæg på jorden i byzone og 20 meter fra stuehuset i landzone.
+
+Læs reglerne
 
 ## Hus, garage og carport: afstand og højde
 
@@ -34,10 +40,6 @@ Kommunen henviser til sin digitale planportal for lokalplaner og byplanvedtægte
 - Anlægget skal altid anmeldes til BBR med adresse, areal og samlet effekt i kW. Ansøgninger sendes via Byg og Miljø. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
 - Søger du til et eksisterende hus eller et anlæg på terræn, opkræver kommunen et selvstændigt gebyr. Søger du sammen med byggetilladelsen til et nyt hus, gør den ikke. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
 
-Aarhus Kommune har 30.167 beboede række-, kæde- og dobbelthuse (43 % af alle parcel- og rækkehuse). Bor du i et af dem, så tjek også bebyggelsens lokalplan og ejer- eller grundejerforeningens regler for tagene. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
-
-Faktatjekket 26. oktober 2026 på Aarhus Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Aarhus
 
 ### Skal jeg søge byggetilladelse til solceller på mit hus i Aarhus?
@@ -52,12 +54,14 @@ I byzone og sommerhuszone ja, uden byggetilladelse, hvis anlægget er højst 1,8
 
 Byggeri, Karen Blixens Boulevard 7, 8220 Brabrand, på 89 40 22 13 (mandag-fredag kl. 9.30-11.30) eller byggesag@mtm.aarhus.dk. Møder med en sagsbehandler kræver forudgående aftale. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
 
-Se også [solceller i Aarhus](https://energitjekket.dk/solceller/aarhus/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+Aarhus Kommune har 30.167 beboede række-, kæde- og dobbelthuse (43 % af alle parcel- og rækkehuse). Bor du i et af dem, så tjek også bebyggelsens lokalplan og ejer- eller grundejerforeningens regler for tagene. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+
+Faktatjekket 26. oktober 2026 på Aarhus Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Aarhus](https://energitjekket.dk/solceller/aarhus/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/)
 - [Bygningsreglementet BR18 § 179 (gengivet på Jurabibliotek.dk)](https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/aarhus/regler-og-byggetilladelse/#lead-form

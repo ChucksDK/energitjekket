@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/randers/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Luft til vand-varmepumpe i Randers: Verdo udbygger fjernvarmen i flere byer i kommunen lige nu. Tjek derfor fjernvarmen først. Her får du overblikket, priserne og tilskudsreglerne.
 
@@ -87,5 +87,3 @@ Fjernvarmen dækker 53 % af husene i kommunen, mod 54 % på landsplan (Danmarks 
 - [Randers Kommune: bæredygtige boliger (BedreBolig-rådgivere)](https://www.randers.dk/udvikling-by-og-land/klima-og-energi/klimaliga/borgere-i-klimaliga/baeredygtige-boliger/)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/randers/#lead-form

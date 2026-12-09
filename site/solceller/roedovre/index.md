@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/roedovre/ · Opdateret: 2026-11-27 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 27. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 27. november 2026.
 
 Solceller i Rødovre: de fleste boligområder er dækket af en lokalplan eller byplanvedtægt, nyere planer kan kræve refleksfri og integrerede anlæg, og over seks ud af ti huse er fra før 1960. Her er reglerne, byggetal og vejen til tilbud.
 
@@ -99,5 +99,3 @@ Huse med høj bevaringsværdi (1-3, rækkehuse 1-4) er omfattet af kommuneplanen
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Rødovre Kommune: Gebyr – byggesagsbehandling, takster 2025 og 2026 (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/byggeri/foer-du-bygger/gebyr-byggesagsbehandling)
 - [Rødovre Kommune: Servicemål for byggesagsbehandling (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/byggeri/foer-du-bygger/servicemaal-for-byggesagsbehandling)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/roedovre/#lead-form

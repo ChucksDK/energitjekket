@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/viborg/regler-og-byggetilladelse/ · Opdateret: 2026-10-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. oktober 2026.
 
-Viborg Kommune har én hovedregel: følger panelerne tagbeklædningen, og overholder huset bygningsreglementets højde- og afstandskrav, skal du ikke søge. Stativer og anlæg på jorden kræver altid tilladelse. Her er resten af reglerne.
+Stativer og anlæg på jorden kræver altid tilladelse. Her er resten af reglerne.
+
+Kræver solceller tilladelse i Viborg Kommune?
+
+Viborg Kommune har én hovedregel: følger panelerne tagbeklædningen, og overholder huset bygningsreglementets højde- og afstandskrav, skal du ikke søge.
+
+Læs reglerne
 
 ## Hovedreglen for solceller på taget
 
@@ -30,10 +36,6 @@ Anlæg på erhvervsvirksomheder, avls- og driftsbygninger, industribygninger og 
 - Ansøgningen sendes via Byg og Miljø. Den skal bl.a. indeholde en fuldmagt fra ejeren og oplysning om, hvorvidt projektet kræver dispensation fra lokalplanen. Kommunen screener ansøgningen, før sagsbehandlingen begynder. (Kilde: [Viborg Kommune: søg byggetilladelse (opdateret 5/8 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/naar-du-vil-bygge/soeg-byggetilladelse/))
 - Når anlægget er færdigt, skal det registreres i BBR via kommunens selvbetjening for tekniske anlæg. (Kilde: [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
-32 % af husene i Viborg Kommune er bygget før 1960, den treogfyrretyvendestørste andel af de treogfirs byer på sitet. Er dit hus registreret som bevaringsværdigt, så kontakt kommunen, før du går i gang. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
-
-Faktatjekket 26. oktober 2026 på Viborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Viborg
 
 ### Kræver solceller byggetilladelse i Viborg Kommune?
@@ -48,7 +50,11 @@ Ja. Anlæg på avls- og driftsbygninger kræver altid byggetilladelse, og i land
 
 Teknik & Miljø, Byggeri, på 87 87 52 52: mandag-onsdag kl. 9-14, torsdag kl. 9-17 og fredag kl. 9-13. Du kan også skrive til byggeri@viborg.dk. (Kilde: [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
-Se også [solceller i Viborg](https://energitjekket.dk/solceller/viborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+32 % af husene i Viborg Kommune er bygget før 1960, den treogfyrretyvendestørste andel af de treogfirs byer på sitet. Er dit hus registreret som bevaringsværdigt, så kontakt kommunen, før du går i gang. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
+
+Faktatjekket 26. oktober 2026 på Viborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Viborg](https://energitjekket.dk/solceller/viborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -57,5 +63,3 @@ Se også [solceller i Viborg](https://energitjekket.dk/solceller/viborg/), [pris
 - [Viborg Kommune: når du vil bygge (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/naar-du-vil-bygge/)
 - [Viborg Kommune: søg byggetilladelse (opdateret 5/8 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/naar-du-vil-bygge/soeg-byggetilladelse/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/viborg/regler-og-byggetilladelse/#lead-form

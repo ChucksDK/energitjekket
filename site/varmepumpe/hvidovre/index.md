@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hvidovre/ · Opdateret: 2026-11-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. november 2026.
 
 Varmepumpe i Hvidovre: kun 37 % af parcel- og rækkehusene har fjernvarme, mens næsten halvdelen stadig fyrer med naturgas. Kommunen anbefaler grøn fjernvarme frem for individuelle varmepumper i den tætte, lave bebyggelse. Her er status, priser og regler.
 
@@ -81,5 +81,3 @@ I tæt, lav bebyggelse anbefaler kommunen grøn fjernvarme frem for individuelle
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Hvidovre Fjernvarme: forside med udbygningsområder (læst 26/11 2026)](https://www.hvidovrefjernvarme.dk/)
 - [Hvidovre Fjernvarmeselskab: om selskabet (læst 26/11 2026)](https://www.hvidovrefjernvarme.dk/hvidovre-fjernvarmeselskab/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hvidovre/#lead-form

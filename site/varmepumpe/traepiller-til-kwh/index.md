@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/traepiller-til-kwh/ · Opdateret: 2026-11-20 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 20. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 20. november 2026.
 
 Vil du sammenligne dit træpillefyr med en varmepumpe, skal du først omregne træpillerne til kWh. Energistyrelsen regner med en brændværdi på 17,5 GJ pr. ton træpiller. Her er omregningen pr. kg og pr. ton, en sammenligning med olie og gas, og hvad det betyder, hvis du skifter til varmepumpe.
 
@@ -44,8 +44,6 @@ Varmepumpepuljen giver 27.000 kr. til en luft til vand- eller jordvarmepumpe, n�
 
 I Danmarks Statistiks opgørelse for 2026 har 83.745 beboede parcel- og rækkehuse centralvarme fra en anden kilde end olie og gas, fx træpiller. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
-Faktatjekket 20. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvor mange kWh er 1 kg træpiller?
@@ -60,6 +58,8 @@ Ca. 4.861 kWh (17,50 GJ × 277,8 kWh pr. GJ). (Kilde: [Energistyrelsen: Standard
 
 Målt på brændværdien ca. 2 ton: 1.000 liter gasolie indeholder 35,87 GJ, og 1 ton træpiller 17,50 GJ. Omregningen er vores egen ud fra Energistyrelsens faktorer. (Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))
 
+Faktatjekket 20. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download)
@@ -67,5 +67,3 @@ Målt på brændværdien ca. 2 ton: 1.000 liter gasolie indeholder 35,87 GJ, og 
 - [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/traepiller-til-kwh/#lead-form

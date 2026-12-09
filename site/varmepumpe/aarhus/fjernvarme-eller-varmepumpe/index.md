@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/aarhus/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-10-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. oktober 2026.
 
 I Aarhus Kommune har ni ud af ti huse fjernvarme, de fleste fra Kredsløb, og seks mindre værker er med i Varmeplan Aarhus. En luft til vand-varmepumpe er derfor kun aktuel for huse uden for nettet. Her er de lokale priser, planerne for fjernvarmen og tilskudsreglerne.
 
@@ -21,7 +21,9 @@ I Aarhus Kommune har ni ud af ti huse fjernvarme, de fleste fra Kredsløb, og se
 
 ## Fjernvarmepriser i og omkring Aarhus
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Kredsløb Fjernvarme | 8220 | 16.229 kr. | 667 kr. | +6.843 kr. |
 | Lystrup Fjernvarme | 8520 | 18.751 kr. | 825 kr. | +9.365 kr. |
@@ -30,11 +32,9 @@ I Aarhus Kommune har ni ud af ti huse fjernvarme, de fleste fra Kredsløb, og se
 | Tranbjerg Varmeværk | 8310 | 19.549 kr. | 921 kr. | +10.163 kr. |
 | Holme-Lundshøj Fjernvarmeværk | 8270 | 19.338 kr. | 913 kr. | +9.952 kr. |
 | Rundhøj Fjernvarme | 8270 | 17.028 kr. | 761 kr. | +7.642 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Luft til vand-varmepumpe i Aarhus: tilskud og varmeplan
 
@@ -91,22 +91,9 @@ Bor du i Mårslet, Solbjerg, Hjortshøj eller Trige, så tjek adressen hos Kreds
 
 ## Fjernvarme eller varmepumpe i Aarhus: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Kredsløb Fjernvarme | 16.229 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Fjernvarme: Rundhøj Fjernvarme | 17.028 kr. |
-| Fjernvarme: Løgten-Skødstrup Fjernvarmeværk | 17.097 kr. |
-| Fjernvarme: Malling Varmeværk | 17.297 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Lystrup Fjernvarme | 18.751 kr. |
-| Fjernvarme: Holme-Lundshøj Fjernvarmeværk | 19.338 kr. |
-| Fjernvarme: Tranbjerg Varmeværk | 19.549 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Kredsløb ligger ca. 700 kr. under landsgennemsnittet for et standardhus, mens alle seks mindre værker ligger over. Har du fjernvarme i Aarhus, er der sjældent penge i at skifte til varmepumpe. Varmepumpen er relevant for de få huse uden for nettet, fx i landsbyer som Lillering, Hørret og Fårup.
+**Vores vurdering (egen læsning af tallene):** Kredsløb ligger ca. 700 kr. under landsgennemsnittet for et standardhus, mens alle seks mindre værker ligger over. Har du fjernvarme i Aarhus, er der sjældent penge i at skifte til varmepumpe. Varmepumpen er relevant for de få huse uden for nettet, fx i landsbyer som Lillering, Hørret og Fårup.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -145,9 +132,9 @@ Uden for fjernvarmen i Aarhus? Se [prisen på en luft til vand-varmepumpe](https
 - [Dansk Fjernvarme 26/6 2026: 111 MW geotermi på vej til Aarhus](https://danskfjernvarme.dk/aktuelt/nyheder/2026/111-mw-geotermi-paa-vej-til-aarhus)
 - [Aarhus Kommune: miljørapport til forslag til Energiplan 2025-2045 (PDF, høring til 11/1 2026)](https://deltag.aarhus.dk/sites/default/files/documents/Milj%C3%B8rapport%20Energiplan%202025-2045%20Aarhus%20Kommune_ver.1.0_0.pdf)
 - [Kredsløb: kundeservice fjernvarme](https://www.kredslob.dk/kundeservice-og-drift/kundeservice-fjernvarme)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Aarhus Kommune: fjernvarme (opdateret 4/6 2026)](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/for-grundejere/fjernvarme)
 - [Aarhus Kommune: skal du udskifte dit oliefyr? (opdateret 17/8 2023)](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/for-grundejere/fjernvarme/skal-du-udskifte-dit-oliefyr)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)
@@ -155,5 +142,3 @@ Uden for fjernvarmen i Aarhus? Se [prisen på en luft til vand-varmepumpe](https
 - [Aarhus Kommune 7/8 2026: screeningsafgørelse, 8 MW varmepumpe på Egå Renseanlæg (PDF)](https://deltag.aarhus.dk/sites/default/files/documents/Screeningsfg%C3%B8relse_0.pdf)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/aarhus/fjernvarme-eller-varmepumpe/#lead-form

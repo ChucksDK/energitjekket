@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/skift-gasfyr/ · Opdateret: 2026-11-16 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 16. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 16. november 2026.
 
 Hvad koster udskiftning af gasfyr til varmepumpe? Typisk 90.000-150.000 kr. for en luft til vand-varmepumpe inkl. montering, før tilskud. Men mange gasområder skal have fjernvarme i de kommende år. Ligger dit hus i et af dem, kan du ikke få tilskud til en varmepumpe, og fjernvarmen kan være det billigste valg. Derfor er det første skridt at tjekke kommunens varmeplan. Her er rækkefølgen, tallene og afkoblingen fra gasnettet.
 
@@ -54,8 +54,6 @@ Overvej rækkefølgen: få tilsagn om tilskud, skriv kontrakt med installatøren
 - Dimensionering ud fra husets varmebehov og dine radiatorer eller gulvvarme. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/))
 - Eltavle, buffertank, varmtvandsbeholder og fundament til udedelen, hvis det er nødvendigt. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/))
 
-Faktatjekket 16. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvad koster det at udskifte et gasfyr med en varmepumpe?
@@ -78,6 +76,8 @@ Se kommunens varmeplan på Plandata.dk, eller brug SparEnergis adresseopslag, so
 
 Med Bolius' tal koster gas 18.433 kr. om året for et 130 m² hus, mens luft til vand med radiatorer koster 9.386 kr. i drift. (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
+Faktatjekket 16. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [Statens tilskudspuljer: Varmepumpepuljen (redigeret 4/8 2026)](https://www.statens-tilskudspuljer.dk/klima-energi-og-forsyningsministeriet/energistyrelsen/42)
@@ -90,5 +90,3 @@ Med Bolius' tal koster gas 18.433 kr. om året for et 130 m² hus, mens luft til
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/skift-gasfyr/#lead-form

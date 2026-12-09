@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/frederiksberg/ · Opdateret: 2026-11-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. november 2026.
 
 Solceller på Frederiksberg: i Frederiksberg Kommune skal du søge byggetilladelse, før du sætter solceller op – uanset om det er et parcelhus, rækkehus eller en etageejendom. Ni ud af ti huse er fra før 1960, og kommunen vurderer bevaringsværdi og arkitektur i hver enkelt sag. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -35,7 +35,7 @@ Bor du i en ejer- eller andelsboligforening i Frederiksberg, og skal solceller p
 
 **Hvem kan svare på spørgsmål om din adresse i Frederiksberg?**
 
-- Frederiksberg Kommune, By, Byggeri og Ejendomme: Personlig kontakt kun efter forudgående aftale · frederiksberg.dk (Kilde: [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi))
+- Frederiksberg Kommune, By, Byggeri og Ejendomme: Personlig kontakt kun efter forudgående aftale, frederiksberg.dk (Kilde: [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi))
 
 Faktatjekket 25. november 2026. Regler og puljer kan ændre sig, så tjek altid Frederiksberg Kommunes egne sider, før du skriver under.
 
@@ -98,5 +98,3 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 - [PVGIS 5.3-beregning for Frederiksberg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6794&lon=12.5346&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/frederiksberg/#lead-form

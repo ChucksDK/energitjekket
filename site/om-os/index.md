@@ -956,7 +956,7 @@ ANGU ApS, CVR 40086560, Prins Christians Vænge 16, 8660 Skanderborg. Anpartssel
 
 ## Kontakt
 
-ANGU ApS, Prins Christians Vænge 16, 8660 Skanderborg · kontakt@energitjekket.dk · 29 72 84 48
+ANGU ApS, Prins Christians Vænge 16, 8660 Skanderborg, kontakt@energitjekket.dk, 29 72 84 48
 
 ## Kilder på siden
 

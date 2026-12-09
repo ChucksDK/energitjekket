@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/taarnby/ · Opdateret: 2026-11-28 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 28. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 28. november 2026.
 
 Solceller i Tårnby: kommunen kræver ikke tilladelse til anlæg på enfamilie- og dobbelthuse, der følger tagets hældning, men fredede og bevaringsværdige huse og fritstående anlæg kræver byggetilladelse. Her er reglerne, byggetal og vejen til tilbud.
 
@@ -105,5 +105,3 @@ Kontakt kommunen. Så kan du eventuelt søge om dispensation. (Kilde: [Tårnby K
 - [PVGIS 5.3-beregning for Tårnby (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6303&lon=12.60035&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/taarnby/#lead-form

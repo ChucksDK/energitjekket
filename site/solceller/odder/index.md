@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/odder/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 Solceller i Odder: kommunen har ingen særskilt solcelleside, men opkræver ikke byggesagsgebyr til solcelleanlæg, og den første time forhåndsdialog er gratis. Tjek lokalplan og servitutter, før du bestiller. Her er reglerne og vejen til et tilbud.
 
@@ -27,7 +27,7 @@ I Odder Kommune har 33 % af parcel- og rækkehusene **fibercement inkl. asbest**
 
 **Hvem kan svare på spørgsmål om din adresse i Odder?**
 
-- Odder Kommune, Team Byggeri: 87 80 36 07 · byggeri@odder.dk (Kilde: [Odder Kommune: Byggesagsgebyr og priser for byggetilladelser (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/byggesagsgebyr))
+- Odder Kommune, Team Byggeri: 87 80 36 07, byggeri@odder.dk (Kilde: [Odder Kommune: Byggesagsgebyr og priser for byggetilladelser (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/byggeri/byggetilladelser/byggesagsgebyr))
 
 Faktatjekket 9. december 2026. Regler og puljer kan ændre sig, så tjek altid Odder Kommunes egne sider, før du skriver under.
 
@@ -35,7 +35,7 @@ Faktatjekket 9. december 2026. Regler og puljer kan ændre sig, så tjek altid O
 
 Odder har 13.644 indbyggere ifølge Danmarks Statistik, og Hov 1.778. Odder Kommune har 8.167 beboede parcel- og rækkehuse, hvor 77 % er parcelhuse. 34 % er opført før 1960, 25 % i 1960-79 og 25 % i 2000 eller senere, og 75 % er ejerboliger. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Odder Kommune** (indbyggere 1. januar 2026): Odder 13.644 · Hov 1.778 · Saksild 910 · Ørting 654 · Gylling 640 · Hundslund 535 · Bovlstrup 287 · Torrild 214. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Odder Kommune** (indbyggere 1. januar 2026): Odder 13.644, Hov 1.778, Saksild 910, Ørting 654, Gylling 640, Hundslund 535, Bovlstrup 287, Torrild 214. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Solceller i Odder: PVGIS-tal for Østjylland
 
@@ -103,5 +103,3 @@ Digitalt via Byg & Miljø. Vedlæg tegninger, beskrivelser og nødvendig dokumen
 - [PVGIS 5.3-beregning for Odder (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9733&lon=10.1517&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/odder/#lead-form

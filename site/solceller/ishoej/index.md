@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/ishoej/ · Opdateret: 2026-12-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. december 2026.
 
 Solceller i Ishøj: på enfamiliehuse og rækkehuse kræver et anlæg, der ligger parallelt med tagfladen og holder sig inden for byggeretten, ikke byggetilladelse, og over halvdelen af husene her er rækkehuse. Kommunen tager 700 kr. i timen for de sager, der kræver tilladelse. Her er reglerne, gebyret og vejen til et tilbud.
 
@@ -27,7 +27,7 @@ Solceller i Ishøj: på enfamiliehuse og rækkehuse kræver et anlæg, der ligge
 
 **Hvem kan svare på spørgsmål om din adresse i Ishøj?**
 
-- Ishøj Kommune, Byg: 43 57 75 10 · byg@ishoj.dk (Kilde: [Ishøj Kommune: Byggeri – opsætning af solcellepaneler og solfangere (læst 3/12 2026)](https://ishoj.dk/borger/bolig/byggeri/nar-du-vil-bygge-nyt-ombygge-eller-nedrive/))
+- Ishøj Kommune, Byg: 43 57 75 10, byg@ishoj.dk (Kilde: [Ishøj Kommune: Byggeri – opsætning af solcellepaneler og solfangere (læst 3/12 2026)](https://ishoj.dk/borger/bolig/byggeri/nar-du-vil-bygge-nyt-ombygge-eller-nedrive/))
 
 Faktatjekket 3. december 2026. Regler og puljer kan ændre sig, så tjek altid Ishøj Kommunes egne sider, før du skriver under.
 
@@ -35,7 +35,7 @@ Faktatjekket 3. december 2026. Regler og puljer kan ændre sig, så tjek altid I
 
 Ishøj Kommune har 4.046 beboede parcel- og rækkehuse, og 2.251 af dem (56 %) er række-, kæde- eller dobbelthuse, den tredjehøjeste andel af de treogfirs byer, mod 28 % på landsplan. 70 % er opført 1960–79, og 74 % er ejerboliger. Ishøj udgør ét byområde i statistikken med 22.371 indbyggere i kommunens del af hovedstadsområdet; Ishøj Landsby har 1.403 og Torslunde 293. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Ishøj Kommune** (indbyggere 1. januar 2026): Ishøj (kommunens del af hovedstadsområdet) 22.371 · Ishøj Landsby 1.403 · Torslunde 293. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Ishøj Kommune** (indbyggere 1. januar 2026): Ishøj (kommunens del af hovedstadsområdet) 22.371, Ishøj Landsby 1.403, Torslunde 293. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Solcellernes årsproduktion i Ishøj: beregnet pr. kWp
 
@@ -101,5 +101,3 @@ Lokalplan og tinglyste deklarationer, regler om husets udseende, om huset er fre
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Ishøj Kommune: Overvejer du solceller på taget af dit hus? (læst 3/12 2026)](https://ishoj.dk/borger/klima-natur-og-miljo/klimaindsatser/overvejer-du-solceller-pa-taget-af-dit-hus/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ishoej/#lead-form

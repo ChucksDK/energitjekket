@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/gladsaxe/ · Opdateret: 2026-11-13 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 13. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 13. november 2026.
 
 Solceller i Gladsaxe: på et fritliggende enfamiliehus kræver solceller ikke byggetilladelse, når de sidder på det eksisterende tag i flugt med taghældningen, og huset ikke har bevaringsværdi 1-4. Bor du i rækkehus eller dobbelthus, skal du kontakte Byggesag først – og halvdelen af husene i kommunen er række-, kæde- eller dobbelthuse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -23,7 +23,7 @@ Bor du i en ejer- eller andelsboligforening i Gladsaxe, og skal solceller på fo
 
 **Hvem kan svare på spørgsmål om din adresse i Gladsaxe?**
 
-- Gladsaxe Kommune, Byggesag: 39 57 59 05 · byggesag@gladsaxe.dk (Kilde: [Gladsaxe Kommune: før du bygger – solvarme- og solcelleanlæg (læst 13/11 2026)](https://gladsaxe.dk/borger/bolig-vand-og-varme/byggeri/foer-du-bygger))
+- Gladsaxe Kommune, Byggesag: 39 57 59 05, byggesag@gladsaxe.dk (Kilde: [Gladsaxe Kommune: før du bygger – solvarme- og solcelleanlæg (læst 13/11 2026)](https://gladsaxe.dk/borger/bolig-vand-og-varme/byggeri/foer-du-bygger))
 
 Faktatjekket 13. november 2026. Regler og puljer kan ændre sig, så tjek altid Gladsaxe Kommunes egne sider, før du skriver under.
 
@@ -99,5 +99,3 @@ Gladsaxe Kommune henviser til Slots- og Kulturstyrelsens hjemmeside, hvor du kan
 - [PVGIS 5.3-beregning for Gladsaxe (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7326&lon=12.489&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/gladsaxe/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/taarnby/ · Opdateret: 2026-11-28 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 28. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 28. november 2026.
 
 Varmepumpe i Tårnby: 72 % af parcel- og rækkehusene fyrer med naturgas, og kun 5 % har fjernvarme – men Tårnby Forsyning udbygger fjernvarmen til gasområderne, og tidsplanen er rykket for flere af dem. Her er status, priser og hvad det betyder for dit valg.
 
@@ -40,7 +40,7 @@ Sammenlign med [de andre værker omkring Tårnby](https://energitjekket.dk/varme
 
 **Hvem kan svare på spørgsmål om din adresse i Tårnby?**
 
-- Tårnby Forsyning, kundeservice: 32 46 20 30 · kundeservice@taarnbyforsyning.dk (Kilde: [Tårnby Forsyning: Fjernvarme i Tårnby – kontakt og åbningstider (læst 28/11 2026)](https://taarnbyforsyning.dk/fjernvarme))
+- Tårnby Forsyning, kundeservice: 32 46 20 30, kundeservice@taarnbyforsyning.dk (Kilde: [Tårnby Forsyning: Fjernvarme i Tårnby – kontakt og åbningstider (læst 28/11 2026)](https://taarnbyforsyning.dk/fjernvarme))
 
 Faktatjekket 28. november 2026. Regler og puljer kan ændre sig, så tjek altid Tårnby Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Bor du i et planlagt fjernvarmeområde, bør du afvente status for dit område, 
 - [Tårnby Forsyning: Opdateret tidsplan for fjernvarmeudbygningen i Tårnby (26/6 2026)](https://taarnbyforsyning.dk/nyheder/opdateret-tidsplan-fjernvarmeudbygningen-taarnby)
 - [Tårnby Forsyning: Fjernvarme i Tårnby – kontakt og åbningstider (læst 28/11 2026)](https://taarnbyforsyning.dk/fjernvarme)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/taarnby/#lead-form

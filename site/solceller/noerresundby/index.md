@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/noerresundby/ · Opdateret: 2026-12-02 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 2. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 2. december 2026.
 
 Solceller i Nørresundby: byen nord for Limfjorden har 24.831 indbyggere, og kommunens Teknik og Miljø sidder på Stigsborg Brygge midt i byen. Byggereglerne er Aalborg Kommunes, og udskiftning af tagbeklædning kræver som udgangspunkt ikke tilladelse. Her er gebyret, undtagelserne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Nørresundby: byen nord for Limfjorden har 24.831 indbyggere, og kom
 
 **Hvem kan svare på spørgsmål om din adresse i Nørresundby?**
 
-- Aalborg Kommune, Byggeri: 99 82 82 00 · byggeri@aalborg.dk (Kilde: [Aalborg Kommune: Vejledning til ansøgning om byggetilladelse (senest opdateret 12/11 2026, læst 2/12 2026)](https://www.aalborg.dk/mit-liv/min-bolig/byggeri/vejledning-til-ansoegning-om-byggetilladelse/))
+- Aalborg Kommune, Byggeri: 99 82 82 00, byggeri@aalborg.dk (Kilde: [Aalborg Kommune: Vejledning til ansøgning om byggetilladelse (senest opdateret 12/11 2026, læst 2/12 2026)](https://www.aalborg.dk/mit-liv/min-bolig/byggeri/vejledning-til-ansoegning-om-byggetilladelse/))
 
 Faktatjekket 2. december 2026. Regler og puljer kan ændre sig, så tjek altid Aalborg Kommunes egne sider, før du skriver under.
 
@@ -51,7 +51,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Nørresundby har 24.831 indbyggere og er den næststørste by i Aalborg Kommune efter Aalborg med 122.550. Bolig- og tagtallene er derimod kommunetal: kommunen har 55.166 beboede parcel- og rækkehuse, 70 % er parcel- og stuehuse, og 70 % er ejerboliger. 34 % er opført i 1960–79, og 27 % er fra før 1960. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Aalborg Kommune** (indbyggere 1. januar 2026): Aalborg 122.550 · Nørresundby 24.831 · Svenstrup 8.002 · Klarup 5.745 · Nibe 5.703 · Vodskov 4.822 · Gistrup 3.679 · Storvorde 3.491. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Aalborg Kommune** (indbyggere 1. januar 2026): Aalborg 122.550, Nørresundby 24.831, Svenstrup 8.002, Klarup 5.745, Nibe 5.703, Vodskov 4.822, Gistrup 3.679, Storvorde 3.491. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Nørresundby, og skal solceller på foreningens tag? Se også [ejendomsadministration i Nørresundby](https://administratortjekket.dk/ejendomsadministration/aalborg/) på Administratortjekket.
 
@@ -103,5 +103,3 @@ Nej. Tag- og boligstatistikken er for hele Aalborg Kommune, som også omfatter A
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
 - [Aalborg Kommune: Varmeplan (senest opdateret 11/11 2026, læst 2/12 2026)](https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/noerresundby/#lead-form

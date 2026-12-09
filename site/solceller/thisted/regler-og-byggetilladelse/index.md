@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/thisted/regler-og-byggetilladelse/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 23. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
-Thisted Kommune har en egen vejledning om solcelleanlæg. Hovedreglen er enkel: ligger panelerne helt plant med taget på et parcelhus, rækkehus eller sommerhus, skal du som udgangspunkt ikke søge. Vinkles de op, står de på terræn, eller er huset fredet eller bevaringsværdigt, ser det anderledes ud. Her er reglerne, og hvad kommunen selv skriver.
+Hovedreglen er enkel: ligger panelerne helt plant med taget på et parcelhus, rækkehus eller sommerhus, skal du som udgangspunkt ikke søge. Vinkles de op, står de på terræn, eller er huset fredet eller bevaringsværdigt, ser det anderledes ud. Her er reglerne, og hvad kommunen selv skriver.
+
+Kræver solceller tilladelse i Thisted Kommune?
+
+Thisted Kommune har en egen vejledning om solcelleanlæg.
+
+Læs reglerne
 
 ## Hvornår skal du ikke søge?
 
@@ -22,10 +28,6 @@ Thisted Kommune har en egen vejledning om solcelleanlæg. Hovedreglen er enkel: 
 
 Kræver dit anlæg byggetilladelse, søges den digitalt via Byg og Miljø. Thisted Kommune opkræver 699 kr. pr. time i 2026 (677 kr. i 2025) for at behandle byggesagen, og der opkræves også gebyr for en forhåndsdialog. (Kilde: [Thisted Kommune: byggeri og nedrivning – byggesagsgebyr 2026 (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/byggeri-og-nedrivning))
 
-7.095 af de beboede huse i Thisted Kommune (42 %) er bygget før 1960. Er dit hus fredet eller bevaringsværdigt, gælder undtagelsen for solceller ikke – og en lokalplan kan fx kræve, at taget fremstår med rød tegl. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Thisted Kommune: vejledning om solcelleanlæg, version 2.0 (3/9 2025, PDF)](https://cdn2.gopublic.dk/thistedkommune/Media/638962055650214021/Vejledning_Solceller.pdf))
-
-Faktatjekket 23. november 2026 på Thisted Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Thisted
 
 ### Kræver solceller byggetilladelse i Thisted Kommune?
@@ -36,12 +38,14 @@ Ikke på et enfamiliehus, dobbelthus, rækkehus eller sommerhus, hvis panelerne 
 
 Team Byg i Thisted Kommune på byggesag@thisted.dk. Vil du have en forhåndsdialog, skal du sende beskrivelse og tegninger med – og være opmærksom på, at kommunen opkræver gebyr for den. (Kilde: [Thisted Kommune: byggeri og nedrivning – byggesagsgebyr 2026 (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/byggeri-og-nedrivning))
 
-Se også [solceller i Thisted](https://energitjekket.dk/solceller/thisted/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+7.095 af de beboede huse i Thisted Kommune (42 %) er bygget før 1960. Er dit hus fredet eller bevaringsværdigt, gælder undtagelsen for solceller ikke – og en lokalplan kan fx kræve, at taget fremstår med rød tegl. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Thisted Kommune: vejledning om solcelleanlæg, version 2.0 (3/9 2025, PDF)](https://cdn2.gopublic.dk/thistedkommune/Media/638962055650214021/Vejledning_Solceller.pdf))
+
+Faktatjekket 23. november 2026 på Thisted Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Thisted](https://energitjekket.dk/solceller/thisted/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Thisted Kommune: vejledning om solcelleanlæg, version 2.0 (3/9 2025, PDF)](https://cdn2.gopublic.dk/thistedkommune/Media/638962055650214021/Vejledning_Solceller.pdf)
 - [Thisted Kommune: byggeri og nedrivning – byggesagsgebyr 2026 (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/byggeri-og-nedrivning)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/thisted/regler-og-byggetilladelse/#lead-form

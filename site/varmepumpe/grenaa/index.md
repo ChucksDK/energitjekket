@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/grenaa/ · Opdateret: 2026-12-08 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 8. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 8. december 2026.
 
 Varmepumpe i Grenaa: 62 % af parcel- og rækkehusene i Norddjurs Kommune har fjernvarme, og 12 % har varmepumpe. Grenaa Varmeværk leverer fjernvarme fra flis og solvarme, så for mange huse i byen er spørgsmålet, om fjernvarmen kan nås. Her er status og det, du bør spørge om.
 
@@ -54,7 +54,7 @@ Sammenlign med [de andre værker omkring Grenaa](https://energitjekket.dk/varmep
 
 **Hvem kan svare på spørgsmål om din adresse i Grenaa?**
 
-- Grenaa Varmeværk: 86 32 17 44 · adm@grenaavarme.dk (Kilde: [Grenaa Varmeværk: Takstblad 2026 (PDF, vedtaget 10/12 2025, læst 8/12 2026)](https://www.grenaa-varmevaerk.dk/p/Grenaa%20Varmev%C3%A6rk/%C3%98konomi/Takstblad-2026.pdf))
+- Grenaa Varmeværk: 86 32 17 44, adm@grenaavarme.dk (Kilde: [Grenaa Varmeværk: Takstblad 2026 (PDF, vedtaget 10/12 2025, læst 8/12 2026)](https://www.grenaa-varmevaerk.dk/p/Grenaa%20Varmev%C3%A6rk/%C3%98konomi/Takstblad-2026.pdf))
 
 Faktatjekket 8. december 2026. Regler og puljer kan ændre sig, så tjek altid Norddjurs Kommunes egne sider, før du skriver under.
 
@@ -80,5 +80,3 @@ Takstbladet for 2026 har et investeringsbidrag på 22.500 kr. inkl. moms til et 
 - [Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Grenaa Varmeværk: Takstblad 2026 (PDF, vedtaget 10/12 2025, læst 8/12 2026)](https://www.grenaa-varmevaerk.dk/p/Grenaa%20Varmev%C3%A6rk/%C3%98konomi/Takstblad-2026.pdf)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/grenaa/#lead-form

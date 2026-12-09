@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/helsingoer/ · Opdateret: 2026-11-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. november 2026.
 
 Luft til vand-varmepumpe i Helsingør: næsten fire ud af ti huse i Helsingør Kommune har stadig naturgas, flere end der har fjernvarme. Forsyning Helsingør udbygger fjernvarmen i fem godkendte områder frem til 2028, og andre dele af Helsingør, Espergærde og Snekkersten kan tidligst komme i gang efter 2028. Her er status, priserne og tilskudsreglerne.
 
@@ -82,5 +82,3 @@ Sammenlign med [de andre værker omkring Helsingør](https://energitjekket.dk/va
 - [Forsyning Helsingør: priser og tilslutning til fjernvarme](https://www.fh.dk/varme/priser)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/helsingoer/#lead-form

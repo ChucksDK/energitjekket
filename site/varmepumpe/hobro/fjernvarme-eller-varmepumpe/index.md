@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hobro/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-20 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 20. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 20. november 2026.
 
 I Mariagerfjord Kommune spænder fjernvarmeprisen for et standardhus fra 11.285 kr. i Mariager til over 21.000 kr. for kunder i Hobro Syd og Hørby de første 10 år. Samtidig ligger ca. 2.200 boliger med olie eller gas uden for fjernvarmeområdet. Her er status, priserne og regnestykket mod en varmepumpe.
 
@@ -12,16 +12,18 @@ I Mariagerfjord Kommune spænder fjernvarmeprisen for et standardhus fra 11.285 
 
 ## Status for fjernvarmen i Hobro
 
-- **Hobro Syd:** konverteringen er afsluttet, og Hobro Varmeværk fik 208 nye forbrugere i 2025 – i alt ca. 3.500. (Kilde: [Dansk Fjernvarme: Varmepumper får nyt liv hos Hobro Varmeværk i 2026 (9/12 2025)](https://danskfjernvarme.dk/aktuelt/nyheder/2025/varmepumper-faar-nyt-liv-hos-hobro-varmevaerk-i-2026))
-- **Tilslutning:** unit og tilslutning koster 0 kr. her og nu; betalingen sker via et forhøjet fast bidrag de første 10 år. Du betaler selv VVS-installatøren. (Kilde: [Hobro Varmeværk: spørgsmål og svar om tilslutning (læst 20/11 2026)](https://www.hobrovarme.dk/fjernvarme/spoergsmaal-og-svar/))
-- **Bærkvarteret (Hobro Vest):** projektforslaget blev godkendt i juni 2025, og værket samler tilslutninger. (Kilde: [Mariagerfjordposten: status på udrulning af grøn varme – orientering til Udvalget for Klima og Landdistrikter 4/12 2025](https://mariagerfjordposten.dk/status-paa-groen-varme/))
+- Hobro Syd:Konverteringen er afsluttet, og Hobro Varmeværk fik 208 nye forbrugere i 2025 – i alt ca. 3.500. (Kilde: [Dansk Fjernvarme: Varmepumper får nyt liv hos Hobro Varmeværk i 2026 (9/12 2025)](https://danskfjernvarme.dk/aktuelt/nyheder/2025/varmepumper-faar-nyt-liv-hos-hobro-varmevaerk-i-2026))
+- Tilslutning:Unit og tilslutning koster 0 kr. her og nu; betalingen sker via et forhøjet fast bidrag de første 10 år. Du betaler selv VVS-installatøren. (Kilde: [Hobro Varmeværk: spørgsmål og svar om tilslutning (læst 20/11 2026)](https://www.hobrovarme.dk/fjernvarme/spoergsmaal-og-svar/))
+- Bærkvarteret (Hobro Vest):Projektforslaget blev godkendt i juni 2025, og værket samler tilslutninger. (Kilde: [Mariagerfjordposten: status på udrulning af grøn varme – orientering til Udvalget for Klima og Landdistrikter 4/12 2025](https://mariagerfjordposten.dk/status-paa-groen-varme/))
 - **Valsgaard og Hørby Kirkeby (ca. 500 boliger):** afventer – etableringsprisen er højere, og der forventes for lav tilslutning. (Kilde: [Mariagerfjordposten: status på udrulning af grøn varme – orientering til Udvalget for Klima og Landdistrikter 4/12 2025](https://mariagerfjordposten.dk/status-paa-groen-varme/))
 
-**Spørgsmål om din adresse:** Hobro Varmeværk: 98 52 18 25 · info@hobrovarme.dk (Kilde: [Hobro Varmeværk: spørgsmål og svar om tilslutning (læst 20/11 2026)](https://www.hobrovarme.dk/fjernvarme/spoergsmaal-og-svar/))
+**Spørgsmål om din adresse:** Hobro Varmeværk: 98 52 18 25, info@hobrovarme.dk (Kilde: [Hobro Varmeværk: spørgsmål og svar om tilslutning (læst 20/11 2026)](https://www.hobrovarme.dk/fjernvarme/spoergsmaal-og-svar/))
 
 ## Fjernvarmepriser i og omkring Hobro
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Hobro Varmeværk A M B A | 9500 | 16.236 kr. | 753 kr. | +6.850 kr. |
 | Hobro Varmeværk – Hobro Syd og Hørby (første 10 år) | 9500 | 21.504 kr. | 753 kr. | +12.118 kr. |
@@ -30,11 +32,9 @@ I Mariagerfjord Kommune spænder fjernvarmeprisen for et standardhus fra 11.285 
 | Hadsund Fjernvarmeværk | 9560 | 16.466 kr. | 629 kr. | +7.080 kr. |
 | Assens Fjernvarme Amba – Jylland | 9550 | 17.502 kr. | 587 kr. | +8.116 kr. |
 | Arden Varmeværk | 9510 | 17.921 kr. | 687 kr. | +8.535 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Overskudsvarme, flis og elkedel i Hobro
 
@@ -43,22 +43,9 @@ Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft 
 
 ## Fjernvarme eller varmepumpe i Hobro: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Mariager Fjernvarme A M B A | 11.285 kr. |
-| Fjernvarme: Als Fjernvarme a.m.b.a. | 14.747 kr. |
-| Fjernvarme: Hobro Varmeværk A M B A | 16.236 kr. |
-| Fjernvarme: Hadsund Fjernvarmeværk | 16.466 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Fjernvarme: Assens Fjernvarme Amba – Jylland | 17.502 kr. |
-| Fjernvarme: Arden Varmeværk | 17.921 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Hobro Varmeværk – Hobro Syd og Hørby (første 10 år) | 21.504 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Hobro Varmeværk er nr. 134 af 374 værker i Forsyningstilsynets statistik regnet fra det billigste og ca. 700 kr. under landsgennemsnittet for et standardhus i de gamle områder, mens kunder i Hobro Syd og Hørby betaler 21.504 kr. de første 10 år og derefter 17.024 kr. Mariager Fjernvarme er nr. 14 og blandt de billigste i landet. Har du fjernvarme, er der sjældent penge i at skifte. Bor du i en landsby i områdetype 3, eller afventer dit område stadig fjernvarme, er en luft til vand-varmepumpe det oplagte alternativ til olie- og gasfyret.
+**Vores vurdering (egen læsning af tallene):** Hobro Varmeværk er nr. 134 af 374 værker i Forsyningstilsynets statistik regnet fra det billigste og ca. 700 kr. under landsgennemsnittet for et standardhus i de gamle områder, mens kunder i Hobro Syd og Hørby betaler 21.504 kr. de første 10 år og derefter 17.024 kr. Mariager Fjernvarme er nr. 14 og blandt de billigste i landet. Har du fjernvarme, er der sjældent penge i at skifte. Bor du i en landsby i områdetype 3, eller afventer dit område stadig fjernvarme, er en luft til vand-varmepumpe det oplagte alternativ til olie- og gasfyret.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -84,10 +71,8 @@ Uden for fjernvarmen? Se [varmepumpe i Hobro](https://energitjekket.dk/varmepump
 - [Dansk Fjernvarme: Varmepumper får nyt liv hos Hobro Varmeværk i 2026 (9/12 2025)](https://danskfjernvarme.dk/aktuelt/nyheder/2025/varmepumper-faar-nyt-liv-hos-hobro-varmevaerk-i-2026)
 - [Hobro Varmeværk: spørgsmål og svar om tilslutning (læst 20/11 2026)](https://www.hobrovarme.dk/fjernvarme/spoergsmaal-og-svar/)
 - [Mariagerfjordposten: status på udrulning af grøn varme – orientering til Udvalget for Klima og Landdistrikter 4/12 2025](https://mariagerfjordposten.dk/status-paa-groen-varme/)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Mariagerfjord Kommune: Varmeplan december 2022 (PDF)](https://www.mariagerfjord.dk/media/anvownjr/varmeplan-december-2022-tilg-a.pdf)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hobro/fjernvarme-eller-varmepumpe/#lead-form

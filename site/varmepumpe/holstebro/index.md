@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/holstebro/ · Opdateret: 2026-11-16 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 16. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 16. november 2026.
 
 Luft til vand-varmepumpe i Holstebro: fire ud af fem huse i Holstebro Kommune har fjernvarme, og kun 1 % har naturgas. En varmepumpe er derfor mest aktuel for de godt 1.000 huse med oliefyr og for husene i landsbyer og det åbne land uden for værkernes net. Her er tallene, priserne og reglerne.
 
@@ -34,7 +34,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (20.576 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Holstebro?**
 
-- Vestforsyning: 96 12 73 00 · kundeservice@vestforsyning.dk (Kilde: [Vestforsyning: kan jeg få fjernvarme? (læst 16/11 2026)](https://www.vestforsyning.dk/varme/kan-jeg-faa-fjernvarme/))
+- Vestforsyning: 96 12 73 00, kundeservice@vestforsyning.dk (Kilde: [Vestforsyning: kan jeg få fjernvarme? (læst 16/11 2026)](https://www.vestforsyning.dk/varme/kan-jeg-faa-fjernvarme/))
 
 Faktatjekket 16. november 2026. Regler og puljer kan ændre sig, så tjek altid Holstebro Kommunes egne sider, før du skriver under.
 
@@ -90,5 +90,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/holstebro/#lead-form

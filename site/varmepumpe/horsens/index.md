@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/horsens/ · Opdateret: 2026-11-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. november 2026.
 
 Varmepumpe i Horsens: Fjernvarme Horsens er gået fra 8.200 til 22.400 kunder på ti år, så start med at tjekke, om din adresse er dækket. Ligger du uden for fjernvarmen med olie, gas eller elvarme, er en luft til vand-varmepumpe det typiske valg. Her er priser, tilskud og tilbud.
 
@@ -85,5 +85,3 @@ Når huset ligger uden for fjernvarmeområdet og i dag varmes op med olie, gas e
 - [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/horsens/#lead-form

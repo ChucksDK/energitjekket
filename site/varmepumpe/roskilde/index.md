@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/roskilde/ · Opdateret: 2026-10-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. oktober 2026.
 
 Luft til vand-varmepumpe i Roskilde: fjernvarmeprojekterne i Jyllinge, Viby-Dåstrup, Gadstrup-Snoldelev og Store Valby-Ågerup er aflyst i 2026, og områderne er tilbage på naturgas. Kommunen skriver selv, at en varmepumpe for de fleste vil være den oplagte løsning dér. Her er status, priserne og tilskudsreglerne.
 
@@ -31,7 +31,7 @@ Bor du i Store Valby, Ågerup, Gundsømagle eller en af landsbyerne, så slå ad
 
 **Hvem kan svare på spørgsmål om din adresse i Roskilde?**
 
-- Roskilde Kommune, Klima- og Energiteamet: 46 31 30 00 · klima@roskilde.dk (Kilde: [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/))
+- Roskilde Kommune, Klima- og Energiteamet: 46 31 30 00, klima@roskilde.dk (Kilde: [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/))
 
 Faktatjekket 29. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Roskilde Kommunes egne sider, før du skriver under.
 
@@ -85,5 +85,3 @@ Roskilde Kommune skriver, at du ikke må etablere elvarme som hovedopvarmning i 
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/roskilde/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/faxe/ · Opdateret: 2026-11-11 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 11. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 11. november 2026.
 
 Luft til vand-varmepumpe i Faxe: kun hvert femte hus i kommunen har fjernvarme, og næsten hvert tredje har naturgas. Fjernvarmeprojekterne i Faxe Ladeplads, Karise, Dalby og Rønnede er opgivet, så for de fleste gaskunder er en varmepumpe vejen væk fra gassen. Her er status, priserne og reglerne.
 
@@ -15,7 +15,7 @@ Luft til vand-varmepumpe i Faxe: kun hvert femte hus i kommunen har fjernvarme, 
 
 **Hvem kan svare på spørgsmål om din adresse i Faxe?**
 
-- Faxe Kommune, Byg: 56 20 30 30 · byg@faxekommune.dk (Kilde: [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
+- Faxe Kommune, Byg: 56 20 30 30, byg@faxekommune.dk (Kilde: [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
 
 Faktatjekket 11. november 2026. Regler og puljer kan ændre sig, så tjek altid Faxe Kommunes egne sider, før du skriver under.
 
@@ -82,5 +82,3 @@ Sammenlign med [de andre værker omkring Faxe](https://energitjekket.dk/varmepum
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/faxe/#lead-form

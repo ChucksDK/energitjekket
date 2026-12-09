@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/ · Opdateret: 2026-12-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. december 2026.
 
-Høje-Taastrup Kommune kræver som udgangspunkt ikke byggetilladelse til solceller på taget af et enfamilie- eller rækkehus, men lokalplaner og byplanvedtægter skal overholdes. I Hedehusene gælder bl.a. lokalplan 4.42 for Nærheden, der kræver solceller integreret i tagfladen. Her er reglerne, og hvem du kontakter.
+I Hedehusene gælder bl.a. lokalplan 4.42 for Nærheden, der kræver solceller integreret i tagfladen. Her er reglerne, og hvem du kontakter.
+
+Kræver solceller tilladelse i Høje-Taastrup Kommune?
+
+Høje-Taastrup Kommune kræver som udgangspunkt ikke byggetilladelse til solceller på taget af et enfamilie- eller rækkehus, men lokalplaner og byplanvedtægter skal overholdes.
+
+Læs reglerne
 
 ## Hvornår skal du søge?
 
@@ -30,10 +36,6 @@ Kommunens takstkatalog opfører en timepris på 750 kr. for byggesager om indust
 
 Plan og byg i Høje-Taastrup Kommune kan kontaktes på telefon 43 59 12 02 eller bmc@htk.dk. Dispensation fra en lokalplan, byplanvedtægt eller deklaration, hvor kommunen er påtaleberettiget, sendes til samme adresse. (Kilde: [Høje-Taastrup Kommune: Byggetilladelse – sagsbehandlingstider og Byg og Miljø (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/byggetilladelse); [Høje-Taastrup Kommune: Når du skal opsætte solcelleanlæg (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/naar-du-skal-opsaette-solcelleanlaeg))
 
-5.682 af de beboede parcel- og rækkehuse i Høje-Taastrup Kommune (48 %) er fra 1960-79. Mange af kommunens lokalplaner forbyder blanke eller reflekterende tagmaterialer, og nogle kræver et bestemt tagmateriale som tegl, så solceller kan kræve dispensation. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Høje-Taastrup Kommune: Når du skal opsætte solcelleanlæg (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/naar-du-skal-opsaette-solcelleanlaeg))
-
-Faktatjekket 6. december 2026 på Høje-Taastrup Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Hedehusene
 
 ### Må jeg sætte solceller på taget i Hedehusene uden at søge?
@@ -44,7 +46,11 @@ Som udgangspunkt ja på et enfamilie- eller rækkehus, hvis anlægget overholder
 
 Dispensation fra en lokalplan, byplanvedtægt eller deklaration, hvor kommunen er påtaleberettiget, kan sendes til bmc@htk.dk. Du kan også ansøge via Byg og Miljø. (Kilde: [Høje-Taastrup Kommune: Når du skal opsætte solcelleanlæg (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/naar-du-skal-opsaette-solcelleanlaeg); [Høje-Taastrup Kommune: Byggetilladelse – sagsbehandlingstider og Byg og Miljø (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/byggetilladelse))
 
-Se også [solceller i Hedehusene](https://energitjekket.dk/solceller/hedehusene/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+5.682 af de beboede parcel- og rækkehuse i Høje-Taastrup Kommune (48 %) er fra 1960-79. Mange af kommunens lokalplaner forbyder blanke eller reflekterende tagmaterialer, og nogle kræver et bestemt tagmateriale som tegl, så solceller kan kræve dispensation. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Høje-Taastrup Kommune: Når du skal opsætte solcelleanlæg (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/naar-du-skal-opsaette-solcelleanlaeg))
+
+Faktatjekket 6. december 2026 på Høje-Taastrup Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Hedehusene](https://energitjekket.dk/solceller/hedehusene/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -54,5 +60,3 @@ Se også [solceller i Hedehusene](https://energitjekket.dk/solceller/hedehusene/
 - [Høje-Taastrup Kommune: Takster – byggesagsgebyr (læst 6/12 2026)](https://www.htk.dk/om-kommunen/info-om-kommunen/takster)
 - [Høje-Taastrup Kommune: Byggetilladelse – sagsbehandlingstider og Byg og Miljø (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/byggetilladelse)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hedehusene/regler-og-byggetilladelse/#lead-form

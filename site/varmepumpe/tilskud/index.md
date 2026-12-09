@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/tilskud/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Varmepumpepuljen giver 27.000 kr. til at skifte olie, gas, el eller biokedel ud med en luft til vand-varmepumpe eller jordvarme. Pengene er ved at slippe op, og puljens fremtid efter 2026 er uafklaret. Her er status, kravene og hvad det betyder lokalt.
 
@@ -44,8 +44,6 @@ Det afgørende krav er, at boligen ligger uden for fjernvarme og planlagt fjernv
 
 Afkoblingspuljen dækker Evidas gebyr for at blive koblet af gasnettet, hvis du har et årligt gasforbrug på 100-6.000 m³. 2026-puljen er den sidste. Det er datoen for din opsigelse, der tæller, og midlerne fordeles efter først til mølle. (Kilde: [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/))
 
-Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Er Varmepumpepuljen 2026 opbrugt?
@@ -68,6 +66,8 @@ Nej. Boligen må hverken ligge i et område med fjernvarme eller planlagt fjernv
 
 De fleste forventes at få svar inden for en uge. Manuelle sager kan tage op til 3 måneder. (Kilde: [Statens tilskudspuljer: Varmepumpepuljen (redigeret 4/8 2026)](https://www.statens-tilskudspuljer.dk/klima-energi-og-forsyningsministeriet/energistyrelsen/42))
 
+Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
@@ -80,5 +80,3 @@ De fleste forventes at få svar inden for en uge. Manuelle sager kan tage op til
 - [Verdo: nye fjernvarmeområder](https://www.verdo.com/dk/privat/fjernvarme/omraader/)
 - [Aalborg Kommune: varmeplan (opdateret 17/12 2025)](https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/)
 - [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/tilskud/#lead-form

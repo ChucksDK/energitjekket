@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/fredericia/regler-og-byggetilladelse/ · Opdateret: 2026-11-28 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 28. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 28. november 2026.
 
-Fredericia Kommune har ikke en særskilt side om solceller på tag, men henviser til bygningsreglementet for byggearbejde uden tilladelse. Her er hvad kommunen skriver, hvad en byggesag koster, og hvornår frit stående anlæg kræver landzonetilladelse.
+Her er hvad kommunen skriver, hvad en byggesag koster, og hvornår frit stående anlæg kræver landzonetilladelse.
+
+Kræver solceller tilladelse i Fredericia Kommune?
+
+Fredericia Kommune har ikke en særskilt side om solceller på tag, men henviser til bygningsreglementet for byggearbejde uden tilladelse.
+
+Læs reglerne
 
 ## Tjek først: bygningsreglement og planforhold
 
@@ -24,10 +30,6 @@ Byggesagsgebyret er i 2026 783 kr. pr. time (759 kr. i 2025) for alt undtagen se
 
 Kommunens mål er at behandle ansøgninger inden for de nationale servicemål, som er 40 dage for énfamiliehuse. For nye énfamiliehuse uden andre godkendelser, dispensation eller naboorientering er den maksimale sagsbehandlingstid 14 kalenderdage fra sagen er fyldestgørende. Kræver sagen også landzonetilladelse eller dispensation, må du regne med længere tid. (Kilde: [Fredericia Kommune: Sagsbehandlingstider (læst 28/11 2026)](https://www.fredericia.dk/da/om-kommunen/sagsbehandlingstider))
 
-4.087 af de beboede parcel- og rækkehuse i Fredericia Kommune (27 %) er bygget før 1960, mens 5.299 (35 %) er fra 1960–79. Kommunen har en liste over fredede og bevaringsværdige bygninger med SAVE-vurdering, som du bør slå op, og som ejer er du ansvarlig for, at BBR er korrekt. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredericia Kommune: Bevaringsværdige bygninger i Fredericia Kommune (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/bevaringsvaerdige-bygninger-i-fredericia-kommune); [Fredericia Kommune: BBR (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/bbr))
-
-Faktatjekket 28. november 2026 på Fredericia Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Fredericia
 
 ### Hvad koster byggesagsbehandling i Fredericia?
@@ -38,7 +40,11 @@ Faktatjekket 28. november 2026 på Fredericia Kommunes egne sider. Reglerne kan 
 
 Kommunen har en side med de fredede og bevaringsværdige bygninger i Fredericia Kommune og deres SAVE-vurdering. Du kan også ringe på 72 10 77 17 eller 72 10 77 05. (Kilde: [Fredericia Kommune: Bevaringsværdige bygninger i Fredericia Kommune (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/bevaringsvaerdige-bygninger-i-fredericia-kommune))
 
-Se også [solceller i Fredericia](https://energitjekket.dk/solceller/fredericia/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+4.087 af de beboede parcel- og rækkehuse i Fredericia Kommune (27 %) er bygget før 1960, mens 5.299 (35 %) er fra 1960–79. Kommunen har en liste over fredede og bevaringsværdige bygninger med SAVE-vurdering, som du bør slå op, og som ejer er du ansvarlig for, at BBR er korrekt. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredericia Kommune: Bevaringsværdige bygninger i Fredericia Kommune (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/bevaringsvaerdige-bygninger-i-fredericia-kommune); [Fredericia Kommune: BBR (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/bbr))
+
+Faktatjekket 28. november 2026 på Fredericia Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Fredericia](https://energitjekket.dk/solceller/fredericia/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -46,8 +52,6 @@ Se også [solceller i Fredericia](https://energitjekket.dk/solceller/fredericia/
 - [Fredericia Kommune: Byggeri i landzone (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/byggetilladelser/byggeri-i-landzone)
 - [Fredericia Kommune: Takstoversigt 2026 (PDF, læst 28/11 2026)](https://www.fredericia.dk/sites/default/files/edoc_files/Takstoversigt%202026%20%20.pdf)
 - [Fredericia Kommune: Sagsbehandlingstider (læst 28/11 2026)](https://www.fredericia.dk/da/om-kommunen/sagsbehandlingstider)
-- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Fredericia Kommune: Bevaringsværdige bygninger i Fredericia Kommune (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/bevaringsvaerdige-bygninger-i-fredericia-kommune)
+- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Fredericia Kommune: BBR (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/bbr)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/fredericia/regler-og-byggetilladelse/#lead-form

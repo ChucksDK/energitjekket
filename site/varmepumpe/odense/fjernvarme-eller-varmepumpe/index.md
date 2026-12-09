@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/odense/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 I Odense er fjernvarmen så udbredt, at en luft til vand-varmepumpe især er relevant for huse uden for nettet i landsbyerne og i landzone. Her er Fjernvarme Fyns pris, området, der stadig udbygges, og hvad det koster at forlade fjernvarmen.
 
@@ -17,14 +17,14 @@ I Odense Kommune har 96,6 % af de beboede parcel- og rækkehuse fjernvarme. Kun 
 
 ## Fjernvarmepriser i og omkring Odense
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Fjernvarme Fyn Distribution | 5000 | 15.076 kr. | 710 kr. | +5.690 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Status for fjernvarmen i Odense
 
@@ -32,20 +32,13 @@ Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft 
 - Pr. oktober 2026 står **Lundsmarken i Årslev** som det område, der er åbent for tilmelding. (Kilde: [Fjernvarme Fyn: nye områder](https://www.fjernvarmefyn.dk/overvejer-du-fjernvarme/nye-omraader/))
 - Varmepumpepuljen giver kun tilskud uden for fjernvarmeområder og områder med planlagt fjernvarme. Tjek din adresse hos Fjernvarme Fyn og på Plandata.dk. (Kilde: [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap); [Fjernvarme Fyn: nye områder](https://www.fjernvarmefyn.dk/overvejer-du-fjernvarme/nye-omraader/))
 
-**Spørgsmål om din adresse:** Fjernvarme Fyn: 65 47 30 00 · kontakt@fjernvarmefyn.dk (Kilde: [Fjernvarme Fyn: nye områder](https://www.fjernvarmefyn.dk/overvejer-du-fjernvarme/nye-omraader/))
+**Spørgsmål om din adresse:** Fjernvarme Fyn: 65 47 30 00, kontakt@fjernvarmefyn.dk (Kilde: [Fjernvarme Fyn: nye områder](https://www.fjernvarmefyn.dk/overvejer-du-fjernvarme/nye-omraader/))
 
 ## Fjernvarme eller varmepumpe i Odense: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Fjernvarme Fyn Distribution | 15.076 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Fjernvarme Fyn ligger under landsgennemsnittet. Har du allerede fjernvarme i Odense, er det sjældent økonomisk oplagt at skifte. Står du uden for nettet med olie, gas eller elvarme, er luft til vand det typiske valg.
+**Vores vurdering (egen læsning af tallene):** Fjernvarme Fyn ligger under landsgennemsnittet. Har du allerede fjernvarme i Odense, er det sjældent økonomisk oplagt at skifte. Står du uden for nettet med olie, gas eller elvarme, er luft til vand det typiske valg.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -70,12 +63,10 @@ Uden for fjernvarmen? Se [varmepumpe i Odense](https://energitjekket.dk/varmepum
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Dansk Fjernvarme 23/4 2024: Fjernvarme Fyn lukker et af landets sidste kulværker](https://danskfjernvarme.dk/aktuelt/nyheder/2024/fjernvarme-fyn-lukker-et-af-landets-sidste-kulvaerker)
 - [Rambøll: overskudsvarme fra Metas datacenter i Odense](https://www.ramboll.com/da-dk/projekter/energi/meta-surplus-heat-to-district-heating)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Fjernvarme Fyn: nye områder](https://www.fjernvarmefyn.dk/overvejer-du-fjernvarme/nye-omraader/)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/odense/fjernvarme-eller-varmepumpe/#lead-form

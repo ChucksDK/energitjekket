@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 Vejle Kommune er midt i en stor udrulning af fjernvarme med frist i 2028, og kommunen beder dig selv overveje at vente, hvis dit område er på kortet. Her er status, hvad det koster at få et fjernvarmeanlæg tilsluttet hos Vejle Fjernvarme, de lokale priser og hvornår en varmepumpe alligevel er det rigtige valg.
 
@@ -12,9 +12,9 @@ Vejle Kommune er midt i en stor udrulning af fjernvarme med frist i 2028, og kom
 - Kommunen har skrevet til alle med olie- eller gasfyr i BBR. Selskaberne har **frem til 2028** til at udrulle. Et projektforslag tager 3-6 måneder at godkende, og selve udrulningen op til 18 måneder. (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/))
 - Er der et godkendt projektforslag i dit område, kan du ikke få tilskud fra Varmepumpepuljen. Står dit område ikke på kortet, er der ingen umiddelbare planer om fjernvarme. (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/))
 - Størstedelen af fjernvarmen i Vejle Kommune er overskudsvarme leveret af TVIS. (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/))
-- **Tilslutning hos Vejle Fjernvarme 2026:** en stikledning fra skel på 0-20 m til en eksisterende privatbolig koster 40.000 kr. inkl. moms og 1.500 kr. pr. meter derover. Bidraget betales, før anlægsarbejdet går i gang. (Kilde: [Vejle Fjernvarme: takster og regler for tilslutning pr. 1. januar 2026 (PDF, læst 18/11 2026)](https://vejlefjernvarme.dk/p/Vejle%20Fjernvarme/Filer/Takster%20og%20regler%20for%20tilslutning%20pr.%201.%20januar%202026.pdf/Takster-og-regler-for-tilslutning-pr.-1.-januar-2026.pdf))
+- Tilslutning hos Vejle Fjernvarme 2026:En stikledning fra skel på 0-20 m til en eksisterende privatbolig koster 40.000 kr. inkl. moms og 1.500 kr. pr. meter derover. Bidraget betales, før anlægsarbejdet går i gang. (Kilde: [Vejle Fjernvarme: takster og regler for tilslutning pr. 1. januar 2026 (PDF, læst 18/11 2026)](https://vejlefjernvarme.dk/p/Vejle%20Fjernvarme/Filer/Takster%20og%20regler%20for%20tilslutning%20pr.%201.%20januar%202026.pdf/Takster-og-regler-for-tilslutning-pr.-1.-januar-2026.pdf))
 
-**Spørgsmål om din adresse:** Vejle Kommune, Team Varme: 51 68 60 95 · jordogvarme@vejle.dk (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/))
+**Spørgsmål om din adresse:** Vejle Kommune, Team Varme: 51 68 60 95, jordogvarme@vejle.dk (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/))
 
 ## Hvor mange huse har fjernvarme i Vejle Kommune?
 
@@ -22,33 +22,23 @@ Vejle ligger præcis på landsgennemsnittet: 54 % af de beboede parcel- og rækk
 
 ## Fjernvarmepriser i og omkring Vejle
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Vejle Fjernvarme | 7100 | 14.911 kr. | 618 kr. | +5.525 kr. |
 | Jelling Varmeværk | 7300 | 15.366 kr. | 590 kr. | +5.980 kr. |
 | Give Fjernvarme | 7323 | 20.800 kr. | 730 kr. | +11.414 kr. |
 | Egtved Varmeværk | 6040 | 22.010 kr. | 975 kr. | +12.624 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
-
 ## Fjernvarme eller varmepumpe i Vejle: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Vejle Fjernvarme | 14.911 kr. |
-| Fjernvarme: Jelling Varmeværk | 15.366 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Give Fjernvarme | 20.800 kr. |
-| Fjernvarme: Egtved Varmeværk | 22.010 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Vejle Fjernvarme og Jelling Varmeværk ligger under landsgennemsnittet, mens Give og Egtved ligger over. Bor du i et gult eller blåt område i Vejle by, taler meget for at vente på fjernvarmen. I Give eller Egtved, eller uden for kortet, bør du regne på en varmepumpe.
+**Vores vurdering (egen læsning af tallene):** Vejle Fjernvarme og Jelling Varmeværk ligger under landsgennemsnittet, mens Give og Egtved ligger over. Bor du i et gult eller blåt område i Vejle by, taler meget for at vente på fjernvarmen. I Give eller Egtved, eller uden for kortet, bør du regne på en varmepumpe.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -86,10 +76,8 @@ Uden for fjernvarmen? Se [varmepumpe i Vejle](https://energitjekket.dk/varmepump
 - [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/)
 - [Vejle Fjernvarme: takster og regler for tilslutning pr. 1. januar 2026 (PDF, læst 18/11 2026)](https://vejlefjernvarme.dk/p/Vejle%20Fjernvarme/Filer/Takster%20og%20regler%20for%20tilslutning%20pr.%201.%20januar%202026.pdf/Takster-og-regler-for-tilslutning-pr.-1.-januar-2026.pdf)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Vejle Kommune: varme (9 fjernvarmeværker og 1 naturgasselskab)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/#lead-form

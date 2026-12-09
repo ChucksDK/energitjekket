@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/ringkoebing/ · Opdateret: 2026-11-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. november 2026.
 
 Solceller i Ringkøbing: små anlæg på taget af dit hus kræver som udgangspunkt ikke tilladelse fra Ringkøbing-Skjern Kommune, men kommuneplanen siger, at panelerne skal have samme hældning som taget. I Ringkøbings indre by og ved Vedersø Klit kan bevarende lokalplaner forhindre solceller på bygningerne. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Ringkøbing: små anlæg på taget af dit hus kræver som udgangspun
 
 **Hvem kan svare på spørgsmål om din adresse i Ringkøbing?**
 
-- Ringkøbing-Skjern Kommune, Land, By og Kultur: 99 74 15 15 · land.by.kultur@rksk.dk (Kilde: [Ringkøbing-Skjern Kommune: byggeri og byggetilladelse (læst 5/11 2026)](https://www.rksk.dk/borger/bolig-byggeri-og-flytning/byggeri-og-byggetilladelse))
+- Ringkøbing-Skjern Kommune, Land, By og Kultur: 99 74 15 15, land.by.kultur@rksk.dk (Kilde: [Ringkøbing-Skjern Kommune: byggeri og byggetilladelse (læst 5/11 2026)](https://www.rksk.dk/borger/bolig-byggeri-og-flytning/byggeri-og-byggetilladelse))
 
 Faktatjekket 5. november 2026. Regler og puljer kan ændre sig, så tjek altid Ringkøbing-Skjern Kommunes egne sider, før du skriver under.
 
@@ -35,7 +35,7 @@ Faktatjekket 5. november 2026. Regler og puljer kan ændre sig, så tjek altid R
 
 Ringkøbing-Skjern Kommune har 21.989 beboede parcel- og rækkehuse, og 34 % af dem er bygget før 1960, mod 34 % i hele landet. Byerne er spredt: Ringkøbing har 9.802 indbyggere, Skjern 7.775, Videbæk 4.299, Tarm 4.113 og Hvide Sande 2.762, og siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Ringkøbing-Skjern Kommune** (indbyggere 1. januar 2026): Ringkøbing 9.802 · Skjern 7.775 · Videbæk 4.299 · Tarm 4.113 · Hvide Sande 2.762 · Lem 1.379 · Spjald 1.327 · Vorgod-Barde 1.003. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Ringkøbing-Skjern Kommune** (indbyggere 1. januar 2026): Ringkøbing 9.802, Skjern 7.775, Videbæk 4.299, Tarm 4.113, Hvide Sande 2.762, Lem 1.379, Spjald 1.327, Vorgod-Barde 1.003. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Ringkøbing, og skal solceller på foreningens tag? Se også [ejendomsadministration i Ringkøbing-Skjern](https://administratortjekket.dk/ejendomsadministration/ringkoebing-skjern/) på Administratortjekket.
 
@@ -96,5 +96,3 @@ Kommuneplanen siger, at panelerne skal have samme hældning som taget og nedfæl
 - [PVGIS 5.3-beregning for Ringkøbing (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.0897&lon=8.244&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ringkoebing/#lead-form

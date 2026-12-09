@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/greve/ · Opdateret: 2026-11-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. november 2026.
 
 Luft til vand-varmepumpe i Greve: over halvdelen af husene i Greve Kommune har stadig naturgas, og Greve Fjernvarme udbygger nettet øst for motorvejen i faser frem mod 2038. I Tune er fjernvarmeprojektet aflyst, så husejerne igen kan søge tilskud til en varmepumpe. Her er status, priserne og tilskudsreglerne.
 
@@ -15,7 +15,7 @@ Luft til vand-varmepumpe i Greve: over halvdelen af husene i Greve Kommune har s
 
 **Hvem kan svare på spørgsmål om din adresse i Greve?**
 
-- Greve Kommune, Natur og Miljø (varme): 43 97 94 48 · varme@greve.dk (Kilde: [Greve Kommune: varme (fjernvarme, naturgas, jordvarme og luftvarmepumper)](https://greve.dk/by-og-bolig/spildevand-el-vand-og-varmeforsyning/varme))
+- Greve Kommune, Natur og Miljø (varme): 43 97 94 48, varme@greve.dk (Kilde: [Greve Kommune: varme (fjernvarme, naturgas, jordvarme og luftvarmepumper)](https://greve.dk/by-og-bolig/spildevand-el-vand-og-varmeforsyning/varme))
 
 Faktatjekket 1. november 2026. Regler og puljer kan ændre sig, så tjek altid Greve Kommunes egne sider, før du skriver under.
 
@@ -82,5 +82,3 @@ Det kræver kommunens tilladelse, og i området mellem motorvejen og ca. 1 km fr
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/greve/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/lilleroed/ · Opdateret: 2026-12-07 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 7. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 7. december 2026.
 
 Solceller i Lillerød: Allerød Kommune kræver som udgangspunkt ikke tilladelse til solceller, der ligger plant på taget, men flade tage har en højdegrænse, og lokalplanen kan stille krav. Byggesager koster 1.137 kr. i timen i 2026. Her er reglerne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Lillerød: Allerød Kommune kræver som udgangspunkt ikke tilladelse
 
 **Hvem kan svare på spørgsmål om din adresse i Lillerød?**
 
-- Allerød Kommune, Plan og Byg: 48 10 08 17 · planogbyg@alleroed.dk (Kilde: [Allerød Kommune: Regler og lovgivning om solceller (læst 7/12 2026)](https://alleroed.dk/kommunen/klimaindsatser/groen-elforsyning/solcelleportalen/regler-og-lovgivning-om-solceller))
+- Allerød Kommune, Plan og Byg: 48 10 08 17, planogbyg@alleroed.dk (Kilde: [Allerød Kommune: Regler og lovgivning om solceller (læst 7/12 2026)](https://alleroed.dk/kommunen/klimaindsatser/groen-elforsyning/solcelleportalen/regler-og-lovgivning-om-solceller))
 
 Faktatjekket 7. december 2026. Regler og puljer kan ændre sig, så tjek altid Allerød Kommunes egne sider, før du skriver under.
 
@@ -35,7 +35,7 @@ I Allerød Kommune har 26 % af parcel- og rækkehusene **cementsten** på taget,
 
 Lillerød har 16.894 indbyggere ifølge Danmarks Statistik, og Lynge 4.425. Allerød Kommune har 8.783 beboede parcel- og rækkehuse, hvor 63 % er parcelhuse. 17 % er opført før 1960, 47 % i 1960-79 og 20 % i 2000 eller senere, og 82 % er ejerboliger. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Allerød Kommune** (indbyggere 1. januar 2026): Lillerød 16.894 · Lynge 4.425 · Blovstrød 3.019 · Nymølle 357. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Allerød Kommune** (indbyggere 1. januar 2026): Lillerød 16.894, Lynge 4.425, Blovstrød 3.019, Nymølle 357. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Lillerød, og skal solceller på foreningens tag? Se også [ejendomsadministration i Lillerød](https://administratortjekket.dk/ejendomsadministration/alleroed/) på Administratortjekket.
 
@@ -103,5 +103,3 @@ Timeprisen er 1.137 kr. for 2026, og gebyret opkræves i to rater efter den tid,
 - [PVGIS 5.3-beregning for Lillerød (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.875&lon=12.3458&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/lilleroed/#lead-form

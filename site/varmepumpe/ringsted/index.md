@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/ringsted/ · Opdateret: 2026-12-02 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 2. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 2. december 2026.
 
 Varmepumpe i Ringsted: kun en tredjedel af parcel- og rækkehusene i kommunen har fjernvarme, mens hvert femte har naturgas og næsten hvert femte allerede har varmepumpe. Fjernvarmen udbygges i Benløse frem mod 2028. Her er status, priser og hvad det betyder for dit valg.
 
@@ -14,7 +14,7 @@ Varmepumpe i Ringsted: kun en tredjedel af parcel- og rækkehusene i kommunen ha
 
 **Hvem kan svare på spørgsmål om din adresse i Ringsted?**
 
-- Ringsted Forsyning (Ringsted Fjernvarme): 69 89 80 00 · info@ringstedforsyning.dk (Kilde: [Ringsted Forsyning: Takster fjernvarme (læst 2/12 2026)](https://ringstedforsyning.dk/privat/varme/takster-fjernvarme))
+- Ringsted Forsyning (Ringsted Fjernvarme): 69 89 80 00, info@ringstedforsyning.dk (Kilde: [Ringsted Forsyning: Takster fjernvarme (læst 2/12 2026)](https://ringstedforsyning.dk/privat/varme/takster-fjernvarme))
 
 Faktatjekket 2. december 2026. Regler og puljer kan ændre sig, så tjek altid Ringsted Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Ligger din adresse i et udbygningsområde, så sammenlign forsyningens tilbud me
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/ringsted/#lead-form

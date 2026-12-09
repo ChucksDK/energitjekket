@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/varde/regler-og-byggetilladelse/ · Opdateret: 2026-11-11 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 11. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 11. november 2026.
 
-Varde Kommune skriver, at solceller på enfamilie-, tofamilie-, række- og sommerhuse og tilhørende småbygninger kan sættes op uden byggetilladelse og uden anmeldelse, når byggeloven er overholdt. Anlægget tæller dog med i bygningshøjden, og lokalplaner og deklarationer kan forbyde det. Her er reglerne og hvordan du søger.
+Anlægget tæller dog med i bygningshøjden, og lokalplaner og deklarationer kan forbyde det. Her er reglerne og hvordan du søger.
+
+Kræver solceller tilladelse i Varde Kommune?
+
+Varde Kommune skriver, at solceller på enfamilie-, tofamilie-, række- og sommerhuse og tilhørende småbygninger kan sættes op uden byggetilladelse og uden anmeldelse, når byggeloven er overholdt.
+
+Læs reglerne
 
 ## Uden byggetilladelse
 
@@ -20,10 +26,6 @@ Solceller på terræn kan kræve byggetilladelse, hvis anlægget er væsentligt 
 
 Panelerne bør have samme hældning som taget og placeres harmonisk i forhold til kviste, tagvinduer og skorstene. Kommunen råder dig til at få en professionel rådgiver til at vurdere, om tagkonstruktionen kan bære den ekstra vægt. Varde Kommune har telefon 79 94 68 00. (Kilde: [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/))
 
-7.063 af de beboede huse i Varde Kommune (37 %) er bygget før 1960. Bygninger med SAVE-bevaringsværdi 1-4 er optaget som bevaringsværdige i kommuneplanen, og lokalplaner eller tinglyste deklarationer kan regulere solceller – tjek din ejendom først. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/))
-
-Faktatjekket 11. november 2026 på Varde Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Varde
 
 ### Kræver solceller byggetilladelse i Varde Kommune?
@@ -34,11 +36,13 @@ Ikke på enfamilie-, tofamilie-, række- og sommerhuse og tilhørende småbygnin
 
 Ja. Opsætning og placering kan være reguleret af eller forbudt i lokalplaner, byplanvedtægter og tinglyste deklarationer, så tjek din ejendom først. (Kilde: [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/))
 
-Se også [solceller i Varde](https://energitjekket.dk/solceller/varde/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+7.063 af de beboede huse i Varde Kommune (37 %) er bygget før 1960. Bygninger med SAVE-bevaringsværdi 1-4 er optaget som bevaringsværdige i kommuneplanen, og lokalplaner eller tinglyste deklarationer kan regulere solceller – tjek din ejendom først. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/))
+
+Faktatjekket 11. november 2026 på Varde Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Varde](https://energitjekket.dk/solceller/varde/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/varde/regler-og-byggetilladelse/#lead-form

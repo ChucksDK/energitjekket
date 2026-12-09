@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/vallensbaek/ · Opdateret: 2026-12-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. december 2026.
 
 Solceller i Vallensbæk: kommunens side nævner kun fritstående anlæg som tilladelsespligtige, men lokalplan, deklaration og grundejerforeningens retningslinjer kan stille krav til tagets hældning og blankhed. Byggesager koster 808 kr. i timen i 2026. Her er reglerne og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Vallensbæk: kommunens side nævner kun fritstående anlæg som till
 
 Vallensbæk-byområdet har 18.037 indbyggere, og Vallensbæk Landsby 473. Kommunen har 3.751 beboede parcel- og rækkehuse, hvoraf 66 % er opført 1960-79 og 16 % i 2000 eller senere. 45 % er række-, kæde- eller dobbelthuse, og 93 % er ejerboliger. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Vallensbæk Kommune** (indbyggere 1. januar 2026): Vallensbæk (kommunens del af hovedstadsområdet) 18.037 · Vallensbæk Landsby 473. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Vallensbæk Kommune** (indbyggere 1. januar 2026): Vallensbæk (kommunens del af hovedstadsområdet) 18.037, Vallensbæk Landsby 473. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Cementsten og fibercement dækker seks ud af ti tage i Vallensbæk
 
@@ -33,7 +33,7 @@ I Vallensbæk Kommune har 32 % af parcel- og rækkehusene tag af **cementsten** 
 
 **Hvem kan svare på spørgsmål om din adresse i Vallensbæk?**
 
-- Vallensbæk Kommune, Center for Teknik og Byudvikling: 47 97 40 00 · kommune@vallensbaek.dk (Kilde: [Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme))
+- Vallensbæk Kommune, Center for Teknik og Byudvikling: 47 97 40 00, kommune@vallensbaek.dk (Kilde: [Vallensbæk Kommune: Fjernvarme (læst 5/12 2026)](https://www.vallensbaek.dk/borger/by-og-bolig/varme/fjernvarme))
 
 Faktatjekket 5. december 2026. Regler og puljer kan ændre sig, så tjek altid Vallensbæk Kommunes egne sider, før du skriver under.
 
@@ -102,5 +102,3 @@ Lokalplan nr. 73 forbyder blanke og reflekterende tagmaterialer, og i en sag fra
 - [PVGIS 5.3-beregning for Vallensbæk (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.622&lon=12.385&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/vallensbaek/#lead-form

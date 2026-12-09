@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hilleroed/ · Opdateret: 2026-11-30 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 30. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 30. november 2026.
 
 Varmepumpe i Hillerød: 57 % af parcel- og rækkehusene i Hillerød Kommune har fjernvarme, og næsten lige så mange har varmepumpe som naturgas. Hillerød Forsyning har droppet fjernvarmen i fem byområder, så andre varmeløsninger er igen relevante dér. Her er status, priser og regler.
 
@@ -33,7 +33,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (13.871 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Hillerød?**
 
-- Hillerød Forsyning: 48 23 10 00 · kundeservice@hfors.dk (Kilde: [Hillerød Forsyning: Fjernvarme i Hillerød (læst 30/11 2026)](https://hfors.dk/varme/fjernvarme-hilleroed))
+- Hillerød Forsyning: 48 23 10 00, kundeservice@hfors.dk (Kilde: [Hillerød Forsyning: Fjernvarme i Hillerød (læst 30/11 2026)](https://hfors.dk/varme/fjernvarme-hilleroed))
 
 Faktatjekket 30. november 2026. Regler og puljer kan ændre sig, så tjek altid Hillerød Kommunes egne sider, før du skriver under.
 
@@ -78,5 +78,3 @@ Nej. 57,4 % med fjernvarme er et kommunetal for Hillerød Kommune, som også omf
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hilleroed/#lead-form

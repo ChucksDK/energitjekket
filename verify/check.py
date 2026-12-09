@@ -192,12 +192,12 @@ else:
     for need in ('/solceller/tilbud/','/varmepumpe/tilbud/','/beregner/#varmepumpe'):
         if need not in L_: elm.append('/elpris/ mangler link '+need)
     if '"Dataset"' not in h: elm.append('/elpris/ mangler Dataset')
-    if 'class="elsvg"' not in h or 'id="elpris-data"' not in h: elm.append('/elpris/ mangler graf/data')
+    if 'class="mbars"' not in h or 'id="elpris-data"' not in h: elm.append('/elpris/ mangler graf/data')
     if not os.path.exists(ROOT+'/assets/elpris.js'): elm.append('elpris.js mangler')
 for c in cities:
     for rel in ([pc('solceller',c),pc('varmepumpe',c)]):
         h=open(ROOT+rel+'index.html',encoding='utf-8').read()
-        if 'class="elbox"' not in h or '/elpris/#dk' not in h: elm.append(rel+' mangler elpris-boks')
+        if 'class="elbox' not in h or '/elpris/#dk' not in h: elm.append(rel+' mangler elpris-boks')
 print('Elpris: side, links og bokse på alle bysider:', 'ok' if not elm else elm)
 # ---- samlet gate (bruges af src/refresh_elpris.py) ----
 gate=[]

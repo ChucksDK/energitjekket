@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/odense/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Solceller i Odense: Odense Kommune har en enkel tommelfingerregel for parcel- og rækkehuse. Her får du reglerne, priserne for 2026, og hvordan du sammenligner tilbud.
 
@@ -22,7 +22,7 @@ Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid O
 
 Odense skiller sig ud ved de mange rækkehuse: 23.410 af kommunens 54.731 beboede parcel- og rækkehuse er række-, kæde- eller dobbelthuse (43 %). Odense Kommune kræver tilladelse eller dispensation, hvis en lokalplan, byplanvedtægt eller servitut regulerer solceller eller tagets udseende. Siden gælder også Bellinge, Sankt Klemens, Fraugde og Over Holluf. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Odense Kommune: solceller](https://www.odense.dk/borger/byggeri/byggetilladelse-og-godkendelse-af-byggeri/skilte-facader-solceller-antenner-og-skorstene/solceller))
 
-**Største byer i Odense Kommune** (indbyggere 1. januar 2026): Odense 187.558 · Bellinge 5.881 · Sankt Klemens 3.258 · Fraugde 2.004 · Næsbyhoved-Broby 1.527 · Over Holluf 1.502 · Ejlstrup 1.280 · Lumby 839. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Odense Kommune** (indbyggere 1. januar 2026): Odense 187.558, Bellinge 5.881, Sankt Klemens 3.258, Fraugde 2.004, Næsbyhoved-Broby 1.527, Over Holluf 1.502, Ejlstrup 1.280, Lumby 839. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Odense, og skal solceller på foreningens tag? Se også [ejendomsadministration i Odense](https://administratortjekket.dk/ejendomsadministration/odense/) på Administratortjekket.
 
@@ -98,5 +98,3 @@ Odense Kommune anbefaler, at du orienterer de naboer, der kan blive generet af g
 - [PVGIS 5.3-beregning for Odense (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4038&lon=10.4024&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/odense/#lead-form

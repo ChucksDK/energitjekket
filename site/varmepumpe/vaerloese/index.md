@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/vaerloese/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 Varmepumpe i Værløse: 43 % af parcel- og rækkehusene i Furesø Kommune fyrer med naturgas, 36 % har fjernvarme, og 15 % har varmepumpe. I Værløse udrulles fjernvarmen primært af Vestforbrænding, mens Værløse Varmeværk står for mindre områder. Her er status og hvad det betyder for dit valg.
 
@@ -48,7 +48,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (12.241 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Værløse?**
 
-- Værløse Varmeværk: 44 48 25 47 · info@v-v-v.dk (Kilde: [Værløse Varmeværk: forside og kontakt (læst 9/12 2026)](https://www.v-v-v.dk/))
+- Værløse Varmeværk: 44 48 25 47, info@v-v-v.dk (Kilde: [Værløse Varmeværk: forside og kontakt (læst 9/12 2026)](https://www.v-v-v.dk/))
 
 Faktatjekket 9. december 2026. Regler og puljer kan ændre sig, så tjek altid Furesø Kommunes egne sider, før du skriver under.
 
@@ -82,5 +82,3 @@ Ikke i de grønt skraverede områder i Plandata, hvor der er vedtaget et projekt
 - [Værløse Varmeværk: forside og kontakt (læst 9/12 2026)](https://www.v-v-v.dk/)
 - [Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/vaerloese/#lead-form

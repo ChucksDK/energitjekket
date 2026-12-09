@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/frederikssund/ · Opdateret: 2026-11-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. november 2026.
 
 Solceller i Frederikssund: anlæg på hustage er omfattet af bygningsreglementet. Du skal søge, hvis anlægget ikke overholder højde- og afstandskrav, eller hvis lokalplan, byplanvedtægt eller servitut kræver dispensation. Anlæg på terræn kræver byggetilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -51,7 +51,7 @@ Faktatjekket 6. november 2026. Regler og puljer kan ændre sig, så tjek altid F
 
 Frederikssund Kommune har 14.988 beboede parcel- og rækkehuse, og 76 % bebos af ejeren. Frederikssund by har 17.639 indbyggere, Slangerup 6.953, Jægerspris 4.131 og Skibby 3.217. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Frederikssund Kommune** (indbyggere 1. januar 2026): Frederikssund 17.639 · Slangerup 6.953 · Jægerspris 4.131 · Skibby 3.217 · Græse Bakkeby 2.273 · Gerlev 1.057 · Kulhuse 864 · Skuldelev 843. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Frederikssund Kommune** (indbyggere 1. januar 2026): Frederikssund 17.639, Slangerup 6.953, Jægerspris 4.131, Skibby 3.217, Græse Bakkeby 2.273, Gerlev 1.057, Kulhuse 864, Skuldelev 843. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Frederikssund, og skal solceller på foreningens tag? Se også [ejendomsadministration i Frederikssund](https://administratortjekket.dk/ejendomsadministration/frederikssund/) på Administratortjekket.
 
@@ -95,5 +95,3 @@ Ja. Kommunens digitale kort viser lokalplaner og byplanvedtægter for hele kommu
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/frederikssund/#lead-form

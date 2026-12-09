@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/albertslund/regler-og-byggetilladelse/ · Opdateret: 2026-12-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. december 2026.
 
-Albertslund Kommune har ingen særskilt solcelleside, så reglerne bygger på bygningsreglementet og din lokalplan. Her er hvornår du skal søge, hvad lokalplan 4.10 siger om rækkehusene i Albertslund Syd, og hvad en byggesag koster.
+Her er hvornår du skal søge, hvad lokalplan 4.10 siger om rækkehusene i Albertslund Syd, og hvad en byggesag koster.
+
+Kræver solceller tilladelse i Albertslund Kommune?
+
+Albertslund Kommune har ingen særskilt solcelleside, så reglerne bygger på bygningsreglementet og din lokalplan.
+
+Læs reglerne
 
 ## Hvornår kræves byggetilladelse?
 
@@ -20,10 +26,6 @@ Kommunen minder om, at en lokalplan kan indeholde andre regler end bygningsregle
 
 Byggesagsgebyret udregnes efter medgået tid til 600 kr. i timen, og der opkræves ét gebyr ved byggetilladelsen og ét ved sagens afslutning. Kommunen bestræber sig på at begynde sagsbehandlingen inden for 9 uger og træffe afgørelse typisk inden for 4 uger efter, at den har det nødvendige materiale, og en dispensation kan forlænge behandlingen med op til 4 måneder. DI Byggeri opgjorde den gennemsnitlige byggesagstid i Albertslund til 145 dage i 2025 mod 69 dage året før. (Kilde: [Albertslund Kommune: Skal du bygge? – byggetilladelse, gebyr og sagsbehandlingstid (læst 1/12 2026)](https://albertslund.dk/by-og-bolig/byggeri/skal-du-bygge); [DI Byggeri: Store forskelle i kommunernes byggesagsbehandlingstider (6/3 2026)](https://via.ritzau.dk/pressemeddelelse/14823616/store-forskelle-i-kommunernes-byggesagsbehandlingstider?lang=da&publisherId=13560661))
 
-5.468 af de beboede parcel- og rækkehuse i Albertslund Kommune (76 %) er fra 1960–79, og 78 % er række-, kæde- eller dobbelthuse. Kommunens byggeside nævner ikke solceller særskilt, så læs din lokalplan og eventuelle deklarationer fra grundejerforeningen, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Albertslund Kommune: Skal du bygge? – byggetilladelse, gebyr og sagsbehandlingstid (læst 1/12 2026)](https://albertslund.dk/by-og-bolig/byggeri/skal-du-bygge); [Albertslund Kommune: Lokalplan 4.10 Rækkehuse i Albertslund Syd (PDF, læst 1/12 2026)](http://xn--va4rkke-pxa.dk/wp-content/uploads/2025/11/lokalplan-for-raekkehusene-i-Syd.pdf))
-
-Faktatjekket 1. december 2026 på Albertslund Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Albertslund
 
 ### Hvem kontakter jeg om byggesag i Albertslund?
@@ -34,7 +36,11 @@ Henvendelser om byggesager og den gratis forhåndsdialog sendes til byggesag@alb
 
 Kommunen sigter mod at begynde sagsbehandlingen inden for 9 uger og afgøre sagen inden for 4 uger efter komplet materiale. Dispensation kan give op til 4 måneders forlængelse, og DI Byggeri opgjorde gennemsnittet til 145 dage i 2025. (Kilde: [Albertslund Kommune: Skal du bygge? – byggetilladelse, gebyr og sagsbehandlingstid (læst 1/12 2026)](https://albertslund.dk/by-og-bolig/byggeri/skal-du-bygge); [DI Byggeri: Store forskelle i kommunernes byggesagsbehandlingstider (6/3 2026)](https://via.ritzau.dk/pressemeddelelse/14823616/store-forskelle-i-kommunernes-byggesagsbehandlingstider?lang=da&publisherId=13560661))
 
-Se også [solceller i Albertslund](https://energitjekket.dk/solceller/albertslund/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+5.468 af de beboede parcel- og rækkehuse i Albertslund Kommune (76 %) er fra 1960–79, og 78 % er række-, kæde- eller dobbelthuse. Kommunens byggeside nævner ikke solceller særskilt, så læs din lokalplan og eventuelle deklarationer fra grundejerforeningen, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Albertslund Kommune: Skal du bygge? – byggetilladelse, gebyr og sagsbehandlingstid (læst 1/12 2026)](https://albertslund.dk/by-og-bolig/byggeri/skal-du-bygge); [Albertslund Kommune: Lokalplan 4.10 Rækkehuse i Albertslund Syd (PDF, læst 1/12 2026)](http://xn--va4rkke-pxa.dk/wp-content/uploads/2025/11/lokalplan-for-raekkehusene-i-Syd.pdf))
+
+Faktatjekket 1. december 2026 på Albertslund Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Albertslund](https://energitjekket.dk/solceller/albertslund/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -44,5 +50,3 @@ Se også [solceller i Albertslund](https://energitjekket.dk/solceller/albertslun
 - [Albertslund Kommune: Lokalplan 4.10 Rækkehuse i Albertslund Syd (PDF, læst 1/12 2026)](http://xn--va4rkke-pxa.dk/wp-content/uploads/2025/11/lokalplan-for-raekkehusene-i-Syd.pdf)
 - [DI Byggeri: Store forskelle i kommunernes byggesagsbehandlingstider (6/3 2026)](https://via.ritzau.dk/pressemeddelelse/14823616/store-forskelle-i-kommunernes-byggesagsbehandlingstider?lang=da&publisherId=13560661)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/albertslund/regler-og-byggetilladelse/#lead-form

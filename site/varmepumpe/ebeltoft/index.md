@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/ebeltoft/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 23. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
 Varmepumpe i Ebeltoft og Syddjurs: ingen huse i kommunen har naturgas, men hvert niende har stadig elvarme – og næsten hvert femte har allerede en varmepumpe. Her er tallene, fjernvarmepriserne og planerne – så du kan se, om varmepumpen er det rigtige valg for dit hus.
 
@@ -40,7 +40,7 @@ Sammenlign med [de andre værker omkring Ebeltoft](https://energitjekket.dk/varm
 
 **Hvem kan svare på spørgsmål om din adresse i Ebeltoft?**
 
-- Ebeltoft Fjernvarme: 86 34 26 55 · mail@ebeltoftfjernvarme.dk (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
+- Ebeltoft Fjernvarme: 86 34 26 55, mail@ebeltoftfjernvarme.dk (Kilde: [Ebeltoft Fjernvarme: priser 2026 inkl. moms (læst 23/11 2026)](https://www.ebeltoftfjernvarme.dk/oekonomi/priser/))
 
 Faktatjekket 23. november 2026. Regler og puljer kan ændre sig, så tjek altid Syddjurs Kommunes egne sider, før du skriver under.
 
@@ -89,5 +89,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/ebeltoft/#lead-form
