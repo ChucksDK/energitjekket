@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/ebeltoft/regler-og-byggetilladelse/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 23. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
-I Syddjurs Kommune afhænger kravet om tilladelse af, hvor solcellerne sidder, og hvilken bygning de sidder på. På et parcelhus, rækkehus eller sommerhus er de som udgangspunkt fri – på alle andre bygninger kræver de altid byggetilladelse. Her er reglerne, og hvad kommunen selv skriver.
+På et parcelhus, rækkehus eller sommerhus er de som udgangspunkt fri – på alle andre bygninger kræver de altid byggetilladelse. Her er reglerne, og hvad kommunen selv skriver.
+
+Kræver solceller tilladelse i Syddjurs Kommune?
+
+I Syddjurs Kommune afhænger kravet om tilladelse af, hvor solcellerne sidder, og hvilken bygning de sidder på.
+
+Læs reglerne
 
 ## Hvornår skal du ikke søge?
 
@@ -28,10 +34,6 @@ I Syddjurs Kommune afhænger kravet om tilladelse af, hvor solcellerne sidder, o
 
 Kræver dit anlæg byggetilladelse, koster sagsbehandlingen 731 kr. pr. time i 2026 (707 kr. i 2025), opkrævet i to rater: ved afgørelsen og når sagen afsluttes. Får du afslag, betaler du samme gebyr som for en tilladelse, dog højst 10.000 kr. Kommunen forventer at overholde KL's servicemål på 40 dage for enfamiliehuse, sommerhuse og sekundær bebyggelse. (Kilde: [Syddjurs Kommune: sagsbehandling og gebyr på byggesager (opdateret 8/7 2026, læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/byggeri/naar-du-vil-bygge/sagsbehandling-og-gebyr-paa-byggesager))
 
-5.682 af de beboede huse i Syddjurs Kommune (34 %) er bygget før 1960. Lokalplaner, byplanvedtægter og tinglyste deklarationer kan regulere eller forbyde solceller – også på et parcelhus, hvor der ellers ikke kræves byggetilladelse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Syddjurs Kommune: solceller og solvarme (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/byggeri/naar-du-vil-bygge/solceller-og-solvarme))
-
-Faktatjekket 23. november 2026 på Syddjurs Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Ebeltoft
 
 ### Kræver solceller byggetilladelse i Syddjurs Kommune?
@@ -42,12 +44,14 @@ Ikke på enfamilie-, tofamilie-, række- og sommerhuse, så længe bygningshøjd
 
 Kommunen forventer at behandle byggesager inden for KL's servicemål: 40 dage for enfamiliehuse, sommerhuse og sekundær bebyggelse. Sager om lovliggørelse tager længere tid. (Kilde: [Syddjurs Kommune: sagsbehandling og gebyr på byggesager (opdateret 8/7 2026, læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/byggeri/naar-du-vil-bygge/sagsbehandling-og-gebyr-paa-byggesager))
 
-Se også [solceller i Ebeltoft](https://energitjekket.dk/solceller/ebeltoft/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+5.682 af de beboede huse i Syddjurs Kommune (34 %) er bygget før 1960. Lokalplaner, byplanvedtægter og tinglyste deklarationer kan regulere eller forbyde solceller – også på et parcelhus, hvor der ellers ikke kræves byggetilladelse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Syddjurs Kommune: solceller og solvarme (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/byggeri/naar-du-vil-bygge/solceller-og-solvarme))
+
+Faktatjekket 23. november 2026 på Syddjurs Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Ebeltoft](https://energitjekket.dk/solceller/ebeltoft/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Syddjurs Kommune: solceller og solvarme (læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/byggeri/naar-du-vil-bygge/solceller-og-solvarme)
 - [Syddjurs Kommune: sagsbehandling og gebyr på byggesager (opdateret 8/7 2026, læst 23/11 2026)](https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/byggeri/naar-du-vil-bygge/sagsbehandling-og-gebyr-paa-byggesager)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ebeltoft/regler-og-byggetilladelse/#lead-form

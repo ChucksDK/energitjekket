@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/assens/regler-og-byggetilladelse/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
-Assens Kommune har en enkel regel: følger solcellerne tagets hældning, skal du ikke søge byggetilladelse. Fladt tag, terræn og erhvervs- og etagebygninger kræver derimod tilladelse – og lokalplaner og beskyttelseslinjer kan stadig kræve dispensation. Her er reglerne og hvordan du søger.
+Fladt tag, terræn og erhvervs- og etagebygninger kræver derimod tilladelse – og lokalplaner og beskyttelseslinjer kan stadig kræve dispensation. Her er reglerne og hvordan du søger.
+
+Kræver solceller tilladelse i Assens Kommune?
+
+Assens Kommune har en enkel regel: følger solcellerne tagets hældning, skal du ikke søge byggetilladelse.
+
+Læs reglerne
 
 ## Hvornår skal du søge?
 
@@ -21,10 +27,6 @@ Selv om der ikke skal søges byggetilladelse, kan anlægget kræve dispensation 
 
 En ansøgning skal have en situationsplan med afstand til skel og andre bygninger og facadetegninger med højder og materialer, og den sendes via Byg og Miljø. Uanset om der skal søges eller ej, skal solcellerne registreres i BBR med areal, anlæggets størrelse i kW og årstal for opsætning. (Kilde: [Assens Kommune: solceller (læst 17/11 2026)](https://www.assens.dk/borger/bolig-og-byggeri/jeg-skal-bygge/solceller))
 
-7.449 af de beboede huse i Assens Kommune (44 %) er bygget før 1960. Find lokalplanen for din adresse på kommunens kort: lokalplaner kan kræve dispensation, selv når solcellerne følger taghældningen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Assens Kommune: solceller (læst 17/11 2026)](https://www.assens.dk/borger/bolig-og-byggeri/jeg-skal-bygge/solceller))
-
-Faktatjekket 17. november 2026 på Assens Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Assens
 
 ### Kræver solceller på fladt tag tilladelse i Assens?
@@ -35,11 +37,13 @@ Ja. Assens Kommune skriver, at der skal søges byggetilladelse, hvis solcellerne
 
 Areal, anlæggets størrelse i kW og årstal for opsætning. Det gælder også, når der ikke skal søges byggetilladelse. (Kilde: [Assens Kommune: solceller (læst 17/11 2026)](https://www.assens.dk/borger/bolig-og-byggeri/jeg-skal-bygge/solceller))
 
-Se også [solceller i Assens](https://energitjekket.dk/solceller/assens/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+7.449 af de beboede huse i Assens Kommune (44 %) er bygget før 1960. Find lokalplanen for din adresse på kommunens kort: lokalplaner kan kræve dispensation, selv når solcellerne følger taghældningen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Assens Kommune: solceller (læst 17/11 2026)](https://www.assens.dk/borger/bolig-og-byggeri/jeg-skal-bygge/solceller))
+
+Faktatjekket 17. november 2026 på Assens Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Assens](https://energitjekket.dk/solceller/assens/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Assens Kommune: solceller (læst 17/11 2026)](https://www.assens.dk/borger/bolig-og-byggeri/jeg-skal-bygge/solceller)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/assens/regler-og-byggetilladelse/#lead-form

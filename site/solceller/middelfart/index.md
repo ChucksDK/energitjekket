@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/middelfart/ · Opdateret: 2026-11-19 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 19. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 19. november 2026.
 
 Solceller i Middelfart: Middelfart Kommune vil have en redegørelse, før du lægger solceller på taget – både for den ekstra last på tagkonstruktionen og for brandvæsenets adgang. Øges lasten med mere end 5 %, kræver anlægget byggetilladelse. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Middelfart: Middelfart Kommune vil have en redegørelse, før du læ
 
 **Hvem kan svare på spørgsmål om din adresse i Middelfart?**
 
-- Middelfart Kommune, Teknik- og Miljøforvaltningen: 88 88 55 00 · teknik@middelfart.dk (Kilde: [Middelfart Kommune: byggetilladelser – solceller, jordvarme og gebyrer (læst 19/11 2026)](https://middelfart.dk/bolig/byggetilladelser))
+- Middelfart Kommune, Teknik- og Miljøforvaltningen: 88 88 55 00, teknik@middelfart.dk (Kilde: [Middelfart Kommune: byggetilladelser – solceller, jordvarme og gebyrer (læst 19/11 2026)](https://middelfart.dk/bolig/byggetilladelser))
 
 Faktatjekket 19. november 2026. Regler og puljer kan ændre sig, så tjek altid Middelfart Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Middelfart Kommune har 15.832 beboede parcel- og rækkehuse. 40 % er bygget før 1960, men 24 % er fra 2000 eller senere – den ottendehøjeste andel af de treogfirs byer. 67 % bebos af ejeren. Middelfart har 16.958 indbyggere, Strib 5.285, Nørre Aaby 3.129 og Ejby 2.181. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Middelfart Kommune** (indbyggere 1. januar 2026): Middelfart 16.958 · Strib 5.285 · Nørre Aaby 3.129 · Ejby 2.181 · Gelsted 1.666 · Brenderup 1.481 · Båring 960 · Harndrup 611. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Middelfart Kommune** (indbyggere 1. januar 2026): Middelfart 16.958, Strib 5.285, Nørre Aaby 3.129, Ejby 2.181, Gelsted 1.666, Brenderup 1.481, Båring 960, Harndrup 611. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Middelfart, og skal solceller på foreningens tag? Se også [ejendomsadministration i Middelfart](https://administratortjekket.dk/ejendomsadministration/middelfart/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Ca. 5.964 kWh om året på et sydvendt tag med 35° hældning ifølge PVGIS 5.3.
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/middelfart/#lead-form

@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/faxe/regler-og-byggetilladelse/ · Opdateret: 2026-11-11 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 11. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 11. november 2026.
 
-Faxe Kommune skriver, at et solcelleanlæg på en bygning ikke kræver tilladelse, når det sidder mere end 2,5 meter fra skel – 5 meter i sommerhusområder. Lokalplaner, deklarationer og grundejerforeninger kan dog stille krav, og anlæg på jorden kræver byggetilladelse. Her er reglerne og hvem du kontakter.
+Lokalplaner, deklarationer og grundejerforeninger kan dog stille krav, og anlæg på jorden kræver byggetilladelse. Her er reglerne og hvem du kontakter.
+
+Kræver solceller tilladelse i Faxe Kommune?
+
+Faxe Kommune skriver, at et solcelleanlæg på en bygning ikke kræver tilladelse, når det sidder mere end 2,5 meter fra skel – 5 meter i sommerhusområder.
+
+Læs reglerne
 
 ## Det kan stoppe solceller på taget
 
@@ -20,10 +26,6 @@ Faxe Kommune er åben for at undersøge dispensation på baggrund af konkrete an
 
 Solceller på jorden er et teknisk anlæg og kræver byggetilladelse, og i landzone også landzonetilladelse. Uanset om anlægget kræver tilladelse, skal det anmeldes til BBR med antal paneler, m² og ydelse i kW. Byg: 56 20 30 30, BBR: 56 20 30 10. (Kilde: [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
 
-5.297 af de beboede huse i Faxe Kommune (36 %) er bygget før 1960. I bevarende lokalplaner ser Faxe Kommune på husets arkitektur, bevaringsværdi og synlighed fra vej, sti eller fællesareal, før solceller kan godkendes. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
-
-Faktatjekket 11. november 2026 på Faxe Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Faxe
 
 ### Kræver solceller tilladelse i Faxe Kommune?
@@ -34,11 +36,13 @@ Ikke på en bygning, når anlægget er mere end 2,5 m fra skel (5 m i sommerhuso
 
 Nej. Kommunen skriver, at solcellerne ikke må give generende refleksioner for naboer, trafikanter og andre omkringboende. (Kilde: [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
 
-Se også [solceller i Faxe](https://energitjekket.dk/solceller/faxe/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+5.297 af de beboede huse i Faxe Kommune (36 %) er bygget før 1960. I bevarende lokalplaner ser Faxe Kommune på husets arkitektur, bevaringsværdi og synlighed fra vej, sti eller fællesareal, før solceller kan godkendes. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
+
+Faktatjekket 11. november 2026 på Faxe Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Faxe](https://energitjekket.dk/solceller/faxe/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/faxe/regler-og-byggetilladelse/#lead-form

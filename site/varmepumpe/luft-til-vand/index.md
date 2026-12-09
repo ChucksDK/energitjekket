@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/luft-til-vand/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
 En luft til vand varmepumpe henter varmen i udeluften og afleverer den til husets radiatorer, gulvvarme og varme brugsvand – derfor kan den erstatte et olie- eller gasfyr helt. Den er dyrere end en luft til luft-varmepumpe, men giver adgang til tilskud og den største besparelse. Her er hvordan den virker, hvad den koster til dit hus, tilskud og fradrag, reglerne for støj, og hvor hurtigt den tjener sig hjem.
 
@@ -67,8 +67,6 @@ Tallene er Energisparer.dk's regneeksempel for et standardhus på 130 m² med 20
 
 Regn på dit eget hus i [beregneren](https://energitjekket.dk/beregner/#varmepumpe), hvor du kan ændre pris, varmebehov og elpris.
 
-Faktatjekket 17. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvad er en luft til vand varmepumpe?
@@ -91,6 +89,8 @@ Ja, 27.000 kr. fra Varmepumpepuljen, hvis huset opfylder de 5 krav, og du har ti
 
 Normalt højst 35 dB hos naboen om natten i parcelhus- og sommerhusområder efter Miljøstyrelsens vejledende grænser. (Kilde: [Energistyrelsen/Miljøstyrelsen: Styr på støjen, guide til installation af luft til vand-varmepumper (PDF)](https://mst.dk/media/hvue1rh5/ens-styr-paa-stoejen-guide-til-installation-af-luft-til-vandvarmepumper.pdf))
 
+Faktatjekket 17. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/)
@@ -104,5 +104,3 @@ Normalt højst 35 dB hos naboen om natten i parcelhus- og sommerhusområder efte
 - [SparEnergi: støjberegner til varmepumper](https://sparenergi.dk/noise-calculator)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/luft-til-vand/#lead-form

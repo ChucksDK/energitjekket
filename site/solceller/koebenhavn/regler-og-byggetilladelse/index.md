@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/koebenhavn/regler-og-byggetilladelse/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
-Københavns Kommune skriver, at solceller relativt enkelt kan sættes op på eksisterende tage, fx på enfamiliehuse, carporte, garager og udhuse. Men byggetilladelse kræves i flere tilfælde, blandt andet når grunden er omfattet af lokalplan eller servitutter. Her er reglerne, kommunens arkitektoniske krav og hvem du kontakter.
+Men byggetilladelse kræves i flere tilfælde, blandt andet når grunden er omfattet af lokalplan eller servitutter. Her er reglerne, kommunens arkitektoniske krav og hvem du kontakter.
+
+Kræver solceller tilladelse i Københavns Kommune?
+
+Københavns Kommune skriver, at solceller relativt enkelt kan sættes op på eksisterende tage, fx på enfamiliehuse, carporte, garager og udhuse.
+
+Læs reglerne
 
 ## Hvornår du skal have byggetilladelse
 
@@ -22,10 +28,6 @@ Mange villaområder er omfattet af servitutter, der blev tinglyst i starten af 1
 
 Elinstallatøren registrerer anlægget hos netselskabet. Når anlægget er sat op, skal du kontakte kommunen, så det registreres i BBR. Område for Bygninger, Njalsgade 13, telefon 33 66 52 00 (hverdage kl. 9-16). (Kilde: [Københavns Kommune: solceller og byggetilladelse (læst 10/11 2026)](https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/byggetilladelse-trin-for-trin/solceller-og-byggetilladelse))
 
-17.061 af de beboede huse i Københavns Kommune (70 %) er bygget før 1960. Mange villaområder har servitutter fra starten af 1900-tallet, og er grunden omfattet af servitut eller lokalplan, kræver solceller byggetilladelse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Københavns Kommune: hvad er en servitut? (læst 10/11 2026)](https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/byggetilladelse-trin-for-trin/hvad-er-en-servitut); [Københavns Kommune: solceller og byggetilladelse (læst 10/11 2026)](https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/byggetilladelse-trin-for-trin/solceller-og-byggetilladelse))
-
-Faktatjekket 18. november 2026 på Københavns Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i København
 
 ### Kræver solceller byggetilladelse i Københavns Kommune?
@@ -36,7 +38,11 @@ Kun i visse tilfælde: hvis anlægget bryder bygningsreglementets højde- og afs
 
 Ja. Københavns Kommune skal registrere anlægget i BBR, og elinstallatøren skal registrere det hos netselskabet. (Kilde: [Københavns Kommune: solceller og byggetilladelse (læst 10/11 2026)](https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/byggetilladelse-trin-for-trin/solceller-og-byggetilladelse))
 
-Se også [solceller i København](https://energitjekket.dk/solceller/koebenhavn/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+17.061 af de beboede huse i Københavns Kommune (70 %) er bygget før 1960. Mange villaområder har servitutter fra starten af 1900-tallet, og er grunden omfattet af servitut eller lokalplan, kræver solceller byggetilladelse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Københavns Kommune: hvad er en servitut? (læst 10/11 2026)](https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/byggetilladelse-trin-for-trin/hvad-er-en-servitut); [Københavns Kommune: solceller og byggetilladelse (læst 10/11 2026)](https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/byggetilladelse-trin-for-trin/solceller-og-byggetilladelse))
+
+Faktatjekket 18. november 2026 på Københavns Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i København](https://energitjekket.dk/solceller/koebenhavn/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -44,5 +50,3 @@ Se også [solceller i København](https://energitjekket.dk/solceller/koebenhavn/
 - [Københavns Kommune: arkitektoniske retningslinjer og gode eksempler på solceller (PDF, juli 2026)](https://www.kk.dk/sites/default/files/2026-07/retningslinjer-eksempler-for-solcellerpdf-_1049.pdf)
 - [Københavns Kommune: hvad er en servitut? (læst 10/11 2026)](https://www.kk.dk/borger/bolig-og-byggeri/byggetilladelse/byggetilladelse-trin-for-trin/hvad-er-en-servitut)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/koebenhavn/regler-og-byggetilladelse/#lead-form

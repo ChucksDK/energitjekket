@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/korsoer/ · Opdateret: 2026-12-08 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 8. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 8. december 2026.
 
 Solceller i Korsør: ligger huset uden for en lokalplan, og overholder anlægget byggeretten, skal du ikke søge. I Korsør by gælder en ny, restriktiv lokalplan, så tjek den først. Byggetilladelser er gebyrfrie i Slagelse Kommune. Her er reglerne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Korsør: ligger huset uden for en lokalplan, og overholder anlægget
 
 **Hvem kan svare på spørgsmål om din adresse i Korsør?**
 
-- Slagelse Kommune, Plan, Byg og Erhverv: 58 57 37 37 · teknik@slagelse.dk (Kilde: [Slagelse Kommune: Få hjælp af en byggesagsbehandler – telefontider (senest opdateret 5/11 2026, læst 8/12 2026)](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/))
+- Slagelse Kommune, Plan, Byg og Erhverv: 58 57 37 37, teknik@slagelse.dk (Kilde: [Slagelse Kommune: Få hjælp af en byggesagsbehandler – telefontider (senest opdateret 5/11 2026, læst 8/12 2026)](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/))
 
 Faktatjekket 8. december 2026. Regler og puljer kan ændre sig, så tjek altid Slagelse Kommunes egne sider, før du skriver under.
 
@@ -23,7 +23,7 @@ Faktatjekket 8. december 2026. Regler og puljer kan ændre sig, så tjek altid S
 
 Korsør har 14.290 indbyggere ifølge Danmarks Statistik, og Slagelse by 36.140. Slagelse Kommune har 23.356 beboede parcel- og rækkehuse, hvor 70 % er parcelhuse. 39 % er opført før 1960, 29 % i 1960-79 og 16 % i 2000 eller senere, og 71 % er ejerboliger. Boligtallene er kommunetal, indbyggertallet er Korsørs eget. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Slagelse Kommune** (indbyggere 1. januar 2026): Korsør 14.290 · Slagelse 36.140 · Skælskør 6.334 · Forlev 2.555 · Svenstrup 1.811 · Sørbymagle 1.112 · Slots Bjergby 1.026 · Dalmose 983. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Slagelse Kommune** (indbyggere 1. januar 2026): Korsør 14.290, Slagelse 36.140, Skælskør 6.334, Forlev 2.555, Svenstrup 1.811, Sørbymagle 1.112, Slots Bjergby 1.026, Dalmose 983. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Korsør, og skal solceller på foreningens tag? Se også [ejendomsadministration i Slagelse](https://administratortjekket.dk/ejendomsadministration/slagelse/) på Administratortjekket.
 
@@ -104,5 +104,3 @@ Kommunens administrationsgrundlag fra 2022 skriver, at der for Korsør by er uda
 - [PVGIS 5.3-beregning for Korsør (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3305&lon=11.1383&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/korsoer/#lead-form

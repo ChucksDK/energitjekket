@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 I Kolding by leverer TREFOR Varme fjernvarmen, og Christiansfeld og Vamdrup har egne værker. Uden for nettet er en varmepumpe typisk løsningen. Her er de lokale priser, status for udbygningen og reglerne for, hvornår du må vælge en varmepumpe.
 
@@ -13,7 +13,7 @@ I Kolding by leverer TREFOR Varme fjernvarmen, og Christiansfeld og Vamdrup har 
 - Tilslutningspligt betyder, at du skal betale tilslutningsafgift og en årlig afgift, men ikke at du skal aftage varmen. I nye områder pålægges der ikke længere tilslutningspligt. (Kilde: [Kolding Kommune: fjernvarme- og naturgasområder](https://www.kolding.dk/borger/miljoe-natur-og-klima/varme-og-energi/fjernvarme-og-naturgasomraader))
 - I **Christiansfeld** er udvidelsen af fjernvarmen til naturgaskunderne opgivet, fordi der ved fristen i december 2025 var langt fra nok bindende tilsagn. (Kilde: [Fællesavisen 7/1 2026: Naturgas-forbrugere siger nej tak til fjernvarme](https://christiansfeld-avis.dk/2026/01/07/naturgas-forbrugere-siger-nej-tak-til-fjernvarme/))
 
-**Spørgsmål om din adresse:** Kolding Kommune, Team Energi: 79 79 79 79 · energi@kolding.dk (Kilde: [Kolding Kommune: fjernvarme- og naturgasområder](https://www.kolding.dk/borger/miljoe-natur-og-klima/varme-og-energi/fjernvarme-og-naturgasomraader))
+**Spørgsmål om din adresse:** Kolding Kommune, Team Energi: 79 79 79 79, energi@kolding.dk (Kilde: [Kolding Kommune: fjernvarme- og naturgasområder](https://www.kolding.dk/borger/miljoe-natur-og-klima/varme-og-energi/fjernvarme-og-naturgasomraader))
 
 ## Hvor kommer fjernvarmen i Kolding fra?
 
@@ -22,16 +22,16 @@ I Kolding by leverer TREFOR Varme fjernvarmen, og Christiansfeld og Vamdrup har 
 
 ## Fjernvarmepriser i og omkring Kolding
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | TREFOR Varme, Kolding | 6000 | 17.496 kr. | 811 kr. | +8.110 kr. |
 | Christiansfeld Fjernvarmeselskab | 6070 | 16.791 kr. | 668 kr. | +7.405 kr. |
 | Vamdrup Fjernvarme | 6580 | 16.066 kr. | 662 kr. | +6.680 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Hvor mange huse har fjernvarme i Kolding Kommune?
 
@@ -39,18 +39,9 @@ Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft 
 
 ## Fjernvarme eller varmepumpe i Kolding: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Vamdrup Fjernvarme | 16.066 kr. |
-| Fjernvarme: Christiansfeld Fjernvarmeselskab | 16.791 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Fjernvarme: TREFOR Varme. Kolding | 17.496 kr. |
-| Gasfyr | 18.433 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** TREFOR Varme i Kolding ligger lidt over landsgennemsnittet for et standardhus, mens Christiansfeld og Vamdrup ligger lidt under. Har du gasfyr i Christiansfeld, er en varmepumpe det realistiske alternativ, nu hvor udvidelsen er opgivet.
+**Vores vurdering (egen læsning af tallene):** TREFOR Varme i Kolding ligger lidt over landsgennemsnittet for et standardhus, mens Christiansfeld og Vamdrup ligger lidt under. Har du gasfyr i Christiansfeld, er en varmepumpe det realistiske alternativ, nu hvor udvidelsen er opgivet.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -76,10 +67,8 @@ Uden for fjernvarmen? Se [varmepumpe i Kolding](https://energitjekket.dk/varmepu
 - [Fællesavisen 7/1 2026: Naturgas-forbrugere siger nej tak til fjernvarme](https://christiansfeld-avis.dk/2026/01/07/naturgas-forbrugere-siger-nej-tak-til-fjernvarme/)
 - [TREFOR/EWII: fjernvarme i Kolding](https://www.trefor.dk/varme)
 - [TVIS: fjernvarmeprojekt i Kolding (Almind, Vester Nebel, Viuf m.fl.)](https://www.tvis.net/kolding/)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/#lead-form

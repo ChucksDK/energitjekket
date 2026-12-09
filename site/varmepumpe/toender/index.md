@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/toender/ · Opdateret: 2026-11-19 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 19. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 19. november 2026.
 
 Varmepumpe i Tønder: Tønder Kommune har en af de højeste andele huse med elvarme og med oliefyr blandt byerne på dette site, og meget få huse er bygget efter år 2000. Her er tallene, fjernvarmeplanerne i Tønder by og priserne – så du kan se, om varmepumpen er det rigtige valg for dit hus.
 
@@ -52,7 +52,7 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 
 **Hvem kan svare på spørgsmål om din adresse i Tønder?**
 
-- Tønder Fjernvarmeselskab: 74 72 28 01 · e-mail@tonder-fjernvarme.dk (Kilde: [Tønder Fjernvarmeselskab: priser 1/1-31/12 2026 (læst 19/11 2026)](https://tonder-fjernvarme.dk/oekonomi/priser))
+- Tønder Fjernvarmeselskab: 74 72 28 01, e-mail@tonder-fjernvarme.dk (Kilde: [Tønder Fjernvarmeselskab: priser 1/1-31/12 2026 (læst 19/11 2026)](https://tonder-fjernvarme.dk/oekonomi/priser))
 
 Faktatjekket 19. november 2026. Regler og puljer kan ændre sig, så tjek altid Tønder Kommunes egne sider, før du skriver under.
 
@@ -89,5 +89,3 @@ Sammenlign med [de andre værker omkring Tønder](https://energitjekket.dk/varme
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/toender/#lead-form

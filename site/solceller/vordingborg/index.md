@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/vordingborg/ · Opdateret: 2026-11-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. november 2026.
 
 Solceller i Vordingborg: på huse, sommerhuse, garager og udhuse kan anlægget sættes op uden ansøgning, når det følger tagets hældning. Du skal selv tjekke servitutter og lokalplaner og anmelde anlægget til BBR. Fredede og bevaringsværdige huse og anlæg på stativ kræver altid byggetilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -38,7 +38,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Vordingborg Kommune har 16.629 beboede parcel- og rækkehuse, og 49 % er bygget før 1960 – næsten hvert andet hus og den tiendehøjeste andel af de treogfirs byer. Vordingborg by har 11.850 indbyggere, Præstø 4.028, Stege 3.811 og Nyråd 2.563. Siden gælder hele kommunen, også Møn. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Vordingborg Kommune** (indbyggere 1. januar 2026): Vordingborg 11.850 · Præstø 4.028 · Stege 3.811 · Nyråd 2.563 · Ørslev 2.023 · Stensved 1.504 · Mern 961 · Køng 915. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Vordingborg Kommune** (indbyggere 1. januar 2026): Vordingborg 11.850, Præstø 4.028, Stege 3.811, Nyråd 2.563, Ørslev 2.023, Stensved 1.504, Mern 961, Køng 915. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Vordingborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Vordingborg](https://administratortjekket.dk/ejendomsadministration/vordingborg/) på Administratortjekket.
 
@@ -51,7 +51,7 @@ Bor du i en ejer- eller andelsboligforening i Vordingborg, og skal solceller på
 
 **Hvem kan svare på spørgsmål om din adresse i Vordingborg?**
 
-- Vordingborg Kommune, Byggeri: 55 36 24 50 · byg@vordingborg.dk (Kilde: [Vordingborg Kommune: søg byggetilladelse (læst 9/11 2026)](https://www.vordingborg.dk/borger/bolig-og-byggeri/byggeri-og-bbr/soeg-byggetilladelse))
+- Vordingborg Kommune, Byggeri: 55 36 24 50, byg@vordingborg.dk (Kilde: [Vordingborg Kommune: søg byggetilladelse (læst 9/11 2026)](https://www.vordingborg.dk/borger/bolig-og-byggeri/byggeri-og-bbr/soeg-byggetilladelse))
 
 Faktatjekket 9. november 2026. Regler og puljer kan ændre sig, så tjek altid Vordingborg Kommunes egne sider, før du skriver under.
 
@@ -98,5 +98,3 @@ Ja. Anlægget skal anmeldes til BBR, også når det ikke kræver tilladelse. (Ki
 - [Vordingborg Kommune: søg byggetilladelse (læst 9/11 2026)](https://www.vordingborg.dk/borger/bolig-og-byggeri/byggeri-og-bbr/soeg-byggetilladelse)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/vordingborg/#lead-form

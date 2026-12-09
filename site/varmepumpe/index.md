@@ -2,11 +2,13 @@
 
 URL: https://energitjekket.dk/varmepumpe/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fjernvarme til din adresse. Det afgør også, om du kan få tilskud. Status er meget forskellig fra by til by. Vælg din by og se den lokale status.
 
 ## Vælg din by
+
+Lokale sider for 83 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Varmepumpe i Kolding**](https://energitjekket.dk/varmepumpe/kolding/) Kolding Kommune har et kort, hvor du kan se, om din ejendom ligger i et område med fjernvarme eller naturgas, har tilslutningspligt eller er… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Vejle**](https://energitjekket.dk/varmepumpe/vejle/) Vejle Kommunes fjernvarmekort viser tre farver. Gul betyder fjernvarme i dag. Blå betyder, at selskaberne er i gang med at udrulle eller for… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/)
@@ -92,7 +94,17 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 - [**Varmepumpe i Odder**](https://energitjekket.dk/varmepumpe/odder/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 67 % af de beboede parcel- og rækkehuse i Odder Kommune fjernvarme og 14 % varmepum… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/odder/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Værløse**](https://energitjekket.dk/varmepumpe/vaerloese/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Furesø Kommune naturgas, 36 % fjernvarme og … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vaerloese/fjernvarme-eller-varmepumpe/)
 
+## Sådan virker det
+
+1. **Fortæl kort om dit hus**Udfyld formularen. Det tager omkring et minut, og det er gratis og uforpligtende.
+2. **Vi formidler din forespørgsel**Vi vælger én installatør, der dækker dit område, og sender din forespørgsel dertil. Du får en e-mail med firmaets navn og CVR-nummer, så snart det er sket.
+3. **Få et tilbud og vælg selv**Installatøren kontakter dig og giver et uforpligtende tilbud på en luft til vand-varmepumpe. Du bestemmer selv, om du vil sige ja.
+
+**Vigtigt:** Energitjekket er en formidlingstjeneste og ikke en installatør. Vi kender markedet for solceller og varmepumper, og vi arbejder kun sammen med installatører, der lever op til en række krav og har positiv feedback fra tidligere kunder.
+
 ## Tjekliste: det skal et godt tilbud indeholde
+
+Sæt flueben, når du har tjekket punktet i dit tilbud. Intet bliver gemt.
 
 - Model og energimærke (A++/A+++), som Varmepumpepuljen stiller krav til
 - Dimensionering ud fra husets varmebehov og varmesystem
@@ -127,5 +139,3 @@ Nej. Vi er en formidlingstjeneste. Med dit samtykke sender vi din henvendelse ti
 - [Energistyrelsen: Varmepumpepuljen åbner igen (2. juli 2026)](https://ens.dk/presse/varmepumpepuljen-aabner-igen-200-mio-kr-skal-hjaelpe-flere-vaek-fra-olie-og-gas)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
 - [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/#lead-form

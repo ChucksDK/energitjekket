@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/kalundborg/ · Opdateret: 2026-11-12 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 12. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 12. november 2026.
 
 Solceller i Kalundborg: PVGIS beregner en af de højeste solcelleproduktioner af alle byerne på dette site. Ligger panelerne plant på taget af et enfamiliehus, og overholder huset byggeretten i bygningsreglementet, kræver det som udgangspunkt ikke byggetilladelse – men lokalplaner og servitutter kan sætte grænser. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -55,7 +55,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Kalundborg?**
 
-- Kalundborg Kommune, byggesag: dto@kalundborg.dk · telefonmøde bookes på kalundborg.dk (Kilde: [Kalundborg Kommune: byggetilladelser (læst 12/11 2026)](https://www.kalundborg.dk/service-and-selvbetjening/bolig-and-byggeri/byggeri/byggetilladelser))
+- Kalundborg Kommune, byggesag: dto@kalundborg.dk, telefonmøde bookes på kalundborg.dk (Kilde: [Kalundborg Kommune: byggetilladelser (læst 12/11 2026)](https://www.kalundborg.dk/service-and-selvbetjening/bolig-and-byggeri/byggeri/byggetilladelser))
 
 Faktatjekket 12. november 2026. Regler og puljer kan ændre sig, så tjek altid Kalundborg Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Faktatjekket 12. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Kalundborg Kommune har 18.422 beboede parcel- og rækkehuse, og 43 % er bygget før 1960, mod 34 % på landsplan. 68 % bebos af ejeren. Kalundborg by har 16.466 indbyggere, Høng 4.299, Gørlev 2.405, Svebølle 2.243 og Ubby 1.894. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Kalundborg Kommune** (indbyggere 1. januar 2026): Kalundborg 16.466 · Høng 4.299 · Gørlev 2.405 · Svebølle 2.243 · Ubby 1.894 · Havnsø 938 · Snertinge 908 · Spangsbro 746. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Kalundborg Kommune** (indbyggere 1. januar 2026): Kalundborg 16.466, Høng 4.299, Gørlev 2.405, Svebølle 2.243, Ubby 1.894, Havnsø 938, Snertinge 908, Spangsbro 746. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Kalundborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Kalundborg](https://administratortjekket.dk/ejendomsadministration/kalundborg/) på Administratortjekket.
 
@@ -100,5 +100,3 @@ For småhusbyggeri, der kun kræver byggetilladelse, lover kommunen højst 65 da
 - [Kalundborg Kommune: sagsbehandlingstider for byggeansøgninger (læst 12/11 2026)](https://www.kalundborg.dk/service-and-selvbetjening/bolig-and-byggeri/byggeri/byggetilladelser/sagsbehandlingstider)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/kalundborg/#lead-form

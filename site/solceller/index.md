@@ -2,11 +2,13 @@
 
 URL: https://energitjekket.dk/solceller/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulerer dem forskelligt. I Randers står der fx, at det "i udgangspunktet" kræver byggetilladelse, og Esbjerg har detaljerede krav til placeringen på taget. Vælg din by og se, hvad der gælder.
 
 ## Vælg din by
+
+Lokale sider for 83 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Solceller i Kolding**](https://energitjekket.dk/solceller/kolding/) På enfamiliehuse, sommerhuse og rækkehuse kan solceller på den eksisterende tagflade ofte sættes op uden tilladelse fra Kolding Kommune.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/)
 - [**Solceller i Vejle**](https://energitjekket.dk/solceller/vejle/) Vejle Kommunes egne retningslinjer for solenergi handler mest om store anlæg. De er som udgangspunkt lokalplanpligtige, hvis de producerer m… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/)
@@ -92,7 +94,17 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 - [**Solceller i Odder**](https://energitjekket.dk/solceller/odder/) Intet byggesagsgebyr til solceller: kommunen opkræver ikke gebyr for ansøgninger om vedvarende energianlæg, fx solcelleanlæg og solvarmeanlæ… [Regler og byggetilladelse](https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/)
 - [**Solceller i Værløse**](https://energitjekket.dk/solceller/vaerloese/) Hvad der normalt er tilladt: paneler direkte på tagfladen og mindst 2,5 meter fra skel på bl.a. rækkehuse og dobbelthuse, sommerhuse og seku… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vaerloese/regler-og-byggetilladelse/)
 
+## Sådan virker det
+
+1. **Fortæl kort om dit hus**Udfyld formularen. Det tager omkring et minut, og det er gratis og uforpligtende.
+2. **Vi formidler din forespørgsel**Vi vælger én installatør, der dækker dit område, og sender din forespørgsel dertil. Du får en e-mail med firmaets navn og CVR-nummer, så snart det er sket.
+3. **Få et tilbud og vælg selv**Installatøren kontakter dig og giver et uforpligtende tilbud på solceller. Du bestemmer selv, om du vil sige ja.
+
+**Vigtigt:** Energitjekket er en formidlingstjeneste og ikke en installatør. Vi kender markedet for solceller og varmepumper, og vi arbejder kun sammen med installatører, der lever op til en række krav og har positiv feedback fra tidligere kunder.
+
 ## Tjekliste: det skal et godt tilbud indeholde
+
+Sæt flueben, når du har tjekket punktet i dit tilbud. Intet bliver gemt.
 
 - Størrelse (kWp) og placering på taget
 - Samlet pris for anlæg og installation, med arbejdsløn for sig (til håndværkerfradrag)
@@ -129,5 +141,3 @@ Nej. Vi er en formidlingstjeneste. Med dit samtykke sender vi din henvendelse ti
 - [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf)
 - [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
 - [Skattestyrelsen: betingelser for håndværkerfradrag](https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/#lead-form

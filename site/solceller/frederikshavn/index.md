@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/frederikshavn/ · Opdateret: 2026-11-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. november 2026.
 
 Solceller i Frederikshavn: på taget af dit hus kræver solceller som udgangspunkt ikke byggetilladelse i Frederikshavn Kommune, når anlægget overholder bygningsreglementets højde- og afstandskrav. Stativer på jorden, bevaringsværdige og fredede huse og ejendomme inden for bygge- og naturbeskyttelseslinjer kræver tilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -63,7 +63,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 38 % af de 22.478 beboede parcel- og rækkehuse i Frederikshavn Kommune er bygget i 1960-1979, den seksogtyvendehøjeste andel af de treogfirs byer, og kun 13 % er fra 2000 eller senere. Frederikshavn by har 22.496 indbyggere, og siden gælder også Sæby (9.012), Skagen (7.250), Strandby (2.266) og Ålbæk. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Frederikshavn Kommune** (indbyggere 1. januar 2026): Frederikshavn 22.496 · Sæby 9.012 · Skagen 7.250 · Strandby 2.266 · Ålbæk 1.379 · Østervrå 1.281 · Elling 1.081 · Kilden 880. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Frederikshavn Kommune** (indbyggere 1. januar 2026): Frederikshavn 22.496, Sæby 9.012, Skagen 7.250, Strandby 2.266, Ålbæk 1.379, Østervrå 1.281, Elling 1.081, Kilden 880. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Frederikshavn, og skal solceller på foreningens tag? Se også [ejendomsadministration i Frederikshavn](https://administratortjekket.dk/ejendomsadministration/frederikshavn/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Det kan kræve byggetilladelse. Kommunen nævner netop stativer og bærebeslag, 
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/frederikshavn/#lead-form

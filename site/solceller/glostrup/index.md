@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/glostrup/ · Opdateret: 2026-12-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. december 2026.
 
 Solceller i Glostrup: på enfamiliehuse, dobbelthuse og rækkehuse kræver anlægget som udgangspunkt ikke byggetilladelse, men det skal indberettes til BBR, holde 2,5 meter til skel og overholde lokalplanen. Her er reglerne, gebyret og vejen til tilbud.
 
@@ -21,7 +21,7 @@ Glostrup Kommune har 4.310 beboede parcel- og rækkehuse, hvoraf 2.679 er parcel
 
 **Hvem kan svare på spørgsmål om din adresse i Glostrup?**
 
-- Glostrup Kommune, Byg: 43 23 61 71 · byg@glostrup.dk (Kilde: [Glostrup Kommune: Solenergianlæg – byggeri (læst 1/12 2026)](https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/solenergianlaeg))
+- Glostrup Kommune, Byg: 43 23 61 71, byg@glostrup.dk (Kilde: [Glostrup Kommune: Solenergianlæg – byggeri (læst 1/12 2026)](https://www.glostrup.dk/borger/bolig-og-byggeri/byggeri/solenergianlaeg))
 
 Faktatjekket 1. december 2026. Regler og puljer kan ændre sig, så tjek altid Glostrup Kommunes egne sider, før du skriver under.
 
@@ -101,5 +101,3 @@ Effekt i kW, anlæggets areal, fabrikat, opførelsesår og en situationsplan med
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/glostrup/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/fredensborg/ · Opdateret: 2026-11-16 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 16. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 16. november 2026.
 
 Luft til vand-varmepumpe i Fredensborg: knap fire ud af ti huse i Fredensborg Kommune har stadig naturgas, og i oktober 2026 annullerede byrådet de planlagte fjernvarmeprojekter i Fredensborg By og Fredensborg Øst. Mange står derfor igen med valget mellem varmepumpe og gas. Her er status, priserne og kommunens regler for støj og placering.
 
@@ -15,7 +15,7 @@ Luft til vand-varmepumpe i Fredensborg: knap fire ud af ti huse i Fredensborg Ko
 
 **Hvem kan svare på spørgsmål om din adresse i Fredensborg?**
 
-- Norfors: 45 16 05 00 · norfors@norfors.dk (Kilde: [Norfors: fjernvarme i Fredensborg Kommune (læst 16/11 2026)](https://norfors.dk/borger/fjernvarme/fredensborg-kommune))
+- Norfors: 45 16 05 00, norfors@norfors.dk (Kilde: [Norfors: fjernvarme i Fredensborg Kommune (læst 16/11 2026)](https://norfors.dk/borger/fjernvarme/fredensborg-kommune))
 
 Faktatjekket 16. november 2026. Regler og puljer kan ændre sig, så tjek altid Fredensborg Kommunes egne sider, før du skriver under.
 
@@ -88,5 +88,3 @@ Sammenlign med [de andre værker omkring Fredensborg](https://energitjekket.dk/v
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/fredensborg/#lead-form

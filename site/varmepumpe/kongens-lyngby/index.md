@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/kongens-lyngby/ · Opdateret: 2026-11-13 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 13. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 13. november 2026.
 
 Luft til vand-varmepumpe i Kongens Lyngby: to ud af tre huse i Lyngby-Taarbæk Kommune har naturgas – en af de højeste andele af byerne på dette site – men Vestforbrænding ruller fjernvarme ud til ca. 8.625 adresser frem mod 2030. Bor du uden for fjernvarmeområderne, er en varmepumpe vejen væk fra gassen. Her er status, priserne og reglerne.
 
@@ -85,5 +85,3 @@ Sammenlign med [de andre værker omkring Kongens Lyngby](https://energitjekket.d
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/kongens-lyngby/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/broendby/ · Opdateret: 2026-11-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. november 2026.
 
 Solceller i Brøndby: på enfamilie- og rækkehuse kræver solceller som udgangspunkt ikke byggetilladelse, men erhvervs- og etagebyggeri gør, og næsten hvert tredje tag er fibercement. Her er reglerne, gebyret og vejen til tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Brøndby: på enfamilie- og rækkehuse kræver solceller som udgangs
 
 **Hvem kan svare på spørgsmål om din adresse i Brøndby?**
 
-- Brøndby Kommune, Byggesagsteamet: 43 28 24 37 · tmf-byggesag@brondby.dk (Kilde: [Brøndby Kommune: Sagsbehandling og gebyr (læst 29/11 2026)](https://www.brondby.dk/borger/bolig-byggeri-og-planer/byggeri-og-byggetilladelser/sagsbehandling-og-gebyr))
+- Brøndby Kommune, Byggesagsteamet: 43 28 24 37, tmf-byggesag@brondby.dk (Kilde: [Brøndby Kommune: Sagsbehandling og gebyr (læst 29/11 2026)](https://www.brondby.dk/borger/bolig-byggeri-og-planer/byggeri-og-byggetilladelser/sagsbehandling-og-gebyr))
 
 Faktatjekket 29. november 2026. Regler og puljer kan ændre sig, så tjek altid Brøndby Kommunes egne sider, før du skriver under.
 
@@ -98,5 +98,3 @@ Servicemålet for byggetilladelser er 8 uger, når kommunen har modtaget fuldt o
 - [PVGIS 5.3-beregning for Brøndby (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6455&lon=12.41008&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/broendby/#lead-form

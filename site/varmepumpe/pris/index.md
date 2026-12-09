@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/pris/ · Opdateret: 2026-11-19 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 19. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 19. november 2026.
 
 Prisen på en luft til vand-varmepumpe afhænger af husets varmebehov, dit varmesystem og hvor meget ekstra arbejde der skal til. Vi har ikke fundet kilder, der viser regionale prisforskelle i Nordjylland, resten af Jylland, på Fyn eller på Sjælland. Her er prisspændene fra to kilder, hvad varmen koster om året, og hvordan tilskuddet påvirker regnestykket.
 
@@ -58,8 +58,6 @@ Du kan søge **27.000 kr.** fra Varmepumpepuljen, når en helårsbolig uden for 
 
 **Regneeksempel (vores illustration, ikke et tilbud):** En luft til vand-varmepumpe til 115.000 kr. (midt i SparEnergis spænd) minus 27.000 kr. i tilskud giver 88.000 kr. Det forudsætter, at boligen opfylder puljens krav, og at du har tilsagn, før du skriver under. Håndværkerfradrag kan ikke lægges oveni. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
 
-Faktatjekket 19. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvad koster en luft til vand-varmepumpe inkl. montering?
@@ -82,6 +80,8 @@ Bolius regner med 9.386 kr. om året i varmeudgift for et 130 m² hus med radiat
 
 Nej, ikke for samme varmepumpe. SparEnergi skriver, at du ikke må få støtte fra andre offentlige ordninger, herunder det grønne håndværkerfradrag, når du får tilskud fra Varmepumpepuljen. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
 
+Faktatjekket 19. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
@@ -91,5 +91,3 @@ Nej, ikke for samme varmepumpe. SparEnergi skriver, at du ikke må få støtte f
 - [Vordingborg Kommune: Strategisk Energiplan 2023, del 2 – varmeforsyning (PDF)](https://cdn.vordingborg.dk/vordingborgkommune/Media/638488539928581016/strategisk-energiplan-2023-del-2-af-3-varmeforsyning.pdf)
 - [Evida: Afkoblingspuljen for 2026 er åben](https://evida.dk/nyheder/afkoblingspulje-2026/)
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/pris/#lead-form

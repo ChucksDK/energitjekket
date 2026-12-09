@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/viborg/ · Opdateret: 2026-10-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. oktober 2026.
 
 Solceller i Viborg: Viborg Kommunes regel er kort. Ligger panelerne parallelt med taget, og holder huset sig inden for højde- og afstandskravene, kræver det ingen byggetilladelse. Her er undtagelserne, priserne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Viborg: Viborg Kommunes regel er kort. Ligger panelerne parallelt me
 
 **Hvem kan svare på spørgsmål om din adresse i Viborg?**
 
-- Viborg Kommune, Teknik & Miljø, Byggeri: 87 87 52 52 · byggeri@viborg.dk (Kilde: [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
+- Viborg Kommune, Teknik & Miljø, Byggeri: 87 87 52 52, byggeri@viborg.dk (Kilde: [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
 Faktatjekket 26. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Viborg Kommunes egne sider, før du skriver under.
 
@@ -51,7 +51,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 32 % af de 34.597 beboede parcel- og rækkehuse i Viborg Kommune er bygget før 1960, den treogfyrretyvendestørste andel af de treogfirs byer. Er huset fredet eller registreret som bevaringsværdigt, skal du kontakte kommunen, før du går i gang. Siden gælder også Bjerringbro, Stoholm, Karup, Løgstrup og Frederiks. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
-**Største byer i Viborg Kommune** (indbyggere 1. januar 2026): Viborg 44.021 · Bjerringbro 7.407 · Stoholm 2.544 · Karup 2.182 · Løgstrup 1.881 · Frederiks 1.775 · Rødkærsbro 1.760 · Skals 1.748. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Viborg Kommune** (indbyggere 1. januar 2026): Viborg 44.021, Bjerringbro 7.407, Stoholm 2.544, Karup 2.182, Løgstrup 1.881, Frederiks 1.775, Rødkærsbro 1.760, Skals 1.748. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Viborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Viborg](https://administratortjekket.dk/ejendomsadministration/viborg/) på Administratortjekket.
 
@@ -98,5 +98,3 @@ Ja, men det kræver byggetilladelse, før anlægget sættes op. Det gælder ogs�
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
 - [PVGIS 5.3-beregning for Viborg (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4532&lon=9.402&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
 - [PVGIS 5.3-beregning for Viborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4532&lon=9.402&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/viborg/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/herning/ · Opdateret: 2026-11-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. november 2026.
 
 Luft til vand-varmepumpe i Herning: næsten fire ud af fem huse i Herning Kommune har fjernvarme, men i en række landsbyer er der hverken fjernvarme eller planer om det. Her støtter kommunen fælles varmeløsninger med rådgivning, og jordvarme kræver tilladelse. Her er status, priserne og tilskudsreglerne.
 
@@ -82,5 +82,3 @@ Danmarks Statistik registrerer 951 beboede parcel- og rækkehuse med oliefyr og 
 - [Herlev Kommune: Regler for solfangere og solceller (læst 30/11 2026)](https://herlev.dk/borger/bolig-og-byggeri/regler-for-solfangere-og-solceller)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/herning/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/faaborg/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
 
 Luft til vand-varmepumpe i Faaborg: kun hvert tredje hus i Faaborg-Midtfyn Kommune har fjernvarme, og flere planlagte fjernvarmeprojekter er sat på pause eller aflyst. I Korinth og Espe bliver der ikke fjernvarme. Her er status, priserne og tilskudsreglerne.
 
@@ -30,7 +30,7 @@ Bor du i en af de mange landsbyer uden for fjernvarmen, så tjek kommunens varme
 
 **Hvem kan svare på spørgsmål om din adresse i Faaborg?**
 
-- FFV Varme A/S: 62 61 16 66 · ffv@ffv.dk (Kilde: [FFV Varme A/S: fjernvarmeprojekter (Faaborg nordvest, landsbyer, Korinth, Espe)](https://www.ffv.dk/fjernvarme/fjernvarmeprojekter/))
+- FFV Varme A/S: 62 61 16 66, ffv@ffv.dk (Kilde: [FFV Varme A/S: fjernvarmeprojekter (Faaborg nordvest, landsbyer, Korinth, Espe)](https://www.ffv.dk/fjernvarme/fjernvarmeprojekter/))
 
 Faktatjekket 31. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Faaborg-Midtfyn Kommunes egne sider, før du skriver under.
 
@@ -84,5 +84,3 @@ Danmarks Statistik registrerer 5.586 beboede parcel- og rækkehuse med naturgas 
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/faaborg/#lead-form

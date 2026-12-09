@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/assens/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
 Varmepumpe i Assens: lidt over halvdelen af husene i Assens Kommune har fjernvarme, og Assens Fjernvarme er ved at afslutte udrulningen i Aarup og landsbyerne. Men en etape langs transmissionsledningen mod Aarup blev droppet, fordi fjernvarmen ville blive dyrere end varmepumper. Her er status, priserne og tilskudsreglerne.
 
@@ -15,7 +15,7 @@ Varmepumpe i Assens: lidt over halvdelen af husene i Assens Kommune har fjernvar
 
 **Hvem kan svare på spørgsmål om din adresse i Assens?**
 
-- Assens Fjernvarme: 64 71 10 24 · post@assensfjernvarme.dk (Kilde: [Assens Fjernvarme: over 900 ejendomme i Aarup-området har nu fået fjernvarme (læst 17/11 2026)](https://assensfjernvarme.dk/nyheder/over-900-ejendomme-i-aarup-omraadet-har-nu-faaet-fjernvarme))
+- Assens Fjernvarme: 64 71 10 24, post@assensfjernvarme.dk (Kilde: [Assens Fjernvarme: over 900 ejendomme i Aarup-området har nu fået fjernvarme (læst 17/11 2026)](https://assensfjernvarme.dk/nyheder/over-900-ejendomme-i-aarup-omraadet-har-nu-faaet-fjernvarme))
 
 Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid Assens Kommunes egne sider, før du skriver under.
 
@@ -89,5 +89,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/assens/#lead-form

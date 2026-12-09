@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/skanderborg/ · Opdateret: 2026-11-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. november 2026.
 
 Solceller i Skanderborg: på enfamiliehuse, dobbelthuse og sommerhuse kan du som regel sætte anlægget op uden at søge, hvis det følger tagets hældning, højst hæves 1 m over et fladt tag og overholder lokalplan og deklarationer. Forbyder lokalplanen blanke overflader, skal du søge dispensation. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Skanderborg: på enfamiliehuse, dobbelthuse og sommerhuse kan du som
 
 Skanderborg Kommune har 21.893 beboede parcel- og rækkehuse, og 28 % er bygget i 2000 eller senere – den næsthøjeste andel af de treogfirs byer, mod 17 % på landsplan. 79 % bebos af ejeren. Skanderborg by har 20.370 indbyggere, Galten 9.442, Hørning 8.572 og Ry 7.750. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Skanderborg Kommune** (indbyggere 1. januar 2026): Skanderborg 20.370 · Galten 9.442 · Hørning 8.572 · Ry 7.750 · Låsby 2.059 · Gammel Rye 1.568 · Virring 1.200 · Stjær 1.054. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Skanderborg Kommune** (indbyggere 1. januar 2026): Skanderborg 20.370, Galten 9.442, Hørning 8.572, Ry 7.750, Låsby 2.059, Gammel Rye 1.568, Virring 1.200, Stjær 1.054. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Skanderborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Skanderborg](https://administratortjekket.dk/ejendomsadministration/skanderborg/) på Administratortjekket.
 
@@ -23,7 +23,7 @@ Bor du i en ejer- eller andelsboligforening i Skanderborg, og skal solceller på
 
 **Hvem kan svare på spørgsmål om din adresse i Skanderborg?**
 
-- Skanderborg Kommune, Byggesag: 87 94 77 03 · byggesag@skanderborg.dk (Kilde: [Skanderborg Kommune: solcelleanlæg (læst 9/11 2026)](https://www.skanderborg.dk/borger/flytte-bo-og-bygge/byggeri/solcelleanlaeg))
+- Skanderborg Kommune, Byggesag: 87 94 77 03, byggesag@skanderborg.dk (Kilde: [Skanderborg Kommune: solcelleanlæg (læst 9/11 2026)](https://www.skanderborg.dk/borger/flytte-bo-og-bygge/byggeri/solcelleanlaeg))
 
 Faktatjekket 9. november 2026. Regler og puljer kan ændre sig, så tjek altid Skanderborg Kommunes egne sider, før du skriver under.
 
@@ -97,5 +97,3 @@ Tagene i Skanderborg Kommune er delt næsten ligeligt: 26 % af parcel- og række
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/skanderborg/#lead-form

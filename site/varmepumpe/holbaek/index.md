@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/holbaek/ · Opdateret: 2026-10-28 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 28. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 28. oktober 2026.
 
 Luft til vand-varmepumpe i Holbæk: under hvert tiende hus i kommunen har fjernvarme, og over 40 % har naturgas. Fjernvarmen i Holbæk by mangler stadig tilmeldinger, og kommunen har ingen planer om flere fjernvarmeområder. Her er status, priserne, tilskudsreglerne og reglerne for jordvarme i Holbæk Kommune.
 
@@ -97,5 +97,3 @@ Danmarks Statistik registrerer 10.255 beboede parcel- og rækkehuse med naturgas
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/holbaek/#lead-form

@@ -2,18 +2,18 @@
 
 URL: https://energitjekket.dk/varmepumpe/frederiksberg/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. november 2026.
 
 97,6 % af de beboede parcel- og rækkehuse på Frederiksberg har fjernvarme fra Frederiksberg Forsyning, og Danmarks Statistik registrerer ingen huse med naturgas. Samtidig faldt den vægtede varmepris 2,5 % i 2026. Her er priserne, tallene og sammenligningen med en varmepumpe.
 
 ## Status for fjernvarmen i Frederiksberg
 
-- **Lavere MWh-pris i 2026:** den vægtede årsgennemsnitspris faldt fra 640,01 kr. til 624,26 kr. pr. MWh inkl. moms (499,41 kr. ekskl. moms). (Kilde: [Frederiksberg Forsyning: Dine priser i 2026 (29/12 2025)](https://www.frb-forsyning.dk/dine-priser-i-2026); [Frederiksberg Forsyning: Priser på fjernvarme 2026 inkl. moms (læst 25/11 2026)](https://www.frb-forsyning.dk/priser/varme))
-- **Månedlige priser:** varmeprisen varierer efter årstiden fra 454,14 kr. pr. MWh i august til 728,64 kr. pr. MWh i januar inkl. moms. (Kilde: [Frederiksberg Forsyning: Priser på fjernvarme 2026 inkl. moms (læst 25/11 2026)](https://www.frb-forsyning.dk/priser/varme))
-- **Fast belastningsbetaling:** 26,25 kr. pr. m² etageareal om året inkl. moms (21,00 kr. ekskl. moms), plus 5,31 kr. pr. MWh pr. grad ved dårlig afkøling over 50 °C retur. (Kilde: [Frederiksberg Forsyning: Priser på fjernvarme 2026 inkl. moms (læst 25/11 2026)](https://www.frb-forsyning.dk/priser/varme))
-- **Nyt stik:** tilslutningsafgiften for det første fjernvarmestik er 8.500 kr. inkl. moms plus 2,69 kr. pr. m² for de første 10 meter dobbeltrør. (Kilde: [Frederiksberg Forsyning: Priser på fjernvarme 2026 inkl. moms (læst 25/11 2026)](https://www.frb-forsyning.dk/priser/varme))
+- Lavere MWh-pris i 2026:Den vægtede årsgennemsnitspris faldt fra 640,01 kr. til 624,26 kr. pr. MWh inkl. moms (499,41 kr. ekskl. moms). (Kilde: [Frederiksberg Forsyning: Dine priser i 2026 (29/12 2025)](https://www.frb-forsyning.dk/dine-priser-i-2026); [Frederiksberg Forsyning: Priser på fjernvarme 2026 inkl. moms (læst 25/11 2026)](https://www.frb-forsyning.dk/priser/varme))
+- Månedlige priser:Varmeprisen varierer efter årstiden fra 454,14 kr. pr. MWh i august til 728,64 kr. pr. MWh i januar inkl. moms. (Kilde: [Frederiksberg Forsyning: Priser på fjernvarme 2026 inkl. moms (læst 25/11 2026)](https://www.frb-forsyning.dk/priser/varme))
+- Fast belastningsbetaling:26,25 kr. pr. m² etageareal om året inkl. moms (21,00 kr. ekskl. moms), plus 5,31 kr. pr. MWh pr. grad ved dårlig afkøling over 50 °C retur. (Kilde: [Frederiksberg Forsyning: Priser på fjernvarme 2026 inkl. moms (læst 25/11 2026)](https://www.frb-forsyning.dk/priser/varme))
+- Nyt stik:Tilslutningsafgiften for det første fjernvarmestik er 8.500 kr. inkl. moms plus 2,69 kr. pr. m² for de første 10 meter dobbeltrør. (Kilde: [Frederiksberg Forsyning: Priser på fjernvarme 2026 inkl. moms (læst 25/11 2026)](https://www.frb-forsyning.dk/priser/varme))
 
-**Spørgsmål om din adresse:** Frederiksberg Forsyning, kundeservice: 38 18 50 00 · ff@frb-forsyning.dk (Kilde: [Frederiksberg Forsyning: Kontakt kundeservice (læst 25/11 2026)](https://www.frb-forsyning.dk/om-os/kontakt))
+**Spørgsmål om din adresse:** Frederiksberg Forsyning, kundeservice: 38 18 50 00, ff@frb-forsyning.dk (Kilde: [Frederiksberg Forsyning: Kontakt kundeservice (læst 25/11 2026)](https://www.frb-forsyning.dk/om-os/kontakt))
 
 ## 97,6 % af husene på Frederiksberg har fjernvarme
 
@@ -36,14 +36,14 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (1.643 i a
 
 ## Fjernvarmepriser i og omkring Frederiksberg
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Frederiksberg Fjernvarme A/S (jan. 2026) | 2000 | 16.600 kr. | 728 kr. | +7.214 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Luft til vand-varmepumpe i Frederiksberg: tilskud og varmeplan
 
@@ -62,16 +62,9 @@ Faktatjekket 25. november 2026. Tjek altid Frederiksberg Kommunes egne sider og 
 
 ## Fjernvarme eller varmepumpe i Frederiksberg: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Frederiksberg Fjernvarme A/S (jan. 2026) | 16.600 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Frederiksberg Forsyning ligger under landsgennemsnittet i Forsyningstilsynets statistik for januar 2026 (16.600 kr. for et 130 m² standardhus med 18,1 MWh, mod 16.953 kr. i vægtet landsgennemsnit), og i forsyningens eget eksempel for et nyere 125 m² hus med 13,4 MWh er årsprisen 11.646 kr. inkl. moms i 2026. Har du allerede fjernvarme på Frederiksberg, kan det næsten aldrig betale sig at skifte til varmepumpe.
+**Vores vurdering (egen læsning af tallene):** Frederiksberg Forsyning ligger under landsgennemsnittet i Forsyningstilsynets statistik for januar 2026 (16.600 kr. for et 130 m² standardhus med 18,1 MWh, mod 16.953 kr. i vægtet landsgennemsnit), og i forsyningens eget eksempel for et nyere 125 m² hus med 13,4 MWh er årsprisen 11.646 kr. inkl. moms i 2026. Har du allerede fjernvarme på Frederiksberg, kan det næsten aldrig betale sig at skifte til varmepumpe.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -112,12 +105,12 @@ For huse, der allerede har fjernvarme, er det sjældent rentabelt, fordi Frederi
 
 Kun 40 af 1.643 beboede parcel- og rækkehuse (2,4 %) ifølge Danmarks Statistik, 2026. Heraf har 15 oliefyr, 14 elvarme og 7 varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
+Uden for fjernvarmen i Frederiksberg? Se [prisen på en luft til vand-varmepumpe](https://energitjekket.dk/varmepumpe/pris/), [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/) og [solceller i Frederiksberg](https://energitjekket.dk/solceller/frederiksberg/).
+
 ## CTR-fjernvarme fra fossilfrie brændsler
 
 - **CTR-transmissionsnettet:** Frederiksberg Forsyning køber fjernvarme via Centralkommunernes Transmissionsselskab fra hovedstadsområdets kraftvarmeværker og affaldsanlæg. (Kilde: [Frederiksberg Forsyning: Fordele ved fjernvarme – CTR og fossilfrie brændsler (læst 25/11 2026)](https://www.frb-forsyning.dk/varme))
 - **Mindst 85 % fossilfri:** produktionen er baseret på bl.a. træpiller, halmpiller, affald og geotermi; målet i forsyningens miljødeklaration er løbende udfasning af fossile brændsler. (Kilde: [Frederiksberg Forsyning: Fordele ved fjernvarme – CTR og fossilfrie brændsler (læst 25/11 2026)](https://www.frb-forsyning.dk/varme); [Frederiksberg Forsyning: Miljødeklarationer (læst 25/11 2026)](https://www.frb-forsyning.dk/om-os/baeredygtighed-i-forsyningen/miljoedeklarationer))
-
-Uden for fjernvarmen i Frederiksberg? Se [prisen på en luft til vand-varmepumpe](https://energitjekket.dk/varmepumpe/pris/), [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/) og [solceller i Frederiksberg](https://energitjekket.dk/solceller/frederiksberg/).
 
 ## Kilder på siden
 
@@ -126,12 +119,10 @@ Uden for fjernvarmen i Frederiksberg? Se [prisen på en luft til vand-varmepumpe
 - [Frederiksberg Forsyning: Kontakt kundeservice (læst 25/11 2026)](https://www.frb-forsyning.dk/om-os/kontakt)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Frederiksberg Forsyning: Fordele ved fjernvarme – CTR og fossilfrie brændsler (læst 25/11 2026)](https://www.frb-forsyning.dk/varme)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Frederiksberg Forsyning: Miljødeklarationer (læst 25/11 2026)](https://www.frb-forsyning.dk/om-os/baeredygtighed-i-forsyningen/miljoedeklarationer)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/frederiksberg/fjernvarme-eller-varmepumpe/#lead-form

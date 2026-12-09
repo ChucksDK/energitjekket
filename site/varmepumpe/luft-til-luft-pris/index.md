@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/luft-til-luft-pris/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 En luft til luft-varmepumpe er den billigste varmepumpe, men den varmer kun luften i de rum, den kan nå, og giver ikke varmt vand. Den passer bedst til huse og sommerhuse med elvarme. Her er priserne, hvad du kan spare, og hvornår en luft til vand-varmepumpe er det bedre valg.
 
@@ -46,8 +46,6 @@ Har du radiatorer eller gulvvarme med vand og varmer op med olie eller gas, kan 
 - Skal den holde et sommerhus frostfrit, skal den kunne indstilles til en fast temperatur på 8-12 °C. (Kilde: [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen); [SparEnergi: energiløsning, luft-luft-varmepumpe (PDF, jan. 2024)](https://sparenergi.dk/sites/default/files/media/documents/2024-01/Luft-luftvarmepumpe_OK.pdf))
 - Har varmepumpen mere end 1 kg kølemiddel, skal kølekredsen efterses mindst én gang om året af en fagperson. (Kilde: [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen))
 
-Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvad koster en luft til luft-varmepumpe inkl. montering?
@@ -66,6 +64,8 @@ Sjældent. Den varmer det rum, den står i, og SparEnergi regner i sit eksempel 
 
 Nej. Brugsvandet skal stadig opvarmes på anden vis, fx med en elvandvarmer. (Kilde: [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen))
 
+Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen)
@@ -75,5 +75,3 @@ Nej. Brugsvandet skal stadig opvarmes på anden vis, fx med en elvandvarmer. (Ki
 - [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
 - [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/luft-til-luft-pris/#lead-form

@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/ringkoebing/regler-og-byggetilladelse/ · Opdateret: 2026-11-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. november 2026.
 
-Ringkøbing-Skjern Kommune kræver som udgangspunkt ikke tilladelse til mindre solcelleanlæg på taget, men kommuneplanen stiller krav om, at panelerne har samme hældning som taget. I områder med bevarende lokalplan, fx Ringkøbings indre by og Vedersø Klit, kan solceller på bygningen være udelukket. Her er reglerne og hvem du kontakter.
+I områder med bevarende lokalplan, fx Ringkøbings indre by og Vedersø Klit, kan solceller på bygningen være udelukket. Her er reglerne og hvem du kontakter.
+
+Kræver solceller tilladelse i Ringkøbing-Skjern Kommune?
+
+Ringkøbing-Skjern Kommune kræver som udgangspunkt ikke tilladelse til mindre solcelleanlæg på taget, men kommuneplanen stiller krav om, at panelerne har samme hældning som taget.
+
+Læs reglerne
 
 ## Solceller på taget: kommuneplanens krav
 
@@ -25,10 +31,6 @@ Det kræver tilladelse at sætte solceller op på **terræn**. I sommerhusområd
 
 Land, By og Kultur, Smed Sørensens Vej 1 i Ringkøbing, på 99 74 15 15 eller land.by.kultur@rksk.dk. På byggesags- og landzoneområdet har kommunen midlertidigt telefontid om mandagen kl. 10-17. (Kilde: [Ringkøbing-Skjern Kommune: byggeri og byggetilladelse (læst 5/11 2026)](https://www.rksk.dk/borger/bolig-byggeri-og-flytning/byggeri-og-byggetilladelse))
 
-7.566 af de beboede huse i Ringkøbing-Skjern Kommune (34 %) er bygget før 1960. Ligger dit hus i Ringkøbings indre by eller ved Vedersø Klit, så tjek den bevarende lokalplan, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Ringkøbing-Skjern Kommune: Kommuneplan 2021-2033, gældende retningslinjer for solceller (gengivet i forslag til tillæg nr. 46, 16/4 2024, PDF)](https://www.rksk.dk/Edoc/Dagsordenspublicering/Teknik-%20og%20Milj%C3%B8udvalget/2024-08-20%2013.00/Dagsorden/Referat/Hjemmeside/2024-08-21%2015.03.23/Attachments/4131373-6509322-1.pdf))
-
-Faktatjekket 5. november 2026 på Ringkøbing-Skjern Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Ringkøbing
 
 ### Kræver solceller tilladelse i Ringkøbing-Skjern Kommune?
@@ -43,12 +45,14 @@ Som udgangspunkt ikke. Ringkøbing-Skjern Kommune giver ifølge kommuneplanen so
 
 Land, By og Kultur på 99 74 15 15 eller land.by.kultur@rksk.dk. (Kilde: [Ringkøbing-Skjern Kommune: byggeri og byggetilladelse (læst 5/11 2026)](https://www.rksk.dk/borger/bolig-byggeri-og-flytning/byggeri-og-byggetilladelse))
 
-Se også [solceller i Ringkøbing](https://energitjekket.dk/solceller/ringkoebing/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+7.566 af de beboede huse i Ringkøbing-Skjern Kommune (34 %) er bygget før 1960. Ligger dit hus i Ringkøbings indre by eller ved Vedersø Klit, så tjek den bevarende lokalplan, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Ringkøbing-Skjern Kommune: Kommuneplan 2021-2033, gældende retningslinjer for solceller (gengivet i forslag til tillæg nr. 46, 16/4 2024, PDF)](https://www.rksk.dk/Edoc/Dagsordenspublicering/Teknik-%20og%20Milj%C3%B8udvalget/2024-08-20%2013.00/Dagsorden/Referat/Hjemmeside/2024-08-21%2015.03.23/Attachments/4131373-6509322-1.pdf))
+
+Faktatjekket 5. november 2026 på Ringkøbing-Skjern Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Ringkøbing](https://energitjekket.dk/solceller/ringkoebing/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Ringkøbing-Skjern Kommune: Kommuneplan 2021-2033, gældende retningslinjer for solceller (gengivet i forslag til tillæg nr. 46, 16/4 2024, PDF)](https://www.rksk.dk/Edoc/Dagsordenspublicering/Teknik-%20og%20Milj%C3%B8udvalget/2024-08-20%2013.00/Dagsorden/Referat/Hjemmeside/2024-08-21%2015.03.23/Attachments/4131373-6509322-1.pdf)
 - [Ringkøbing-Skjern Kommune: byggeri og byggetilladelse (læst 5/11 2026)](https://www.rksk.dk/borger/bolig-byggeri-og-flytning/byggeri-og-byggetilladelse)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ringkoebing/regler-og-byggetilladelse/#lead-form

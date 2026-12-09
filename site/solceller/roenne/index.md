@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/roenne/ · Opdateret: 2026-11-20 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 20. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 20. november 2026.
 
 Solceller i Rønne og på resten af Bornholm: Bornholms Regionskommune vurderer, at ca. halvdelen af de bornholmske husejere skal have en tilladelse, før de må sætte solceller op – ofte på grund af lokalplaner, deklarationer eller beskyttelseslinjer. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -43,7 +43,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Rønne?**
 
-- Bornholms Regionskommune: 56 92 00 00 · post@brk.dk (Kilde: [Bornholms Regionskommune: solcelleanlæg, husstandsvindmøller, jordvarme (læst 20/11 2026)](https://bornholm.dk/service-og-selvbetjening/by-og-bolig/byggeri-og-nedrivning/solcelleanlaeg-hustandsvindmoeller-jordvarme))
+- Bornholms Regionskommune: 56 92 00 00, post@brk.dk (Kilde: [Bornholms Regionskommune: solcelleanlæg, husstandsvindmøller, jordvarme (læst 20/11 2026)](https://bornholm.dk/service-og-selvbetjening/by-og-bolig/byggeri-og-nedrivning/solcelleanlaeg-hustandsvindmoeller-jordvarme))
 
 Faktatjekket 20. november 2026. Regler og puljer kan ændre sig, så tjek altid Bornholms Regionskommunes egne sider, før du skriver under.
 
@@ -51,7 +51,7 @@ Faktatjekket 20. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Bornholms Regionskommune har 17.099 beboede parcel- og rækkehuse. 62 % er bygget før 1960, og kun 4,1 % er fra 2000 eller senere – den tredjelaveste andel af de treogfirs byer. 74 % bebos af ejeren. Rønne har 13.589 indbyggere, Nexø 3.645, Aakirkeby 2.109 og Hasle 1.627. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Bornholms Regionskommune** (indbyggere 1. januar 2026): Rønne 13.589 · Nexø 3.645 · Aakirkeby 2.109 · Hasle 1.627 · Allinge-Sandvig 1.448 · Svaneke 1.074 · Tejn 753 · Gudhjem 725. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Bornholms Regionskommune** (indbyggere 1. januar 2026): Rønne 13.589, Nexø 3.645, Aakirkeby 2.109, Hasle 1.627, Allinge-Sandvig 1.448, Svaneke 1.074, Tejn 753, Gudhjem 725. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Tegltage og fibercement på Bornholm
 
@@ -96,5 +96,3 @@ Gebyret beregnes efter den tid, kommunen bruger: 993 kr. pr. time i 2026. Det ka
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/roenne/#lead-form

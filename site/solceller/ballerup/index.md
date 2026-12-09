@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/ballerup/ · Opdateret: 2026-11-27 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 27. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 27. november 2026.
 
 Solceller i Ballerup: kommunen tager intet byggesagsgebyr, flere lokalplaner stiller krav til solceller, og over halvdelen af husene er fra 1960'erne og 70'erne. Her er reglerne, byggetal og vejen til tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Ballerup: kommunen tager intet byggesagsgebyr, flere lokalplaner sti
 
 Ballerup Kommune har 10.104 beboede parcel- og rækkehuse. 53 % er opført i 1960–79, 15 % i 1980–99 og kun 18 % før 1960. 72 % er ejerboliger, og 37 % er række-, kæde- eller dobbelthuse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Ballerup Kommune: Fredede & bevaringsværdige bygninger (læst 27/11 2026)](https://ballerup.dk/borger/bolig-vand-varme/skal-du-bygge/fredede-bevaringsvaerdige-bygninger))
 
-**Største byer i Ballerup Kommune** (indbyggere 1. januar 2026): Ballerup (kommunens del af hovedstadsområdet) 45.001 · Smørumnedre-byområdet (på tværs af flere kommuner) 8.663. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Ballerup Kommune** (indbyggere 1. januar 2026): Ballerup (kommunens del af hovedstadsområdet) 45.001, Smørumnedre-byområdet (på tværs af flere kommuner) 8.663. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Ballerup, og skal solceller på foreningens tag? Se også [ejendomsadministration i Ballerup](https://administratortjekket.dk/ejendomsadministration/ballerup/) på Administratortjekket.
 
@@ -64,7 +64,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Ballerup?**
 
-- Ballerup Kommune, Center for By og Miljø: 44 77 63 70 · byggesag@balk.dk (Kilde: [Ballerup Kommune: Fredede & bevaringsværdige bygninger (læst 27/11 2026)](https://ballerup.dk/borger/bolig-vand-varme/skal-du-bygge/fredede-bevaringsvaerdige-bygninger))
+- Ballerup Kommune, Center for By og Miljø: 44 77 63 70, byggesag@balk.dk (Kilde: [Ballerup Kommune: Fredede & bevaringsværdige bygninger (læst 27/11 2026)](https://ballerup.dk/borger/bolig-vand-varme/skal-du-bygge/fredede-bevaringsvaerdige-bygninger))
 
 Faktatjekket 27. november 2026. Regler og puljer kan ændre sig, så tjek altid Ballerup Kommunes egne sider, før du skriver under.
 
@@ -106,5 +106,3 @@ Ifølge vejledningen til Lokalplan 104 (fra 2009) må der ikke placeres solfange
 - [Ballerup Kommune: Bevaring i Gl. Skovlunde – vejledning til Lokalplan 104 (udgivet januar 2009, læst 27/11 2026)](https://ballerup.dk/sites/default/files/2021-06/bevaringsvejledning_for_skovlunde_landsby.pdf)
 - [Ballerup Avis: Gennemsnitlig ventetid på byggetilladelse falder fra 82 til 75 dage (24/11 2026)](https://ballerupavis.dk/article/gennemsnitlig-ventetid-paa-byggetilladelse-falder-fra-82-til-75-dage-64128)
 - [Ballerup Kommune: Solceller – gratis beregningsværktøj og solcelle-hotline (læst 27/11 2026)](https://ballerup.dk/borger/natur-klima-miljoe/klima/solceller)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ballerup/#lead-form

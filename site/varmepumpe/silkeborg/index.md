@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/silkeborg/ · Opdateret: 2026-11-13 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 13. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 13. november 2026.
 
 Varmepumpe i Silkeborg: Silkeborg Forsyning lægger fjernvarme ud i en række byer uden for Silkeborg, bl.a. Virklund, Sejs-Svejbæk, Them og Salten. Bor du dér, skal du nok ikke have varmepumpe. Bor du uden for projekterne, er en luft til vand-varmepumpe eller jordvarme et oplagt valg. Her er status, reglerne for jordvarme i Silkeborg Kommune, priserne og tallene.
 
@@ -110,5 +110,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering for en luft til va
 - [SparEnergi: gratis og uvildig energirådgivning til private (læst 9/11 2026)](https://sparenergi.dk/privat/raadgivningen)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/silkeborg/#lead-form

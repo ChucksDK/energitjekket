@@ -14,7 +14,20 @@
    "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 83 byer, fra Kolding til Værløse.",
    "type": "forside",
    "opdateret": "2026-10-25",
-   "kilder": []
+   "kilder": [
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    }
+   ]
   },
   {
    "url": "https://energitjekket.dk/solceller/",
@@ -55,7 +68,7 @@
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
    "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 83 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 83 byer: lokal fjernvarmestatus, tilskud på 27.000 kr. (frist 30/11 2026) og priser. Vælg din by.",
+   "beskrivelse": "Luft til vand-varmepumpe i 83 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -4785,7 +4798,7 @@
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Kolding: fjernvarmestatus i Kolding Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Kolding: fjernvarmestatus i Kolding Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Kolding",
@@ -4826,7 +4839,7 @@
    "url": "https://energitjekket.dk/varmepumpe/vejle/",
    "md_url": "https://energitjekket.dk/varmepumpe/vejle/index.md",
    "titel": "Varmepumpe Vejle: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Vejle: fjernvarmestatus i Vejle Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Vejle: fjernvarmestatus i Vejle Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Vejle",
@@ -4887,7 +4900,7 @@
    "url": "https://energitjekket.dk/varmepumpe/esbjerg/",
    "md_url": "https://energitjekket.dk/varmepumpe/esbjerg/index.md",
    "titel": "Varmepumpe Esbjerg: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Esbjerg: fjernvarmestatus i Esbjerg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Esbjerg: fjernvarmestatus i Esbjerg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Esbjerg",
@@ -4928,7 +4941,7 @@
    "url": "https://energitjekket.dk/varmepumpe/odense/",
    "md_url": "https://energitjekket.dk/varmepumpe/odense/index.md",
    "titel": "Varmepumpe Odense: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Odense: fjernvarmestatus i Odense Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Odense: fjernvarmestatus i Odense Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Odense",
@@ -4977,7 +4990,7 @@
    "url": "https://energitjekket.dk/varmepumpe/aalborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/aalborg/index.md",
    "titel": "Varmepumpe Aalborg: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Aalborg: fjernvarmestatus i Aalborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Aalborg: fjernvarmestatus i Aalborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Aalborg",
@@ -5030,7 +5043,7 @@
    "url": "https://energitjekket.dk/varmepumpe/randers/",
    "md_url": "https://energitjekket.dk/varmepumpe/randers/index.md",
    "titel": "Varmepumpe Randers: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Randers: fjernvarmestatus i Randers Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Randers: fjernvarmestatus i Randers Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Randers",
@@ -5087,7 +5100,7 @@
    "url": "https://energitjekket.dk/varmepumpe/horsens/",
    "md_url": "https://energitjekket.dk/varmepumpe/horsens/index.md",
    "titel": "Varmepumpe Horsens: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Horsens: fjernvarmestatus i Horsens Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Horsens: fjernvarmestatus i Horsens Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Horsens",
@@ -5136,7 +5149,7 @@
    "url": "https://energitjekket.dk/varmepumpe/viborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/viborg/index.md",
    "titel": "Varmepumpe Viborg: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Viborg: fjernvarmestatus i Viborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Viborg: fjernvarmestatus i Viborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Viborg",
@@ -5201,7 +5214,7 @@
    "url": "https://energitjekket.dk/varmepumpe/naestved/",
    "md_url": "https://energitjekket.dk/varmepumpe/naestved/index.md",
    "titel": "Varmepumpe Næstved: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Næstved: fjernvarmestatus i Næstved Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Næstved: fjernvarmestatus i Næstved Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Næstved",
@@ -5254,7 +5267,7 @@
    "url": "https://energitjekket.dk/varmepumpe/silkeborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/silkeborg/index.md",
    "titel": "Varmepumpe Silkeborg: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Silkeborg: fjernvarmestatus i Silkeborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Silkeborg: fjernvarmestatus i Silkeborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Silkeborg",
@@ -5331,7 +5344,7 @@
    "url": "https://energitjekket.dk/varmepumpe/holbaek/",
    "md_url": "https://energitjekket.dk/varmepumpe/holbaek/index.md",
    "titel": "Varmepumpe Holbæk: luft til vand, jordvarme, tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Holbæk: fjernvarmestatus i Holbæk Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Holbæk: fjernvarmestatus i Holbæk Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Holbæk",
@@ -5388,7 +5401,7 @@
    "url": "https://energitjekket.dk/varmepumpe/slagelse/",
    "md_url": "https://energitjekket.dk/varmepumpe/slagelse/index.md",
    "titel": "Varmepumpe Slagelse: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Slagelse: fjernvarmestatus i Slagelse Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Slagelse: fjernvarmestatus i Slagelse Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Slagelse",
@@ -5449,7 +5462,7 @@
    "url": "https://energitjekket.dk/varmepumpe/roskilde/",
    "md_url": "https://energitjekket.dk/varmepumpe/roskilde/index.md",
    "titel": "Varmepumpe Roskilde: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Roskilde: fjernvarmestatus i Roskilde Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Roskilde: fjernvarmestatus i Roskilde Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Roskilde",
@@ -5498,7 +5511,7 @@
    "url": "https://energitjekket.dk/varmepumpe/soenderborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/soenderborg/index.md",
    "titel": "Varmepumpe Sønderborg: luft til vand, tilskud, pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Sønderborg: fjernvarmestatus i Sønderborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Sønderborg: fjernvarmestatus i Sønderborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Sønderborg",
@@ -5559,7 +5572,7 @@
    "url": "https://energitjekket.dk/varmepumpe/koege/",
    "md_url": "https://energitjekket.dk/varmepumpe/koege/index.md",
    "titel": "Varmepumpe Køge: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Køge: fjernvarmestatus i Køge Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Køge: fjernvarmestatus i Køge Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Køge",
@@ -5608,7 +5621,7 @@
    "url": "https://energitjekket.dk/varmepumpe/svendborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/svendborg/index.md",
    "titel": "Varmepumpe Svendborg: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Svendborg: fjernvarmestatus i Svendborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Svendborg: fjernvarmestatus i Svendborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Svendborg",
@@ -5685,7 +5698,7 @@
    "url": "https://energitjekket.dk/varmepumpe/faaborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/faaborg/index.md",
    "titel": "Varmepumpe Faaborg: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Faaborg: fjernvarmestatus i Faaborg-Midtfyn Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Faaborg: fjernvarmestatus i Faaborg-Midtfyn Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Faaborg",
@@ -5734,7 +5747,7 @@
    "url": "https://energitjekket.dk/varmepumpe/aabenraa/",
    "md_url": "https://energitjekket.dk/varmepumpe/aabenraa/index.md",
    "titel": "Varmepumpe Aabenraa: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Aabenraa: fjernvarmestatus i Aabenraa Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Aabenraa: fjernvarmestatus i Aabenraa Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Aabenraa",
@@ -5803,7 +5816,7 @@
    "url": "https://energitjekket.dk/varmepumpe/herning/",
    "md_url": "https://energitjekket.dk/varmepumpe/herning/index.md",
    "titel": "Varmepumpe Herning: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Herning: fjernvarmestatus i Herning Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Herning: fjernvarmestatus i Herning Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Herning",
@@ -5844,7 +5857,7 @@
    "url": "https://energitjekket.dk/varmepumpe/greve/",
    "md_url": "https://energitjekket.dk/varmepumpe/greve/index.md",
    "titel": "Varmepumpe Greve: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Greve: fjernvarmestatus i Greve Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Greve: fjernvarmestatus i Greve Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Greve",
@@ -5885,7 +5898,7 @@
    "url": "https://energitjekket.dk/varmepumpe/hjoerring/",
    "md_url": "https://energitjekket.dk/varmepumpe/hjoerring/index.md",
    "titel": "Varmepumpe Hjørring: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Hjørring: fjernvarmestatus i Hjørring Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Hjørring: fjernvarmestatus i Hjørring Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Hjørring",
@@ -5926,7 +5939,7 @@
    "url": "https://energitjekket.dk/varmepumpe/holte/",
    "md_url": "https://energitjekket.dk/varmepumpe/holte/index.md",
    "titel": "Varmepumpe Holte: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Holte: fjernvarmestatus i Rudersdal Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Holte: fjernvarmestatus i Rudersdal Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Holte",
@@ -5963,7 +5976,7 @@
    "url": "https://energitjekket.dk/varmepumpe/nykoebing-falster/",
    "md_url": "https://energitjekket.dk/varmepumpe/nykoebing-falster/index.md",
    "titel": "Varmepumpe Nykøbing Falster: luft til vand, tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Nykøbing Falster: fjernvarmestatus i Guldborgsund Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Nykøbing Falster: fjernvarmestatus i Guldborgsund Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Nykøbing Falster",
@@ -6000,7 +6013,7 @@
    "url": "https://energitjekket.dk/varmepumpe/haderslev/",
    "md_url": "https://energitjekket.dk/varmepumpe/haderslev/index.md",
    "titel": "Varmepumpe Haderslev: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Haderslev: fjernvarmestatus i Haderslev Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Haderslev: fjernvarmestatus i Haderslev Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Haderslev",
@@ -6041,7 +6054,7 @@
    "url": "https://energitjekket.dk/varmepumpe/frederikshavn/",
    "md_url": "https://energitjekket.dk/varmepumpe/frederikshavn/index.md",
    "titel": "Varmepumpe Frederikshavn: luft til vand og tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Frederikshavn: fjernvarmestatus i Frederikshavn Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Frederikshavn: fjernvarmestatus i Frederikshavn Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Frederikshavn",
@@ -6086,7 +6099,7 @@
    "url": "https://energitjekket.dk/varmepumpe/hedensted/",
    "md_url": "https://energitjekket.dk/varmepumpe/hedensted/index.md",
    "titel": "Varmepumpe Hedensted: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Hedensted: fjernvarmestatus i Hedensted Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Hedensted: fjernvarmestatus i Hedensted Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Hedensted",
@@ -6131,7 +6144,7 @@
    "url": "https://energitjekket.dk/varmepumpe/ringkoebing/",
    "md_url": "https://energitjekket.dk/varmepumpe/ringkoebing/index.md",
    "titel": "Varmepumpe Ringkøbing: luft til vand og tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Ringkøbing: fjernvarmestatus i Ringkøbing-Skjern Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Ringkøbing: fjernvarmestatus i Ringkøbing-Skjern Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Ringkøbing",
@@ -6172,7 +6185,7 @@
    "url": "https://energitjekket.dk/varmepumpe/helsingoer/",
    "md_url": "https://energitjekket.dk/varmepumpe/helsingoer/index.md",
    "titel": "Varmepumpe Helsingør: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Helsingør: fjernvarmestatus i Helsingør Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Helsingør: fjernvarmestatus i Helsingør Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Helsingør",
@@ -6213,7 +6226,7 @@
    "url": "https://energitjekket.dk/varmepumpe/stenloese/",
    "md_url": "https://energitjekket.dk/varmepumpe/stenloese/index.md",
    "titel": "Varmepumpe Stenløse: luft til vand og tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Stenløse: fjernvarmestatus i Egedal Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Stenløse: fjernvarmestatus i Egedal Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Stenløse",
@@ -6246,7 +6259,7 @@
    "url": "https://energitjekket.dk/varmepumpe/frederikssund/",
    "md_url": "https://energitjekket.dk/varmepumpe/frederikssund/index.md",
    "titel": "Varmepumpe Frederikssund: luft til vand og tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Frederikssund: fjernvarmestatus i Frederikssund Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Frederikssund: fjernvarmestatus i Frederikssund Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Frederikssund",
@@ -6291,7 +6304,7 @@
    "url": "https://energitjekket.dk/varmepumpe/skanderborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/skanderborg/index.md",
    "titel": "Varmepumpe Skanderborg: luft til vand og tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Skanderborg: fjernvarmestatus i Skanderborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Skanderborg: fjernvarmestatus i Skanderborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Skanderborg",
@@ -6328,7 +6341,7 @@
    "url": "https://energitjekket.dk/varmepumpe/vordingborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/vordingborg/index.md",
    "titel": "Varmepumpe Vordingborg: luft til vand og tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Vordingborg: fjernvarmestatus i Vordingborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Vordingborg: fjernvarmestatus i Vordingborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Vordingborg",
@@ -6373,7 +6386,7 @@
    "url": "https://energitjekket.dk/varmepumpe/vejen/",
    "md_url": "https://energitjekket.dk/varmepumpe/vejen/index.md",
    "titel": "Varmepumpe Vejen: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Vejen: fjernvarmestatus i Vejen Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Vejen: fjernvarmestatus i Vejen Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Vejen",
@@ -6418,7 +6431,7 @@
    "url": "https://energitjekket.dk/varmepumpe/varde/",
    "md_url": "https://energitjekket.dk/varmepumpe/varde/index.md",
    "titel": "Varmepumpe Varde: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Varde: fjernvarmestatus i Varde Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Varde: fjernvarmestatus i Varde Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Varde",
@@ -6463,7 +6476,7 @@
    "url": "https://energitjekket.dk/varmepumpe/faxe/",
    "md_url": "https://energitjekket.dk/varmepumpe/faxe/index.md",
    "titel": "Varmepumpe Faxe: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Faxe: fjernvarmestatus i Faxe Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Faxe: fjernvarmestatus i Faxe Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Faxe",
@@ -6512,7 +6525,7 @@
    "url": "https://energitjekket.dk/varmepumpe/kalundborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/kalundborg/index.md",
    "titel": "Varmepumpe Kalundborg: luft til vand, tilskud, pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Kalundborg: fjernvarmestatus i Kalundborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Kalundborg: fjernvarmestatus i Kalundborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Kalundborg",
@@ -6553,7 +6566,7 @@
    "url": "https://energitjekket.dk/varmepumpe/skive/",
    "md_url": "https://energitjekket.dk/varmepumpe/skive/index.md",
    "titel": "Varmepumpe Skive: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Skive: fjernvarmestatus i Skive Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Skive: fjernvarmestatus i Skive Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Skive",
@@ -6598,7 +6611,7 @@
    "url": "https://energitjekket.dk/varmepumpe/gladsaxe/",
    "md_url": "https://energitjekket.dk/varmepumpe/gladsaxe/index.md",
    "titel": "Varmepumpe Gladsaxe: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Gladsaxe: fjernvarmestatus i Gladsaxe Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Gladsaxe: fjernvarmestatus i Gladsaxe Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Gladsaxe",
@@ -6639,7 +6652,7 @@
    "url": "https://energitjekket.dk/varmepumpe/kongens-lyngby/",
    "md_url": "https://energitjekket.dk/varmepumpe/kongens-lyngby/index.md",
    "titel": "Varmepumpe Kongens Lyngby: luft til vand, pris 2026 | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Kongens Lyngby: fjernvarmestatus i Lyngby-Taarbæk Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Kongens Lyngby: fjernvarmestatus i Lyngby-Taarbæk Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Kongens Lyngby",
@@ -6684,7 +6697,7 @@
    "url": "https://energitjekket.dk/varmepumpe/holstebro/",
    "md_url": "https://energitjekket.dk/varmepumpe/holstebro/index.md",
    "titel": "Varmepumpe Holstebro: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Holstebro: fjernvarmestatus i Holstebro Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Holstebro: fjernvarmestatus i Holstebro Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Holstebro",
@@ -6737,7 +6750,7 @@
    "url": "https://energitjekket.dk/varmepumpe/fredensborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/fredensborg/index.md",
    "titel": "Varmepumpe Fredensborg: luft til vand og pris 2026 | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Fredensborg: fjernvarmestatus i Fredensborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Fredensborg: fjernvarmestatus i Fredensborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Fredensborg",
@@ -6794,7 +6807,7 @@
    "url": "https://energitjekket.dk/varmepumpe/nakskov/",
    "md_url": "https://energitjekket.dk/varmepumpe/nakskov/index.md",
    "titel": "Varmepumpe Nakskov: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Nakskov: fjernvarmestatus i Lolland Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Nakskov: fjernvarmestatus i Lolland Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Nakskov",
@@ -6843,7 +6856,7 @@
    "url": "https://energitjekket.dk/varmepumpe/assens/",
    "md_url": "https://energitjekket.dk/varmepumpe/assens/index.md",
    "titel": "Varmepumpe Assens: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Assens: fjernvarmestatus i Assens Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Assens: fjernvarmestatus i Assens Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Assens",
@@ -6900,7 +6913,7 @@
    "url": "https://energitjekket.dk/varmepumpe/hinnerup/",
    "md_url": "https://energitjekket.dk/varmepumpe/hinnerup/index.md",
    "titel": "Varmepumpe Hinnerup: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Hinnerup: fjernvarmestatus i Favrskov Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Hinnerup: fjernvarmestatus i Favrskov Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Hinnerup",
@@ -6949,7 +6962,7 @@
    "url": "https://energitjekket.dk/varmepumpe/helsinge/",
    "md_url": "https://energitjekket.dk/varmepumpe/helsinge/index.md",
    "titel": "Varmepumpe Helsinge: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Helsinge: fjernvarmestatus i Gribskov Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Helsinge: fjernvarmestatus i Gribskov Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Helsinge",
@@ -7006,7 +7019,7 @@
    "url": "https://energitjekket.dk/varmepumpe/middelfart/",
    "md_url": "https://energitjekket.dk/varmepumpe/middelfart/index.md",
    "titel": "Varmepumpe Middelfart: luft til vand, tilskud, pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Middelfart: fjernvarmestatus i Middelfart Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Middelfart: fjernvarmestatus i Middelfart Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Middelfart",
@@ -7059,7 +7072,7 @@
    "url": "https://energitjekket.dk/varmepumpe/toender/",
    "md_url": "https://energitjekket.dk/varmepumpe/toender/index.md",
    "titel": "Varmepumpe Tønder: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Tønder: fjernvarmestatus i Tønder Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Tønder: fjernvarmestatus i Tønder Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Tønder",
@@ -7112,7 +7125,7 @@
    "url": "https://energitjekket.dk/varmepumpe/roenne/",
    "md_url": "https://energitjekket.dk/varmepumpe/roenne/index.md",
    "titel": "Varmepumpe Rønne & Bornholm: elvarme og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Rønne: fjernvarmestatus i Bornholms Regionskommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Rønne: fjernvarmestatus i Bornholms Regionskommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Rønne",
@@ -7169,7 +7182,7 @@
    "url": "https://energitjekket.dk/varmepumpe/hobro/",
    "md_url": "https://energitjekket.dk/varmepumpe/hobro/index.md",
    "titel": "Varmepumpe Hobro: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Hobro: fjernvarmestatus i Mariagerfjord Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Hobro: fjernvarmestatus i Mariagerfjord Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Hobro",
@@ -7230,7 +7243,7 @@
    "url": "https://energitjekket.dk/varmepumpe/ebeltoft/",
    "md_url": "https://energitjekket.dk/varmepumpe/ebeltoft/index.md",
    "titel": "Varmepumpe Ebeltoft: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Ebeltoft: fjernvarmestatus i Syddjurs Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Ebeltoft: fjernvarmestatus i Syddjurs Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Ebeltoft",
@@ -7283,7 +7296,7 @@
    "url": "https://energitjekket.dk/varmepumpe/thisted/",
    "md_url": "https://energitjekket.dk/varmepumpe/thisted/index.md",
    "titel": "Varmepumpe Thisted: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Thisted: fjernvarmestatus i Thisted Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Thisted: fjernvarmestatus i Thisted Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Thisted",
@@ -7336,7 +7349,7 @@
    "url": "https://energitjekket.dk/varmepumpe/gentofte/",
    "md_url": "https://energitjekket.dk/varmepumpe/gentofte/index.md",
    "titel": "Varmepumpe Gentofte: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Gentofte: fjernvarmestatus i Gentofte Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Gentofte: fjernvarmestatus i Gentofte Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Gentofte",
@@ -7389,7 +7402,7 @@
    "url": "https://energitjekket.dk/varmepumpe/hvidovre/",
    "md_url": "https://energitjekket.dk/varmepumpe/hvidovre/index.md",
    "titel": "Varmepumpe Hvidovre: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Hvidovre: fjernvarmestatus i Hvidovre Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Hvidovre: fjernvarmestatus i Hvidovre Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Hvidovre",
@@ -7434,7 +7447,7 @@
    "url": "https://energitjekket.dk/varmepumpe/hoersholm/",
    "md_url": "https://energitjekket.dk/varmepumpe/hoersholm/index.md",
    "titel": "Varmepumpe Hørsholm: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Hørsholm: fjernvarmestatus i Hørsholm Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Hørsholm: fjernvarmestatus i Hørsholm Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Hørsholm",
@@ -7475,7 +7488,7 @@
    "url": "https://energitjekket.dk/varmepumpe/roedovre/",
    "md_url": "https://energitjekket.dk/varmepumpe/roedovre/index.md",
    "titel": "Varmepumpe Rødovre: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Rødovre: fjernvarmestatus i Rødovre Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Rødovre: fjernvarmestatus i Rødovre Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Rødovre",
@@ -7524,7 +7537,7 @@
    "url": "https://energitjekket.dk/varmepumpe/ballerup/",
    "md_url": "https://energitjekket.dk/varmepumpe/ballerup/index.md",
    "titel": "Varmepumpe Ballerup: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Ballerup: fjernvarmestatus i Ballerup Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Ballerup: fjernvarmestatus i Ballerup Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Ballerup",
@@ -7569,7 +7582,7 @@
    "url": "https://energitjekket.dk/varmepumpe/taarnby/",
    "md_url": "https://energitjekket.dk/varmepumpe/taarnby/index.md",
    "titel": "Varmepumpe Tårnby: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Tårnby: fjernvarmestatus i Tårnby Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Tårnby: fjernvarmestatus i Tårnby Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Tårnby",
@@ -7614,7 +7627,7 @@
    "url": "https://energitjekket.dk/varmepumpe/fredericia/",
    "md_url": "https://energitjekket.dk/varmepumpe/fredericia/index.md",
    "titel": "Varmepumpe Fredericia: luft til vand, tilskud, pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Fredericia: fjernvarmestatus i Fredericia Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Fredericia: fjernvarmestatus i Fredericia Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Fredericia",
@@ -7655,7 +7668,7 @@
    "url": "https://energitjekket.dk/varmepumpe/broendby/",
    "md_url": "https://energitjekket.dk/varmepumpe/broendby/index.md",
    "titel": "Varmepumpe Brøndby: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Brøndby: fjernvarmestatus i Brøndby Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Brøndby: fjernvarmestatus i Brøndby Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Brøndby",
@@ -7696,7 +7709,7 @@
    "url": "https://energitjekket.dk/varmepumpe/taastrup/",
    "md_url": "https://energitjekket.dk/varmepumpe/taastrup/index.md",
    "titel": "Varmepumpe Taastrup: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Taastrup: fjernvarmestatus i Høje-Taastrup Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Taastrup: fjernvarmestatus i Høje-Taastrup Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Taastrup",
@@ -7745,7 +7758,7 @@
    "url": "https://energitjekket.dk/varmepumpe/hilleroed/",
    "md_url": "https://energitjekket.dk/varmepumpe/hilleroed/index.md",
    "titel": "Varmepumpe Hillerød: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Hillerød: fjernvarmestatus i Hillerød Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Hillerød: fjernvarmestatus i Hillerød Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Hillerød",
@@ -7782,7 +7795,7 @@
    "url": "https://energitjekket.dk/varmepumpe/herlev/",
    "md_url": "https://energitjekket.dk/varmepumpe/herlev/index.md",
    "titel": "Varmepumpe Herlev: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Herlev: fjernvarmestatus i Herlev Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Herlev: fjernvarmestatus i Herlev Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Herlev",
@@ -7827,7 +7840,7 @@
    "url": "https://energitjekket.dk/varmepumpe/glostrup/",
    "md_url": "https://energitjekket.dk/varmepumpe/glostrup/index.md",
    "titel": "Varmepumpe Glostrup: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Glostrup: fjernvarmestatus i Glostrup Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Glostrup: fjernvarmestatus i Glostrup Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Glostrup",
@@ -7872,7 +7885,7 @@
    "url": "https://energitjekket.dk/varmepumpe/noerresundby/",
    "md_url": "https://energitjekket.dk/varmepumpe/noerresundby/index.md",
    "titel": "Varmepumpe Nørresundby: luft til vand og tilskud | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Nørresundby: fjernvarmestatus i Aalborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Nørresundby: fjernvarmestatus i Aalborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Nørresundby",
@@ -7917,7 +7930,7 @@
    "url": "https://energitjekket.dk/varmepumpe/ringsted/",
    "md_url": "https://energitjekket.dk/varmepumpe/ringsted/index.md",
    "titel": "Varmepumpe Ringsted: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Ringsted: fjernvarmestatus i Ringsted Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Ringsted: fjernvarmestatus i Ringsted Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Ringsted",
@@ -7962,7 +7975,7 @@
    "url": "https://energitjekket.dk/varmepumpe/ishoej/",
    "md_url": "https://energitjekket.dk/varmepumpe/ishoej/index.md",
    "titel": "Varmepumpe Ishøj: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Ishøj: fjernvarmestatus i Ishøj Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Ishøj: fjernvarmestatus i Ishøj Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Ishøj",
@@ -8003,7 +8016,7 @@
    "url": "https://energitjekket.dk/varmepumpe/smoerumnedre/",
    "md_url": "https://energitjekket.dk/varmepumpe/smoerumnedre/index.md",
    "titel": "Varmepumpe Smørumnedre: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Smørumnedre: fjernvarmestatus i Egedal Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Smørumnedre: fjernvarmestatus i Egedal Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Smørumnedre",
@@ -8052,7 +8065,7 @@
    "url": "https://energitjekket.dk/varmepumpe/birkeroed/",
    "md_url": "https://energitjekket.dk/varmepumpe/birkeroed/index.md",
    "titel": "Varmepumpe Birkerød: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Birkerød: fjernvarmestatus i Rudersdal Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Birkerød: fjernvarmestatus i Rudersdal Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Birkerød",
@@ -8093,7 +8106,7 @@
    "url": "https://energitjekket.dk/varmepumpe/farum/",
    "md_url": "https://energitjekket.dk/varmepumpe/farum/index.md",
    "titel": "Varmepumpe Farum: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Farum: fjernvarmestatus i Furesø Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Farum: fjernvarmestatus i Furesø Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Farum",
@@ -8134,7 +8147,7 @@
    "url": "https://energitjekket.dk/varmepumpe/vallensbaek/",
    "md_url": "https://energitjekket.dk/varmepumpe/vallensbaek/index.md",
    "titel": "Varmepumpe Vallensbæk: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Vallensbæk: fjernvarmestatus i Vallensbæk Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Vallensbæk: fjernvarmestatus i Vallensbæk Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Vallensbæk",
@@ -8183,7 +8196,7 @@
    "url": "https://energitjekket.dk/varmepumpe/solroed-strand/",
    "md_url": "https://energitjekket.dk/varmepumpe/solroed-strand/index.md",
    "titel": "Varmepumpe Solrød Strand: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Solrød Strand: fjernvarmestatus i Solrød Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Solrød Strand: fjernvarmestatus i Solrød Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Solrød Strand",
@@ -8224,7 +8237,7 @@
    "url": "https://energitjekket.dk/varmepumpe/hedehusene/",
    "md_url": "https://energitjekket.dk/varmepumpe/hedehusene/index.md",
    "titel": "Varmepumpe Hedehusene: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Hedehusene: fjernvarmestatus i Høje-Taastrup Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Hedehusene: fjernvarmestatus i Høje-Taastrup Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Hedehusene",
@@ -8269,7 +8282,7 @@
    "url": "https://energitjekket.dk/varmepumpe/nyborg/",
    "md_url": "https://energitjekket.dk/varmepumpe/nyborg/index.md",
    "titel": "Varmepumpe Nyborg: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Nyborg: fjernvarmestatus i Nyborg Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Nyborg: fjernvarmestatus i Nyborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Nyborg",
@@ -8310,7 +8323,7 @@
    "url": "https://energitjekket.dk/varmepumpe/ikast/",
    "md_url": "https://energitjekket.dk/varmepumpe/ikast/index.md",
    "titel": "Varmepumpe Ikast: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Ikast: fjernvarmestatus i Ikast-Brande Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Ikast: fjernvarmestatus i Ikast-Brande Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Ikast",
@@ -8359,7 +8372,7 @@
    "url": "https://energitjekket.dk/varmepumpe/lilleroed/",
    "md_url": "https://energitjekket.dk/varmepumpe/lilleroed/index.md",
    "titel": "Varmepumpe Lillerød: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Lillerød: fjernvarmestatus i Allerød Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Lillerød: fjernvarmestatus i Allerød Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Lillerød",
@@ -8400,7 +8413,7 @@
    "url": "https://energitjekket.dk/varmepumpe/korsoer/",
    "md_url": "https://energitjekket.dk/varmepumpe/korsoer/index.md",
    "titel": "Varmepumpe Korsør: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Korsør: fjernvarmestatus i Slagelse Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Korsør: fjernvarmestatus i Slagelse Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Korsør",
@@ -8437,7 +8450,7 @@
    "url": "https://energitjekket.dk/varmepumpe/grenaa/",
    "md_url": "https://energitjekket.dk/varmepumpe/grenaa/index.md",
    "titel": "Varmepumpe Grenaa: luft til vand og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Grenaa: fjernvarmestatus i Norddjurs Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Grenaa: fjernvarmestatus i Norddjurs Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Grenaa",
@@ -8474,7 +8487,7 @@
    "url": "https://energitjekket.dk/varmepumpe/odder/",
    "md_url": "https://energitjekket.dk/varmepumpe/odder/index.md",
    "titel": "Varmepumpe Odder: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Odder: fjernvarmestatus i Odder Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Odder: fjernvarmestatus i Odder Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Odder",
@@ -8523,7 +8536,7 @@
    "url": "https://energitjekket.dk/varmepumpe/vaerloese/",
    "md_url": "https://energitjekket.dk/varmepumpe/vaerloese/index.md",
    "titel": "Varmepumpe Værløse: luft til vand, tilskud og pris | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i Værløse: fjernvarmestatus i Furesø Kommune, lokal fjernvarmepris og tilskud på 27.000 kr. (frist 30/11 2026). Få tilbud.",
+   "beskrivelse": "Luft til vand-varmepumpe i Værløse: fjernvarmestatus i Furesø Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
    "type": "byside",
    "ydelse": "Luft til vand-varmepumpe",
    "by": "Værløse",
@@ -8916,12 +8929,12 @@
      "url": "https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/solcelleanlaeg/"
     },
     {
-     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
-     "url": "https://www.statistikbanken.dk/BOL101"
-    },
-    {
      "titel": "Slagelse Kommune: få hjælp af en byggesagsbehandler",
      "url": "https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
     }
    ]
   },
@@ -8957,12 +8970,12 @@
      "url": "https://www.roskilde.dk/media/u1hfiml4/tjekliste_vedr_ansoegningsmateriale_enfamiliehuse_og_mindre_raekkehuse_0.pdf"
     },
     {
-     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
-     "url": "https://www.statistikbanken.dk/BOL101"
-    },
-    {
      "titel": "Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)",
      "url": "https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
     }
    ]
   },
@@ -9061,12 +9074,12 @@
      "url": "https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179"
     },
     {
-     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
-     "url": "https://www.statistikbanken.dk/BOL101"
-    },
-    {
      "titel": "Faaborg-Midtfyn Kommune: tilladelse til erhvervsbyggeri (kontakt BYG)",
      "url": "https://www.fmk.dk/erhverv/byggeri-og-erhvervsgrunde/tilladelse-til-erhvervsbyggeri/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
     }
    ]
   },
@@ -9127,12 +9140,12 @@
      "url": "https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179"
     },
     {
-     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
-     "url": "https://www.statistikbanken.dk/BOL101"
-    },
-    {
      "titel": "Herning Kommune: sådan søger du byggetilladelse",
      "url": "https://www.herning.dk/borger/byudvikling-byggeri-og-grundsalg/byggeri/ansoegning-om-byggetilladelse/saadan-soeger-du"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
     }
    ]
   },
@@ -9423,12 +9436,12 @@
      "url": "https://www.skanderborg.dk/borger/flytte-bo-og-bygge/byggeri/solcelleanlaeg"
     },
     {
-     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
-     "url": "https://www.statistikbanken.dk/BOL101"
-    },
-    {
      "titel": "Skanderborg Kommune: solceller på tage og beregningsværktøj (læst 9/11 2026)",
      "url": "https://www.skanderborg.dk/solceller"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
     }
    ]
   },
@@ -10100,12 +10113,12 @@
      "url": "https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/jeg-skal-bygge/dispensationer"
     },
     {
-     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
-     "url": "https://www.statistikbanken.dk/BOL101"
-    },
-    {
      "titel": "Hørsholm Kommune: Kontakt byggesagsvagten (læst 26/11 2026)",
      "url": "https://www.horsholm.dk/borger/bolig-byggeri-og-veje/byggeri/kontakt-byggesagsvagten"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
     }
    ]
   },
@@ -10244,12 +10257,12 @@
      "url": "https://www.fredericia.dk/da/om-kommunen/sagsbehandlingstider"
     },
     {
-     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
-     "url": "https://www.statistikbanken.dk/BOL101"
-    },
-    {
      "titel": "Fredericia Kommune: Bevaringsværdige bygninger i Fredericia Kommune (læst 28/11 2026)",
      "url": "https://www.fredericia.dk/da/borger/byggeri/bevaringsvaerdige-bygninger-i-fredericia-kommune"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
     },
     {
      "titel": "Fredericia Kommune: BBR (læst 28/11 2026)",
@@ -10935,16 +10948,16 @@
      "url": "https://www.tvis.net/kolding/"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -10980,16 +10993,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11070,16 +11083,16 @@
      "url": "https://www.ramboll.com/da-dk/projekter/energi/meta-surplus-heat-to-district-heating"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Fjernvarme Fyn: nye områder",
@@ -11123,16 +11136,16 @@
      "url": "https://aalborgforsyning.dk/vores-ansvar/fremtidens-fjernvarme/"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11168,16 +11181,16 @@
      "url": "https://www.tv2ostjylland.dk/randers/580-husstande-klar-til-fjernvarme-08817"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11217,16 +11230,16 @@
    "opdateret": "2026-11-04",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11286,16 +11299,16 @@
      "url": "https://www.kredslob.dk/kundeservice-og-drift/kundeservice-fjernvarme"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Aarhus Kommune: fjernvarme (opdateret 4/6 2026)",
@@ -11530,16 +11543,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11571,16 +11584,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11612,16 +11625,16 @@
      "url": "https://www.roskilde.dk/media/sdokjnhm/afgorelse-om-bortfald-af-projektgodkendelse-for-fjernvarmeforsyning-jyllinge.pdf"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -11681,16 +11694,16 @@
      "url": "https://danskfjernvarme.dk/aktuelt/nyheder/2026/soenderborg-varme-straeber-efter-at-blive-co2-neutrale-i-2029"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11734,16 +11747,16 @@
      "url": "https://www.koege.dk/om-koege-kommune/presse-og-kommunikation/nyheder-og-aktuelt/nyheder/vvm-screeningsafgoerelse-vedroerende-borup-varmevaerk-ny-elkedel"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11783,16 +11796,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11832,16 +11845,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -11873,16 +11886,16 @@
    "opdateret": "2026-10-31",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Aabenraa Fjernvarme: tidsplan for Bolderslev (opdateret 21/10 2026)",
@@ -11934,16 +11947,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Verdo: skift til fjernvarme i Herning",
@@ -11983,16 +11996,16 @@
      "url": "https://greve.dk/nyheder/2026/tuneborgerne-faar-ikke-fjernvarme"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -12024,16 +12037,16 @@
    "opdateret": "2026-11-02",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Hjørring Varmeforsyning: varmepris 2024-2026",
@@ -12085,16 +12098,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -12134,16 +12147,16 @@
      "url": "https://www.guldborgsundforsyning.dk/thogoagr/2026/08/Fjernvarmedeklaration-2025.pdf"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Guldborgsund Forsyning: varme (forsyningsområde og kontakt)",
@@ -12195,16 +12208,16 @@
      "url": "https://www.haderslev.dk/media/smlnv0lg/varmeplan-gasomraader_endelig-udgave.pdf"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -12228,16 +12241,16 @@
    "opdateret": "2026-11-04",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -12301,16 +12314,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Hedensted Fjernvarme: miljø og grøn omstillingsplan",
@@ -12456,12 +12469,12 @@
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -12505,12 +12518,12 @@
      "url": "https://www.frederikssund.dk/Borger/Bolig--byggeri/din-ejendom/El-og-varme/varme"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -12534,16 +12547,16 @@
    "opdateret": "2026-11-09",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -12599,16 +12612,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -12644,16 +12657,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Plandata.dk: kort over fjernvarmeområder",
@@ -12734,16 +12747,16 @@
    "opdateret": "2026-11-11",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Varde Kommune: Varmeplan for Varde Kommune 2023-2030, vedtaget 6/12 2022 (PDF)",
@@ -12803,16 +12816,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -12844,12 +12857,12 @@
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -12877,16 +12890,16 @@
    "opdateret": "2026-11-12",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -12950,16 +12963,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -12995,16 +13008,16 @@
      "url": "https://www.fjernvarme.ltk.dk/media/2gdhlg4e/informationsmoede-om-graveopstart-26-januar-lyngby-taarbaek.pdf"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -13024,16 +13037,16 @@
    "opdateret": "2026-11-16",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -13093,16 +13106,16 @@
      "url": "https://norfors.dk/borger/fjernvarme/fredensborg-kommune"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -13130,16 +13143,16 @@
    "opdateret": "2026-11-17",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Lolland Forsyning: din varme – forsyningsområde (læst 17/11 2026)",
@@ -13203,16 +13216,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -13236,16 +13249,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Hinnerup Fjernvarme: bestyrelsens beretning til generalforsamlingen 28/5 2026 (PDF)",
@@ -13293,16 +13306,16 @@
      "url": "https://gribskov.dk/borger/natur-miljoe-klima-og-trafik/varmeplanlaegning/kan-jeg-faa-fjernvarme-i-min-bolig"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Helsinge Fjernvarme: forbrugerorientering 2025 (læst 18/11 2026)",
@@ -13350,12 +13363,12 @@
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -13379,16 +13392,16 @@
    "opdateret": "2026-11-19",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Tønder Fjernvarmeselskab: fakta (læst 19/11 2026)",
@@ -13424,16 +13437,16 @@
    "opdateret": "2026-11-20",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Rønne Varme A/S: varmepriser 1/1-31/12 2026 (læst 20/11 2026)",
@@ -13493,16 +13506,16 @@
      "url": "https://mariagerfjordposten.dk/status-paa-groen-varme/"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Mariagerfjord Kommune: Varmeplan december 2022 (PDF)",
@@ -13538,16 +13551,16 @@
      "url": "https://www.syddjurs.dk/borger/bolig-byggeri-og-flytning/bolig/opvarmning-af-bolig/fjernvarme"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Ebeltoft Fjernvarme: prisstigning i 2026 (25/11 2025)",
@@ -13583,16 +13596,16 @@
      "url": "https://www.thisted-varmeforsyning.dk/profil/produktion/"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Thisted Varmeforsyning: varsling af prisstigning 2026 (læst 23/11 2026)",
@@ -13652,16 +13665,16 @@
      "url": "https://www.frb-forsyning.dk/varme"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Plandata.dk: kort over fjernvarmeområder",
@@ -13725,12 +13738,12 @@
      "url": "https://gentoftefjernvarme.dk/wp-content/uploads/2025/11/Miljoedeklaration-2024-for-Gentofte-Fjernvarme-1.0.pdf"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -13766,16 +13779,16 @@
      "url": "https://www.hvidovrefjernvarme.dk/"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Hvidovre Fjernvarmeselskab: om selskabet (læst 26/11 2026)",
@@ -13823,16 +13836,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -13872,16 +13885,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Rødovre Kommunale Fjernvarmeforsyning: Information om prisstigninger – varmekilder hos VEKS (læst 27/11 2026)",
@@ -13909,16 +13922,16 @@
    "opdateret": "2026-11-27",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Vestforbrænding: Priser og gebyrer – takstblad (læst 27/11 2026)",
@@ -13982,16 +13995,16 @@
      "url": "https://taarnbyforsyning.dk/fjernvarme"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -14031,16 +14044,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Fredericia Kommune: Varmeforsyning (læst 28/11 2026)",
@@ -14116,12 +14129,12 @@
      "url": "https://brondbyfjernvarme.dk/oekonomi/broendby-fjernvarme/priser-broendby"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -14145,16 +14158,16 @@
    "opdateret": "2026-11-29",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Høje Taastrup Fjernvarme: Prisblad 2026 (PDF, læst 29/11 2026)",
@@ -14234,12 +14247,12 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -14267,16 +14280,16 @@
      "url": "https://vestfor.dk/privat/fjernvarme/fjernvarme-herlev-kommune"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Vestforbrænding: Priser og gebyrer – takstblad 2026 (læst 30/11 2026)",
@@ -14340,12 +14353,12 @@
      "url": "https://forsyning.albertslund.dk/fjernvarme/takster-og-bestemmelser"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -14405,12 +14418,12 @@
      "url": "https://glostrupforsyning.dk/varme/fjernvarmedeklaration-groenne-omstillingsplaner"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -14454,12 +14467,12 @@
      "url": "https://www.aalborgforsyning.dk/tilslutning/varme/fjernvarmepriser/"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -14503,12 +14516,12 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -14528,16 +14541,16 @@
    "opdateret": "2026-12-03",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Ishøj Forsyning: Takstblad for Ishøj Varmeværk 1. januar 2026 (PDF, læst 3/12 2026)",
@@ -14577,16 +14590,16 @@
    "opdateret": "2026-12-03",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -14658,16 +14671,16 @@
      "url": "https://backend.norfors.dk/sites/default/files/2025-12/Norfors%20Takstblad%202026_0.pdf"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -14691,16 +14704,16 @@
    "opdateret": "2026-12-04",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Vestforbrænding: Sammenlægning med Farum Fjernvarme er godkendt (23/4 2024)",
@@ -14801,16 +14814,16 @@
      "url": "https://www.statistikbanken.dk/BOL102"
     },
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Solrød Kommune: Udbygning med fjernvarme i Solrød Kommune (læst 5/12 2026)",
@@ -14862,12 +14875,12 @@
      "url": "https://htf.dk/wp-content/uploads/2025/12/Prisblad-2026.pdf"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -14891,16 +14904,16 @@
    "opdateret": "2026-12-06",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Nyborg Forsyning & Service: Få fjernvarme (læst 6/12 2026)",
@@ -14960,12 +14973,12 @@
      "url": "https://energi-ikast.dk/wp-content/uploads/2026/01/Varme-Tilslutningsbidrag-Ikast-Bording-Engesvang-2026.pdf"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -15005,12 +15018,12 @@
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
@@ -15046,12 +15059,12 @@
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -15075,16 +15088,16 @@
    "opdateret": "2026-12-08",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Norddjurs Kommune: Kollektiv varmeforsyning – pligter, forbud og fjernvarmeværker (læst 8/12 2026)",
@@ -15140,12 +15153,12 @@
      "url": "https://odderforsyning.dk/nyt-varmevaerk-2030"
     },
     {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
      "titel": "Bolius: pris på opvarmningsformer",
      "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
     },
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
@@ -15173,16 +15186,16 @@
    "opdateret": "2026-12-09",
    "kilder": [
     {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
      "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
      "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
     },
     {
      "titel": "Wattguiden: fjernvarmepris pr. værk",
      "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Bolius: pris på opvarmningsformer",
-     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
     },
     {
      "titel": "Værløse Varmeværk: takstblad 2026 (PDF, læst 9/12 2026)",
@@ -15884,16 +15897,16 @@
      "url": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist"
     },
     {
-     "titel": "Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027",
-     "url": "https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027"
-    },
-    {
      "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
      "url": "https://energisparer.dk/solceller/pris/"
     },
     {
      "titel": "SparEnergi: få gratis strøm fra solceller",
      "url": "https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller"
+    },
+    {
+     "titel": "Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027",
+     "url": "https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027"
     }
    ]
   },

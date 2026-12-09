@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/varde/ · Opdateret: 2026-11-11 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 11. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 11. november 2026.
 
 Solceller i Varde: på enfamilie-, tofamilie-, række- og sommerhuse kan du som udgangspunkt sætte solceller op uden byggetilladelse og uden at anmelde det til kommunen – men anlægget tæller med i bygningshøjden, og lokalplaner og tinglyste deklarationer kan sætte grænser. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -43,7 +43,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Varde?**
 
-- Varde Kommune: 79 94 68 00 · vardekommune@varde.dk (Kilde: [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/))
+- Varde Kommune: 79 94 68 00, vardekommune@varde.dk (Kilde: [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/))
 
 Faktatjekket 11. november 2026. Regler og puljer kan ændre sig, så tjek altid Varde Kommunes egne sider, før du skriver under.
 
@@ -81,7 +81,7 @@ Ja. Varde Kommune skriver, at solceller og solfangere skal medregnes i bygningsh
 
 Varde Kommune har 18.944 beboede parcel- og rækkehuse, og 37 % er bygget før 1960, mod 34 % på landsplan. 73 % bebos af ejeren. Varde by har 14.317 indbyggere, Ølgod 3.714, Oksbøl 2.885, Tistrup 1.437 og Nørre Nebel 1.348. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Varde Kommune** (indbyggere 1. januar 2026): Varde 14.317 · Ølgod 3.714 · Oksbøl 2.885 · Tistrup 1.437 · Nørre Nebel 1.348 · Alslev 1.309 · Agerbæk 1.303 · Ansager 1.251. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Varde Kommune** (indbyggere 1. januar 2026): Varde 14.317, Ølgod 3.714, Oksbøl 2.885, Tistrup 1.437, Nørre Nebel 1.348, Alslev 1.309, Agerbæk 1.303, Ansager 1.251. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Varde, og skal solceller på foreningens tag? Se også [ejendomsadministration i Varde](https://administratortjekket.dk/ejendomsadministration/varde/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Bor du i en ejer- eller andelsboligforening i Varde, og skal solceller på foren
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/varde/#lead-form

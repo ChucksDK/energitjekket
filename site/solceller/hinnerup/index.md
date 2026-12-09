@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/hinnerup/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 Solceller i Hinnerup: Favrskov Kommune har ingen særskilt solcelleside, så det er bygningsreglementets byggeret, din lokalplan og eventuelle deklarationer, der afgør, om du skal søge. Anlægget skal under alle omstændigheder meldes til BBR. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Hinnerup: Favrskov Kommune har ingen særskilt solcelleside, så det
 
 Favrskov Kommune har 18.299 beboede parcel- og rækkehuse, og 23 % er bygget i 2000 eller senere – den niendehøjeste andel af de treogfirs byer og mod 17 % på landsplan. 77 % bebos af ejeren. Hinnerup har 8.628 indbyggere, Hadsten 8.551, Hammel 7.373 og Søften 3.169. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Favrskov Kommune** (indbyggere 1. januar 2026): Hinnerup 8.628 · Hadsten 8.551 · Hammel 7.373 · Søften 3.169 · Ulstrup 1.908 · Thorsø 1.753 · Folby 1.192 · Laurbjerg 950. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Favrskov Kommune** (indbyggere 1. januar 2026): Hinnerup 8.628, Hadsten 8.551, Hammel 7.373, Søften 3.169, Ulstrup 1.908, Thorsø 1.753, Folby 1.192, Laurbjerg 950. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Solcelleproduktion i Hinnerup og Favrskov
 
@@ -49,7 +49,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Hinnerup?**
 
-- Favrskov Kommune, Byggeri: 89 64 10 10 · byg@favrskov.dk (Kilde: [Favrskov Kommune: byggeri (læst 18/11 2026)](https://favrskov.dk/borger/flyt-byg-og-bolig/byggeri))
+- Favrskov Kommune, Byggeri: 89 64 10 10, byg@favrskov.dk (Kilde: [Favrskov Kommune: byggeri (læst 18/11 2026)](https://favrskov.dk/borger/flyt-byg-og-bolig/byggeri))
 
 Faktatjekket 18. november 2026. Regler og puljer kan ændre sig, så tjek altid Favrskov Kommunes egne sider, før du skriver under.
 
@@ -97,5 +97,3 @@ Via selvbetjeningsportalen Byg og Miljø eller med Digital Post til Favrskov Kom
 - [Favrskov Kommune: landzonetilladelser (læst 18/11 2026)](https://favrskov.dk/borger/flyt-byg-og-bolig/landzonetilladelser)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hinnerup/#lead-form

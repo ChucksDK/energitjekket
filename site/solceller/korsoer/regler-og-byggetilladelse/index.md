@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/ · Opdateret: 2026-12-08 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 8. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 8. december 2026.
 
-Slagelse Kommune kræver ikke tilladelse til solceller, der overholder byggeretten og ligger uden for en lokalplan med krav til taget. I Korsør by er der en ny, restriktiv lokalplan, som du bør tjekke. Byggetilladelser er gebyrfrie. Her er reglerne, tiderne og hvem du kontakter.
+I Korsør by er der en ny, restriktiv lokalplan, som du bør tjekke. Byggetilladelser er gebyrfrie. Her er reglerne, tiderne og hvem du kontakter.
+
+Kræver solceller tilladelse i Slagelse Kommune?
+
+Slagelse Kommune kræver ikke tilladelse til solceller, der overholder byggeretten og ligger uden for en lokalplan med krav til taget.
+
+Læs reglerne
 
 ## Hvornår skal du søge?
 
@@ -25,10 +31,6 @@ Kræver dit anlæg ingen tilladelse, skal du selv ændre oplysningerne i BBR. Ko
 
 Plan, Byg og Erhverv i Slagelse Kommune kan kontaktes på telefon 58 57 37 37 mandag, tirsdag, torsdag og fredag kl. 10.00-12.15 (onsdag er der lukket) eller på teknik@slagelse.dk. Kommunen forsøger at svare på mails inden for 2-5 arbejdsdage. (Kilde: [Slagelse Kommune: Få hjælp af en byggesagsbehandler – telefontider (senest opdateret 5/11 2026, læst 8/12 2026)](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/))
 
-9.049 af de beboede parcel- og rækkehuse i Slagelse Kommune (39 %) er opført før 1960. Kommunens administrationsgrundlag nævner bevarende lokalplaner i bl.a. Korsør, så tjek, om din ejendom er omfattet, før du vælger solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Slagelse Kommune: Solfanger og solcelleanlæg – administrationsgrundlag (20. september 2022, PDF, læst 8/12 2026)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
-
-Faktatjekket 8. december 2026 på Slagelse Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Korsør
 
 ### Må jeg sætte solceller på taget i Korsør uden at søge?
@@ -39,7 +41,11 @@ Ja, hvis huset ligger uden for en lokalplan med krav til taget, og anlægget ove
 
 Kommunen skriver, at du ikke skal betale gebyr for en byggetilladelse. (Kilde: [Slagelse Kommune: Når du vil bygge – sagsbehandlingstider og gebyr (læst 8/12 2026)](https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/byggeri-bbr-lokalplaner-og-kommuneplan/naar-du-vil-bygge/))
 
-Se også [solceller i Korsør](https://energitjekket.dk/solceller/korsoer/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+9.049 af de beboede parcel- og rækkehuse i Slagelse Kommune (39 %) er opført før 1960. Kommunens administrationsgrundlag nævner bevarende lokalplaner i bl.a. Korsør, så tjek, om din ejendom er omfattet, før du vælger solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Slagelse Kommune: Solfanger og solcelleanlæg – administrationsgrundlag (20. september 2022, PDF, læst 8/12 2026)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
+
+Faktatjekket 8. december 2026 på Slagelse Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Korsør](https://energitjekket.dk/solceller/korsoer/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -48,5 +54,3 @@ Se også [solceller i Korsør](https://energitjekket.dk/solceller/korsoer/), [pr
 - [Slagelse Kommune: Vil du opsætte solcelleanlæg? (læst 8/12 2026)](https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/solcelleanlaeg/)
 - [Slagelse Kommune: Få hjælp af en byggesagsbehandler – telefontider (senest opdateret 5/11 2026, læst 8/12 2026)](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/korsoer/regler-og-byggetilladelse/#lead-form

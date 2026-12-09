@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/thisted/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 23. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
 Solceller i Thisted og Thy: Thisted Kommune kræver som udgangspunkt ikke byggetilladelse til solceller på et parcelhus, rækkehus eller sommerhus – men kun hvis panelerne ligger helt plant med tagfladen. Over halvdelen af husene har fibercementtag. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -55,7 +55,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Thisted?**
 
-- Thisted Kommune, Team Byg: 99 17 21 44 · byggesag@thisted.dk (Kilde: [Thisted Kommune: byggeri og nedrivning – byggesagsgebyr 2026 (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/byggeri-og-nedrivning))
+- Thisted Kommune, Team Byg: 99 17 21 44, byggesag@thisted.dk (Kilde: [Thisted Kommune: byggeri og nedrivning – byggesagsgebyr 2026 (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/byggeri-og-nedrivning))
 
 Faktatjekket 23. november 2026. Regler og puljer kan ændre sig, så tjek altid Thisted Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Faktatjekket 23. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Thisted Kommune har 16.884 beboede parcel- og rækkehuse, og 84 % er parcelhuse. 42 % er bygget før 1960 og 32 % i 1960-1979, mens kun 11 % er fra 2000 eller senere. Thisted har 13.535 indbyggere, Hurup 2.619, Hanstholm 2.058 og Klitmøller 1.298. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Thisted Kommune** (indbyggere 1. januar 2026): Thisted 13.535 · Hurup 2.619 · Hanstholm 2.058 · Klitmøller 1.298 · Snedsted 1.132 · Nors 1.106 · Sennels 972 · Sjørring 715. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Thisted Kommune** (indbyggere 1. januar 2026): Thisted 13.535, Hurup 2.619, Hanstholm 2.058, Klitmøller 1.298, Snedsted 1.132, Nors 1.106, Sennels 972, Sjørring 715. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Ofte stillede spørgsmål om solceller i Thisted
 
@@ -96,5 +96,3 @@ Ca. 6.120 kWh om året på et sydvendt tag med 35° hældning ifølge PVGIS 5.3.
 - [Thisted Kommune: byggeri og nedrivning – byggesagsgebyr 2026 (læst 23/11 2026)](https://www.thisted.dk/service-and-selvbetjening/bolig-byggeri-and-flytning/byggeri-og-nedrivning)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/thisted/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/slagelse/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
 Varmepumpe i Slagelse: fjernvarmen bliver udbygget i Slagelse by, men i Skælskør, Vemmelev, Forlev og Sørbymagle er fjernvarmeprojekterne droppet. Dér skal husene have en individuel løsning – typisk en luft til vand-varmepumpe. Her er status, priserne og tilskudsreglerne.
 
@@ -15,7 +15,7 @@ Varmepumpe i Slagelse: fjernvarmen bliver udbygget i Slagelse by, men i Skælsk�
 
 **Hvem kan svare på spørgsmål om din adresse i Slagelse?**
 
-- Envafors (fjernvarme i Slagelse og Korsør): 58 36 25 00 · kontakt@envafors.dk (Kilde: [Envafors: vi leverer fjernvarme på 95 % VE (Slagelse og Korsør)](https://www.envafors.dk/slagelse/klima---milj%c3%b8/vi-leverer-fjernvarme-p%c3%a5-95---ve))
+- Envafors (fjernvarme i Slagelse og Korsør): 58 36 25 00, kontakt@envafors.dk (Kilde: [Envafors: vi leverer fjernvarme på 95 % VE (Slagelse og Korsør)](https://www.envafors.dk/slagelse/klima---milj%c3%b8/vi-leverer-fjernvarme-p%c3%a5-95---ve))
 
 Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid Slagelse Kommunes egne sider, før du skriver under.
 
@@ -96,5 +96,3 @@ Byrådet annullerede i 2025 fjernvarmeprojekterne i det centrale Skælskør og i
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/slagelse/#lead-form

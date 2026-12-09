@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/skift-oliefyr/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Oliefyret er den dyreste måde at varme et hus op på i Bolius' sammenligning. Derfor er skiftet til en varmepumpe ofte det, der tjener sig hurtigst hjem. Her er tallene, rækkefølgen du skal gøre tingene i, og reglerne for den gamle olietank.
 
@@ -42,8 +42,6 @@ Miljøstyrelsen fortolker reglerne sådan, at tanken skal sløjfes umiddelbart e
 - Eventuel opgradering af eltavlen, buffertank, ny varmtvandsbeholder og fundament til udedelen. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/))
 - Hvem der søger tilskuddet. Mange installatører hjælper, men ansvaret for at søge i tide er dit. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/))
 
-Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvor meget sparer jeg ved at skifte oliefyr til varmepumpe?
@@ -62,6 +60,8 @@ Den skal sløjfes: tømmes og enten fjernes eller afblændes, så den ikke kan f
 
 Randers Kommune nævner fx kloakservicefirmaer og vognmænd med speciale i tømning og rensning af olietanke, autoriserede VVS-installatører, smedemestre, oliefyrsmontører og entreprenører. (Kilde: [Randers Kommune: sløjfning af olietank (opdateret 13/3 2026)](https://www.randers.dk/erhverv/affald-og-miljoe/miljoe/olie-og-kemikalier/olietanke/sloejfning/))
 
+Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
@@ -71,5 +71,3 @@ Randers Kommune nævner fx kloakservicefirmaer og vognmænd med speciale i tømn
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
 - [Miljøstyrelsen: olietanke (sløjfning)](https://mst.dk/borger/hjem-og-have/haven-og-udendoers-miljoe/olietanke)
 - [Randers Kommune: sløjfning af olietank (opdateret 13/3 2026)](https://www.randers.dk/erhverv/affald-og-miljoe/miljoe/olie-og-kemikalier/olietanke/sloejfning/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/skift-oliefyr/#lead-form

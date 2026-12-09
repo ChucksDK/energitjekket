@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/aalborg/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Aalborg Kommune har meldt klart ud: der kommer ikke mere fjernvarme ud over Ajstrup foreløbig. Samtidig er Aalborg Varmes pris blandt de højere i landet, og fjernvarmen er midt i et skifte væk fra kul. Her er, hvad det betyder for dit valg.
 
@@ -16,17 +16,17 @@ Aalborg Kommune har meldt klart ud: der kommer ikke mere fjernvarme ud over Ajst
 
 ## Fjernvarmepriser i og omkring Aalborg
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Aalborg Varme | 9000 | 20.348 kr. | 956 kr. | +10.962 kr. |
 | Nibe Varmeværk | 9240 | 14.388 kr. | 568 kr. | +5.002 kr. |
 | Kongerslev Fjernvarme | 9293 | 16.428 kr. | 662 kr. | +7.042 kr. |
 | Sønderholm Varmeværk | 9240 | 18.276 kr. | 643 kr. | +8.890 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Aalborgs fjernvarme efter kullet
 
@@ -35,19 +35,9 @@ Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft 
 
 ## Fjernvarme eller varmepumpe i Aalborg: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Nibe Varmeværk | 14.388 kr. |
-| Fjernvarme: Kongerslev Fjernvarme | 16.428 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Fjernvarme: Sønderholm Varmeværk | 18.276 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Aalborg Varme | 20.348 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Aalborg Varme ligger ca. 3.400 kr. over landsgennemsnittet for et standardhus, mens fx Nibe Varmeværk ligger under. Bor du uden for fjernvarmen, peger kommunen selv på varmepumper. Har du fjernvarme, så tjek tilslutningspligt og udtrædelsesvilkår, før du regner på et skifte.
+**Vores vurdering (egen læsning af tallene):** Aalborg Varme ligger ca. 3.400 kr. over landsgennemsnittet for et standardhus, mens fx Nibe Varmeværk ligger under. Bor du uden for fjernvarmen, peger kommunen selv på varmepumper. Har du fjernvarme, så tjek tilslutningspligt og udtrædelsesvilkår, før du regner på et skifte.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -76,11 +66,9 @@ Uden for fjernvarmen? Se [varmepumpe i Aalborg](https://energitjekket.dk/varmepu
 - [Aalborg Kommune: varmeplan (opdateret 17/12 2025)](https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/)
 - [Aalborg Kommune: solcelle- og vindmølleprojekter (opdateret 30/9 2026)](https://www.aalborg.dk/om-kommunen/udvikling-og-projekter/baeredygtig-kommune/klima/solcelle-og-vindmoelleprojekter-i-aalborg-kommune/)
 - [Aalborg Forsyning: fremtidens fjernvarme (Norbis Park)](https://aalborgforsyning.dk/vores-ansvar/fremtidens-fjernvarme/)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Energiankenævnet: spørgsmål om varme](https://energianke.dk/ofte-stillede-spoergsmaal/varme)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/aalborg/fjernvarme-eller-varmepumpe/#lead-form

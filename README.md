@@ -1,5 +1,7 @@
 # Energi-landingssider (kladde – IKKE publiceret)
 
+**Design:** se [DESIGN.md](DESIGN.md) for farver, komponenter og byggeklodser, før du laver eller ændrer sider.
+
 - `site/` – færdig statisk side (39 HTML-sider + 404: forside, 2 hubs, 14 bysider, 14 lokale undersider, 4 guides, 4 faste sider). Klar til Vercel (root = site/), men må først deployes efter godkendelse.
 - `src/config.py` – brand, domæne og firmaoplysninger ét sted. ANGU ApS-oplysninger er udfyldt fra CVR. Resterende [PLADSHOLDERE]: [EMAIL], [ANTAL], [FORRETNINGSMODEL], partnerliste, [OM-AFSENDER], [DATABEHANDLERE] og [OPBEVARINGSPERIODE].
 - `src/data.py` – byer, lokale fakta, FAQ, priser og kilder.

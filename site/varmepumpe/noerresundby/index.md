@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/noerresundby/ · Opdateret: 2026-12-02 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 2. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 2. december 2026.
 
 Varmepumpe i Nørresundby: næsten ni ud af ti parcel- og rækkehuse i Aalborg Kommune har fjernvarme, og Nørresundby ligger i det centrale forsyningsområde. Opvarmningstallene er kommunetal. Her er priserne, varmeplanen og hvornår en varmepumpe alligevel kan komme på tale.
 
@@ -45,7 +45,7 @@ Indbyggertal og solindstråling gælder selve Nørresundby, mens opvarmning, bol
 
 **Hvem kan svare på spørgsmål om din adresse i Nørresundby?**
 
-- Aalborg Forsyning (Aalborg Varme): 99 82 82 99 · Norbis Park 100, 9310 Vodskov (Kilde: [Aalborg Forsyning: Fjernvarmepriser (læst 2/12 2026)](https://www.aalborgforsyning.dk/tilslutning/varme/fjernvarmepriser/))
+- Aalborg Forsyning (Aalborg Varme): 99 82 82 99, Norbis Park 100, 9310 Vodskov (Kilde: [Aalborg Forsyning: Fjernvarmepriser (læst 2/12 2026)](https://www.aalborgforsyning.dk/tilslutning/varme/fjernvarmepriser/))
 
 Faktatjekket 2. december 2026. Regler og puljer kan ændre sig, så tjek altid Aalborg Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Nej. 86,8 % af de beboede parcel- og rækkehuse med fjernvarme er et kommunetal 
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Aalborg Forsyning: Takstblad – varme, privat, 1. marts 2026 (PDF, læst 2/12 2026)](https://aalborgforsyning.dk/media/mdyeonne/takstblad-varme-privat-1-marts.pdf)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/noerresundby/#lead-form

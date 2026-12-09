@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/farum/ · Opdateret: 2026-12-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. december 2026.
 
 Varmepumpe i Farum: 36 % af parcel- og rækkehusene i Furesø Kommune har fjernvarme, og 43 % fyrer stadig med naturgas. Vestforbrænding har overtaget Farum Fjernvarme og vil genoptage udbygningen i Lillevang og Solvang, men kun hvis mindst halvdelen af boligerne tilmelder sig. Her er status og hvad det betyder for dit valg.
 
@@ -27,7 +27,7 @@ Ligger din adresse i Lillevang eller Solvang, kan du følge Vestforbrændings ti
 
 **Hvem kan svare på spørgsmål om din adresse i Farum?**
 
-- Vestforbrænding, kundeservice: 70 25 70 60 · kundeservice@vestfor.dk (Kilde: [Farum Fjernvarme a.m.b.a.: forside, «under nedlukning» (læst 4/12 2026)](https://www.farum-fjernvarme.dk/))
+- Vestforbrænding, kundeservice: 70 25 70 60, kundeservice@vestfor.dk (Kilde: [Farum Fjernvarme a.m.b.a.: forside, «under nedlukning» (læst 4/12 2026)](https://www.farum-fjernvarme.dk/))
 
 Faktatjekket 4. december 2026. Regler og puljer kan ændre sig, så tjek altid Furesø Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Vestforbrænding har overtaget Farum Fjernvarme, som nu er under nedlukning. Hen
 - [Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Vestforbrænding: Sammenlægning med Farum Fjernvarme er godkendt (23/4 2024)](https://vestfor.dk/bliv-klogere/nyheder/nyhedsoverblik/sammenlaegning-godkendt)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/farum/#lead-form

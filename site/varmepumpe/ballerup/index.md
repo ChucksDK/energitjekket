@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/ballerup/ · Opdateret: 2026-11-27 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 27. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 27. november 2026.
 
 Varmepumpe i Ballerup: 63 % af parcel- og rækkehusene fyrer med naturgas, og kun 21 % har fjernvarme – men Vestforbrænding udruller fjernvarme i to etaper frem mod 2030, og kommunen peger på varmepumper i de områder, der ikke får fjernvarme. Her er status, priser og regler.
 
@@ -81,5 +81,3 @@ Kommunens anbefaling er fjernvarme, hvor Vestforbrænding kommer. Varmepumper h�
 - [Vestforbrænding: Ved Gershøj siger farvel til gas (24/2 2025)](https://vestfor.dk/bliv-klogere/nyheder/nyhedsoverblik/farvel-til-gas)
 - [Ballerup Kommune: Fjernvarme – plan for udrulning i to etaper (læst 27/11 2026)](https://ballerup.dk/fjernvarme)
 - [Vestforbrænding: Fjernvarme i Ballerup – plan for udbygning (læst 27/11 2026)](https://vestfor.dk/privat/fjernvarme/fjernvarme-ballerup-kommune)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/ballerup/#lead-form

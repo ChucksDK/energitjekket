@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/kolding/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Overvejer du solceller på dit hus i Kolding? Her får du det korte overblik over, hvad Kolding Kommune kræver, hvad et anlæg typisk koster i 2026, og hvordan du får et uforpligtende tilbud.
 
@@ -15,7 +15,7 @@ Overvejer du solceller på dit hus i Kolding? Her får du det korte overblik ove
 
 **Hvem kan svare på spørgsmål om din adresse i Kolding?**
 
-- Kolding Kommune, Byggesag: 79 79 60 40 · byggesag@kolding.dk (Kilde: [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere))
+- Kolding Kommune, Byggesag: 79 79 60 40, byggesag@kolding.dk (Kilde: [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere))
 
 Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Kolding Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Betontagsten (cementsten) ligger på 31 % af parcel- og rækkehusene i Kolding K
 
 I Kolding Kommune er der 22.041 beboede parcel- og stuehuse og 7.817 række-, kæde- og dobbelthuse. 72 % bebos af ejeren. Ud over Kolding by gælder siden også Vamdrup, Christiansfeld, Lunderskov, Sønder Bjert og Vester Nebel, der alle hører under Kolding Kommunes regler for solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Kolding Kommune** (indbyggere 1. januar 2026): Kolding 63.664 · Vamdrup 4.943 · Christiansfeld 3.105 · Lunderskov 2.963 · Sønder Bjert 2.324 · Vester Nebel 1.984 · Almind 1.778 · Viuf 575. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Kolding Kommune** (indbyggere 1. januar 2026): Kolding 63.664, Vamdrup 4.943, Christiansfeld 3.105, Lunderskov 2.963, Sønder Bjert 2.324, Vester Nebel 1.984, Almind 1.778, Viuf 575. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Kolding, og skal solceller på foreningens tag? Se også [ejendomsadministration i Kolding](https://administratortjekket.dk/ejendomsadministration/kolding/) på Administratortjekket.
 
@@ -100,5 +100,3 @@ Et uvildigt digitalt solcelletjek, som Kolding Kommune giver alle borgere gratis
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [PVGIS 5.3-beregning for Kolding (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4904&lon=9.4722&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/kolding/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/aalborg/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Solceller i Aalborg: her er de regler, du skal tjekke for dit hus, hvad et anlæg typisk koster i 2026, og hvordan du får et uforpligtende tilbud.
 
@@ -26,7 +26,7 @@ Aalborg Kommune har den ottendestørste andel af fibercementtage blandt de treog
 
 **Hvem kan svare på spørgsmål om din adresse i Aalborg?**
 
-- Aalborg Kommune, Byggeri: 99 82 82 00 · byggeri@aalborg.dk (Kilde: [Aalborg Kommune: enfamiliehus og sommerhus (byggeri)](https://www.aalborg.dk/mit-liv/min-bolig/byggeri/enfamiliehus-og-sommerhus/))
+- Aalborg Kommune, Byggeri: 99 82 82 00, byggeri@aalborg.dk (Kilde: [Aalborg Kommune: enfamiliehus og sommerhus (byggeri)](https://www.aalborg.dk/mit-liv/min-bolig/byggeri/enfamiliehus-og-sommerhus/))
 
 Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Aalborg Kommunes egne sider, før du skriver under.
 
@@ -62,7 +62,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Aalborg Kommune har 55.166 beboede parcel- og rækkehuse, næstflest af de treogfirs kommuner på dette site efter Aarhus. Siden gælder hele kommunen: Aalborg og Nørresundby (24.831 indbyggere) og forstæder som Svenstrup, Klarup, Vodskov og Gistrup samt Nibe. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Aalborg Kommune** (indbyggere 1. januar 2026): Aalborg 122.550 · Nørresundby 24.831 · Svenstrup 8.002 · Klarup 5.745 · Nibe 5.703 · Vodskov 4.822 · Gistrup 3.679 · Storvorde 3.491. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Aalborg Kommune** (indbyggere 1. januar 2026): Aalborg 122.550, Nørresundby 24.831, Svenstrup 8.002, Klarup 5.745, Nibe 5.703, Vodskov 4.822, Gistrup 3.679, Storvorde 3.491. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Aalborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Aalborg](https://administratortjekket.dk/ejendomsadministration/aalborg/) på Administratortjekket.
 
@@ -98,5 +98,3 @@ Ja. Anlæg under 2 hektar behandles som landzonesager, og anlæg over 2 hektar k
 - [DMI: nedbør og sol i Danmark](https://www.dmi.dk/klima/temaforside-klimaet-frem-til-i-dag/nedbor-og-sol-i-danmark)
 - [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566)
 - [Aalborg Kommune: solcelle- og vindmølleprojekter (opdateret 30/9 2026)](https://www.aalborg.dk/om-kommunen/udvikling-og-projekter/baeredygtig-kommune/klima/solcelle-og-vindmoelleprojekter-i-aalborg-kommune/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/aalborg/#lead-form

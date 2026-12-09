@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/farum/regler-og-byggetilladelse/ · Opdateret: 2026-12-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. december 2026.
 
-Furesø Kommune, som Farum hører under, kræver normalt ikke byggetilladelse til solceller direkte på tagfladen og mindst 2,5 meter fra skel på enfamilie-, dobbelt- og rækkehuse, men en lokalplan kan kræve dispensation. Fritstående anlæg kræver tilladelse. Her er reglerne, gebyret og hvem du kontakter.
+Fritstående anlæg kræver tilladelse. Her er reglerne, gebyret og hvem du kontakter.
+
+Kræver solceller tilladelse i Furesø Kommune?
+
+Furesø Kommune, som Farum hører under, kræver normalt ikke byggetilladelse til solceller direkte på tagfladen og mindst 2,5 meter fra skel på enfamilie-, dobbelt- og rækkehuse, men en lokalplan kan kræve dispensation.
+
+Læs reglerne
 
 ## Hvornår skal du søge?
 
@@ -24,10 +30,6 @@ Byggesagsgebyret beregnes efter medgået tid og opkræves i to rater: den først
 
 Du søger om byggetilladelse og eller dispensation via Byg og Miljø. Plan og Byg i Furesø Kommune sidder på Stiager 2, 3500 Værløse, og kan kontaktes på telefon 72 35 40 00 eller via digital post. (Kilde: [Furesø Kommune: Andre faste konstruktioner – herunder solceller (læst 4/12 2026)](https://www.furesoe.dk/borger/byggeri-og-projekter/andre-faste-konstruktioner-herunder-solceller))
 
-5.387 af de beboede parcel- og rækkehuse i Furesø Kommune (44 %) er fra 1960-79. Lokalplaner kan stille krav til tagets hældning og blankhed, og så kan solceller kræve dispensation med mindst 14 dages naboorientering. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Furesø Kommune: Andre faste konstruktioner – herunder solceller (læst 4/12 2026)](https://www.furesoe.dk/borger/byggeri-og-projekter/andre-faste-konstruktioner-herunder-solceller))
-
-Faktatjekket 4. december 2026 på Furesø Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Farum
 
 ### Må jeg sætte solceller på mit tag i Farum uden at søge?
@@ -38,12 +40,14 @@ Normalt ja på enfamiliehuse, dobbelthuse, rækkehuse og sommerhuse, hvis panele
 
 Kommunens takstside oplyser, at der ikke opkræves gebyr for afslag på en byggeansøgning eller for forespørgsler uden byggeansøgning. (Kilde: [Furesø Kommune: Takster i Furesø – byggesagsgebyr (læst 4/12 2026)](https://www.furesoe.dk/borger/borgerservice/oekonomi/takster-i-furesoe))
 
-Se også [solceller i Farum](https://energitjekket.dk/solceller/farum/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+5.387 af de beboede parcel- og rækkehuse i Furesø Kommune (44 %) er fra 1960-79. Lokalplaner kan stille krav til tagets hældning og blankhed, og så kan solceller kræve dispensation med mindst 14 dages naboorientering. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Furesø Kommune: Andre faste konstruktioner – herunder solceller (læst 4/12 2026)](https://www.furesoe.dk/borger/byggeri-og-projekter/andre-faste-konstruktioner-herunder-solceller))
+
+Faktatjekket 4. december 2026 på Furesø Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Farum](https://energitjekket.dk/solceller/farum/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Furesø Kommune: Andre faste konstruktioner – herunder solceller (læst 4/12 2026)](https://www.furesoe.dk/borger/byggeri-og-projekter/andre-faste-konstruktioner-herunder-solceller)
 - [Furesø Kommune: Takster i Furesø – byggesagsgebyr (læst 4/12 2026)](https://www.furesoe.dk/borger/borgerservice/oekonomi/takster-i-furesoe)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/farum/regler-og-byggetilladelse/#lead-form

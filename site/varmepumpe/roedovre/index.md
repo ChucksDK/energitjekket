@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/roedovre/ · Opdateret: 2026-11-27 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 27. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 27. november 2026.
 
 Varmepumpe i Rødovre: 55 % af parcel- og rækkehusene fyrer stadig med naturgas, og kun 29 % har fjernvarme – men kommunen udbygger fjernvarmen frem mod 2032, og elvarme er som hovedregel forbudt, mens varmepumper er undtaget. Her er status, priser og regler.
 
@@ -52,7 +52,7 @@ Sammenlign med [de andre værker omkring Rødovre](https://energitjekket.dk/varm
 
 **Hvem kan svare på spørgsmål om din adresse i Rødovre?**
 
-- Rødovre Kommunale Fjernvarmeforsyning, kundeservice: 36 37 72 50 · fjernvarme@rk.dk (Kilde: [Rødovre Kommunale Fjernvarmeforsyning: Forsyningsområder og kontakt (læst 27/11 2026)](https://www.rodovrefjernvarme.dk/om-os/forsyningsomraader))
+- Rødovre Kommunale Fjernvarmeforsyning, kundeservice: 36 37 72 50, fjernvarme@rk.dk (Kilde: [Rødovre Kommunale Fjernvarmeforsyning: Forsyningsområder og kontakt (læst 27/11 2026)](https://www.rodovrefjernvarme.dk/om-os/forsyningsomraader))
 
 Faktatjekket 27. november 2026. Regler og puljer kan ændre sig, så tjek altid Rødovre Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Ja. Der er generelt forbud mod elvarme i kommunen, men varmepumper er undtaget o
 - [Rødovre Kommunale Fjernvarmeforsyning: Om os og tidslinje (læst 27/11 2026)](https://www.rodovrefjernvarme.dk/om-os)
 - [Rødovre Kommunale Fjernvarmeforsyning: Takstblad 2026 inkl. moms, revision 18. august 2026 (PDF)](https://www.rodovrefjernvarme.dk/p/R%C3%B8dovre%20Kommunale%20Fjernvarme/PDF/Takster/Takster-2026-med-moms--pr-1-januar-2026--med-udbygningstill%C3%A6g--revision-18-august-2026.pdf)
 - [Rødovre Kommunale Fjernvarmeforsyning: Forsyningsområder og kontakt (læst 27/11 2026)](https://www.rodovrefjernvarme.dk/om-os/forsyningsomraader)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/roedovre/#lead-form

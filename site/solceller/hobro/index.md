@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/hobro/ · Opdateret: 2026-11-20 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 20. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 20. november 2026.
 
 Solceller i Hobro: i Mariagerfjord Kommune kræver et solcelleanlæg, der følger tagets hældning, som udgangspunkt ikke byggetilladelse – men en lokalplan, en servitut eller en beskyttelseslinje ved fjorden, en å eller en kirke kan ændre det. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -27,7 +27,7 @@ Solceller i Hobro: i Mariagerfjord Kommune kræver et solcelleanlæg, der følge
 
 **Hvem kan svare på spørgsmål om din adresse i Hobro?**
 
-- Mariagerfjord Kommune, Byg: 97 11 41 60 · byg@mariagerfjord.dk (Kilde: [Mariagerfjord Kommune: solcelle- og solfangeranlæg (opdateret 1/7 2026, læst 20/11 2026)](https://www.mariagerfjord.dk/by-land-og-bolig/byggeri/solcelle-og-solfangeranlaeg))
+- Mariagerfjord Kommune, Byg: 97 11 41 60, byg@mariagerfjord.dk (Kilde: [Mariagerfjord Kommune: solcelle- og solfangeranlæg (opdateret 1/7 2026, læst 20/11 2026)](https://www.mariagerfjord.dk/by-land-og-bolig/byggeri/solcelle-og-solfangeranlaeg))
 
 Faktatjekket 20. november 2026. Regler og puljer kan ændre sig, så tjek altid Mariagerfjord Kommunes egne sider, før du skriver under.
 
@@ -53,7 +53,7 @@ Ca. 5.814 kWh om året på et sydvendt tag med 35° hældning ifølge PVGIS 5.3.
 
 Mariagerfjord Kommune har 15.927 beboede parcel- og rækkehuse, og 81 % er parcelhuse. 40 % er bygget før 1960 og 18 % i 2000 eller senere. Hobro har 12.440 indbyggere, Hadsund 4.902, Mariager 2.651 og Arden 2.595. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Mariagerfjord Kommune** (indbyggere 1. januar 2026): Hobro 12.440 · Hadsund 4.902 · Mariager 2.651 · Arden 2.595 · Assens 1.404 · Valsgård 1.143 · Als 894 · Øster Hurup 631. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Mariagerfjord Kommune** (indbyggere 1. januar 2026): Hobro 12.440, Hadsund 4.902, Mariager 2.651, Arden 2.595, Assens 1.404, Valsgård 1.143, Als 894, Øster Hurup 631. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Solcelleproduktion ved Mariager Fjord
 
@@ -97,5 +97,3 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hobro/#lead-form

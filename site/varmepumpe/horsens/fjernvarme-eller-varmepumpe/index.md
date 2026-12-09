@@ -2,39 +2,29 @@
 
 URL: https://energitjekket.dk/varmepumpe/horsens/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. november 2026.
 
 Horsens-området har noget af landets billigste fjernvarme. Brædstrup Fjernvarme er blandt de ti billigste værker i Danmark, og Fjernvarme Horsens ligger også under gennemsnittet. Det gør regnestykket for en varmepumpe anderledes her end mange andre steder.
 
 ## Fjernvarmepriser i og omkring Horsens
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Fjernvarme Horsens | 8700 | 13.254 kr. | 685 kr. | +3.868 kr. |
 | Brædstrup Fjernvarme | 8740 | 9.855 kr. | 300 kr. | +469 kr. |
 | Østbirk Varmeværk | 8752 | 14.643 kr. | 437 kr. | +5.257 kr. |
 | Hovedgård Fjernvarme | 8732 | 16.446 kr. | 587 kr. | +7.060 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
-
 ## Fjernvarme eller varmepumpe i Horsens: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Brædstrup Fjernvarme | 9.855 kr. |
-| Fjernvarme: Fjernvarme Horsens | 13.254 kr. |
-| Fjernvarme: Østbirk Varmeværk | 14.643 kr. |
-| Fjernvarme: Hovedgård Fjernvarme | 16.446 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Har du fjernvarme i Horsens eller Brædstrup, er der sjældent penge at hente ved at skifte til varmepumpe. Bor du uden for nettet med olie, gas eller elvarme, er luft til vand det typiske valg, og så kan du søge tilskud.
+**Vores vurdering (egen læsning af tallene):** Har du fjernvarme i Horsens eller Brædstrup, er der sjældent penge at hente ved at skifte til varmepumpe. Bor du uden for nettet med olie, gas eller elvarme, er luft til vand det typiske valg, og så kan du søge tilskud.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -73,14 +63,12 @@ Uden for fjernvarmen? Se [varmepumpe i Horsens](https://energitjekket.dk/varmepu
 
 ## Kilder på siden
 
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Fjernvarme Horsens: nøgletal](https://fjernvarmehorsens.dk/)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Dansk Fjernvarme 17/3 2026: 10 års rejse til grøn forsyningssikkerhed (Fjernvarme Horsens)](https://danskfjernvarme.dk/aktuelt/nyheder/2026/10-aars-rejse-til-groen-forsyningssikkerhed)
 - [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/horsens/fjernvarme-eller-varmepumpe/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hinnerup/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 Varmepumpe i Hinnerup: to ud af tre huse i Favrskov Kommune har fjernvarme, og Hinnerup Fjernvarme er blandt de billigste værker i landet. Varmepumpen er derfor mest relevant uden for fjernvarmenettene og for de godt 1.000 huse, der stadig har naturgas. Her er tallene, reglerne for jordvarme og priserne.
 
@@ -49,7 +49,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (18.299 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Hinnerup?**
 
-- Hinnerup Fjernvarme: 86 98 53 40 · info@hinnerupfjernvarme.dk (Kilde: [Hinnerup Fjernvarme: bestyrelsens beretning til generalforsamlingen 28/5 2026 (PDF)](https://www.hinnerupfjernvarme.dk/p/Hinnerup%20Fjernvarme/%C3%85rsregnskaber%20og%20budgetter/Bestyrelsens_beretning_2026.pdf))
+- Hinnerup Fjernvarme: 86 98 53 40, info@hinnerupfjernvarme.dk (Kilde: [Hinnerup Fjernvarme: bestyrelsens beretning til generalforsamlingen 28/5 2026 (PDF)](https://www.hinnerupfjernvarme.dk/p/Hinnerup%20Fjernvarme/%C3%85rsregnskaber%20og%20budgetter/Bestyrelsens_beretning_2026.pdf))
 
 Faktatjekket 18. november 2026. Regler og puljer kan ændre sig, så tjek altid Favrskov Kommunes egne sider, før du skriver under.
 
@@ -88,5 +88,3 @@ Sammenlign med [de andre værker omkring Hinnerup](https://energitjekket.dk/varm
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hinnerup/#lead-form

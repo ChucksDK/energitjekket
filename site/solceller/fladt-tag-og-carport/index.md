@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/fladt-tag-og-carport/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Et fladt tag eller en carport kan være en god plads til solceller, hvis husets tag vender forkert eller ikke kan bære. Men det er netop her, reglerne om byggetilladelse oftest slår til. Her er, hvad der gælder, med kilder fra kommuner og branchen.
 
@@ -38,8 +38,6 @@ Du kan se, hvad et anlæg giver i din by mod syd, øst og vest, på vores byside
 
 Solcelleanlæg skal anmeldes til BBR med adresse, areal og samlet effekt i kW, også når de ikke kræver byggetilladelse. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/); [Vordingborg Kommune: solceller og vindmøller](https://www.vordingborg.dk/borger/bolig-og-byggeri/byggeri-og-bbr/solceller-og-vindmoeller))
 
-Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Kræver solceller på carport byggetilladelse?
@@ -58,6 +56,8 @@ Ja, på flade tage findes ballastsystemer, der holdes nede af sand eller sten. T
 
 Mindst 2,5 meter for boliger og 5 meter mod nabo og sti i sommerhusområder. (Kilde: [Byggeri og Energi: Solcelleguide (april 2026, PDF)](https://byggeriogenergi.dk/sites/default/files/2026-04/Solcelleguide_ByggeriogEnergi.pdf))
 
+Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [Byggeri og Energi: Solcelleguide (april 2026, PDF)](https://byggeriogenergi.dk/sites/default/files/2026-04/Solcelleguide_ByggeriogEnergi.pdf)
@@ -67,5 +67,3 @@ Mindst 2,5 meter for boliger og 5 meter mod nabo og sti i sommerhusområder. (Ki
 - [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566)
 - [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/fladt-tag-og-carport/#lead-form

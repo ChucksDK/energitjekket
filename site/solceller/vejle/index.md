@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/vejle/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 Solceller på taget i Vejle: her kan du se, hvilke regler der gælder for dit hus, hvad du kan forvente at betale i 2026, og hvordan du sammenligner tilbud fra installatører.
 
@@ -14,7 +14,7 @@ Solceller på taget i Vejle: her kan du se, hvilke regler der gælder for dit hu
 
 **Hvem kan svare på spørgsmål om din adresse i Vejle?**
 
-- Vejle Kommune: 76 81 00 00 · post@vejle.dk (Kilde: [Vejle Kommune: solenergi](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/groen-energi/solenergi/))
+- Vejle Kommune: 76 81 00 00, post@vejle.dk (Kilde: [Vejle Kommune: solenergi](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/groen-energi/solenergi/))
 
 Faktatjekket 18. november 2026. Regler og puljer kan ændre sig, så tjek altid Vejle Kommunes egne sider, før du skriver under.
 
@@ -22,7 +22,7 @@ Faktatjekket 18. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Vejle Kommune har 37.148 beboede parcel- og rækkehuse, og 26 % er bygget i 2000 eller senere. Kun Silkeborg, Skanderborg og Horsens har en højere andel af nyere huse blandt de treogfirs byer på dette site. Kommunens regler gælder også i Børkop, Give, Jelling, Brejning og Egtved. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Vejle Kommune** (indbyggere 1. januar 2026): Vejle 62.153 · Børkop 6.361 · Give 5.215 · Jelling 4.038 · Brejning 3.149 · Skibet 2.609 · Egtved 2.408 · Bredsten 1.881. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Vejle Kommune** (indbyggere 1. januar 2026): Vejle 62.153, Børkop 6.361, Give 5.215, Jelling 4.038, Brejning 3.149, Skibet 2.609, Egtved 2.408, Bredsten 1.881. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Vejle, og skal solceller på foreningens tag? Se også [ejendomsadministration i Vejle](https://administratortjekket.dk/ejendomsadministration/vejle/) på Administratortjekket.
 
@@ -98,5 +98,3 @@ Vejle Kommune afregner byggesager efter tid med 826 kr. pr. time fra 1. januar 2
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566)
 - [Vejle Kommune: enfamiliehus (byggesag, forhåndsdialog og gebyrer 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/byg-om-eller-byg-nyt/enfamiliehus/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/vejle/#lead-form

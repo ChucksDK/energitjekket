@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/helsingoer/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. november 2026.
 
 Kun 36 % af husene i Helsingør Kommune har fjernvarme, og næsten lige så mange har naturgas. Forsyning Helsingør udbygger i fem godkendte områder frem til 2028, så for mange gasfyr-ejere er spørgsmålet, om fjernvarmen kommer i tide. Her er status, priserne og regnestykket mod en varmepumpe.
 
@@ -12,40 +12,32 @@ Kun 36,1 % af de beboede parcel- og rækkehuse i Helsingør Kommune har fjernvar
 
 ## Status for fjernvarmen i Helsingør
 
-- **Godkendte områder:** Søhelte-kvarteret (færdigt), Marienlyst-kvarteret (under afslutning), Helsingør Bykerne og Yderområde 1 og 2 (i gang), Yderområde 3 (projekteres efteråret 2026), Yderområde 4 (tilbud i 2026) og Espergærde C (2023-2028). (Kilde: [Forsyning Helsingør: flere og flere kobles fortsat på fjernvarme (8/9 2026)](https://www.fh.dk/nyheder/flere-og-flere-kobles-fortsat-paa-fjernvarme); [Forsyning Helsingør: Espergærde C (udbygning 2023-2028)](https://www.fh.dk/varme/nye-fjernvarmeomraader/espergaerde-c))
-- **Efter 2028:** yderligere dele af Helsingør, Espergærde og Snekkersten er med i de kommende planer, hvis økonomien er sund og tilslutningen stor nok. (Kilde: [Forsyning Helsingør: nye fjernvarmeområder](https://www.fh.dk/varme/nye-fjernvarmeomraader); [Forsyning Helsingør: flere og flere kobles fortsat på fjernvarme (8/9 2026)](https://www.fh.dk/nyheder/flere-og-flere-kobles-fortsat-paa-fjernvarme))
-- **Tilslutning:** 33.750 kr. for et enfamiliehus inkl. gravearbejde og stikledning, eller 687,50 kr. om måneden i fem år. Fjernvarmeenheden koster typisk 40.000-45.000 kr. eller 350 kr. om måneden i abonnement. (Kilde: [Forsyning Helsingør: priser og tilslutning til fjernvarme](https://www.fh.dk/varme/priser))
-- **Espergærde C:** udbygningen kræver, at mindst 60 % i området tilslutter sig. (Kilde: [Forsyning Helsingør: Espergærde C (udbygning 2023-2028)](https://www.fh.dk/varme/nye-fjernvarmeomraader/espergaerde-c))
+- Godkendte områder:Søhelte-kvarteret (færdigt), Marienlyst-kvarteret (under afslutning), Helsingør Bykerne og Yderområde 1 og 2 (i gang), Yderområde 3 (projekteres efteråret 2026), Yderområde 4 (tilbud i 2026) og Espergærde C (2023-2028). (Kilde: [Forsyning Helsingør: flere og flere kobles fortsat på fjernvarme (8/9 2026)](https://www.fh.dk/nyheder/flere-og-flere-kobles-fortsat-paa-fjernvarme); [Forsyning Helsingør: Espergærde C (udbygning 2023-2028)](https://www.fh.dk/varme/nye-fjernvarmeomraader/espergaerde-c))
+- Efter 2028:Yderligere dele af Helsingør, Espergærde og Snekkersten er med i de kommende planer, hvis økonomien er sund og tilslutningen stor nok. (Kilde: [Forsyning Helsingør: nye fjernvarmeområder](https://www.fh.dk/varme/nye-fjernvarmeomraader); [Forsyning Helsingør: flere og flere kobles fortsat på fjernvarme (8/9 2026)](https://www.fh.dk/nyheder/flere-og-flere-kobles-fortsat-paa-fjernvarme))
+- Tilslutning:33.750 kr. for et enfamiliehus inkl. gravearbejde og stikledning, eller 687,50 kr. om måneden i fem år. Fjernvarmeenheden koster typisk 40.000-45.000 kr. eller 350 kr. om måneden i abonnement. (Kilde: [Forsyning Helsingør: priser og tilslutning til fjernvarme](https://www.fh.dk/varme/priser))
+- Espergærde C:Udbygningen kræver, at mindst 60 % i området tilslutter sig. (Kilde: [Forsyning Helsingør: Espergærde C (udbygning 2023-2028)](https://www.fh.dk/varme/nye-fjernvarmeomraader/espergaerde-c))
 
 **Spørgsmål om din adresse:** Forsyning Helsingør: 48 40 50 50 (Kilde: [Forsyning Helsingør: nye fjernvarmeområder](https://www.fh.dk/varme/nye-fjernvarmeomraader))
 
 ## Fjernvarme eller varmepumpe i Helsingør: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Forsyning Helsingør Varme | 16.628 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Fjernvarme: Hornbæk Fjernvarme | 18.310 kr. |
-| Gasfyr | 18.433 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Forsyning Helsingør er nr. 153 af 374 værker i Forsyningstilsynets statistik og ligger lidt under landsgennemsnittet, mens Hornbæk Fjernvarme som nr. 215 ligger over. Har du gasfyr i et af de fem godkendte områder, er fjernvarme det oplagte første tjek. Ligger dit hus uden for både de godkendte og de kommende områder, har Forsyning Helsingør ikke meldt nogen plan ud for dig, og så er en luft til vand-varmepumpe det realistiske alternativ, når gasfyret skal skiftes.
+**Vores vurdering (egen læsning af tallene):** Forsyning Helsingør er nr. 153 af 374 værker i Forsyningstilsynets statistik og ligger lidt under landsgennemsnittet, mens Hornbæk Fjernvarme som nr. 215 ligger over. Har du gasfyr i et af de fem godkendte områder, er fjernvarme det oplagte første tjek. Ligger dit hus uden for både de godkendte og de kommende områder, har Forsyning Helsingør ikke meldt nogen plan ud for dig, og så er en luft til vand-varmepumpe det realistiske alternativ, når gasfyret skal skiftes.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
 ## Fjernvarmepriser i og omkring Helsingør
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Forsyning Helsingør Varme | 3000 | 16.628 kr. | 567 kr. | +7.242 kr. |
 | Hornbæk Fjernvarme | 3100 | 18.310 kr. | 728 kr. | +8.924 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## Spørgsmål om fjernvarme og varmepumpe i Helsingør
 
@@ -61,12 +53,12 @@ Forsyning Helsingør havde ved udgangen af juli 2026 registreret 1.146 nye fjern
 
 Forsyning Helsingør skriver, at de fleste huse kan spare 5-25 % på varmeregningen ved at skifte fra naturgas til fjernvarme. Regn også en varmepumpe igennem, hvis dit område ikke står på planen. (Kilde: [Forsyning Helsingør: nye fjernvarmeområder](https://www.fh.dk/varme/nye-fjernvarmeomraader))
 
+Uden for fjernvarmen? Se [varmepumpe i Helsingør](https://energitjekket.dk/varmepumpe/helsingoer/), [priser](https://energitjekket.dk/varmepumpe/pris/) og [tilskud](https://energitjekket.dk/varmepumpe/tilskud/).
+
 ## 88 % vedvarende energi
 
 - Forsyning Helsingør oplyser, at **88 % af varmen** kommer fra vedvarende energi. (Kilde: [Forsyning Helsingør: nye fjernvarmeområder](https://www.fh.dk/varme/nye-fjernvarmeomraader))
 - Prisen hos Forsyning Helsingør er ifølge selskabet selv, med inflationen regnet med, **lavere end for ti år siden**. (Kilde: [Forsyning Helsingør: priser og tilslutning til fjernvarme](https://www.fh.dk/varme/priser))
-
-Uden for fjernvarmen? Se [varmepumpe i Helsingør](https://energitjekket.dk/varmepumpe/helsingoer/), [priser](https://energitjekket.dk/varmepumpe/pris/) og [tilskud](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Kilder på siden
 
@@ -79,5 +71,3 @@ Uden for fjernvarmen? Se [varmepumpe i Helsingør](https://energitjekket.dk/varm
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/helsingoer/fjernvarme-eller-varmepumpe/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/haderslev/ · Opdateret: 2026-11-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. november 2026.
 
 Luft til vand-varmepumpe i Haderslev: hvert fjerde hus i Haderslev Kommune har naturgas, og fjernvarmen rulles kun ud i Haderslev, Vojens og Gram. Fjernvarmeselskaberne ser ikke mulighed for at nå lokalbyerne med naturgas, så her anbefaler kommunen varmepumpe, jordvarme eller en fælles løsning. Her er status, priserne og tilskudsreglerne.
 
@@ -15,7 +15,7 @@ Luft til vand-varmepumpe i Haderslev: hvert fjerde hus i Haderslev Kommune har n
 
 **Hvem kan svare på spørgsmål om din adresse i Haderslev?**
 
-- Haderslev Fjernvarme: 74 52 21 88 · info@haderslev-fjernvarme.dk (Kilde: [Haderslev Fjernvarme: tidslinje for kampagneprisen (læst 3/11 2026)](https://haderslev-fjernvarme.dk/information/udvidelsesplan/tidslinje))
+- Haderslev Fjernvarme: 74 52 21 88, info@haderslev-fjernvarme.dk (Kilde: [Haderslev Fjernvarme: tidslinje for kampagneprisen (læst 3/11 2026)](https://haderslev-fjernvarme.dk/information/udvidelsesplan/tidslinje))
 
 Faktatjekket 3. november 2026. Regler og puljer kan ændre sig, så tjek altid Haderslev Kommunes egne sider, før du skriver under.
 
@@ -82,5 +82,3 @@ Ja, det advarer Haderslev Kommune om: udbredelsen af fjernvarme kan blive forhin
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/haderslev/#lead-form

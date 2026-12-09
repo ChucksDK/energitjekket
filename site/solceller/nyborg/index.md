@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/nyborg/ · Opdateret: 2026-12-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. december 2026.
 
 Solceller i Nyborg: kommunen skriver, at nogle mindre anlæg kan sættes op helt uden tilladelse, mens andre kræver byggetilladelse, landzonetilladelse eller dispensation fra lokalplan. Byggesager koster 747 kr. i timen i 2026. Her er reglerne og vejen til et tilbud.
 
@@ -50,7 +50,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Nyborg har 17.930 indbyggere ifølge Danmarks Statistik, og Ullerslev 2.735. Nyborg Kommune har 11.595 beboede parcel- og rækkehuse, hvor 71 % er parcelhuse. 39 % er opført før 1960, 32 % i 1960-79 og 15 % i 2000 eller senere, og 67 % er ejerboliger. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Nyborg Kommune** (indbyggere 1. januar 2026): Nyborg 17.930 · Ullerslev 2.735 · Ørbæk 1.747 · Refsvindinge 568 · Måre 530 · Vindinge 471 · Aunslev 422 · Hjulby 386. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Nyborg Kommune** (indbyggere 1. januar 2026): Nyborg 17.930, Ullerslev 2.735, Ørbæk 1.747, Refsvindinge 568, Måre 530, Vindinge 471, Aunslev 422, Hjulby 386. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Nyborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Nyborg](https://administratortjekket.dk/ejendomsadministration/nyborg/) på Administratortjekket.
 
@@ -63,7 +63,7 @@ Bor du i en ejer- eller andelsboligforening i Nyborg, og skal solceller på fore
 
 **Hvem kan svare på spørgsmål om din adresse i Nyborg?**
 
-- Nyborg Kommune, Teknik og Miljø (byggesag): 63 33 70 65 · byggesag@nyborg.dk (Kilde: [Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/))
+- Nyborg Kommune, Teknik og Miljø (byggesag): 63 33 70 65, byggesag@nyborg.dk (Kilde: [Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/))
 
 Faktatjekket 6. december 2026. Regler og puljer kan ændre sig, så tjek altid Nyborg Kommunes egne sider, før du skriver under.
 
@@ -104,5 +104,3 @@ Nej, ifølge kommuneplanens rammer for solenergianlæg må de ikke udføres med 
 - [Nyborg Kommune: Vil du opsætte solceller på din grund eller tag? (senest opdateret 25/2 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/vil-du-opsaette-solceller-paa-din-grund-eller-tag/)
 - [Nyborg Kommune: Kommuneplan 2025 – rammebestemmelser for solceller og solfangere (læst 6/12 2026)](https://kommuneplan2025.nyborg.dk/rammer/generelle-rammer/solceller-og-solfangere/)
 - [Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/nyborg/#lead-form

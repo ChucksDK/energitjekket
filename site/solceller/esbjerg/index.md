@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/esbjerg/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Solceller i Esbjerg: Esbjerg Kommune har usædvanligt konkrete retningslinjer for, hvordan et anlæg skal se ud på taget. Her er reglerne, priserne og vejen til et uforpligtende tilbud.
 
@@ -63,7 +63,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 39 % af de 36.263 beboede parcel- og rækkehuse i Esbjerg Kommune er opført 1960-1979, den tyvendestørste andel af de treogfirs byer. Bolius anbefaler at sikre, at taget har tilstrækkelig restlevetid, før solcellerne monteres. Siden gælder også Ribe, Bramming, Tjæreborg, Gørding og Tarp. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
-**Største byer i Esbjerg Kommune** (indbyggere 1. januar 2026): Esbjerg 71.371 · Ribe 8.403 · Bramming 7.244 · Tjæreborg 2.959 · Gørding 1.774 · Tarp 1.683 · Andrup 1.471 · Egebæk 1.129. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Esbjerg Kommune** (indbyggere 1. januar 2026): Esbjerg 71.371, Ribe 8.403, Bramming 7.244, Tjæreborg 2.959, Gørding 1.774, Tarp 1.683, Andrup 1.471, Egebæk 1.129. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Esbjerg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Esbjerg](https://administratortjekket.dk/ejendomsadministration/esbjerg/) på Administratortjekket.
 
@@ -95,5 +95,3 @@ Nej. Kommuneplanen siger, at stråtage, kviste og valme skal holdes fri. (Kilde:
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/esbjerg/#lead-form

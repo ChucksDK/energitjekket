@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/vallensbaek/ · Opdateret: 2026-12-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. december 2026.
 
 Varmepumpe i Vallensbæk: 43 % af parcel- og rækkehusene i Vallensbæk Kommune fyrer med naturgas, og 42 % har fjernvarme. VEKS leverer varmen via Vallensbæk Fjernvarme Nord og Syd, og i syd er tilmeldingen til Etape 2 åben til 28. februar 2027, hvor 65 % skal være tilmeldt. Her er status og hvad det betyder for dit valg.
 
@@ -40,7 +40,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (3.751 i a
 
 **Hvem kan svare på spørgsmål om din adresse i Vallensbæk?**
 
-- Vallensbæk Fjernvarme SYD: 43 73 36 83 · info@vfsyd.dk (Kilde: [Vallensbæk Fjernvarme SYD: forside, Etape 1 afsluttet og Etape 2 åben (læst 5/12 2026)](https://vfsyd.dk/))
+- Vallensbæk Fjernvarme SYD: 43 73 36 83, info@vfsyd.dk (Kilde: [Vallensbæk Fjernvarme SYD: forside, Etape 1 afsluttet og Etape 2 åben (læst 5/12 2026)](https://vfsyd.dk/))
 
 Faktatjekket 5. december 2026. Regler og puljer kan ændre sig, så tjek altid Vallensbæk Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Nej. Kommunen skriver i sagen om Etape 4, at der ikke er tilslutningspligt, og a
 - [Sagsvagt: Vallensbæk Kommunalbestyrelse 7/10 2026 – godkendelse af projektforslag Fjernvarme syd, Etape 4 (læst 5/12 2026)](https://sagsvagt.dk/sag/vallensbaek-2026-10-07-kommunalbestyrelsen-13.html)
 - [Vallensbæk Fjernvarme SYD: forside, Etape 1 afsluttet og Etape 2 åben (læst 5/12 2026)](https://vfsyd.dk/)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/vallensbaek/#lead-form

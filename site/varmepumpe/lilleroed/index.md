@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/lilleroed/ · Opdateret: 2026-12-07 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 7. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 7. december 2026.
 
 Varmepumpe i Lillerød: 60 % af parcel- og rækkehusene i Allerød Kommune fyrer med naturgas, 21 % har varmepumpe, og kun 12 % har fjernvarme. Norfors forventes tidligst at fremlægge et fjernvarmeprojekt for Lillerød og Blovstrød i 2028. Her er status, og hvad det betyder for dit valg.
 
@@ -52,7 +52,7 @@ Sammenlign med [de andre værker omkring Lillerød](https://energitjekket.dk/var
 
 **Hvem kan svare på spørgsmål om din adresse i Lillerød?**
 
-- Allerød Kommune (varmeplan og fjernvarme): 48 10 01 00 · kommunen@alleroed.dk (Kilde: [Allerød Kommune: Fjernvarme og kollektive løsninger (læst 7/12 2026)](https://alleroed.dk/kommunen/klimaindsatser/groen-varme/fjernvarme-og-kollektive-loesninger))
+- Allerød Kommune (varmeplan og fjernvarme): 48 10 01 00, kommunen@alleroed.dk (Kilde: [Allerød Kommune: Fjernvarme og kollektive løsninger (læst 7/12 2026)](https://alleroed.dk/kommunen/klimaindsatser/groen-varme/fjernvarme-og-kollektive-loesninger))
 
 Faktatjekket 7. december 2026. Regler og puljer kan ændre sig, så tjek altid Allerød Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Kommunen skriver, at Norfors tidligst fremlægger et projektforslag i 2028, og a
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Allerød Kommune: Olie- og naturgasfyr – hvad gælder? (læst 7/12 2026)](https://alleroed.dk/borger/bolig-forsyning-og-udearealer/varme-og-energi/olie-og-naturgasfyr-udfases)
 - [Allerød Kommune: Fjernvarme og kollektive løsninger (læst 7/12 2026)](https://alleroed.dk/kommunen/klimaindsatser/groen-varme/fjernvarme-og-kollektive-loesninger)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/lilleroed/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/aabenraa/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
 
 Luft til vand-varmepumpe i Aabenraa: halvdelen af husene i kommunen har fjernvarme, og Aabenraa Fjernvarme er i gang med Bolderslev og Varnæs. Uden for fjernvarmen skal gasfyrene skiftes til fx varmepumper, og kommunen advarer om støj. Her er status, priserne og tilskudsreglerne.
 
@@ -15,7 +15,7 @@ Luft til vand-varmepumpe i Aabenraa: halvdelen af husene i kommunen har fjernvar
 
 **Hvem kan svare på spørgsmål om din adresse i Aabenraa?**
 
-- Aabenraa Fjernvarme: 74 62 40 98 · info@aabenraa-fjernvarme.dk (Kilde: [Aabenraa Fjernvarme: priser 2026, konverterings- og transmissionsbidrag](https://www.aabenraa-fjernvarme.dk/priser))
+- Aabenraa Fjernvarme: 74 62 40 98, info@aabenraa-fjernvarme.dk (Kilde: [Aabenraa Fjernvarme: priser 2026, konverterings- og transmissionsbidrag](https://www.aabenraa-fjernvarme.dk/priser))
 
 Faktatjekket 31. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Aabenraa Kommunes egne sider, før du skriver under.
 
@@ -97,5 +97,3 @@ SparEnergi angiver 15.000-30.000 kr. på sin side om luft til luft og typisk 30.
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Energisparer.dk: luft til vand varmepumpe 2026 (kommerciel kilde, opdateret 28/10 2026)](https://energisparer.dk/varmepumpe/luft-til-vand/)
 - [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/aabenraa/#lead-form

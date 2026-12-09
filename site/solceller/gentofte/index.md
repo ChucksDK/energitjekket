@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/gentofte/ · Opdateret: 2026-11-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. november 2026.
 
 Solceller i Gentofte: på en almindelig villa kræver solceller normalt ikke byggetilladelse, medmindre lokalplan eller bevaringsværdi siger andet – og over otte ud af ti huse i kommunen er fra før 1960. Her er reglerne, byggetal og vejen til tilbud.
 
@@ -63,7 +63,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Gentofte?**
 
-- Gentofte Kommune, Plan og Byg: 39 98 37 01 · Plan-byg@gentofte.dk (Kilde: [Gentofte Kommune: Kontakt og vejledning om byggeri – gebyr 888 kr./time inkl. moms og ventetid (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/kontakt-og-vejledning-om-byggeri/))
+- Gentofte Kommune, Plan og Byg: 39 98 37 01, Plan-byg@gentofte.dk (Kilde: [Gentofte Kommune: Kontakt og vejledning om byggeri – gebyr 888 kr./time inkl. moms og ventetid (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/kontakt-og-vejledning-om-byggeri/))
 
 Faktatjekket 25. november 2026. Regler og puljer kan ændre sig, så tjek altid Gentofte Kommunes egne sider, før du skriver under.
 
@@ -99,5 +99,3 @@ Timeprisen er 888 kr. inkl. moms for byggesager, mens plansager er gebyrfrie. F�
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Gentofte Kommune: Kontakt og vejledning om byggeri – gebyr 888 kr./time inkl. moms og ventetid (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/kontakt-og-vejledning-om-byggeri/)
 - [Gentofte Kommune: Ansøgning om byggetilladelse via Byg- og Miljøportalen (læst 25/11 2026)](https://gentofte.dk/bolig-og-by/byggeri-og-byplanlaegning/ansoegning-om-byggetilladelse/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/gentofte/#lead-form

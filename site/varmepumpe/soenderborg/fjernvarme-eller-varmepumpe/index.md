@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/soenderborg/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-10-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. oktober 2026.
 
 I Sønderborg Kommune har tre ud af fem huse fjernvarme, og Sønderborg Varme udbygger mod vest til Nybøl, Vester Sottrup, Avnbøl, Ullerup og Blans. På Nordals leverer SONFOR varmen. Her er status by for by, de to selskabers priser og regnestykket mod en varmepumpe.
 
@@ -12,12 +12,12 @@ I Sønderborg Kommune har tre ud af fem huse fjernvarme, og Sønderborg Varme ud
 
 ## Status for fjernvarmen i Sønderborg
 
-- **Nybøl og Vester Sottrup:** fjernvarmen lægges ud i etaper, og de sidste etaper er planlagt til 2026. (Kilde: [Sønderborg Varme: fjernvarme til Nybøl og Vester Sottrup (etableringsplan)](https://www.sonderborg-varme.dk/overvejer-du-fjernvarme/vaerd-at-vide-om-fjernvarme/fjernvarme-til-nyboel-og-vester-sottrup/))
-- **Avnbøl, Ullerup og Blans:** Sønderborg Varme ventes at levere varme i Avnbøl og Ullerup i 2027 og i Blans i 2028. I Blans blev tilslutningskravet sænket fra 75 til 65 %, og 67 % er tilmeldt. (Kilde: [Dansk Fjernvarme 16/3 2026: Avnbøl, Ullerup og Blans melder klar til fjernvarmen](https://danskfjernvarme.dk/aktuelt/nyheder/2026/avnboel-ullerup-og-blans-melder-klar-til-fjernvarmen); [SønderborgNYT: grønt lys til fjernvarme i Blans](https://www.sonderborgnyt.dk/nu-er-der-groent-lys-til-fjernvarme-i-blans/))
-- **Skodsbøl:** Sønderborg Varme arbejder på et projektforslag, men det afhænger af lokal opbakning. (Kilde: [ProjectZero: skift til grønnere varme (varmekilde og forsyningsselskab pr. by i Sønderborg Kommune)](https://projectzero.dk/skift-til-groen-varme-2/))
-- **Nordals:** SONFOR forsyner fra Nordborg til Guderup. Projektet i Dyndved blev ikke gennemført, og i Oksbøl, Broballe, Mjels og Elstrup var tilslutningen for lav. (Kilde: [SONFOR: fjernvarme på Nordals (Nordborg til Guderup, Dyndved)](https://sonfor.dk/projekter/fjernvarme-paa-nordals/); [Sønderborg Forsyning 2023: næste skridt med potentielle fjernvarmeområder på Nordals (PDF)](https://sonfor.dk/wp-content/uploads/2023/08/090223-soenderborg-forsyning-tager-naeste-skridt-med-potentielle-fjernvarmeomrader.pdf))
+- Nybøl og Vester Sottrup:Fjernvarmen lægges ud i etaper, og de sidste etaper er planlagt til 2026. (Kilde: [Sønderborg Varme: fjernvarme til Nybøl og Vester Sottrup (etableringsplan)](https://www.sonderborg-varme.dk/overvejer-du-fjernvarme/vaerd-at-vide-om-fjernvarme/fjernvarme-til-nyboel-og-vester-sottrup/))
+- Avnbøl, Ullerup og Blans:Sønderborg Varme ventes at levere varme i Avnbøl og Ullerup i 2027 og i Blans i 2028. I Blans blev tilslutningskravet sænket fra 75 til 65 %, og 67 % er tilmeldt. (Kilde: [Dansk Fjernvarme 16/3 2026: Avnbøl, Ullerup og Blans melder klar til fjernvarmen](https://danskfjernvarme.dk/aktuelt/nyheder/2026/avnboel-ullerup-og-blans-melder-klar-til-fjernvarmen); [SønderborgNYT: grønt lys til fjernvarme i Blans](https://www.sonderborgnyt.dk/nu-er-der-groent-lys-til-fjernvarme-i-blans/))
+- Skodsbøl:Sønderborg Varme arbejder på et projektforslag, men det afhænger af lokal opbakning. (Kilde: [ProjectZero: skift til grønnere varme (varmekilde og forsyningsselskab pr. by i Sønderborg Kommune)](https://projectzero.dk/skift-til-groen-varme-2/))
+- Nordals:SONFOR forsyner fra Nordborg til Guderup. Projektet i Dyndved blev ikke gennemført, og i Oksbøl, Broballe, Mjels og Elstrup var tilslutningen for lav. (Kilde: [SONFOR: fjernvarme på Nordals (Nordborg til Guderup, Dyndved)](https://sonfor.dk/projekter/fjernvarme-paa-nordals/); [Sønderborg Forsyning 2023: næste skridt med potentielle fjernvarmeområder på Nordals (PDF)](https://sonfor.dk/wp-content/uploads/2023/08/090223-soenderborg-forsyning-tager-naeste-skridt-med-potentielle-fjernvarmeomrader.pdf))
 
-**Spørgsmål om din adresse:** Sønderborg Varme: 73 43 50 00 · post@sfjv.dk (Kilde: [ProjectZero: skift til grønnere varme (varmekilde og forsyningsselskab pr. by i Sønderborg Kommune)](https://projectzero.dk/skift-til-groen-varme-2/))
+**Spørgsmål om din adresse:** Sønderborg Varme: 73 43 50 00, post@sfjv.dk (Kilde: [ProjectZero: skift til grønnere varme (varmekilde og forsyningsselskab pr. by i Sønderborg Kommune)](https://projectzero.dk/skift-til-groen-varme-2/))
 
 ## Elkedel, varmepumpe og halm i Sønderborg og på Nordals
 
@@ -26,29 +26,21 @@ I Sønderborg Kommune har tre ud af fem huse fjernvarme, og Sønderborg Varme ud
 
 ## Fjernvarmepriser i og omkring Sønderborg
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Sønderborg Varme A/S | 6400 | 14.760 kr. | 580 kr. | +5.374 kr. |
 | SONFOR Varme A/S | 6400 | 23.694 kr. | 845 kr. | +14.308 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
-
 ## Fjernvarme eller varmepumpe i Sønderborg: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Sønderborg Varme A/S | 14.760 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: SONFOR Varme A/S | 23.694 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Sønderborg Varme hører til den billigste fjerdedel af landets værker, mens SONFOR Varme på Nordals er blandt de 10 % dyreste. Bor du i Sønderborg Varmes område eller i en af de nye byer mod vest, er fjernvarmen svær at slå. Bor du i en landsby uden fjernvarmeplaner, fx Oksbøl, Broballe eller Elstrup, er en luft til vand-varmepumpe med tilskud det oplagte valg.
+**Vores vurdering (egen læsning af tallene):** Sønderborg Varme hører til den billigste fjerdedel af landets værker, mens SONFOR Varme på Nordals er blandt de 10 % dyreste. Bor du i Sønderborg Varmes område eller i en af de nye byer mod vest, er fjernvarmen svær at slå. Bor du i en landsby uden fjernvarmeplaner, fx Oksbøl, Broballe eller Elstrup, er en luft til vand-varmepumpe med tilskud det oplagte valg.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -78,9 +70,7 @@ Uden for fjernvarmen? Se [varmepumpe i Sønderborg](https://energitjekket.dk/var
 - [SONFOR: fjernvarme på Nordals (Nordborg til Guderup, Dyndved)](https://sonfor.dk/projekter/fjernvarme-paa-nordals/)
 - [Sønderborg Forsyning 2023: næste skridt med potentielle fjernvarmeområder på Nordals (PDF)](https://sonfor.dk/wp-content/uploads/2023/08/090223-soenderborg-forsyning-tager-naeste-skridt-med-potentielle-fjernvarmeomrader.pdf)
 - [Dansk Fjernvarme 2026: Sønderborg Varme stræber efter at blive CO2-neutrale i 2029](https://danskfjernvarme.dk/aktuelt/nyheder/2026/soenderborg-varme-straeber-efter-at-blive-co2-neutrale-i-2029)
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/soenderborg/fjernvarme-eller-varmepumpe/#lead-form

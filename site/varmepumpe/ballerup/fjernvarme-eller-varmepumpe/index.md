@@ -2,27 +2,27 @@
 
 URL: https://energitjekket.dk/varmepumpe/ballerup/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-11-27 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 27. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 27. november 2026.
 
 21 % af de beboede parcel- og rækkehuse i Ballerup Kommune har fjernvarme, mens 63 % fyrer med naturgas. Vestforbrænding leverer fjernvarmen til store dele af kommunen og udbygger nettet i to etaper frem mod 2030. Her er taksterne i 2026 og sammenligningen med en varmepumpe.
 
 ## Fjernvarmepriser i og omkring Ballerup
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Vestforbrænding (Forsyningstilsynets post: I/S Vestforbrænding Glostrup) | 2600 | 15.482 kr. | 526 kr. | +6.096 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
-
 ## Status for fjernvarmen i Ballerup
 
-- **Takster (inkl. moms):** fast varmepris 329,20 kr./MWh for de første 799 MWh (baseret på en prognose for forbruget) og variabel varmepris 526,19 kr./MWh inkl. affaldsvarmeafgift. For et standardhus på 18,1 MWh giver det ca. 15.482 kr. om året. (Kilde: [Vestforbrænding: Priser og gebyrer – takstblad (læst 27/11 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer))
-- **Tilslutning:** stikledningsbidraget er 45.000 kr. for op til 50 meter fra skel (15.000 kr. i kampagneperioden), og hver ekstra meter koster 2.500 kr. Fra 1. januar 2027 er prisen 65.000 kr. (Kilde: [Vestforbrænding: Priser og gebyrer – takstblad (læst 27/11 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer); [Vestforbrænding: Se din fjernvarmepris – model A og B (læst 27/11 2026)](https://vestfor.dk/privat/fjernvarme/se-din-fjernvarmepris))
-- **Model A og B:** med abonnement (model A) ejer Vestforbrænding unitten; abonnementet er 3.500 kr./år for kunder, der er tilmeldt senest 30. november 2025, og 4.995 kr./år for senere kontrakter. Med model B køber du selv unitten, og startomkostningerne er ca. 50.000 kr. (Kilde: [Vestforbrænding: Priser og gebyrer – takstblad (læst 27/11 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer); [Vestforbrænding: Se din fjernvarmepris – model A og B (læst 27/11 2026)](https://vestfor.dk/privat/fjernvarme/se-din-fjernvarmepris))
-- **Udrulning:** etape 1 giver ca. 3.300 kunder tilbud om fjernvarme frem til 2028, etape 2 omfatter ca. 4.000 kunder. Gershøj og Egebjerg V er afsluttet, og Skovlunde udrulles 2026-2027. (Kilde: [Vestforbrænding: Ved Gershøj siger farvel til gas (24/2 2025)](https://vestfor.dk/bliv-klogere/nyheder/nyhedsoverblik/farvel-til-gas); [Ballerup Kommune: Fjernvarme – plan for udrulning i to etaper (læst 27/11 2026)](https://ballerup.dk/fjernvarme))
+- Takster (inkl. moms):Fast varmepris 329,20 kr./MWh for de første 799 MWh (baseret på en prognose for forbruget) og variabel varmepris 526,19 kr./MWh inkl. affaldsvarmeafgift. For et standardhus på 18,1 MWh giver det ca. 15.482 kr. om året. (Kilde: [Vestforbrænding: Priser og gebyrer – takstblad (læst 27/11 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer))
+- Tilslutning:Stikledningsbidraget er 45.000 kr. for op til 50 meter fra skel (15.000 kr. i kampagneperioden), og hver ekstra meter koster 2.500 kr. Fra 1. januar 2027 er prisen 65.000 kr. (Kilde: [Vestforbrænding: Priser og gebyrer – takstblad (læst 27/11 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer); [Vestforbrænding: Se din fjernvarmepris – model A og B (læst 27/11 2026)](https://vestfor.dk/privat/fjernvarme/se-din-fjernvarmepris))
+- Model A og B:Med abonnement (model A) ejer Vestforbrænding unitten; abonnementet er 3.500 kr./år for kunder, der er tilmeldt senest 30. november 2025, og 4.995 kr./år for senere kontrakter. Med model B køber du selv unitten, og startomkostningerne er ca. 50.000 kr. (Kilde: [Vestforbrænding: Priser og gebyrer – takstblad (læst 27/11 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer); [Vestforbrænding: Se din fjernvarmepris – model A og B (læst 27/11 2026)](https://vestfor.dk/privat/fjernvarme/se-din-fjernvarmepris))
+- Udrulning:Etape 1 giver ca. 3.300 kunder tilbud om fjernvarme frem til 2028, etape 2 omfatter ca. 4.000 kunder. Gershøj og Egebjerg V er afsluttet, og Skovlunde udrulles 2026-2027. (Kilde: [Vestforbrænding: Ved Gershøj siger farvel til gas (24/2 2025)](https://vestfor.dk/bliv-klogere/nyheder/nyhedsoverblik/farvel-til-gas); [Ballerup Kommune: Fjernvarme – plan for udrulning i to etaper (læst 27/11 2026)](https://ballerup.dk/fjernvarme))
 
 **Spørgsmål om din adresse:** Vestforbrænding, fjernvarme: 70 25 70 60 (Kilde: [Ballerup Kommune: Fjernvarme – plan for udrulning i to etaper (læst 27/11 2026)](https://ballerup.dk/fjernvarme))
 
@@ -38,16 +38,9 @@ I Ballerup Kommune har 21,2 % af de beboede parcel- og rækkehuse fjernvarme mod
 
 ## Fjernvarme eller varmepumpe i Ballerup: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme: Vestforbrænding (Forsyningstilsynets post: I/S Vestforbrænding Glostrup) | 15.482 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Vestforbrændings takst giver 15.482 kr. for standardhuset (130 m², 18,1 MWh) i Forsyningstilsynets statistik for januar 2026 – 1.471 kr. under landsgennemsnittet på 16.953 kr. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Har du naturgas og bor i et område, der er med i udrulningen, bør du regne på fjernvarme, før du vælger en individuel løsning.
+**Vores vurdering (egen læsning af tallene):** Vestforbrændings takst giver 15.482 kr. for standardhuset (130 m², 18,1 MWh) i Forsyningstilsynets statistik for januar 2026 – 1.471 kr. under landsgennemsnittet på 16.953 kr. Har du allerede fjernvarme, er en varmepumpe sjældent økonomisk oplagt. Har du naturgas og bor i et område, der er med i udrulningen, bør du regne på fjernvarme, før du vælger en individuel løsning.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -69,9 +62,9 @@ Uden for fjernvarmen? Se [varmepumpe i Ballerup](https://energitjekket.dk/varmep
 
 ## Kilder på siden
 
+- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-- [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
 - [Vestforbrænding: Priser og gebyrer – takstblad (læst 27/11 2026)](https://vestfor.dk/privat/har-fjernvarme/priser-og-gebyrer)
 - [Vestforbrænding: Se din fjernvarmepris – model A og B (læst 27/11 2026)](https://vestfor.dk/privat/fjernvarme/se-din-fjernvarmepris)
 - [Vestforbrænding: Ved Gershøj siger farvel til gas (24/2 2025)](https://vestfor.dk/bliv-klogere/nyheder/nyhedsoverblik/farvel-til-gas)
@@ -80,5 +73,3 @@ Uden for fjernvarmen? Se [varmepumpe i Ballerup](https://energitjekket.dk/varmep
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Vestforbrænding: Fjernvarme i Ballerup – plan for udbygning (læst 27/11 2026)](https://vestfor.dk/privat/fjernvarme/fjernvarme-ballerup-kommune)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/ballerup/fjernvarme-eller-varmepumpe/#lead-form

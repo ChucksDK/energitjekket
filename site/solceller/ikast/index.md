@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/ikast/ · Opdateret: 2026-12-07 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 7. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 7. december 2026.
 
 Solceller i Ikast: kommunens side om at bygge eller lave om nævner ikke solceller særskilt, men bygningsreglementet og lokalplanen gælder, og byggesager er gebyrfrie i Ikast-Brande Kommune. Kommunen sigter mod en afgørelse på 20 arbejdsdage. Her er reglerne og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Ikast: kommunens side om at bygge eller lave om nævner ikke solcell
 
 Ikast har 16.999 indbyggere ifølge Danmarks Statistik, og Brande 7.289. Ikast-Brande Kommune har 15.260 beboede parcel- og rækkehuse, hvor 80 % er parcelhuse. 26 % er opført før 1960, 36 % i 1960-79 og 18 % i 2000 eller senere, og 72 % er ejerboliger. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Ikast-Brande Kommune** (indbyggere 1. januar 2026): Ikast 16.999 · Brande 7.289 · Bording 2.455 · Engesvang 2.205 · Nørre Snede 1.928 · Ejstrupholm 1.732 · Isenvad 683 · Tulstrup 608. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Ikast-Brande Kommune** (indbyggere 1. januar 2026): Ikast 16.999, Brande 7.289, Bording 2.455, Engesvang 2.205, Nørre Snede 1.928, Ejstrupholm 1.732, Isenvad 683, Tulstrup 608. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Ikast, og skal solceller på foreningens tag? Se også [ejendomsadministration i Ikast-Brande](https://administratortjekket.dk/ejendomsadministration/ikast-brande/) på Administratortjekket.
 
@@ -23,7 +23,7 @@ Bor du i en ejer- eller andelsboligforening i Ikast, og skal solceller på foren
 
 **Hvem kan svare på spørgsmål om din adresse i Ikast?**
 
-- Ikast-Brande Kommune, Teknik og Miljø (Plan og Udvikling): 99 60 33 50 · teknikogmiljoomraade@ikast-brande.dk (Kilde: [Ikast-Brande Kommune: Skal du bygge eller lave om – gebyr og servicemål (læst 7/12 2026)](https://ikast-brande.dk/borger/teknik-og-miljoe/bolig-og-byggeri/skal-du-bygge-nyt-eller-lave-om))
+- Ikast-Brande Kommune, Teknik og Miljø (Plan og Udvikling): 99 60 33 50, teknikogmiljoomraade@ikast-brande.dk (Kilde: [Ikast-Brande Kommune: Skal du bygge eller lave om – gebyr og servicemål (læst 7/12 2026)](https://ikast-brande.dk/borger/teknik-og-miljoe/bolig-og-byggeri/skal-du-bygge-nyt-eller-lave-om))
 
 Faktatjekket 7. december 2026. Regler og puljer kan ændre sig, så tjek altid Ikast-Brande Kommunes egne sider, før du skriver under.
 
@@ -103,5 +103,3 @@ Nej. Kommunen skriver, at byggesager er gebyrfrie, og det gælder alle afgørels
 - [PVGIS 5.3-beregning for Ikast (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1388&lon=9.1577&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ikast/#lead-form

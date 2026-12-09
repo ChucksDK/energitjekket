@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/ · Opdateret: 2026-12-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. december 2026.
 
-Nyborg Kommune skriver, at mindre solcelleanlæg i nogle tilfælde kan opsættes uden tilladelse, men at andre kræver byggetilladelse, landzonetilladelse eller dispensation fra lokalplan. Timeprisen for byggesager er 747 kr. i 2026. Her er reglerne, gebyret og hvem du kontakter.
+Timeprisen for byggesager er 747 kr. i 2026. Her er reglerne, gebyret og hvem du kontakter.
+
+Kræver solceller tilladelse i Nyborg Kommune?
+
+Nyborg Kommune skriver, at mindre solcelleanlæg i nogle tilfælde kan opsættes uden tilladelse, men at andre kræver byggetilladelse, landzonetilladelse eller dispensation fra lokalplan.
+
+Læs reglerne
 
 ## Hvornår skal du søge?
 
@@ -26,10 +32,6 @@ Kommunen opkræver en timepris for sagsbehandlingen, som er sat til 747 kr. i 20
 
 Du søger byggetilladelse via Byg og Miljø og kan sende spørgsmål og ansøgninger om solceller til byggesag@nyborg.dk. Byggesag har telefontid mandag-torsdag kl. 12.30-14.30 på 63 33 70 65, og kommunen anbefaler at booke et forhåndsdialogmøde, hvis du har brug for hjælp før ansøgningen. (Kilde: [Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/); [Nyborg Kommune: Vil du opsætte solceller på din grund eller tag? (senest opdateret 25/2 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/vil-du-opsaette-solceller-paa-din-grund-eller-tag/))
 
-4.507 af de beboede parcel- og rækkehuse i Nyborg Kommune (39 %) er opført før 1960. Kommunen peger på lokalplan, tinglyste forhold og bevaringsværdi, og bor du i et historisk område som Nyborg bykerne, kan facade- og tagændringer kræve tilladelse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Nyborg Kommune: Vil du opsætte solceller på din grund eller tag? (senest opdateret 25/2 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/vil-du-opsaette-solceller-paa-din-grund-eller-tag/); [Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/))
-
-Faktatjekket 6. december 2026 på Nyborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Nyborg
 
 ### Må jeg sætte solceller på taget i Nyborg uden at søge?
@@ -40,7 +42,11 @@ I nogle tilfælde, skriver kommunen. Andre anlæg kræver byggetilladelse, landz
 
 Kommunen oplyser timeprisen 747 kr. i 2026, og gebyret beregnes efter den tid, sagen tager. Der er ikke anført en fast pris for et enfamiliehus. (Kilde: [Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/))
 
-Se også [solceller i Nyborg](https://energitjekket.dk/solceller/nyborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+4.507 af de beboede parcel- og rækkehuse i Nyborg Kommune (39 %) er opført før 1960. Kommunen peger på lokalplan, tinglyste forhold og bevaringsværdi, og bor du i et historisk område som Nyborg bykerne, kan facade- og tagændringer kræve tilladelse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Nyborg Kommune: Vil du opsætte solceller på din grund eller tag? (senest opdateret 25/2 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/energi-og-miljoe/vil-du-opsaette-solceller-paa-din-grund-eller-tag/); [Nyborg Kommune: Byggetilladelse – gebyr og sagsbehandlingstider (senest opdateret 19/6 2026, læst 6/12 2026)](https://www.nyborg.dk/da/borger-og-selvbetjening/bolig-og-byggeri/vil-du-bygge/byggetilladelse/))
+
+Faktatjekket 6. december 2026 på Nyborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Nyborg](https://energitjekket.dk/solceller/nyborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -49,5 +55,3 @@ Se også [solceller i Nyborg](https://energitjekket.dk/solceller/nyborg/), [pris
 - [Nyborg Kommune: Kommuneplan 2025 – rammebestemmelser for solceller og solfangere (læst 6/12 2026)](https://kommuneplan2025.nyborg.dk/rammer/generelle-rammer/solceller-og-solfangere/)
 - [Nyborg Kommune: Kommuneplan 2025 – rammebestemmelser for boligområder (læst 6/12 2026)](https://kommuneplan2025.nyborg.dk/rammer/generelle-rammer/boligomraader/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/nyborg/regler-og-byggetilladelse/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/middelfart/ · Opdateret: 2026-11-19 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 19. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 19. november 2026.
 
 Varmepumpe i Middelfart: lidt over halvdelen af husene i Middelfart Kommune har fjernvarme, mens knap hvert femte stadig har naturgas. I Båring-Asperup er et planlagt fjernvarmeområde netop aflyst, så husene dér skal have individuel varme. Her er tallene, planerne og priserne.
 
@@ -15,7 +15,7 @@ Varmepumpe i Middelfart: lidt over halvdelen af husene i Middelfart Kommune har 
 
 **Hvem kan svare på spørgsmål om din adresse i Middelfart?**
 
-- Middelfart Fjernvarme: 64 41 03 42 · post@middelfartfjernvarme.dk (Kilde: [Middelfart Fjernvarme: pris for tilslutning 2026 (læst 19/11 2026)](https://middelfartfjernvarme.dk/priser/pris-for-tilslutning))
+- Middelfart Fjernvarme: 64 41 03 42, post@middelfartfjernvarme.dk (Kilde: [Middelfart Fjernvarme: pris for tilslutning 2026 (læst 19/11 2026)](https://middelfartfjernvarme.dk/priser/pris-for-tilslutning))
 
 Faktatjekket 19. november 2026. Regler og puljer kan ændre sig, så tjek altid Middelfart Kommunes egne sider, før du skriver under.
 
@@ -89,5 +89,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/middelfart/#lead-form

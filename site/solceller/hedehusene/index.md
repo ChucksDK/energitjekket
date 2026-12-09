@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/hedehusene/ · Opdateret: 2026-12-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. december 2026.
 
 Solceller i Hedehusene: Høje-Taastrup Kommune kræver som udgangspunkt ikke byggetilladelse til solceller på taget af et enfamilie- eller rækkehus, men lokalplanerne kan stille krav. I Nærheden skal solceller integreres i tagfladen. Her er reglerne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Hedehusene: Høje-Taastrup Kommune kræver som udgangspunkt ikke byg
 
 **Hvem kan svare på spørgsmål om din adresse i Hedehusene?**
 
-- Høje-Taastrup Kommune, Plan og byg: 43 59 12 02 · bmc@htk.dk (Kilde: [Høje-Taastrup Kommune: Byggetilladelse – sagsbehandlingstider og Byg og Miljø (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/byggetilladelse))
+- Høje-Taastrup Kommune, Plan og byg: 43 59 12 02, bmc@htk.dk (Kilde: [Høje-Taastrup Kommune: Byggetilladelse – sagsbehandlingstider og Byg og Miljø (læst 6/12 2026)](https://www.htk.dk/borger/bolig-byggeri-og-veje/byggeri/byggetilladelse))
 
 Faktatjekket 6. december 2026. Regler og puljer kan ændre sig, så tjek altid Høje-Taastrup Kommunes egne sider, før du skriver under.
 
@@ -23,7 +23,7 @@ Faktatjekket 6. december 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 Hedehusene-byområdet har 17.953 indbyggere ifølge Danmarks Statistik, og Taastrup-byområdet 38.328. Høje-Taastrup Kommune har 11.920 beboede parcel- og rækkehuse, hvoraf 48 % er opført 1960-79 og 15 % i 2000 eller senere. 50 % er række-, kæde- eller dobbelthuse, og 76 % er ejerboliger. Boligtallene gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Høje-Taastrup Kommune** (indbyggere 1. januar 2026): Hedehusene 17.953 · Taastrup 38.328 · Sengeløse 1.488 · Reerslev 721 · Vridsløsemagle 287. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Høje-Taastrup Kommune** (indbyggere 1. januar 2026): Hedehusene 17.953, Taastrup 38.328, Sengeløse 1.488, Reerslev 721, Vridsløsemagle 287. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Hedehusene, og skal solceller på foreningens tag? Se også [ejendomsadministration i Høje-Taastrup](https://administratortjekket.dk/ejendomsadministration/hoeje-taastrup/) på Administratortjekket.
 
@@ -105,5 +105,3 @@ I mange af kommunens lokalplaner må tagmaterialer ikke være blanke eller refle
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
 - [Høje-Taastrup Kommune: Takster – byggesagsgebyr (læst 6/12 2026)](https://www.htk.dk/om-kommunen/info-om-kommunen/takster)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hedehusene/#lead-form

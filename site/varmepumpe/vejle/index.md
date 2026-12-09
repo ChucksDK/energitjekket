@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/vejle/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 Varmepumpe eller fjernvarme i Vejle? Vejle Kommune er midt i en udrulning af fjernvarme, og det afgør både, om en luft til vand-varmepumpe er det rigtige valg, og om du kan få tilskud.
 
@@ -15,7 +15,7 @@ Varmepumpe eller fjernvarme i Vejle? Vejle Kommune er midt i en udrulning af fje
 
 **Hvem kan svare på spørgsmål om din adresse i Vejle?**
 
-- Vejle Kommune, Team Varme: 51 68 60 95 · jordogvarme@vejle.dk (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/))
+- Vejle Kommune, Team Varme: 51 68 60 95, jordogvarme@vejle.dk (Kilde: [Vejle Kommune: kan jeg få fjernvarme i min bolig? (opdateret 16/3 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/varme/fjernvarme/kan-jeg-faa-fjernvarme-i-min-bolig/))
 
 Faktatjekket 18. november 2026. Regler og puljer kan ændre sig, så tjek altid Vejle Kommunes egne sider, før du skriver under.
 
@@ -91,5 +91,3 @@ Vi har ikke fundet kilder med en særlig Vejle-pris. Energisparer.dk angiver ca.
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
 - [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/vejle/#lead-form

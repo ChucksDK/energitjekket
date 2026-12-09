@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/tilbud/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Udfyld formularen, så sender vi din forespørgsel til én udvalgt installatør, der dækker dit område. Søger du tilskud, må du gerne få tilbud nu, men du må ikke skrive under, før du har tilsagn.
 
@@ -26,6 +26,8 @@ Se alle priser og driftsudgifter i [prisguiden](https://energitjekket.dk/varmepu
 
 ## Tjekliste: det skal et godt tilbud indeholde
 
+Sæt flueben, når du har tjekket punktet i dit tilbud. Intet bliver gemt.
+
 - Model og energimærke (A++/A+++), som Varmepumpepuljen stiller krav til
 - Dimensionering ud fra husets varmebehov og varmesystem
 - Samlet pris med arbejdsløn for sig (håndværkerfradrag kan kun bruges, hvis du ikke får tilskud)
@@ -35,7 +37,13 @@ Se alle priser og driftsudgifter i [prisguiden](https://energitjekket.dk/varmepu
 
 Skriv ikke under, før du har tilsagn om tilskud, hvis du søger Varmepumpepuljen. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [Energistyrelsen: Varmepumpepuljen åbner igen (2. juli 2026)](https://ens.dk/presse/varmepumpepuljen-aabner-igen-200-mio-kr-skal-hjaelpe-flere-vaek-fra-olie-og-gas); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
 
-Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+## Sådan virker det
+
+1. **Fortæl kort om dit hus**Udfyld formularen. Det tager omkring et minut, og det er gratis og uforpligtende.
+2. **Vi formidler din forespørgsel**Vi vælger én installatør, der dækker dit område, og sender din forespørgsel dertil. Du får en e-mail med firmaets navn og CVR-nummer, så snart det er sket.
+3. **Få et tilbud og vælg selv**Installatøren kontakter dig og giver et uforpligtende tilbud på en luft til vand-varmepumpe. Du bestemmer selv, om du vil sige ja.
+
+**Vigtigt:** Energitjekket er en formidlingstjeneste og ikke en installatør. Vi kender markedet for solceller og varmepumper, og vi arbejder kun sammen med installatører, der lever op til en række krav og har positiv feedback fra tidligere kunder.
 
 ## Ofte stillede spørgsmål
 
@@ -54,6 +62,8 @@ Ja. Du bestemmer selv, om du vil sige ja. Vi er en formidlingstjeneste og ikke s
 ### Hvad skal et tilbud på varmepumpe indeholde?
 
 Model og energimærke, dimensionering, samlet pris med arbejdsløn for sig, placering af udedelen, hvad der sker med det gamle fyr, og hvem der søger tilskud. (Kilde: [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge); [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
+
+Faktatjekket 25. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 

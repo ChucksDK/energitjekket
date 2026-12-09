@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
-Kolding Kommune lader som regel parcel-, række- og sommerhusejere sætte solceller op på taget uden tilladelse, men der er seks situationer, hvor du skal henvende dig først. Kommunen giver desuden gratis adgang til et uvildigt solcelletjek frem til september 2027.
+Kommunen giver desuden gratis adgang til et uvildigt solcelletjek frem til september 2027.
+
+Kræver solceller tilladelse i Kolding Kommune?
+
+Kolding Kommune lader som regel parcel-, række- og sommerhusejere sætte solceller op på taget uden tilladelse, men der er seks situationer, hvor du skal henvende dig først.
+
+Læs reglerne
 
 ## Hvornår skal du kontakte Kolding Kommune?
 
@@ -29,10 +35,6 @@ Bor du i landzone, fx uden for Christiansfeld, Vamdrup eller Lunderskov, gælder
 - **Kræver det ikke tilladelse:** Send anlæggets areal og ydelse til byggesag@kolding.dk, når det er sat op, så det kan komme i BBR. (Kilde: [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere))
 - **Taget:** Kommunen gør opmærksom på, at ikke alle tagkonstruktioner kan bære anlæggene, og anbefaler en vurdering af en bygningssagkyndig. Anlægget må heller ikke give generende reflekser. (Kilde: [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere))
 
-Godt hvert fjerde hus i kommunen (29 %) er fra før 1960. Står dit hus i en gammel bydel, så spørg om bevaringsværdi, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
-
-Faktatjekket 23. oktober 2026 på Kolding Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Kolding
 
 ### Skal jeg søge byggetilladelse til solceller på mit hus i Kolding?
@@ -47,12 +49,14 @@ Byggesag på 79 79 60 40 eller byggesag@kolding.dk, Nytorv 11, 6000 Kolding. (Ki
 
 Ikke for driftsbygninger. Kommunen skriver, at anlæg på fx driftsbygninger altid kræver byggetilladelse og miljøscreening, og i landzone også landzonetilladelse. (Kilde: [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere))
 
-Se også [solceller i Kolding](https://energitjekket.dk/solceller/kolding/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+Godt hvert fjerde hus i kommunen (29 %) er fra før 1960. Står dit hus i en gammel bydel, så spørg om bevaringsværdi, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+
+Faktatjekket 23. oktober 2026 på Kolding Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Kolding](https://energitjekket.dk/solceller/kolding/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Kolding Kommune: solcelleanlæg og solfangere](https://www.kolding.dk/erhverv/byggeri-og-ejendom/solcelleanlaeg-og-solfangere)
 - [Bygningsreglementet BR18 § 179 (gengivet på Jurabibliotek.dk)](https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/#lead-form

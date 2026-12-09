@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/assens/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
 Solceller i Assens: følger panelerne tagets hældning, kræver det ikke byggetilladelse fra Assens Kommune. På flade tage, på terræn og på erhvervs- og etagebygninger skal du søge. Lokalplaner og beskyttelseslinjer kan stadig kræve dispensation. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -23,7 +23,7 @@ Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Assens Kommune har 16.767 beboede parcel- og rækkehuse, og 70 % bebos af ejeren. 44 % er bygget før 1960 mod 34 % på landsplan. Kommunen har ingen stor by: Assens har 5.817 indbyggere, Glamsbjerg 3.308, Vissenbjerg 3.265 og Aarup 3.254. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Assens Kommune** (indbyggere 1. januar 2026): Assens 5.817 · Glamsbjerg 3.308 · Vissenbjerg 3.265 · Aarup 3.254 · Haarby 2.532 · Tommerup Stationsby 2.518 · Tommerup 1.573 · Brylle 1.293. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Assens Kommune** (indbyggere 1. januar 2026): Assens 5.817, Glamsbjerg 3.308, Vissenbjerg 3.265, Aarup 3.254, Haarby 2.532, Tommerup Stationsby 2.518, Tommerup 1.573, Brylle 1.293. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Hvad giver solceller i Assens?
 
@@ -95,5 +95,3 @@ Kun med byggetilladelse – et anlæg på terræn kræver det altid. Ligger grun
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/assens/#lead-form

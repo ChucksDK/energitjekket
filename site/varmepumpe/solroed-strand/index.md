@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/solroed-strand/ · Opdateret: 2026-12-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. december 2026.
 
 Varmepumpe i Solrød Strand: 44 % af parcel- og rækkehusene i Solrød Kommune har fjernvarme, og 37 % fyrer med naturgas. Solrød Fjernvarme har sat udbygningen i nye delområder i bero i 2026. Her er status og hvad det betyder for dit valg.
 
@@ -15,7 +15,7 @@ Varmepumpe i Solrød Strand: 44 % af parcel- og rækkehusene i Solrød Kommune h
 
 **Hvem kan svare på spørgsmål om din adresse i Solrød Strand?**
 
-- Solrød Fjernvarme: 56 14 28 14 · post@sfv-amba.dk (Kilde: [Solrød Fjernvarme (Solrød Forsyning): fjernvarme i Solrød (læst 5/12 2026)](https://solrodforsyning.dk/fjernvarme))
+- Solrød Fjernvarme: 56 14 28 14, post@sfv-amba.dk (Kilde: [Solrød Fjernvarme (Solrød Forsyning): fjernvarme i Solrød (læst 5/12 2026)](https://solrodforsyning.dk/fjernvarme))
 
 Faktatjekket 5. december 2026. Regler og puljer kan ændre sig, så tjek altid Solrød Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Nej. 44,0 % med fjernvarme, 36,5 % med naturgas og 10,8 % med varmepumpe er tal 
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/solroed-strand/#lead-form

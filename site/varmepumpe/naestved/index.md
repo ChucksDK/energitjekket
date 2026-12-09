@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/naestved/ · Opdateret: 2026-10-27 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 27. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 27. oktober 2026.
 
 Luft til vand-varmepumpe i Næstved: kun knap hvert tredje hus i kommunen har fjernvarme, og flere fjernvarmeprojekter i Næstved by er droppet, fordi for få tilmeldte sig. Mange gasfyr skal derfor skiftes på anden måde. Her er status, priserne og tilskudsreglerne.
 
@@ -50,7 +50,7 @@ Bor du i Tappernøje, Herlufmagle, Holme-Olstrup eller en af landsbyerne, så sl
 
 **Hvem kan svare på spørgsmål om din adresse i Næstved?**
 
-- Næstved Fjernvarme: 55 72 56 65 · info@naestvedfjernvarme.dk (Kilde: [Næstved Fjernvarme 21/10 2026: tilslutningsprocent for område 50, Holsted Nord](https://naestvedfjernvarme.dk/nyheder/tilslutningsprocent-for-omraade-50-holsted-nord-21-10-2026))
+- Næstved Fjernvarme: 55 72 56 65, info@naestvedfjernvarme.dk (Kilde: [Næstved Fjernvarme 21/10 2026: tilslutningsprocent for område 50, Holsted Nord](https://naestvedfjernvarme.dk/nyheder/tilslutningsprocent-for-omraade-50-holsted-nord-21-10-2026))
 
 Faktatjekket 27. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Næstved Kommunes egne sider, før du skriver under.
 
@@ -86,5 +86,3 @@ Danmarks Statistik registrerer 8.900 beboede parcel- og rækkehuse med naturgas,
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/naestved/#lead-form

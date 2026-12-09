@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/helsinge/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 Varmepumpe i Helsinge: kun hvert tredje hus i Gribskov Kommune har fjernvarme, og andelen med varmepumpe og med elvarme er den højeste af alle byerne på dette site. I gasområderne Helsinge Øst og Helsinge Vest planlægges fjernvarme, mens resten af kommunen uden for nettene er udlagt til individuel varme. Her er tallene, planerne og priserne.
 
@@ -34,7 +34,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (14.386 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Helsinge?**
 
-- Helsinge Fjernvarme: 48 79 52 25 · kontor@helsingefjernvarme.dk (Kilde: [Helsinge Fjernvarme: beretning 2025 (læst 18/11 2026)](https://www.helsingefjernvarme.dk/nyheder/beretning-2025))
+- Helsinge Fjernvarme: 48 79 52 25, kontor@helsingefjernvarme.dk (Kilde: [Helsinge Fjernvarme: beretning 2025 (læst 18/11 2026)](https://www.helsingefjernvarme.dk/nyheder/beretning-2025))
 
 Faktatjekket 18. november 2026. Regler og puljer kan ændre sig, så tjek altid Gribskov Kommunes egne sider, før du skriver under.
 
@@ -90,5 +90,3 @@ Helsinge, Gilleleje, Græsted, Vejby og Tisvilde har fjernvarme, og gasområdern
 - [SparEnergi: hvilken type varmepumpe skal du vælge?](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/hvilken-type-varmepumpe-skal-du-vaelge)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/helsinge/#lead-form

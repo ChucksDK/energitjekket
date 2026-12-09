@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/faaborg/regler-og-byggetilladelse/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
 
-Faaborg-Midtfyn Kommune kræver ikke byggetilladelse til solceller på den eksisterende tagkonstruktion af et parcelhus, dobbelthus, rækkehus eller sommerhus, når byggeretten er overholdt. Anlæg på terræn kræver altid tilladelse, og en lokalplan kan kræve dispensation. Her er reglerne og hvordan du søger.
+Anlæg på terræn kræver altid tilladelse, og en lokalplan kan kræve dispensation. Her er reglerne og hvordan du søger.
+
+Kræver solceller tilladelse i Faaborg-Midtfyn Kommune?
+
+Faaborg-Midtfyn Kommune kræver ikke byggetilladelse til solceller på den eksisterende tagkonstruktion af et parcelhus, dobbelthus, rækkehus eller sommerhus, når byggeretten er overholdt.
+
+Læs reglerne
 
 ## På taget af dit hus: ingen byggetilladelse
 
@@ -28,10 +34,6 @@ Lokalplaner og byplanvedtægter har ofte regler om tagets materiale, farve og re
 - En **fredet bygning** kræver tilladelse fra Kulturstyrelsen, og en bevaringsværdig bygning kræver en konkret vurdering hos BYG. (Kilde: [Faaborg-Midtfyn Kommune: el og varme (solenergianlæg, varmepumper, fjernvarmeselskaber)](https://www.fmk.dk/borger/natur-og-miljoe/energi-og-miljoe/el-og-varme/))
 - Inden for **strandbeskyttelseslinjen** kræver solceller altid tilladelse fra Kystdirektoratet. (Kilde: [Faaborg-Midtfyn Kommune: el og varme (solenergianlæg, varmepumper, fjernvarmeselskaber)](https://www.fmk.dk/borger/natur-og-miljoe/energi-og-miljoe/el-og-varme/))
 
-9.023 af kommunens beboede huse (42 %) er bygget før 1960. Ligger dit hus i en bevarende lokalplan eller byplanvedtægt, skal du søge dispensation, før du sætter solceller op. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Faaborg-Midtfyn Kommune: el og varme (solenergianlæg, varmepumper, fjernvarmeselskaber)](https://www.fmk.dk/borger/natur-og-miljoe/energi-og-miljoe/el-og-varme/))
-
-Faktatjekket 31. oktober 2026 på Faaborg-Midtfyn Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Faaborg
 
 ### Kræver solceller byggetilladelse i Faaborg-Midtfyn Kommune?
@@ -46,13 +48,15 @@ Ligger ejendommen inden for strandbeskyttelseslinjen, kræver det altid tilladel
 
 BYG i Faaborg-Midtfyn Kommune på byg@fmk.dk eller 72 53 21 04. (Kilde: [Faaborg-Midtfyn Kommune: tilladelse til erhvervsbyggeri (kontakt BYG)](https://www.fmk.dk/erhverv/byggeri-og-erhvervsgrunde/tilladelse-til-erhvervsbyggeri/))
 
-Se også [solceller i Faaborg](https://energitjekket.dk/solceller/faaborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+9.023 af kommunens beboede huse (42 %) er bygget før 1960. Ligger dit hus i en bevarende lokalplan eller byplanvedtægt, skal du søge dispensation, før du sætter solceller op. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Faaborg-Midtfyn Kommune: el og varme (solenergianlæg, varmepumper, fjernvarmeselskaber)](https://www.fmk.dk/borger/natur-og-miljoe/energi-og-miljoe/el-og-varme/))
+
+Faktatjekket 31. oktober 2026 på Faaborg-Midtfyn Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Faaborg](https://energitjekket.dk/solceller/faaborg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Faaborg-Midtfyn Kommune: el og varme (solenergianlæg, varmepumper, fjernvarmeselskaber)](https://www.fmk.dk/borger/natur-og-miljoe/energi-og-miljoe/el-og-varme/)
 - [Bygningsreglementet BR18 § 179 (gengivet på Jurabibliotek.dk)](https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179)
-- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Faaborg-Midtfyn Kommune: tilladelse til erhvervsbyggeri (kontakt BYG)](https://www.fmk.dk/erhverv/byggeri-og-erhvervsgrunde/tilladelse-til-erhvervsbyggeri/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/faaborg/regler-og-byggetilladelse/#lead-form
+- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)

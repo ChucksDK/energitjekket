@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/roskilde/regler-og-byggetilladelse/ · Opdateret: 2026-10-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. oktober 2026.
 
-Roskilde Kommune kræver som udgangspunkt ingen tilladelse til solceller på det eksisterende tag på et enfamiliehus. Det er bygningsreglementets højde- og afstandsregler, lokalplanen og bevaringshensyn, der sætter grænserne. Her er reglerne, kravene til anlæg på jorden i landzone og hvordan du søger.
+Det er bygningsreglementets højde- og afstandsregler, lokalplanen og bevaringshensyn, der sætter grænserne. Her er reglerne, kravene til anlæg på jorden i landzone og hvordan du søger.
+
+Kræver solceller tilladelse i Roskilde Kommune?
+
+Roskilde Kommune kræver som udgangspunkt ingen tilladelse til solceller på det eksisterende tag på et enfamiliehus.
+
+Læs reglerne
 
 ## På taget af et enfamiliehus
 
@@ -27,10 +33,6 @@ Anlæg på over 1 hektar kræver lokalplan, kommuneplantillæg og miljøvurderin
 
 Kræver anlægget tilladelse, søger du via Byg & Miljø. Skal du have dispensation fra en lokalplan, vedlægger du en dispensationsansøgning med begrundelse og ejers underskrift, og facadetegningerne skal vise eventuelle solcelleanlæg. (Kilde: [Roskilde Kommune: tjekliste til ansøgningsmateriale, enfamiliehuse og mindre rækkehuse (PDF)](https://www.roskilde.dk/media/u1hfiml4/tjekliste_vedr_ansoegningsmateriale_enfamiliehuse_og_mindre_raekkehuse_0.pdf))
 
-8.430 af de beboede huse i Roskilde Kommune (35 %) er bygget i 1960-1979. Uanset alder skal du tjekke lokalplan og tinglyste deklarationer, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Roskilde Kommune: jeg vil bygge nyt hus eller bygge til mit hus (afsnit om solceller/solfangere)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/byggeri/byg-og-miljo-jeg-vil-bygge-nyt-hus-eller-bygge-til-mit-hus/))
-
-Faktatjekket 29. oktober 2026 på Roskilde Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Roskilde
 
 ### Kræver solceller byggetilladelse i Roskilde Kommune?
@@ -45,7 +47,11 @@ En dispensationsansøgning med begrundelse og ejers underskrift, som sendes samm
 
 Byggesag i Roskilde Kommune på byggesag@roskilde.dk eller kommunens hovednummer 46 31 30 00. (Kilde: [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/))
 
-Se også [solceller i Roskilde](https://energitjekket.dk/solceller/roskilde/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+8.430 af de beboede huse i Roskilde Kommune (35 %) er bygget i 1960-1979. Uanset alder skal du tjekke lokalplan og tinglyste deklarationer, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Roskilde Kommune: jeg vil bygge nyt hus eller bygge til mit hus (afsnit om solceller/solfangere)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/byggeri/byg-og-miljo-jeg-vil-bygge-nyt-hus-eller-bygge-til-mit-hus/))
+
+Faktatjekket 29. oktober 2026 på Roskilde Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Roskilde](https://energitjekket.dk/solceller/roskilde/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -54,7 +60,5 @@ Se også [solceller i Roskilde](https://energitjekket.dk/solceller/roskilde/), [
 - [Roskilde Kommune: Landzonestrategi, endeligt vedtaget december 2021 (PDF)](https://www.roskilde.dk/media/c2wmj23c/landzonestrategi-endelig-vedtagelse-dec-2021.pdf)
 - [Roskilde Kommune: etablering af større vedvarende energianlæg (opdateret 26/5 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/erhverv/erhvervsaffald-energi-og-miljo/etablering-af-storre-vedvarende-energianlaeg-solenergi-ogeller-vindmoller-over-25-meter/)
 - [Roskilde Kommune: tjekliste til ansøgningsmateriale, enfamiliehuse og mindre rækkehuse (PDF)](https://www.roskilde.dk/media/u1hfiml4/tjekliste_vedr_ansoegningsmateriale_enfamiliehuse_og_mindre_raekkehuse_0.pdf)
-- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/roskilde/regler-og-byggetilladelse/#lead-form
+- [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)

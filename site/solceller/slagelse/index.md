@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/slagelse/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
 Solceller i Slagelse: ligger huset uden for en lokalplan, og overholder anlægget byggeretten i bygningsreglementet, skal du ikke søge. Stiller lokalplanen krav til taget, eller ligger huset i en bevarende lokalplan i Slagelse, Korsør eller Skælskør, skal du søge dispensation. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -55,7 +55,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Slagelse?**
 
-- Slagelse Kommune, Byggeri: 58 57 37 37 · teknik@slagelse.dk (Kilde: [Slagelse Kommune: få hjælp af en byggesagsbehandler](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/))
+- Slagelse Kommune, Byggeri: 58 57 37 37, teknik@slagelse.dk (Kilde: [Slagelse Kommune: få hjælp af en byggesagsbehandler](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/))
 
 Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid Slagelse Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 39 % af de 23.356 beboede parcel- og rækkehuse i Slagelse Kommune er bygget før 1960, den femogtyvendestørste andel af de treogfirs byer. I de bevarende lokalplaner i Slagelse, Korsør og Skælskør vurderer kommunen hver solcellesag konkret. Siden gælder også Korsør, Skælskør, Forlev, Svenstrup og Dalmose. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Slagelse Kommune: administrationsgrundlag for solfangere og solcelleanlæg (rev. 19/9 2022, PDF)](https://www.slagelse.dk/media/a2mmalxi/solfanger-og-solcelleanlaeg-administrationsgrundlag-webtil.pdf))
 
-**Største byer i Slagelse Kommune** (indbyggere 1. januar 2026): Slagelse 36.140 · Korsør 14.290 · Skælskør 6.334 · Forlev 2.555 · Svenstrup 1.811 · Sørbymagle 1.112 · Slots Bjergby 1.026 · Dalmose 983. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Slagelse Kommune** (indbyggere 1. januar 2026): Slagelse 36.140, Korsør 14.290, Skælskør 6.334, Forlev 2.555, Svenstrup 1.811, Sørbymagle 1.112, Slots Bjergby 1.026, Dalmose 983. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Slagelse, og skal solceller på foreningens tag? Se også [ejendomsadministration i Slagelse](https://administratortjekket.dk/ejendomsadministration/slagelse/) på Administratortjekket.
 
@@ -100,5 +100,3 @@ Det afhænger af bygningens SAVE-værdi og den bevarende lokalplan. Ved SAVE 1-2
 - [Slagelse Kommune: få hjælp af en byggesagsbehandler](https://www.slagelse.dk/da/service-og-selvbetjening/erhverv/erhvervsarealer-boligarealer-og-byggeri/faa-hjaelp-af-en-byggesagsbehandler/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/slagelse/#lead-form

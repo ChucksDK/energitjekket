@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/herlev/ · Opdateret: 2026-11-30 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 30. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 30. november 2026.
 
 Varmepumpe i Herlev: 52,5 % af parcel- og rækkehusene i Herlev Kommune fyrer med naturgas, mens 31 % har fjernvarme og 11 % varmepumpe. Vestforbrænding udbygger fjernvarmen i flere kvarterer frem mod 2030. Her er status, priser og hvad det betyder for dit valg.
 
@@ -46,7 +46,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (7.104 i a
 
 **Hvem kan svare på spørgsmål om din adresse i Herlev?**
 
-- Vestforbrænding: 44 85 70 00 · vestfor@vestfor.dk (Kilde: [Vestforbrænding: Fjernvarmedeklaration 2025 – fjernvarme til eget net (rev. 18/6 2026, PDF, læst 30/11 2026)](https://cms.vestfor.dk/media/zuvl5jy2/vestforbraending-fjernvarmedeklaration-eget-net-2025.pdf))
+- Vestforbrænding: 44 85 70 00, vestfor@vestfor.dk (Kilde: [Vestforbrænding: Fjernvarmedeklaration 2025 – fjernvarme til eget net (rev. 18/6 2026, PDF, læst 30/11 2026)](https://cms.vestfor.dk/media/zuvl5jy2/vestforbraending-fjernvarmedeklaration-eget-net-2025.pdf))
 
 Faktatjekket 30. november 2026. Regler og puljer kan ændre sig, så tjek altid Herlev Kommunes egne sider, før du skriver under.
 
@@ -80,5 +80,3 @@ Det kommer an på, hvornår dit kvarter er med i udbygningen. Står dit område 
 - [Vestforbrænding: Fjernvarmedeklaration 2025 – fjernvarme til eget net (rev. 18/6 2026, PDF, læst 30/11 2026)](https://cms.vestfor.dk/media/zuvl5jy2/vestforbraending-fjernvarmedeklaration-eget-net-2025.pdf)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/herlev/#lead-form

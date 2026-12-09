@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/ikast/ · Opdateret: 2026-12-07 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 7. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 7. december 2026.
 
 Varmepumpe i Ikast: 66 % af parcel- og rækkehusene i Ikast-Brande Kommune har fjernvarme, og 13 % har varmepumpe. Energi Ikast Varme forsyner Ikast med varme, der hovedsagelig kommer fra Herningværket. Her er status, og hvad det betyder for dit valg.
 
@@ -22,7 +22,7 @@ Sammenlign med [de andre værker omkring Ikast](https://energitjekket.dk/varmepu
 
 **Hvem kan svare på spørgsmål om din adresse i Ikast?**
 
-- Energi Ikast: 96 60 00 33 · info@energi-ikast.dk (Kilde: [Energi Ikast: Fjernvarme – forsyningsområde og priser (læst 7/12 2026)](https://energi-ikast.dk/fjernvarme/))
+- Energi Ikast: 96 60 00 33, info@energi-ikast.dk (Kilde: [Energi Ikast: Fjernvarme – forsyningsområde og priser (læst 7/12 2026)](https://energi-ikast.dk/fjernvarme/))
 
 Faktatjekket 7. december 2026. Regler og puljer kan ændre sig, så tjek altid Ikast-Brande Kommunes egne sider, før du skriver under.
 
@@ -83,5 +83,3 @@ Takstbladet for 2026 har et tilslutningsbidrag til et parcelhus på 18.125 kr. i
 - [Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2026 (PDF, læst 7/12 2026)](https://energi-ikast.dk/wp-content/uploads/2026/01/Takstblad.-Varmeforbrug-1.-januar-2026-Ikast-Bording.pdf)
 - [Energi Ikast Varme: Takstblad fjernvarme, forbrugsafgifter Ikast/Bording, 1. januar 2027 (PDF, læst 7/12 2026)](https://energi-ikast.dk/wp-content/uploads/2026/10/Takstblad.-Varmeforbrug-1.-januar-2027-Ikast-Bording.pdf)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/ikast/#lead-form

@@ -1,0 +1,46 @@
+Sider: 353 | interne links tjekket: 317528 (521 unikke URL) | brudte: 0
+JSON-LD blokke OK: 353 | fejl: 0 []
+Schema-typer: {'Organization': 353, 'WebPage': 351, 'WebSite': 353, 'BreadcrumbList': 352, 'Dataset': 1, 'FAQPage': 347, 'WebApplication': 1, 'CollectionPage': 2, 'ItemList': 2, 'Service': 328}
+Eksterne kildelinks (unikke): 968
+On-page issues: [('/404.html', 'description 18 tegn'), ('/tak/', 'description 32 tegn')]
+Interlink-krav opfyldt (162 bysider, 166 lokale undersider, 16 guides, 2 hubs)
+og:image+twitter+dato på alle sider: ja | billedstørrelser: {(1200, 630)} | byer uden diagrammer: ingen
+Sider uden indgående links: ingen | min. indgående for undersider: 352
+Sitemap: 351 URL | mangler: ingen
+Lighed, GAMMEL metode (hele siden minus header/footer/form/links)
+  Bysider solceller: lighed gns 44%, maks 59% | ord 1160-1556
+  Undersider regler-og-byggetilladelse: lighed gns 31%, maks 55% | ord 438-994
+  Bysider varmepumpe: lighed gns 41%, maks 58% | ord 1022-1667
+  Undersider fjernvarme-eller-varmepumpe: lighed gns 33%, maks 50% | ord 709-1904
+  Guides (4 nationale): lighed gns 19%, maks 26% | ord 677-1088
+  Alle guides og tilbudssider (16): lighed gns 16%, maks 50% | ord 655-1362
+  Byside vs egen underside: gns 23%, maks 40%
+  Nye sider (odder, vaerloese) mod de eksisterende sider af samme type:
+    /solceller/odder/: gns 41%, maks 49% (/solceller/grenaa/) | 1500 ord
+    /solceller/vaerloese/: gns 39%, maks 51% (/solceller/vordingborg/) | 1556 ord
+    /solceller/odder/regler-og-byggetilladelse/: gns 28%, maks 33% (/solceller/farum/regler-og-byggetilladelse/) | 730 ord
+    /solceller/vaerloese/regler-og-byggetilladelse/: gns 29%, maks 47% (/solceller/farum/regler-og-byggetilladelse/) | 659 ord
+    /varmepumpe/odder/: gns 41%, maks 55% (/varmepumpe/grenaa/) | 1349 ord
+    /varmepumpe/vaerloese/: gns 40%, maks 49% (/varmepumpe/nyborg/) | 1376 ord
+    /varmepumpe/odder/fjernvarme-eller-varmepumpe/: gns 32%, maks 42% (/varmepumpe/ikast/fjernvarme-eller-varmepumpe/) | 1154 ord
+    /varmepumpe/vaerloese/fjernvarme-eller-varmepumpe/: gns 31%, maks 44% (/varmepumpe/farum/fjernvarme-eller-varmepumpe/) | 1111 ord
+Lighed, NY metode (kun hovedindhold; uden nav, TOC, side-CTA, trust-linje, hero-knapper, formular, linkblok, CTA-boks, footer)
+  Bysider solceller: lighed gns 29%, maks 48% | ord 861-1256
+  Undersider regler-og-byggetilladelse: lighed gns 22%, maks 48% | ord 362-918
+  Bysider varmepumpe: lighed gns 26%, maks 46% | ord 716-1368
+  Undersider fjernvarme-eller-varmepumpe: lighed gns 24%, maks 43% | ord 577-1598
+  Guides (4 nationale): lighed gns 13%, maks 18% | ord 599-1003
+  Alle guides og tilbudssider (16): lighed gns 11%, maks 46% | ord 599-1274
+  Byside vs egen underside: gns 11%, maks 33%
+  Nye sider (odder, vaerloese) mod de eksisterende sider af samme type:
+    /solceller/odder/: gns 27%, maks 38% (/solceller/ishoej/) | 1201 ord
+    /solceller/vaerloese/: gns 24%, maks 38% (/solceller/vordingborg/) | 1256 ord
+    /solceller/odder/regler-og-byggetilladelse/: gns 20%, maks 26% (/solceller/lilleroed/regler-og-byggetilladelse/) | 653 ord
+    /solceller/vaerloese/regler-og-byggetilladelse/: gns 20%, maks 41% (/solceller/farum/regler-og-byggetilladelse/) | 583 ord
+    /varmepumpe/odder/: gns 26%, maks 44% (/varmepumpe/grenaa/) | 1039 ord
+    /varmepumpe/vaerloese/: gns 25%, maks 37% (/varmepumpe/nyborg/) | 1072 ord
+    /varmepumpe/odder/fjernvarme-eller-varmepumpe/: gns 24%, maks 36% (/varmepumpe/ikast/fjernvarme-eller-varmepumpe/) | 1006 ord
+    /varmepumpe/vaerloese/fjernvarme-eller-varmepumpe/: gns 23%, maks 36% (/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/) | 970 ord
+Elpris: side, links og bokse på alle bysider: ok
+Google-verifikationsfil: OK
+GATE: OK

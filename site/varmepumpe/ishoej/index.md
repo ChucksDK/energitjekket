@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/ishoej/ · Opdateret: 2026-12-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. december 2026.
 
 Varmepumpe i Ishøj: 43 % af parcel- og rækkehusene i Ishøj Kommune fyrer stadig med naturgas, mens 38 % har fjernvarme. Ishøj Forsyning udvider fjernvarmenettet i etaper, men prisen lå i januar 2026 over landsgennemsnittet. Her er status, priserne og hvad det betyder for dit valg.
 
@@ -33,7 +33,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (4.046 i a
 
 **Hvem kan svare på spørgsmål om din adresse i Ishøj?**
 
-- Ishøj Forsyning: 43 53 26 35 · info@ishojforsyning.dk (Kilde: [Ishøj Forsyning: Se, om du kan få fjernvarme (læst 3/12 2026)](https://ishojforsyning.dk/se-om-du-kan-faa-fjernvarme))
+- Ishøj Forsyning: 43 53 26 35, info@ishojforsyning.dk (Kilde: [Ishøj Forsyning: Se, om du kan få fjernvarme (læst 3/12 2026)](https://ishojforsyning.dk/se-om-du-kan-faa-fjernvarme))
 
 Faktatjekket 3. december 2026. Regler og puljer kan ændre sig, så tjek altid Ishøj Kommunes egne sider, før du skriver under.
 
@@ -77,5 +77,3 @@ Det kommer an på, hvornår dit område står for tur. Ligger din adresse i et o
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Ishøj Forsyning: Takstblad for Ishøj Varmeværk 1. januar 2026 (PDF, læst 3/12 2026)](https://ishojforsyning.dk/files/media/document/Takstblad%20for%20Ish%C3%B8j%20Varmev%C3%A6rk%2001-01-2026_0.pdf)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/ishoej/#lead-form

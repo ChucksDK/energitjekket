@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/ebeltoft/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 23. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
 Solceller i Ebeltoft og resten af Syddjurs: på et parcelhus, rækkehus eller sommerhus kræver solceller som udgangspunkt hverken byggetilladelse eller anmeldelse – men anlægget tæller med i bygningshøjden, og lokalplaner og deklarationer kan sætte grænser. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -81,7 +81,7 @@ Ca. 6.264 kWh om året på et sydvendt tag med 35° hældning ifølge PVGIS 5.3.
 
 Syddjurs Kommune har 16.600 beboede parcel- og rækkehuse. 21 % er bygget i 2000 eller senere – den fjortendehøjeste andel af de treogfirs byer – og 34 % før 1960. 74 % bebos af ejeren. Ebeltoft har 7.437 indbyggere, Hornslet 6.446, Rønde 3.329 og Ryomgård 2.779. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Syddjurs Kommune** (indbyggere 1. januar 2026): Ebeltoft 7.437 · Hornslet 6.446 · Rønde 3.329 · Ryomgård 2.779 · Kolind 1.923 · Mørke 1.738 · Ugelbølle 1.542 · Thorsager 1.400. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Syddjurs Kommune** (indbyggere 1. januar 2026): Ebeltoft 7.437, Hornslet 6.446, Rønde 3.329, Ryomgård 2.779, Kolind 1.923, Mørke 1.738, Ugelbølle 1.542, Thorsager 1.400. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Kilder på siden
 
@@ -96,5 +96,3 @@ Syddjurs Kommune har 16.600 beboede parcel- og rækkehuse. 21 % er bygget i 2000
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ebeltoft/#lead-form

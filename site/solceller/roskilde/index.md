@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/roskilde/ · Opdateret: 2026-10-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. oktober 2026.
 
 Solceller i Roskilde: sætter du panelerne på det eksisterende tag på dit enfamiliehus, kræver det som udgangspunkt ikke tilladelse efter byggeloven. Højde- og afstandsreglerne i bygningsreglementet, lokalplaner, deklarationer og bevaringshensyn gælder dog stadig. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Roskilde: sætter du panelerne på det eksisterende tag på dit enfa
 
 79 % af de 24.133 beboede parcel- og rækkehuse i Roskilde Kommune er ejerboliger, den syttendehøjeste andel af de treogfirs kommuner på sitet, og 35 % er bygget i 1960-1979. Siden gælder også Jyllinge, Viby, Svogerslev, Vindinge og Gundsømagle. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Roskilde Kommune** (indbyggere 1. januar 2026): Roskilde 53.897 · Jyllinge 10.920 · Viby 5.227 · Svogerslev 4.316 · Vindinge 3.219 · Gundsømagle 2.877 · Gadstrup 2.019 · Ågerup 1.764. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Roskilde Kommune** (indbyggere 1. januar 2026): Roskilde 53.897, Jyllinge 10.920, Viby 5.227, Svogerslev 4.316, Vindinge 3.219, Gundsømagle 2.877, Gadstrup 2.019, Ågerup 1.764. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Roskilde, og skal solceller på foreningens tag? Se også [ejendomsadministration i Roskilde](https://administratortjekket.dk/ejendomsadministration/roskilde/) på Administratortjekket.
 
@@ -51,7 +51,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Roskilde?**
 
-- Roskilde Kommune, Byggesag: 46 31 30 00 · byggesag@roskilde.dk (Kilde: [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/))
+- Roskilde Kommune, Byggesag: 46 31 30 00, byggesag@roskilde.dk (Kilde: [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/))
 
 Faktatjekket 29. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Roskilde Kommunes egne sider, før du skriver under.
 
@@ -96,5 +96,3 @@ At anlægget ikke påvirker landskab, udsigter, natur eller kulturmiljøer negat
 - [Roskilde Kommune: Landzonestrategi, endeligt vedtaget december 2021 (PDF)](https://www.roskilde.dk/media/c2wmj23c/landzonestrategi-endelig-vedtagelse-dec-2021.pdf)
 - [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/roskilde/#lead-form

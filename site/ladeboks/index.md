@@ -2,15 +2,9 @@
 
 URL: https://energitjekket.dk/ladeboks/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
 
 En ladeboks er en fast installeret lader til elbilen på husmuren eller i carporten. Den skal sættes op af en autoriseret elinstallatør, og den store beslutning er, om du vil eje boksen uden abonnement eller betale månedligt til en ladeoperatør. Her er priserne, forskellen på løsningerne, og hvorfor ladetidspunktet betyder mere end refusionen i 2026.
-
-Vi formidler ikke ladebokse
-
-Energitjekket sender i dag kun forespørgsler på solceller og luft til vand-varmepumper videre. Til en ladeboks skal du selv kontakte en autoriseret elinstallatør.
-
-Skal du også have solceller?
 
 ## Hvad koster en ladeboks inkl. installation?
 
@@ -80,8 +74,6 @@ Ikke endnu. Vi formidler i dag kun forespørgsler på solceller og luft til vand
 
 Overvejer du solceller sammen med ladeboksen, kan du sende en forespørgsel på [tilbud på solceller](https://energitjekket.dk/solceller/tilbud/) og sætte kryds ved, at du har eller får elbil. Så kan installatøren tage højde for det, når anlægget dimensioneres.
 
-Faktatjekket 31. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvad koster en ladeboks inkl. installation?
@@ -99,6 +91,8 @@ Nej. Ladestandere står ikke på Skattestyrelsens liste over arbejde, der giver 
 ### Må jeg selv sætte en ladeboks op?
 
 Nej. En fast ladeboks skal installeres af en autoriseret elinstallatør, og installationen skal verificeres, før den tages i brug. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler))
+
+Faktatjekket 31. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 

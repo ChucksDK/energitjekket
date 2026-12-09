@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/albertslund/fjernvarme-eller-varmepumpe/ · Opdateret: 2026-12-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. december 2026.
 
 98 % af parcel- og rækkehusene i Albertslund Kommune har fjernvarme, men Albertslund Varmeværk lå i Forsyningstilsynets januarstatistik på 21.986 kr. for standardhuset, 5.033 kr. over landsgennemsnittet. Her er taksterne for 2026 og 2027, varmekilderne og hvad det betyder, hvis du overvejer en varmepumpe.
 
@@ -27,14 +27,14 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (7.205 i a
 
 ## Status for fjernvarmen i Albertslund
 
-- **Pris i januar 2026:** Forsyningstilsynet opgør standardhuset (130 m², 18,1 MWh) til 21.986 kr. om året inkl. moms og varmeprisen til 914 kr. pr. MWh. Prisen er 1.501 kr. (7,3 %) højere end i januar 2025 og 6.521 kr. (42,2 %) højere end i januar 2023. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser))
-- **Takst 2026 (inkl. moms):** en kW-takst på 2.469,60 kr. pr. kW om året, en målertakst på 328,93 kr. om året og en variabel varmepris, som skifter fra måned til måned, fra 1.014,26 kr. pr. MWh i januar til 716,05 kr. i juli. (Kilde: [Albertslund Forsyning: Fjernvarmetakster 2026 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/tz1igz2x/fjernvarmetakster-2026_v2.pdf))
-- **Takst 2027 (inkl. moms):** kW-taksten stiger til 2.521,50 kr. pr. kW, mens målertaksten falder til 260,80 kr. Varmeprisen går fra 988,28 kr. pr. MWh i januar til 638,83 kr. i august. (Kilde: [Albertslund Forsyning: Fjernvarmetakster 2027 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/2lojeotl/fjernvarmetakster-2027_v1.pdf))
-- **Varmekilder:** deklarationen for 2025 viser træpiller 38,1 %, flis 26,5 %, bioaffald 17,0 %, fossilt affald 8,2 %, naturgas 4,9 %, el 2,9 %, halm 1,6 % og gasolie 0,7 %. 94 % er CO₂-neutrale brændsler, udledningen er 4,0 kg CO₂-ækvivalenter pr. GJ (11,1 med affaldets emissioner), og varmen er grøn i Energistyrelsens rangering. (Kilde: [Albertslund Forsyning: Fjernvarmedeklaration 2025 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/4wzfaf0v/fjernvarmedeklaration-2025-for-albertslund-forsyning-11.pdf))
-- **Lavtemperatur:** i Albertslund bliver lavtemperaturfjernvarmen 60 grader mod typisk 80 grader eller mere i traditionelle net. Forsyningen peger på, at det giver mindre energitab i rørene og passer bedst til velisolerede bygninger. (Kilde: [Albertslund Forsyning: Lavtemperaturfjernvarme (læst 1/12 2026)](https://forsyning.albertslund.dk/fjernvarme/lavtemperaturfjernvarme))
-- **Tilslutning og anlæg:** nye tilslutninger betaler 42,83 kr. pr. m² nyt opvarmet areal inkl. moms, og ledningsarbejde på egen grund afregnes efter faktiske udgifter. Forsyningen tilbyder desuden en serviceordning (TAO), hvor den installerer og vedligeholder dit fjernvarmeanlæg; for private koster den 2.377,37 kr. om året plus 61,27 kr. pr. MWh i 2026. (Kilde: [Albertslund Forsyning: Fjernvarmetakster 2026 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/tz1igz2x/fjernvarmetakster-2026_v2.pdf); [Albertslund Forsyning: Fjernvarmetakster 2027 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/2lojeotl/fjernvarmetakster-2027_v1.pdf))
+- Pris i januar 2026:Forsyningstilsynet opgør standardhuset (130 m², 18,1 MWh) til 21.986 kr. om året inkl. moms og varmeprisen til 914 kr. pr. MWh. Prisen er 1.501 kr. (7,3 %) højere end i januar 2025 og 6.521 kr. (42,2 %) højere end i januar 2023. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser))
+- Takst 2026 (inkl. moms):En kW-takst på 2.469,60 kr. pr. kW om året, en målertakst på 328,93 kr. om året og en variabel varmepris, som skifter fra måned til måned, fra 1.014,26 kr. pr. MWh i januar til 716,05 kr. i juli. (Kilde: [Albertslund Forsyning: Fjernvarmetakster 2026 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/tz1igz2x/fjernvarmetakster-2026_v2.pdf))
+- Takst 2027 (inkl. moms):KW-taksten stiger til 2.521,50 kr. pr. kW, mens målertaksten falder til 260,80 kr. Varmeprisen går fra 988,28 kr. pr. MWh i januar til 638,83 kr. i august. (Kilde: [Albertslund Forsyning: Fjernvarmetakster 2027 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/2lojeotl/fjernvarmetakster-2027_v1.pdf))
+- Varmekilder:Deklarationen for 2025 viser træpiller 38,1 %, flis 26,5 %, bioaffald 17,0 %, fossilt affald 8,2 %, naturgas 4,9 %, el 2,9 %, halm 1,6 % og gasolie 0,7 %. 94 % er CO₂-neutrale brændsler, udledningen er 4,0 kg CO₂-ækvivalenter pr. GJ (11,1 med affaldets emissioner), og varmen er grøn i Energistyrelsens rangering. (Kilde: [Albertslund Forsyning: Fjernvarmedeklaration 2025 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/4wzfaf0v/fjernvarmedeklaration-2025-for-albertslund-forsyning-11.pdf))
+- Lavtemperatur:I Albertslund bliver lavtemperaturfjernvarmen 60 grader mod typisk 80 grader eller mere i traditionelle net. Forsyningen peger på, at det giver mindre energitab i rørene og passer bedst til velisolerede bygninger. (Kilde: [Albertslund Forsyning: Lavtemperaturfjernvarme (læst 1/12 2026)](https://forsyning.albertslund.dk/fjernvarme/lavtemperaturfjernvarme))
+- Tilslutning og anlæg:Nye tilslutninger betaler 42,83 kr. pr. m² nyt opvarmet areal inkl. moms, og ledningsarbejde på egen grund afregnes efter faktiske udgifter. Forsyningen tilbyder desuden en serviceordning (TAO), hvor den installerer og vedligeholder dit fjernvarmeanlæg; for private koster den 2.377,37 kr. om året plus 61,27 kr. pr. MWh i 2026. (Kilde: [Albertslund Forsyning: Fjernvarmetakster 2026 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/tz1igz2x/fjernvarmetakster-2026_v2.pdf); [Albertslund Forsyning: Fjernvarmetakster 2027 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/2lojeotl/fjernvarmetakster-2027_v1.pdf))
 
-**Spørgsmål om din adresse:** Albertslund Forsyning: 43 68 68 88 · forsyning@albertslund.dk (Kilde: [Albertslund Forsyning: Takster og bestemmelser – kontakt (læst 1/12 2026)](https://forsyning.albertslund.dk/fjernvarme/takster-og-bestemmelser))
+**Spørgsmål om din adresse:** Albertslund Forsyning: 43 68 68 88, forsyning@albertslund.dk (Kilde: [Albertslund Forsyning: Takster og bestemmelser – kontakt (læst 1/12 2026)](https://forsyning.albertslund.dk/fjernvarme/takster-og-bestemmelser))
 
 ## Hvor mange huse har fjernvarme i Albertslund Kommune?
 
@@ -42,14 +42,14 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (7.205 i a
 
 ## Fjernvarmepriser i og omkring Albertslund
 
-| Værk | Postnr. | Årspris, standardhus inkl. moms | Pr. MWh | Forskel til varmepumpe |
+Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspris minus driften af en luft til vand-varmepumpe med radiatorer i samme hus (9.386 kr., Bolius). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+| Værk | Postnr. | Årspris inkl. moms | Pr. MWh | Forskel til varmepumpe |
 |---|---|---|---|---|
 | Albertslund Varmeværk | 2620 | 21.986 kr. | 914 kr. | +12.600 kr. |
-| Landsgennemsnit (vægtet, 374 værker) | – | 16.953 kr. | – | +7.567 kr. |
+| Landsgennemsnit, vægtet, 374 værker |  | 16.953 kr. |  | +7.567 kr. |
 
 (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
-
-Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft til vand med radiatorer (9.386 kr., Bolius, samme hus). (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
 ## VEKS-varme, brændselsmix og lavtemperatur
 
@@ -58,16 +58,9 @@ Sidste kolonne er vores egen udregning: værkets årspris minus driften af luft 
 
 ## Fjernvarme eller varmepumpe i Albertslund: hvad er billigst?
 
-| Opvarmning, 130 m² hus | Årlig varmeudgift |
-|---|---|
-| Luft til vand-varmepumpe med gulvvarme | 7.288 kr. |
-| Luft til vand-varmepumpe med radiatorer | 9.386 kr. |
-| Fjernvarme (landsgennemsnit) | 16.953 kr. |
-| Gasfyr | 18.433 kr. |
-| Fjernvarme: Albertslund Varmeværk | 21.986 kr. |
-| Oliefyr | 32.388 kr. |
+Sammenligningen af årlig varmeudgift står øverst på siden. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
 
-(Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)) **Vores vurdering (egen læsning af tallene):** Fjernvarmen er næsten enerådende i Albertslund, og med 21.986 kr. er standardhuset dyrere end landsgennemsnittet på 16.953 kr. Har du allerede fjernvarmestik, betaler du de faste takster, selv om du ikke aftager varme, og udtræden kræver 18 måneders varsel ifølge 2027-takstbladet. Regn derfor hele økonomien igennem, før du overvejer en varmepumpe. For de få huse uden fjernvarme er en varmepumpe det naturlige valg, og kommunen anbefaler selv en grøn individuel løsning dér.
+**Vores vurdering (egen læsning af tallene):** Fjernvarmen er næsten enerådende i Albertslund, og med 21.986 kr. er standardhuset dyrere end landsgennemsnittet på 16.953 kr. Har du allerede fjernvarmestik, betaler du de faste takster, selv om du ikke aftager varme, og udtræden kræver 18 måneders varsel ifølge 2027-takstbladet. Regn derfor hele økonomien igennem, før du overvejer en varmepumpe. For de få huse uden fjernvarme er en varmepumpe det naturlige valg, og kommunen anbefaler selv en grøn individuel løsning dér.
 
 Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000 kr. (Kilde: [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse))
 
@@ -126,10 +119,8 @@ Uden for fjernvarmen i Albertslund? Se [prisen på en luft til vand-varmepumpe](
 - [Albertslund Forsyning: Fjernvarmedeklaration 2025 (PDF, læst 1/12 2026)](https://forsyning.albertslund.dk/media/4wzfaf0v/fjernvarmedeklaration-2025-for-albertslund-forsyning-11.pdf)
 - [Albertslund Forsyning: Lavtemperaturfjernvarme (læst 1/12 2026)](https://forsyning.albertslund.dk/fjernvarme/lavtemperaturfjernvarme)
 - [Albertslund Forsyning: Takster og bestemmelser – kontakt (læst 1/12 2026)](https://forsyning.albertslund.dk/fjernvarme/takster-og-bestemmelser)
-- [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887)
+- [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Energiankenævnet: udtrædelsesgodtgørelse](https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Plandata.dk: kort over fjernvarmeområder](https://kort.plandata.dk/spatialmap)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/albertslund/fjernvarme-eller-varmepumpe/#lead-form

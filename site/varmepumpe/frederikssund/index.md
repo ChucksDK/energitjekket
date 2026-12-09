@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/frederikssund/ · Opdateret: 2026-11-06 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 6. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 6. november 2026.
 
 Luft til vand-varmepumpe i Frederikssund: næsten fire ud af ti huse i kommunen har naturgas, mens kun ca. hvert fjerde har fjernvarme. Vestforbrænding planlægger udrulning i Frederikssund by, Græse Bakkeby, Vinge og St. Rørbæk senest 2030, mens Skibby og Slangerup tidligst kan være klar i 2032. Her er status, priserne og tilskudsreglerne.
 
@@ -81,5 +81,3 @@ Som udgangspunkt ikke for en luft til vand-varmepumpe. Jordvarme kræver tillade
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/frederikssund/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/aabenraa/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
 
 Solceller i Aabenraa: Aabenraa Kommune beder dig undersøge byggelovgivningen og en eventuel lokalplan, før du sætter solceller op. I Byg og Miljø kan du se, om din ejendom har en lokalplan eller andre bindinger. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -27,7 +27,7 @@ Solceller i Aabenraa: Aabenraa Kommune beder dig undersøge byggelovgivningen og
 
 **Hvem kan svare på spørgsmål om din adresse i Aabenraa?**
 
-- Aabenraa Kommune, Team Byg: 73 76 73 47 · byg@aabenraa.dk (Kilde: [Aabenraa Kommune: solenergianlæg](https://aabenraa.dk/borger/flytning-bolig-og-byggeri/andre-anlaeg-og-konstruktioner/solenergianlaeg))
+- Aabenraa Kommune, Team Byg: 73 76 73 47, byg@aabenraa.dk (Kilde: [Aabenraa Kommune: solenergianlæg](https://aabenraa.dk/borger/flytning-bolig-og-byggeri/andre-anlaeg-og-konstruktioner/solenergianlaeg))
 
 Faktatjekket 31. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Aabenraa Kommunes egne sider, før du skriver under.
 
@@ -35,7 +35,7 @@ Faktatjekket 31. oktober 2026. Regler og puljer kan ændre sig, så tjek altid A
 
 Aabenraa Kommune har 21.980 beboede parcel- og rækkehuse, og 68 % er ejerboliger. 33 % er bygget i 1960-1979. Siden gælder også Rødekro (6.182 indbyggere), Padborg, Tinglev, Løjt Kirkeby og Kruså. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Aabenraa Kommune** (indbyggere 1. januar 2026): Aabenraa 16.468 · Rødekro 6.182 · Padborg 4.263 · Tinglev 2.761 · Løjt Kirkeby 2.374 · Hjordkær 1.620 · Kruså 1.528 · Bylderup-Bov 1.277. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Aabenraa Kommune** (indbyggere 1. januar 2026): Aabenraa 16.468, Rødekro 6.182, Padborg 4.263, Tinglev 2.761, Løjt Kirkeby 2.374, Hjordkær 1.620, Kruså 1.528, Bylderup-Bov 1.277. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Aabenraa, og skal solceller på foreningens tag? Se også [ejendomsadministration i Aabenraa](https://administratortjekket.dk/ejendomsadministration/aabenraa/) på Administratortjekket.
 
@@ -99,5 +99,3 @@ Start en ansøgning i Byg og Miljø og vælg adressen. Under 'Forhold på projek
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Aabenraa Kommune: vejledning til brug af Byg og Miljø (PDF)](https://aabenraa.dk/media/4ekpya0x/vejledning-til-brug-af-byg-og-miljoe.pdf)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/aabenraa/#lead-form

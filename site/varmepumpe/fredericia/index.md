@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/fredericia/ · Opdateret: 2026-11-28 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 28. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 28. november 2026.
 
 Varmepumpe i Fredericia: 86 % af parcel- og rækkehusene har fjernvarme, og næsten ingen fyrer med naturgas. En varmepumpe er derfor primært relevant uden for fjernvarmeområdet. Her er status for varmeplanen, priser og tilskud.
 
@@ -53,7 +53,7 @@ Sammenlign med [de andre værker omkring Fredericia](https://energitjekket.dk/va
 
 **Hvem kan svare på spørgsmål om din adresse i Fredericia?**
 
-- Fredericia Fjernvarme: 76 20 28 00 · mail@fredericia-fjv.dk (Kilde: [Fredericia Fjernvarme: forside og kontakt (læst 28/11 2026)](https://fredericiafjernvarme.dk/))
+- Fredericia Fjernvarme: 76 20 28 00, mail@fredericia-fjv.dk (Kilde: [Fredericia Fjernvarme: forside og kontakt (læst 28/11 2026)](https://fredericiafjernvarme.dk/))
 
 Faktatjekket 28. november 2026. Regler og puljer kan ændre sig, så tjek altid Fredericia Kommunes egne sider, før du skriver under.
 
@@ -80,5 +80,3 @@ Det er forbudt at etablere elvarme som primær opvarmning i nye og eksisterende 
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Fredericia Kommune, Teknik- og Miljøudvalget 14/9 2026: Igangsætning af opdatering af Varmeplan 2022 (Sagsvagt)](https://sagsvagt.dk/sag/fredericia-2026-09-14-teknik-og-miljoeudvalget-5.html)
 - [Fredericia Fjernvarme: forside og kontakt (læst 28/11 2026)](https://fredericiafjernvarme.dk/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/fredericia/#lead-form

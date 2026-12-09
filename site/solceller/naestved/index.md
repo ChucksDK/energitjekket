@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/naestved/ · Opdateret: 2026-10-27 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 27. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 27. oktober 2026.
 
 Solceller i Næstved: følger panelerne tagets hældning på et enfamilie-, sommer- eller dobbelthus, skal du ikke søge. Men fredede og bevaringsværdige huse, tage med farvekrav i lokalplanen og grunde ved fortidsminder kræver altid tilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -43,7 +43,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Næstved?**
 
-- Næstved Kommune, Center for Teknik og Miljø: 55 88 61 10 · byggesag@naestved.dk (Kilde: [Næstved Kommune: byggeri, herunder krav til opsætning af solcelleanlæg](https://www.naestved.dk/bolig-og-miljoe/byg/byggeri))
+- Næstved Kommune, Center for Teknik og Miljø: 55 88 61 10, byggesag@naestved.dk (Kilde: [Næstved Kommune: byggeri, herunder krav til opsætning af solcelleanlæg](https://www.naestved.dk/bolig-og-miljoe/byg/byggeri))
 
 Faktatjekket 27. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Næstved Kommunes egne sider, før du skriver under.
 
@@ -51,7 +51,7 @@ Faktatjekket 27. oktober 2026. Regler og puljer kan ændre sig, så tjek altid N
 
 34 % af de 28.476 beboede parcel- og rækkehuse i Næstved Kommune er bygget før 1960, den otteogtredivtestørste andel af de treogfirs byer. Næstved Kommune kræver altid byggetilladelse til solceller på fredede og bevaringsværdige bygninger. Siden gælder også Fensmark, Fuglebjerg, Glumsø, Mogenstrup og Karrebæksminde. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Næstved Kommune: byggeri, herunder krav til opsætning af solcelleanlæg](https://www.naestved.dk/bolig-og-miljoe/byg/byggeri))
 
-**Største byer i Næstved Kommune** (indbyggere 1. januar 2026): Næstved 45.522 · Fensmark 5.203 · Fuglebjerg 2.321 · Glumsø 2.269 · Mogenstrup 2.090 · Karrebæksminde 1.775 · Tappernøje 1.686 · Herlufmagle 1.423. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Næstved Kommune** (indbyggere 1. januar 2026): Næstved 45.522, Fensmark 5.203, Fuglebjerg 2.321, Glumsø 2.269, Mogenstrup 2.090, Karrebæksminde 1.775, Tappernøje 1.686, Herlufmagle 1.423. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Næstved, og skal solceller på foreningens tag? Se også [ejendomsadministration i Næstved](https://administratortjekket.dk/ejendomsadministration/naestved/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Kun med byggetilladelse. Næstved Kommune skriver, at fritstående anlæg altid 
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [PVGIS 5.3-beregning for Aarhus (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.1572&lon=10.2107&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3-beregning for Viborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4532&lon=9.402&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/naestved/#lead-form

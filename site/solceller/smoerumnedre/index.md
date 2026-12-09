@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/smoerumnedre/ · Opdateret: 2026-12-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. december 2026.
 
 Solceller i Smørumnedre: byområdet ligger i både Egedal, Ballerup og Furesø Kommune, så det er din adresse, der afgør, hvilken kommunes regler du følger. I Egedal skal du selv sikre, at anlægget følger lokalplan og bygningsreglement, og byggesager koster 805 kr. i timen. Her er reglerne og vejen til et tilbud.
 
@@ -35,7 +35,7 @@ I Egedal Kommune har 31 % af parcel- og rækkehusene **fibercement inkl. asbest*
 
 Smørumnedre-byområdet har 21.918 indbyggere i alt, men kun 23.904 bor i Egedal Kommune; resten bor i Ballerup og Furesø. Boligtallene gælder hele Egedal Kommune: 15.655 beboede parcel- og rækkehuse, hvoraf 80 % er ejerboliger og 40 % er række-, kæde- eller dobbelthuse. 53 % er opført 1960–79. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Egedal Kommune** (indbyggere 1. januar 2026): Ølstykke-Stenløse 23.904 · Smørumnedre-byområdet (delen i Egedal Kommune) 10.835 · Ganløse 2.872 · Veksø 1.786 · Slagslunde 933 · Ledøje 815 · Tangbjerg 603 · Buresø 453. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Egedal Kommune** (indbyggere 1. januar 2026): Ølstykke-Stenløse 23.904, Smørumnedre-byområdet (delen i Egedal Kommune) 10.835, Ganløse 2.872, Veksø 1.786, Slagslunde 933, Ledøje 815, Tangbjerg 603, Buresø 453. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Smørumnedre, og skal solceller på foreningens tag? Se også [ejendomsadministration i Smørumnedre](https://administratortjekket.dk/ejendomsadministration/egedal/) på Administratortjekket.
 
@@ -98,5 +98,3 @@ Ansøgning med begrundelse, fuldmagt hvis du ikke er ejer, facadetegning og tagp
 - [PVGIS 5.3-beregning for Smørumnedre (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.74232&lon=12.30276&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/smoerumnedre/#lead-form

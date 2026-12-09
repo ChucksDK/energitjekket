@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/koebenhavn/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
 Solceller i København: på huse, carporte, garager og udhuse kan anlægget ofte sættes op uden byggetilladelse – men ikke hvis grunden er omfattet af lokalplan eller servitutter, eller huset er fredet eller bevaringsværdigt. Mange af byens villaområder har servitutter fra starten af 1900-tallet. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -107,5 +107,3 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 - [PVGIS 5.3-beregning for København (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6761&lon=12.5683&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/koebenhavn/#lead-form

@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/roenne/regler-og-byggetilladelse/ · Opdateret: 2026-11-20 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 20. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 20. november 2026.
 
-Bornholms Regionskommune skønner, at ca. halvdelen af de bornholmske husejere skal have en tilladelse, før de må sætte solceller op. Det skyldes ikke bygningsreglementet alene, men især lokalplaner, deklarationer og beskyttelseslinjer. Her er reglerne, og hvad kommunen selv skriver.
+Det skyldes ikke bygningsreglementet alene, men især lokalplaner, deklarationer og beskyttelseslinjer. Her er reglerne, og hvad kommunen selv skriver.
+
+Kræver solceller tilladelse i Bornholms Regionskommune?
+
+Bornholms Regionskommune skønner, at ca. halvdelen af de bornholmske husejere skal have en tilladelse, før de må sætte solceller op.
+
+Læs reglerne
 
 ## Hvornår skal du ikke søge?
 
@@ -29,10 +35,6 @@ Bornholms Regionskommune skønner, at ca. halvdelen af de bornholmske husejere s
 
 Kræver dit anlæg byggetilladelse, søges den via Byg og Miljø. Byggesagsgebyret beregnes efter tidsforbrug: 993 kr. pr. time i 2026 (970 kr. i 2025). Det opkræves i to rater – ved tilladelsen og ved færdigmeldingen – og kan også opkræves, hvis du får afslag eller trækker ansøgningen tilbage. (Kilde: [Bornholms Regionskommune: sagsbehandlingstider og gebyrer for byggesager (læst 20/11 2026)](https://bornholm.dk/service-og-selvbetjening/by-og-bolig/byggeri-og-nedrivning/skal-du-bygge/sagsbehandlingstider-og-gebyrer))
 
-10.651 af de beboede huse i Bornholms Regionskommune (62 %) er bygget før 1960. Mange ældre huse ligger i bevarende lokalplaner, og alle svenskehusene er omfattet af deklarationer – tjek begge dele, før du bestiller solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Bornholms Regionskommune: solcelleanlæg, husstandsvindmøller, jordvarme (læst 20/11 2026)](https://bornholm.dk/service-og-selvbetjening/by-og-bolig/byggeri-og-nedrivning/solcelleanlaeg-hustandsvindmoeller-jordvarme))
-
-Faktatjekket 20. november 2026 på Bornholms Regionskommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Rønne
 
 ### Kræver solceller byggetilladelse på Bornholm?
@@ -43,12 +45,14 @@ Ikke på et enfamiliehus eller sommerhus, hvis BR18, lokalplaner, deklarationer,
 
 Kun hvis deklarationen for huset tillader det. Bornholms Regionskommune skriver, at alle svenskehusene er omfattet af deklarationer, der kan begrænse valget af byggematerialer – undersøg den, og søg om nødvendigt dispensation. (Kilde: [Bornholms Regionskommune: solcelleanlæg, husstandsvindmøller, jordvarme (læst 20/11 2026)](https://bornholm.dk/service-og-selvbetjening/by-og-bolig/byggeri-og-nedrivning/solcelleanlaeg-hustandsvindmoeller-jordvarme))
 
-Se også [solceller i Rønne](https://energitjekket.dk/solceller/roenne/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+10.651 af de beboede huse i Bornholms Regionskommune (62 %) er bygget før 1960. Mange ældre huse ligger i bevarende lokalplaner, og alle svenskehusene er omfattet af deklarationer – tjek begge dele, før du bestiller solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Bornholms Regionskommune: solcelleanlæg, husstandsvindmøller, jordvarme (læst 20/11 2026)](https://bornholm.dk/service-og-selvbetjening/by-og-bolig/byggeri-og-nedrivning/solcelleanlaeg-hustandsvindmoeller-jordvarme))
+
+Faktatjekket 20. november 2026 på Bornholms Regionskommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Rønne](https://energitjekket.dk/solceller/roenne/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Bornholms Regionskommune: solcelleanlæg, husstandsvindmøller, jordvarme (læst 20/11 2026)](https://bornholm.dk/service-og-selvbetjening/by-og-bolig/byggeri-og-nedrivning/solcelleanlaeg-hustandsvindmoeller-jordvarme)
 - [Bornholms Regionskommune: sagsbehandlingstider og gebyrer for byggesager (læst 20/11 2026)](https://bornholm.dk/service-og-selvbetjening/by-og-bolig/byggeri-og-nedrivning/skal-du-bygge/sagsbehandlingstider-og-gebyrer)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/roenne/regler-og-byggetilladelse/#lead-form

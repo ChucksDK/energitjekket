@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/grenaa/ · Opdateret: 2026-12-08 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 8. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 8. december 2026.
 
 Solceller i Grenaa: på et enfamiliehus kræver solceller ikke byggetilladelse, hvis byggeretten overholdes, men lokalplan, servitutter og tagets bæreevne skal tjekkes. Byggesagsgebyret er 686 kr. i timen i 2026. Her er reglerne og vejen til et tilbud.
 
@@ -27,7 +27,7 @@ I Norddjurs Kommune har 49 % af parcel- og rækkehusene **fibercement inkl. asbe
 
 **Hvem kan svare på spørgsmål om din adresse i Grenaa?**
 
-- Norddjurs Kommune, Byggegruppen: 89 59 11 68 · byggesag@norddjurs.dk (Kilde: [Norddjurs Kommune: Solcelleanlæg og solfangere – byggetilladelse (læst 8/12 2026)](https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/sagstyper/solcelleanlaeg-og-solfangere-byggetilladelse))
+- Norddjurs Kommune, Byggegruppen: 89 59 11 68, byggesag@norddjurs.dk (Kilde: [Norddjurs Kommune: Solcelleanlæg og solfangere – byggetilladelse (læst 8/12 2026)](https://norddjurs.dk/borger-og-selvbetjening/bolig-byggeri-og-flytning/byggeri-og-nedrivning/sagstyper/solcelleanlaeg-og-solfangere-byggetilladelse))
 
 Faktatjekket 8. december 2026. Regler og puljer kan ændre sig, så tjek altid Norddjurs Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Grenaa har 13.978 indbyggere ifølge Danmarks Statistik, og Auning 3.383. Norddjurs Kommune har 14.215 beboede parcel- og rækkehuse, hvor 80 % er parcelhuse. 41 % er opført før 1960, 30 % i 1960-79 og 12 % i 2000 eller senere, og 71 % er ejerboliger. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Norddjurs Kommune** (indbyggere 1. januar 2026): Grenaa 13.978 · Auning 3.383 · Allingåbro 1.819 · Ørsted 1.312 · Trustrup 785 · Vivild 767 · Ørum 681 · Bønnerup Strand 648. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Norddjurs Kommune** (indbyggere 1. januar 2026): Grenaa 13.978, Auning 3.383, Allingåbro 1.819, Ørsted 1.312, Trustrup 785, Vivild 767, Ørum 681, Bønnerup Strand 648. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Grenaa, og skal solceller på foreningens tag? Se også [ejendomsadministration i Norddjurs](https://administratortjekket.dk/ejendomsadministration/norddjurs/) på Administratortjekket.
 
@@ -104,5 +104,3 @@ Kommunen opkræver efter forbrugt tid, og timeprisen er 686 kr. i 2026. Gebyret 
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Norddjurs Kommune: Den gode udvikling i byggesagsbehandlingen fortsætter (9. april 2026, læst 8/12 2026)](https://norddjurs.dk/nyheder/2026/april/den-gode-udvikling-i-byggesagsbehandlingen-fortsaetter-i-norddjurs-kommune)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/grenaa/#lead-form

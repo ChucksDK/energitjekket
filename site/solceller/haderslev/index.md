@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/haderslev/ · Opdateret: 2026-11-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. november 2026.
 
 Solceller i Haderslev: på et parcel-, tofamilie-, række- eller sommerhus kræver solceller ikke byggetilladelse i Haderslev Kommune, når de følger tagets hældning og holder mindst 2,5 m til skel. Panelerne tæller med i bygningshøjden, og lokalplaner og deklarationer kan forbyde dem. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Haderslev: på et parcel-, tofamilie-, række- eller sommerhus kræv
 
 **Hvem kan svare på spørgsmål om din adresse i Haderslev?**
 
-- Haderslev Kommune, Teknik og Klima: 74 34 34 34 · bbr@haderslev.dk (BBR) (Kilde: [Haderslev Kommune: solceller](https://www.haderslev.dk/service/bolig-og-byggeri/byggeri/solceller))
+- Haderslev Kommune, Teknik og Klima: 74 34 34 34, bbr@haderslev.dk (BBR) (Kilde: [Haderslev Kommune: solceller](https://www.haderslev.dk/service/bolig-og-byggeri/byggeri/solceller))
 
 Faktatjekket 3. november 2026. Regler og puljer kan ændre sig, så tjek altid Haderslev Kommunes egne sider, før du skriver under.
 
@@ -35,7 +35,7 @@ I Haderslev Kommune er tagene delt mellem **fibercement** (29 %), **tegl** (28 %
 
 Haderslev Kommune har 18.947 beboede parcel- og rækkehuse. 39 % er bygget før 1960 og 35 % i 1960-1979, mens kun 12 % er fra 2000 eller senere. Haderslev by har 22.320 indbyggere, og siden gælder også Vojens (7.387), Starup (2.600), Gram (2.457) og Marstrup. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Haderslev Kommune** (indbyggere 1. januar 2026): Haderslev 22.320 · Vojens 7.387 · Starup 2.600 · Gram 2.457 · Hammelev 1.092 · Over Jerstal 1.071 · Sommersted 990 · Marstrup 778. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Haderslev Kommune** (indbyggere 1. januar 2026): Haderslev 22.320, Vojens 7.387, Starup 2.600, Gram 2.457, Hammelev 1.092, Over Jerstal 1.071, Sommersted 990, Marstrup 778. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Haderslev, og skal solceller på foreningens tag? Se også [ejendomsadministration i Haderslev](https://administratortjekket.dk/ejendomsadministration/haderslev/) på Administratortjekket.
 
@@ -96,5 +96,3 @@ Ja. Er ejendommen fredet eller bevaringsværdig, kræver solceller byggetilladel
 - [PVGIS 5.3-beregning for Haderslev (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2497&lon=9.4876&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/haderslev/#lead-form

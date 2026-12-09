@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/hvidovre/ · Opdateret: 2026-11-26 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 26. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. november 2026.
 
 Solceller i Hvidovre: de fleste anlæg kan sættes op uden tilladelse fra kommunen, men næsten alle ejendomme ligger under en lokalplan eller byplanvedtægt, og over fire ud af ti huse er fra før 1960. Her er reglerne, byggetal og vejen til tilbud.
 
@@ -63,7 +63,7 @@ Bor du i en ejer- eller andelsboligforening i Hvidovre, og skal solceller på fo
 
 **Hvem kan svare på spørgsmål om din adresse i Hvidovre?**
 
-- Hvidovre Kommune, Byggesagsteamet (telefonvagt): 36 39 35 70 · pom@hvidovre.dk (Kilde: [Hvidovre Kommune: Ansøg om byggetilladelse – gebyr 1.163 kr. i 2026 og sagsbehandlingstid (læst 26/11 2026)](https://www.hvidovre.dk/borger/by-bolig-og-byggeri/byggeri-og-byggetilladelse/ansoeg-om-byggetilladelse))
+- Hvidovre Kommune, Byggesagsteamet (telefonvagt): 36 39 35 70, pom@hvidovre.dk (Kilde: [Hvidovre Kommune: Ansøg om byggetilladelse – gebyr 1.163 kr. i 2026 og sagsbehandlingstid (læst 26/11 2026)](https://www.hvidovre.dk/borger/by-bolig-og-byggeri/byggeri-og-byggetilladelse/ansoeg-om-byggetilladelse))
 
 Faktatjekket 26. november 2026. Regler og puljer kan ændre sig, så tjek altid Hvidovre Kommunes egne sider, før du skriver under.
 
@@ -100,5 +100,3 @@ Et fast gebyr på 1.163 kr. pr. sag for ansøgninger indsendt i 2026 (samme bel�
 - [Hvidovre Kommune: Solceller og solfangere (læst 26/11 2026)](https://www.hvidovre.dk/borger/by-bolig-og-byggeri/varme-og-energi/solceller-og-solfangere)
 - [Hvidovre Kommune: Ansøg om byggetilladelse – gebyr 1.163 kr. i 2026 og sagsbehandlingstid (læst 26/11 2026)](https://www.hvidovre.dk/borger/by-bolig-og-byggeri/byggeri-og-byggetilladelse/ansoeg-om-byggetilladelse)
 - [Hvidovre Kommune: Lokalplaner og byplanvedtægter (læst 26/11 2026)](https://www.hvidovre.dk/borger/by-bolig-og-byggeri/byplanlaegning/lokalplaner-og-byplanvedtaegter)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hvidovre/#lead-form

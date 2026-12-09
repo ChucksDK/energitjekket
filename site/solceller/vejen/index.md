@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/vejen/ · Opdateret: 2026-11-10 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 10. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 10. november 2026.
 
 Solceller i Vejen: et anlæg til én familie på det eksisterende tag af en bolig kræver som udgangspunkt hverken byggetilladelse eller landzonetilladelse. Lokalplaner, fredninger eller naturbeskyttelsesloven kan dog kræve dispensation, og anlæg på terræn kræver byggetilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -50,7 +50,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Vejen Kommune har 17.266 beboede parcel- og rækkehuse, og 30 % er bygget 1960-1979, mod 33 % på landsplan. 67 % bebos af ejeren. Vejen by har 10.393 indbyggere, Brørup 4.596, Holsted 3.034, Rødding 2.739 og Jels 1.959. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Vejen Kommune** (indbyggere 1. januar 2026): Vejen 10.393 · Brørup 4.596 · Holsted 3.034 · Rødding 2.739 · Askov 1.972 · Jels 1.959 · Skodborg 1.233 · Bække 1.042. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Vejen Kommune** (indbyggere 1. januar 2026): Vejen 10.393, Brørup 4.596, Holsted 3.034, Rødding 2.739, Askov 1.972, Jels 1.959, Skodborg 1.233, Bække 1.042. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Vejen, og skal solceller på foreningens tag? Se også [ejendomsadministration i Vejen](https://administratortjekket.dk/ejendomsadministration/vejen/) på Administratortjekket.
 
@@ -98,5 +98,3 @@ Faktatjekket 10. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Vejen Kommune: søg byggetilladelse – solenergi (læst 10/11 2026)](https://vejen.dk/borger/bolig-byggeri-og-flytning/byggeri/soeg-byggetilladelse)
 - [Vejen Kommune: fjernvarmeforsyning – værkerne i kommunen (læst 10/11 2026)](https://vejen.dk/kontakt/akut-hjaelp/fjernvarmeforsyning)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/vejen/#lead-form

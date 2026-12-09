@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/luft-til-luft/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 31. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
 
 En luft til luft varmepumpe henter varme fra udeluften og blæser den ind i huset som varm luft. Den er hurtig at sætte op og koster en brøkdel af en luft til vand-varmepumpe, men den kan ikke lave varmt vand og når sjældent hele huset. Her er hvad den er, hvad den koster, hvad du kan spare, og hvornår du hellere skal vælge luft til vand.
 
@@ -57,8 +57,6 @@ Vores formular formidler i dag forespørgsler på **luft til vand-varmepumper** 
 - Energisparer.dk ser 20-40 % prisforskel mellem installatører på samme varmepumpeopgave, så sammenlign på samme grundlag. (Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/))
 - Vælg energimærke A+ eller bedre. SparEnergi anbefaler A+++ for den største besparelse. (Kilde: [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen))
 
-Faktatjekket 31. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
 ## Ofte stillede spørgsmål
 
 ### Hvad er en luft til luft varmepumpe?
@@ -77,6 +75,8 @@ Ja, håndværkerfradrag for arbejdslønnen til installation, service og reparati
 
 Mange kommuner bruger Miljøstyrelsens vejledende grænse på 35 dB(A) i skel til naboen om natten. (Kilde: [SparEnergi: støjberegner til varmepumper](https://sparenergi.dk/noise-calculator))
 
+Faktatjekket 31. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
 ## Kilder på siden
 
 - [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen)
@@ -88,5 +88,3 @@ Mange kommuner bruger Miljøstyrelsens vejledende grænse på 35 dB(A) i skel ti
 - [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
 - [SparEnergi: støjberegner til varmepumper](https://sparenergi.dk/noise-calculator)
 - [Skattestyrelsen: betingelser for håndværkerfradrag](https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/luft-til-luft/#lead-form

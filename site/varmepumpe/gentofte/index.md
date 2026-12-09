@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/gentofte/ · Opdateret: 2026-11-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. november 2026.
 
 Varmepumpe i Gentofte: hvert fjerde parcel- og rækkehus har stadig naturgas, og den 22. juni 2026 besluttede kommunalbestyrelsen at stoppe fjernvarmeudbygningen i otte delområder til fordel for individuelle varmepumper. Her er status, fjernvarmepriser og regler.
 
@@ -52,7 +52,7 @@ Sammenlign med [de andre værker omkring Gentofte](https://energitjekket.dk/varm
 
 **Hvem kan svare på spørgsmål om din adresse i Gentofte?**
 
-- Gentofte Gladsaxe Fjernvarme, kundeservice: 70 20 58 50 · info@ggfjernvarme.dk (Kilde: [Gentofte Gladsaxe Fjernvarme: Kontakt kundeservice (læst 25/11 2026)](https://gentoftefjernvarme.dk/privat/om-os/kontakt/))
+- Gentofte Gladsaxe Fjernvarme, kundeservice: 70 20 58 50, info@ggfjernvarme.dk (Kilde: [Gentofte Gladsaxe Fjernvarme: Kontakt kundeservice (læst 25/11 2026)](https://gentoftefjernvarme.dk/privat/om-os/kontakt/))
 
 Faktatjekket 25. november 2026. Regler og puljer kan ændre sig, så tjek altid Gentofte Kommunes egne sider, før du skriver under.
 
@@ -82,5 +82,3 @@ I Gentofte Fjernvarmes takstblad for 2026 faldt den samlede pris ca. 2,2 % til 1
 - [Gentofte Fjernvarme: Varmeregningen bliver lidt mindre i 2026 (læst 25/11 2026)](https://gentoftefjernvarme.dk/varmeregningen-bliver-lidt-mindre-i-2026/)
 - [Gentofte Fjernvarme: Takst for tilslutningsbidrag 2026 (PDF)](https://gentoftefjernvarme.dk/wp-content/uploads/2025/12/Gentofte-Fjernvarme-Takst-for-tilslutningsbidrag-2026.pdf)
 - [Gentofte Gladsaxe Fjernvarme: Kontakt kundeservice (læst 25/11 2026)](https://gentoftefjernvarme.dk/privat/om-os/kontakt/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/gentofte/#lead-form

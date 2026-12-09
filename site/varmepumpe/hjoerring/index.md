@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/hjoerring/ · Opdateret: 2026-11-02 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 2. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 2. november 2026.
 
 Luft til vand-varmepumpe i Hjørring: næsten to ud af tre huse i Hjørring Kommune har fjernvarme, men Hjørring Varmeforsyning har opgivet at føre fjernvarme ud til en række landsbyer, fordi en varmepumpe ifølge værket bliver billigere for husejeren. Her er status, priserne og tilskudsreglerne.
 
@@ -55,7 +55,7 @@ Sammenlign med [de andre værker omkring Hjørring](https://energitjekket.dk/var
 
 **Hvem kan svare på spørgsmål om din adresse i Hjørring?**
 
-- Hjørring Varmeforsyning: 96 24 15 00 · hv@hjvarme.dk (Kilde: [Hjørring Varmeforsyning: tilslutningsafgifter](https://www.hjvarme.dk/priser/tilslutningsafgifter/))
+- Hjørring Varmeforsyning: 96 24 15 00, hv@hjvarme.dk (Kilde: [Hjørring Varmeforsyning: tilslutningsafgifter](https://www.hjvarme.dk/priser/tilslutningsafgifter/))
 
 Faktatjekket 2. november 2026. Regler og puljer kan ændre sig, så tjek altid Hjørring Kommunes egne sider, før du skriver under.
 
@@ -82,5 +82,3 @@ Danmarks Statistik registrerer 1.730 beboede parcel- og rækkehuse med oliefyr o
 - [Hjørring Varmeforsyning: status for fjernvarme til omkringliggende byer (læst 2/11 2026)](https://www.hjvarme.dk/ny-kunde/bliv-fjernvarmekunde/status-for-fjernvarme-til-omkringliggende-byer/)
 - [Hjørring Kommune: varmeplan og varmebreve](https://hjoerring.dk/borger/bolig/energi/varmeplan-og-varmebreve)
 - [Hjørring Varmeforsyning: tilslutningsafgifter](https://www.hjvarme.dk/priser/tilslutningsafgifter/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/hjoerring/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/odense/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Luft til vand-varmepumpe i Odense og omegn: i selve Odense er fjernvarmen udbredt, så en varmepumpe er især relevant for huse uden for nettet. Her er, hvad du skal tjekke, hvad det koster, og hvilket tilskud du kan søge.
 
@@ -33,7 +33,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (54.731 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Odense?**
 
-- Fjernvarme Fyn: 65 47 30 00 · kontakt@fjernvarmefyn.dk (Kilde: [Fjernvarme Fyn: nye områder](https://www.fjernvarmefyn.dk/overvejer-du-fjernvarme/nye-omraader/))
+- Fjernvarme Fyn: 65 47 30 00, kontakt@fjernvarmefyn.dk (Kilde: [Fjernvarme Fyn: nye områder](https://www.fjernvarmefyn.dk/overvejer-du-fjernvarme/nye-omraader/))
 
 Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Odense Kommunes egne sider, før du skriver under.
 
@@ -82,5 +82,3 @@ SparEnergi angiver typisk 100.000-130.000 kr. inkl. montering, og Energisparer.d
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/odense/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/varde/ · Opdateret: 2026-11-11 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 11. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 11. november 2026.
 
 Luft til vand-varmepumpe i Varde: Varde Kommune vil have alle olie- og naturgasfyr til privat opvarmning udfaset i 2030, og 8 % af husene har stadig oliefyr. Nogle landsbyer får fjernvarme, men resten skal finde en individuel løsning. Her er status, priserne og tilskudsreglerne.
 
@@ -47,7 +47,7 @@ Bor du i en af Helle-byerne eller tæt på et af de ni værker, så spørg førs
 
 **Hvem kan svare på spørgsmål om din adresse i Varde?**
 
-- Varde Kommune: 79 94 68 00 · vardekommune@varde.dk (Kilde: [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/))
+- Varde Kommune: 79 94 68 00, vardekommune@varde.dk (Kilde: [Varde Kommune: byggeri – solceller og solfangere (læst 11/11 2026)](https://vardekommune.dk/borger/bolig-og-byggeri/byggeri/))
 
 Faktatjekket 11. november 2026. Regler og puljer kan ændre sig, så tjek altid Varde Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Varmeplanen fra 2022 nævner ca. 4.100 oliefyr og 2.700 gasfyr. Danmarks Statist
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Dansk Fjernvarme 16/6 2026: 30 år i fjernvarmen var ikke planlagt (Oksbøl Varmeværk)](https://danskfjernvarme.dk/aktuelt/nyheder/2026/30-aar-i-fjernvarmen-var-ikke-planlagt)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/varde/#lead-form

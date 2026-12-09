@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/koege/regler-og-byggetilladelse/ · Opdateret: 2026-10-30 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 30. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 30. oktober 2026.
 
-Køge Kommune kræver som udgangspunkt ingen tilladelse til solceller eller solfangere på taget af et enfamiliehus. Det er lokalplanen og bygningsreglementet, der sætter grænserne, og ligger huset i landzone, kan det kræve landzonetilladelse. Her er reglerne og hvordan du søger.
+Det er lokalplanen og bygningsreglementet, der sætter grænserne, og ligger huset i landzone, kan det kræve landzonetilladelse. Her er reglerne og hvordan du søger.
+
+Kræver solceller tilladelse i Køge Kommune?
+
+Køge Kommune kræver som udgangspunkt ingen tilladelse til solceller eller solfangere på taget af et enfamiliehus.
+
+Læs reglerne
 
 ## På taget af et enfamiliehus
 
@@ -22,10 +28,6 @@ Ligger ejendommen i landzone, kan anlægget kræve **landzonetilladelse**. Du ka
 
 Skal projektet kun anmeldes, har Køge Kommune 14 dage til at vurdere, om det er undtaget fra kravet om landzonetilladelse. Fristen løber først, når kommunen har alle oplysninger. (Kilde: [Køge Kommune: landzone og landzonetilladelser](https://www.koege.dk/borger/bolig-og-byggeri/byggeri/landzone-og-landzonetilladelser))
 
-6.384 af de beboede huse i Køge Kommune (34 %) er bygget i 1960-1979. Tjek lokalplanen for dit kvarter, før du bestiller: kommunen kan kun i mindre grad dispensere. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Køge Kommune: dispensationer fra lokalplaner](https://www.koege.dk/virksomhed/opstart-og-aendring-af-virksomhed/plantilladelser/dispensationer))
-
-Faktatjekket 30. oktober 2026 på Køge Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Køge
 
 ### Kræver solceller byggetilladelse i Køge Kommune?
@@ -40,7 +42,11 @@ En beskrivelse af projektet, et luftfoto med placering, en situationsplan, tegni
 
 Byggesag på byg@koege.dk eller 56 67 24 55. Spørgsmål om lokalplaner går til Plan på plan@koege.dk eller 56 67 21 11. (Kilde: [Køge Kommune: energikilder og opvarmning (solenergi, varmepumpe, naturgas, oliefyr)](https://www.koege.dk/borger/bolig-og-byggeri/energi-varme-og-miljoe/energikilder-og-opvarmning))
 
-Se også [solceller i Køge](https://energitjekket.dk/solceller/koege/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+6.384 af de beboede huse i Køge Kommune (34 %) er bygget i 1960-1979. Tjek lokalplanen for dit kvarter, før du bestiller: kommunen kan kun i mindre grad dispensere. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Køge Kommune: dispensationer fra lokalplaner](https://www.koege.dk/virksomhed/opstart-og-aendring-af-virksomhed/plantilladelser/dispensationer))
+
+Faktatjekket 30. oktober 2026 på Køge Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Køge](https://energitjekket.dk/solceller/koege/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -49,5 +55,3 @@ Se også [solceller i Køge](https://energitjekket.dk/solceller/koege/), [priser
 - [Køge Kommune: dispensationer fra lokalplaner](https://www.koege.dk/virksomhed/opstart-og-aendring-af-virksomhed/plantilladelser/dispensationer)
 - [Køge Kommune: landzone og landzonetilladelser](https://www.koege.dk/borger/bolig-og-byggeri/byggeri/landzone-og-landzonetilladelser)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/koege/regler-og-byggetilladelse/#lead-form

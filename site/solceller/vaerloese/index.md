@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/vaerloese/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 Solceller i Værløse: ligger panelerne direkte på tagfladen og mindst 2,5 meter fra skel, siger Furesø Kommune normalt ja uden byggetilladelse, men lokalplanen kan alligevel kræve en dispensation. Her er det, du skal tjekke, og vejen til et tilbud.
 
@@ -38,7 +38,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Værløse har 13.197 indbyggere ifølge Danmarks Statistik, og Farum 20.558. Furesø Kommune har 12.241 beboede parcel- og rækkehuse, hvoraf 49 % er række-, kæde- og dobbelthuse og 51 % parcelhuse. 44 % er opført i 1960-79, 17 % før 1960 og 21 % i 2000 eller senere. 79 % er ejerboliger, og med 6.286 parcelhuse og 5.955 række-, kæde- og dobbelthuse er de to typer næsten lige store. Tallene gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Furesø Kommune** (indbyggere 1. januar 2026): Værløse 13.197 · Farum 20.558 · Furesø (kommunens del af hovedstadsområdet) 3.888 · Smørumnedre-byområdet (delen i Furesø Kommune) 2.420 · Kirke Værløse 985 · Laanshøj 972. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Furesø Kommune** (indbyggere 1. januar 2026): Værløse 13.197, Farum 20.558, Furesø (kommunens del af hovedstadsområdet) 3.888, Smørumnedre-byområdet (delen i Furesø Kommune) 2.420, Kirke Værløse 985, Laanshøj 972. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Værløse, og skal solceller på foreningens tag? Se også [ejendomsadministration i Furesø](https://administratortjekket.dk/ejendomsadministration/furesoe/) på Administratortjekket.
 
@@ -110,5 +110,3 @@ I mindst 14 dage. Først derefter kan kommunen afgøre, om du må afvige fra fx 
 - [Furesø Kommune: Takster i Furesø – byggesagsgebyr (læst 9/12 2026)](https://www.furesoe.dk/borger/borgerservice/oekonomi/takster-i-furesoe)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/vaerloese/#lead-form

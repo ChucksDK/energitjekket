@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/randers/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Solceller i Randers: Randers Kommune formulerer reglerne strammere end mange andre kommuner. Her kan du se, hvornår dit anlæg kræver byggetilladelse, hvad det koster, og hvordan du får tilbud.
 
@@ -35,7 +35,7 @@ Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid R
 
 I Randers Kommune er 75 % af de 29.566 beboede parcel- og rækkehuse ejerboliger, og 31 % er bygget før 1960. Har huset bevaringsværdi 1-3 i et kulturmiljø, giver Randers Kommune som udgangspunkt ikke tilladelse til solceller. Siden gælder også Assentoft, Langå, Stevnstrup og Spentrup. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Randers Kommune: solceller og solfangere (opdateret 29/9 2026)](https://www.randers.dk/borger/bolig/byggeri/foer-du-bygger/hvad-skal-du-i-gang-med/solceller-og-solfangere/))
 
-**Største byer i Randers Kommune** (indbyggere 1. januar 2026): Randers 64.764 · Assentoft 3.985 · Langå 2.901 · Stevnstrup 2.689 · Spentrup 2.360 · Harridslev 1.294 · Fårup 1.028 · Øster Bjerregrav 1.013. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Randers Kommune** (indbyggere 1. januar 2026): Randers 64.764, Assentoft 3.985, Langå 2.901, Stevnstrup 2.689, Spentrup 2.360, Harridslev 1.294, Fårup 1.028, Øster Bjerregrav 1.013. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Randers, og skal solceller på foreningens tag? Se også [ejendomsadministration i Randers](https://administratortjekket.dk/ejendomsadministration/randers/) på Administratortjekket.
 
@@ -96,5 +96,3 @@ Under 1,80 m højt og under 35 m². Er det højere eller større, kræver det by
 - [PVGIS 5.3-beregning for Randers (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4607&lon=10.0364&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/randers/#lead-form

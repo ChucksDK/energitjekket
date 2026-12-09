@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/helsingoer/ · Opdateret: 2026-11-05 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 5. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 5. november 2026.
 
 Solceller i Helsingør: på et enfamiliehus, dobbelthus, rækkehus eller sommerhus er solceller undtaget fra byggetilladelse efter BR18, når anlægget overholder byggerettens højde- og afstandsbestemmelser og de brandmæssige løsninger, skriver Helsingør Kommune. En lokalplan kan dog kræve, at panelerne ikke reflekterer. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -10,7 +10,7 @@ Solceller i Helsingør: på et enfamiliehus, dobbelthus, rækkehus eller sommerh
 
 35 % af de 15.640 beboede parcel- og rækkehuse i Helsingør Kommune er række-, kæde- eller dobbelthuse, den femogtyvendehøjeste andel af de treogfirs byer, og 77 % bebos af ejeren. Helsingør-byområdet har 48.352 indbyggere, og siden gælder også Hellebæk (5.765), Hornbæk-Dronningmølle (3.605), Saunte og Kvistgård. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Helsingør Kommune** (indbyggere 1. januar 2026): Helsingør-byområdet (inkl. Espergærde) 48.352 · Hellebæk 5.765 · Hornbæk-Dronningmølle 3.605 · Saunte 1.379 · Kvistgård 1.235 · Tikøb 701 · Gurre 422 · Langesø 349. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Helsingør Kommune** (indbyggere 1. januar 2026): Helsingør-byområdet (inkl. Espergærde) 48.352, Hellebæk 5.765, Hornbæk-Dronningmølle 3.605, Saunte 1.379, Kvistgård 1.235, Tikøb 701, Gurre 422, Langesø 349. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Helsingør, og skal solceller på foreningens tag? Se også [ejendomsadministration i Helsingør](https://administratortjekket.dk/ejendomsadministration/helsingoer/) på Administratortjekket.
 
@@ -23,7 +23,7 @@ Bor du i en ejer- eller andelsboligforening i Helsingør, og skal solceller på 
 
 **Hvem kan svare på spørgsmål om din adresse i Helsingør?**
 
-- Helsingør Kommune, Center for By, Land og Vand: 49 28 28 28 · blv@helsingor.dk (Kilde: [Helsingør Kommune: energiløsninger, vejledning om solceller (læst 5/11 2026)](https://www.helsingor.dk/borger/byggeri/nye-energiloesninger))
+- Helsingør Kommune, Center for By, Land og Vand: 49 28 28 28, blv@helsingor.dk (Kilde: [Helsingør Kommune: energiløsninger, vejledning om solceller (læst 5/11 2026)](https://www.helsingor.dk/borger/byggeri/nye-energiloesninger))
 
 Faktatjekket 5. november 2026. Regler og puljer kan ændre sig, så tjek altid Helsingør Kommunes egne sider, før du skriver under.
 
@@ -96,5 +96,3 @@ Nej. Regulerer lokalplanen reflekterende materialer, skal du bruge solceller, de
 - [PVGIS 5.3-beregning for Helsingør (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.0361&lon=12.6136&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/helsingoer/#lead-form

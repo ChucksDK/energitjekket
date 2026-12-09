@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/ishoej/regler-og-byggetilladelse/ · Opdateret: 2026-12-03 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 3. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 3. december 2026.
 
-Ishøj Kommune beder dig undersøge lokalplan, deklarationer og husets udseende, før du sætter solceller op, og kræver byggetilladelse til anlæg på jorden, på bygninger som etageboliger og til anlæg uden for byggeretten. Her er reglerne, gebyret og hvem du kontakter.
+Her er reglerne, gebyret og hvem du kontakter.
+
+Kræver solceller tilladelse i Ishøj Kommune?
+
+Ishøj Kommune beder dig undersøge lokalplan, deklarationer og husets udseende, før du sætter solceller op, og kræver byggetilladelse til anlæg på jorden, på bygninger som etageboliger og til anlæg uden for byggeretten.
+
+Læs reglerne
 
 ## Hvornår skal du søge?
 
@@ -24,10 +30,6 @@ Kommunen beder om en ansøgning med farve på rammerne, placering af panelerne p
 
 Solenergianlæg hører under øvrigt byggeri i kommunens takstblad for 2026, der tager 700 kr. i timen. Gebyret faktureres, når afgørelsen meddeles, og igen, når sagen afsluttes. Den første forhåndsdialog med kommunen er gratis, og ansøgningen kan sendes på mail til byg@ishoj.dk eller med post til kommunen. (Kilde: [Ishøj Kommune: Takstblad for byggesagsbehandling 1. januar 2026 (PDF, læst 3/12 2026)](https://ishoj.dk/media/isybor1p/takstblad-for-byggesagsbehandling-1-januar-2026.pdf); [Ishøj Kommune: Byggeri – opsætning af solcellepaneler og solfangere (læst 3/12 2026)](https://ishoj.dk/borger/bolig/byggeri/nar-du-vil-bygge-nyt-ombygge-eller-nedrive/))
 
-2.821 af de beboede parcel- og rækkehuse i Ishøj Kommune (70 %) er fra 1960–79, og 56 % er række-, kæde- eller dobbelthuse. Kommunen beder dig tjekke lokalplan og deklarationer, før du sætter solceller op, også selv om anlægget ikke kræver tilladelse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Ishøj Kommune: Byggeri – opsætning af solcellepaneler og solfangere (læst 3/12 2026)](https://ishoj.dk/borger/bolig/byggeri/nar-du-vil-bygge-nyt-ombygge-eller-nedrive/))
-
-Faktatjekket 3. december 2026 på Ishøj Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Ishøj
 
 ### Hvor lang tid tager en byggesag i Ishøj?
@@ -38,12 +40,14 @@ Kommunen oplyser en aktuel sagsbehandlingstid på op til 6 uger, regnet fra sage
 
 Ja, uden byggetilladelse på enfamiliehuse, rækkehuse og udhuse, hvis anlægget overholder byggeretten og ikke er væsentligt i størrelse og omfang i forhold til omgivelserne. (Kilde: [Ishøj Kommune: Byggeri – opsætning af solcellepaneler og solfangere (læst 3/12 2026)](https://ishoj.dk/borger/bolig/byggeri/nar-du-vil-bygge-nyt-ombygge-eller-nedrive/))
 
-Se også [solceller i Ishøj](https://energitjekket.dk/solceller/ishoej/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+2.821 af de beboede parcel- og rækkehuse i Ishøj Kommune (70 %) er fra 1960–79, og 56 % er række-, kæde- eller dobbelthuse. Kommunen beder dig tjekke lokalplan og deklarationer, før du sætter solceller op, også selv om anlægget ikke kræver tilladelse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Ishøj Kommune: Byggeri – opsætning af solcellepaneler og solfangere (læst 3/12 2026)](https://ishoj.dk/borger/bolig/byggeri/nar-du-vil-bygge-nyt-ombygge-eller-nedrive/))
+
+Faktatjekket 3. december 2026 på Ishøj Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Ishøj](https://energitjekket.dk/solceller/ishoej/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Ishøj Kommune: Byggeri – opsætning af solcellepaneler og solfangere (læst 3/12 2026)](https://ishoj.dk/borger/bolig/byggeri/nar-du-vil-bygge-nyt-ombygge-eller-nedrive/)
 - [Ishøj Kommune: Takstblad for byggesagsbehandling 1. januar 2026 (PDF, læst 3/12 2026)](https://ishoj.dk/media/isybor1p/takstblad-for-byggesagsbehandling-1-januar-2026.pdf)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ishoej/regler-og-byggetilladelse/#lead-form

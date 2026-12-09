@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/kolding/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Skal dit olie- eller gasfyr skiftes ud i Kolding? Før du vælger en luft til vand-varmepumpe, er det vigtigste spørgsmål, om der kommer fjernvarme til din adresse. Her er status, tilskudsreglerne og de typiske priser.
 
@@ -15,7 +15,7 @@ Skal dit olie- eller gasfyr skiftes ud i Kolding? Før du vælger en luft til va
 
 **Hvem kan svare på spørgsmål om din adresse i Kolding?**
 
-- Kolding Kommune, Team Energi: 79 79 79 79 · energi@kolding.dk (Kilde: [Kolding Kommune: fjernvarme- og naturgasområder](https://www.kolding.dk/borger/miljoe-natur-og-klima/varme-og-energi/fjernvarme-og-naturgasomraader))
+- Kolding Kommune, Team Energi: 79 79 79 79, energi@kolding.dk (Kilde: [Kolding Kommune: fjernvarme- og naturgasområder](https://www.kolding.dk/borger/miljoe-natur-og-klima/varme-og-energi/fjernvarme-og-naturgasomraader))
 
 Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Kolding Kommunes egne sider, før du skriver under.
 
@@ -84,5 +84,3 @@ Ifølge Danmarks Statistik havde 2.888 beboede parcel- og rækkehuse naturgas so
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/kolding/#lead-form

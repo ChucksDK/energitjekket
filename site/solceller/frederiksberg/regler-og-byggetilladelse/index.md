@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/frederiksberg/regler-og-byggetilladelse/ · Opdateret: 2026-11-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. november 2026.
 
-På Frederiksberg kræver opsætning af solceller altid byggetilladelse. Kommunen lægger vægt på arkitektur og bevaringsværdi og vurderer hver enkelt ansøgning konkret. Her er de præcise bilagskrav, sagsbehandlingstid og gebyr for 2026.
+Kommunen lægger vægt på arkitektur og bevaringsværdi og vurderer hver enkelt ansøgning konkret. Her er de præcise bilagskrav, sagsbehandlingstid og gebyr for 2026.
+
+Kræver solceller tilladelse i Frederiksberg Kommune?
+
+På Frederiksberg kræver opsætning af solceller altid byggetilladelse.
+
+Læs reglerne
 
 ## Byggetilladelse er altid et krav
 
@@ -25,10 +31,6 @@ Solcelleanlæg skal integreres nænsomt i bygningens arkitektur. På skrå tage 
 
 Sagsbehandlingstiden er cirka 7 uger fra al nødvendig dokumentation er modtaget – og helt ned til 2 uger i enkle sager. Byggesagsgebyret beregnes efter medgået tid til 1.411 kr. pr. time (for ansøgninger modtaget efter 1. januar 2024) og opkræves i to rater: ved byggetilladelsen og ved ibrugtagningstilladelsen. Gebyret opkræves også ved afslag eller hvis ansøgningen trækkes tilbage. (Kilde: [Frederiksberg Kommune: Sagsbehandlingstid og gebyr (timepris 1.411 kr., læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/sagsbehandlingstid-og-gebyr))
 
-1.482 af de beboede parcel- og rækkehuse i Frederiksberg Kommune (90 %) er bygget før 1960. På Frederiksberg skal du altid søge byggetilladelse til solceller, og kommunen vurderer bevaringsværdi og tagfladens arkitektur i hver enkelt sag. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi); [Frederiksberg Kommune: Fredede og bevaringsværdige bygninger – tag (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/fredede-og-bevaringsvaerdige-bygninger))
-
-Faktatjekket 25. november 2026 på Frederiksberg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Frederiksberg
 
 ### Skal man søge byggetilladelse til solceller på Frederiksberg?
@@ -39,7 +41,11 @@ Ja. Frederiksberg Kommune kræver byggetilladelse til alle solcelleanlæg og vur
 
 Situationsplan samt målfast tagplan og snittegning for både eksisterende forhold og den ønskede placering, sammen med en beskrivelse af arbejderne og eventuel fuldmagt. (Kilde: [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi))
 
-Se også [solceller i Frederiksberg](https://energitjekket.dk/solceller/frederiksberg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+1.482 af de beboede parcel- og rækkehuse i Frederiksberg Kommune (90 %) er bygget før 1960. På Frederiksberg skal du altid søge byggetilladelse til solceller, og kommunen vurderer bevaringsværdi og tagfladens arkitektur i hver enkelt sag. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Frederiksberg Kommune: Miljø og energi – solceller (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/miljoe-og-energi); [Frederiksberg Kommune: Fredede og bevaringsværdige bygninger – tag (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/fredede-og-bevaringsvaerdige-bygninger))
+
+Faktatjekket 25. november 2026 på Frederiksberg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Frederiksberg](https://energitjekket.dk/solceller/frederiksberg/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -47,5 +53,3 @@ Se også [solceller i Frederiksberg](https://energitjekket.dk/solceller/frederik
 - [Frederiksberg Kommune: Fredede og bevaringsværdige bygninger – tag (læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/fredede-og-bevaringsvaerdige-bygninger)
 - [Frederiksberg Kommune: Sagsbehandlingstid og gebyr (timepris 1.411 kr., læst 25/11 2026)](https://www.frederiksberg.dk/by-bolig-og-miljoe/byggeri/sagsbehandlingstid-og-gebyr)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/frederiksberg/regler-og-byggetilladelse/#lead-form

@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/faxe/ · Opdateret: 2026-11-11 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 11. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 11. november 2026.
 
 Solceller i Faxe: et anlæg på taget kræver ikke tilladelse fra Faxe Kommune, når det sidder mere end 2,5 meter fra skel (5 meter i sommerhusområder). Lokalplaner, deklarationer og grundejerforeninger kan dog stille krav, og kommunen er åben for dispensation. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -15,7 +15,7 @@ Solceller i Faxe: et anlæg på taget kræver ikke tilladelse fra Faxe Kommune, 
 
 **Hvem kan svare på spørgsmål om din adresse i Faxe?**
 
-- Faxe Kommune, Byg: 56 20 30 30 · byg@faxekommune.dk (Kilde: [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
+- Faxe Kommune, Byg: 56 20 30 30, byg@faxekommune.dk (Kilde: [Faxe Kommune: solceller og solfangeranlæg (læst 11/11 2026)](https://faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg))
 
 Faktatjekket 11. november 2026. Regler og puljer kan ændre sig, så tjek altid Faxe Kommunes egne sider, før du skriver under.
 
@@ -23,7 +23,7 @@ Faktatjekket 11. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Faxe Kommune har 14.741 beboede parcel- og rækkehuse, og 28 % er række-, kæde- eller dobbelthuse. 21 % er bygget i 2000 eller senere, mod 17 % på landsplan. Haslev er kommunens største by med 12.894 indbyggere, Faxe har 4.204, Rønnede 2.969, Dalby 2.506, Faxe Ladeplads 2.496 og Karise 2.431. Siden gælder hele kommunen. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Faxe Kommune** (indbyggere 1. januar 2026): Haslev 12.894 · Faxe 4.204 · Rønnede 2.969 · Dalby 2.506 · Faxe Ladeplads 2.496 · Karise 2.431 · Terslev 921 · Førslev 350. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Faxe Kommune** (indbyggere 1. januar 2026): Haslev 12.894, Faxe 4.204, Rønnede 2.969, Dalby 2.506, Faxe Ladeplads 2.496, Karise 2.431, Terslev 921, Førslev 350. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Solceller i Faxe: blandt de solrigeste på sitet
 
@@ -94,5 +94,3 @@ Faxe Kommune skriver, at den er åben for at undersøge dispensation ud fra konk
 - [PVGIS 5.3, EU-Kommissionens Joint Research Centre](https://re.jrc.ec.europa.eu/pvg_tools/en/)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/faxe/#lead-form

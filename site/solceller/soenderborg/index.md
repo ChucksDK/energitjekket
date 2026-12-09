@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/soenderborg/ · Opdateret: 2026-10-29 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 29. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 29. oktober 2026.
 
 Solceller i Sønderborg: sidder panelerne direkte på tagfladen af dit hus, kræver de ikke byggetilladelse. Står de på stativ, skal du altid have kommunens tilladelse. Lokalplaner, bevaringsværdige bygninger, beskyttelseslinjer og kirkelandskaber kan dog kræve dispensation. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -27,7 +27,7 @@ Solceller i Sønderborg: sidder panelerne direkte på tagfladen af dit hus, kræ
 
 **Hvem kan svare på spørgsmål om din adresse i Sønderborg?**
 
-- Sønderborg Kommune, Byg (Kvik-Caféen): 88 72 40 82 · byg-bolig@sonderborg.dk (Kilde: [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
+- Sønderborg Kommune, Byg (Kvik-Caféen): 88 72 40 82, byg-bolig@sonderborg.dk (Kilde: [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
 
 Faktatjekket 29. oktober 2026. Regler og puljer kan ændre sig, så tjek altid Sønderborg Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 34 % af de 26.095 beboede parcel- og rækkehuse i Sønderborg Kommune er bygget før 1960, den seksogtredivtestørste andel af de treogfirs byer. Er huset registreret som bevaringsværdigt, skal du kontakte kommunen, før du sætter solceller op. Siden gælder også Nordborg, Gråsten, Broager, Augustenborg og Høruphav. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Sønderborg Kommune: varmekilder og energi (solceller, varmepumper)](https://sonderborgkommune.dk/varmekilder-energi))
 
-**Største byer i Sønderborg Kommune** (indbyggere 1. januar 2026): Sønderborg 28.564 · Nordborg 5.661 · Gråsten 4.291 · Broager 3.202 · Augustenborg 3.164 · Høruphav 2.740 · Guderup 2.406 · Dybbøl 2.272. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Sønderborg Kommune** (indbyggere 1. januar 2026): Sønderborg 28.564, Nordborg 5.661, Gråsten 4.291, Broager 3.202, Augustenborg 3.164, Høruphav 2.740, Guderup 2.406, Dybbøl 2.272. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Sønderborg, og skal solceller på foreningens tag? Se også [ejendomsadministration i Sønderborg](https://administratortjekket.dk/ejendomsadministration/soenderborg/) på Administratortjekket.
 
@@ -97,5 +97,3 @@ Det kræver tilladelse fra Haderslev Stift. Kræver anlægget også tilladelse e
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [PVGIS 5.3-beregning for Sønderborg (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.9138&lon=9.7922&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
 - [PVGIS 5.3-beregning for Sønderborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=54.9138&lon=9.7922&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/soenderborg/#lead-form

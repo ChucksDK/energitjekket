@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/ · Opdateret: 2026-11-18 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 18. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
-Vejle Kommunes egne retningslinjer for solenergi handler mest om store solcelleparker. For dit parcelhus gælder de nationale regler, men kommunen tilbyder en gratis forhåndsdialog, hvis du er i tvivl. Her er, hvad du skal vide.
+For dit parcelhus gælder de nationale regler, men kommunen tilbyder en gratis forhåndsdialog, hvis du er i tvivl. Her er, hvad du skal vide.
+
+Kræver solceller tilladelse i Vejle Kommune?
+
+Vejle Kommunes egne retningslinjer for solenergi handler mest om store solcelleparker.
+
+Læs reglerne
 
 ## Solceller på taget af et parcelhus i Vejle
 
@@ -26,10 +32,6 @@ Et mindre solcelleanlæg i landzonen kræver landzonetilladelse efter planlovens
 
 Til store anlæg stiller kommunen bl.a. krav om højst 4 m høje paneler. Det er ikke et krav til dit tag, men det viser, hvad kommunen lægger vægt på. (Kilde: [Vejle Kommune: solenergi](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/forsyning-og-energi/groen-energi/solenergi/))
 
-9.817 af kommunens beboede huse er opført i 2000 eller senere. Bor du i en nyere udstykning, så tjek, om områdets lokalplan har krav til tage og facader. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
-
-Faktatjekket 18. november 2026 på Vejle Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Vejle
 
 ### Kræver solceller på mit hus i Vejle byggetilladelse?
@@ -44,7 +46,11 @@ Kun med landzonetilladelse, og normalt kun i tilknytning til eksisterende bebygg
 
 Ved parcel-, række- og dobbelthuse mindst 2,5 m fra skel mod nabo, sti og vej. Ved sommerhuse 5 m. (Kilde: [Bygningsreglementet BR18 § 179 (gengivet på Jurabibliotek.dk)](https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179))
 
-Se også [solceller i Vejle](https://energitjekket.dk/solceller/vejle/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+9.817 af kommunens beboede huse er opført i 2000 eller senere. Bor du i en nyere udstykning, så tjek, om områdets lokalplan har krav til tage og facader. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+
+Faktatjekket 18. november 2026 på Vejle Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Vejle](https://energitjekket.dk/solceller/vejle/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -53,5 +59,3 @@ Se også [solceller i Vejle](https://energitjekket.dk/solceller/vejle/), [priser
 - [Bygningsreglementet BR18 § 179 (gengivet på Jurabibliotek.dk)](https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179)
 - [Vejle Kommune: enfamiliehus (byggesag, forhåndsdialog og gebyrer 2026)](https://www.vejle.dk/da/service-og-selvbetjening/borger/bolig-byggeri-og-forsyning/byg-om-eller-byg-nyt/enfamiliehus/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/#lead-form

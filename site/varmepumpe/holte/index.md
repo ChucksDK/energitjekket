@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/holte/ · Opdateret: 2026-11-02 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 2. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 2. november 2026.
 
 Luft til vand-varmepumpe i Holte: seks ud af ti huse i Rudersdal Kommune har naturgas, og i juni 2026 blev fjernvarmeprojekterne for Holte, Øverød, Gl. Holte, Nærum, Søllerød, Trørød og Skodsborg aflyst. Kommunen peger nu selv på varmepumper som alternativ. Her er status, priserne og tilskudsreglerne.
 
@@ -34,7 +34,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (14.955 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Holte?**
 
-- Rudersdal Kommune, Klima, Natur og Miljø: 46 11 24 00 · knm@rudersdal.dk (Kilde: [Rudersdal Kommune: status på fjernvarme i Rudersdal (læst 2/11 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/status-paa-fjernvarme-i-rudersdal))
+- Rudersdal Kommune, Klima, Natur og Miljø: 46 11 24 00, knm@rudersdal.dk (Kilde: [Rudersdal Kommune: status på fjernvarme i Rudersdal (læst 2/11 2026)](https://rudersdal.dk/borger/bolig-og-byggeri/varme-og-energi/status-paa-fjernvarme-i-rudersdal))
 
 Faktatjekket 2. november 2026. Regler og puljer kan ændre sig, så tjek altid Rudersdal Kommunes egne sider, før du skriver under.
 
@@ -81,5 +81,3 @@ Som udgangspunkt nej. Ligger huset i et værdifuldt kulturmiljø, er det omfatte
 - [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/holte/#lead-form

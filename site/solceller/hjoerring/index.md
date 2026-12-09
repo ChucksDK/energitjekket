@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/hjoerring/ · Opdateret: 2026-11-02 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 2. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 2. november 2026.
 
 Solceller i Hjørring: følger panelerne tagets hældning eller sidder parallelt med facaden, kræver de ikke byggetilladelse i Hjørring Kommune. Lokalplan, tinglyste servitutter og kommuneplanens rammer for solenergi skal dog overholdes, og anlæg på terræn kræver både byggetilladelse og landzonetilladelse. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -55,7 +55,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Hjørring?**
 
-- Hjørring Kommune, Team Byggeri: 72 33 65 70 · byggeri@hjoerring.dk (Kilde: [Hjørring Kommune: solceller (individuelle anlæg)](https://hjoerring.dk/borger/bolig/byggeri/solceller-individuelle-anlaeg))
+- Hjørring Kommune, Team Byggeri: 72 33 65 70, byggeri@hjoerring.dk (Kilde: [Hjørring Kommune: solceller (individuelle anlæg)](https://hjoerring.dk/borger/bolig/byggeri/solceller-individuelle-anlaeg))
 
 Faktatjekket 2. november 2026. Regler og puljer kan ændre sig, så tjek altid Hjørring Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Faktatjekket 2. november 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 Hjørring Kommune har 24.066 beboede parcel- og rækkehuse, og kun 12 % er bygget i 2000 eller senere, den attendelaveste andel af de treogfirs byer. 38 % er fra før 1960. Hjørring by har 25.794 indbyggere, og siden gælder også Hirtshals (5.265), Sindal (3.032), Vrå, Tårs og Løkken. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Hjørring Kommune** (indbyggere 1. januar 2026): Hjørring 25.794 · Hirtshals 5.265 · Sindal 3.032 · Vrå 2.662 · Tårs 1.825 · Løkken 1.674 · Tornby 1.001 · Bindslev 963. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Hjørring Kommune** (indbyggere 1. januar 2026): Hjørring 25.794, Hirtshals 5.265, Sindal 3.032, Vrå 2.662, Tårs 1.825, Løkken 1.674, Tornby 1.001, Bindslev 963. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Hjørring, og skal solceller på foreningens tag? Se også [ejendomsadministration i Hjørring](https://administratortjekket.dk/ejendomsadministration/hjoerring/) på Administratortjekket.
 
@@ -95,5 +95,3 @@ Send en begrundet ansøgning via en planmæssig forespørgsel i Byg og Miljø el
 - [Hjørring Kommune: solceller (individuelle anlæg)](https://hjoerring.dk/borger/bolig/byggeri/solceller-individuelle-anlaeg)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/hjoerring/#lead-form

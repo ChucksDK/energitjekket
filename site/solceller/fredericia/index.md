@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/fredericia/ · Opdateret: 2026-11-28 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 28. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 28. november 2026.
 
 Solceller i Fredericia: kommunen henviser til bygningsreglementet for byggeri uden tilladelse og beder dig tjekke lokalplan og deklarationer, mens frit stående anlæg kræver landzonetilladelse. Her er reglerne, gebyret og vejen til tilbud.
 
@@ -28,7 +28,7 @@ I Fredericia Kommune har 30 % af parcel- og rækkehusene **cementstenstag**, 29 
 
 **Hvem kan svare på spørgsmål om din adresse i Fredericia?**
 
-- Fredericia Kommune, byggeri og BBR: 72 10 70 00 · kommunen@fredericia.dk (Kilde: [Fredericia Kommune: Inden du søger byggetilladelse (læst 28/11 2026)](https://www.fredericia.dk/da/inden-du-soeger-byggetilladelse))
+- Fredericia Kommune, byggeri og BBR: 72 10 70 00, kommunen@fredericia.dk (Kilde: [Fredericia Kommune: Inden du søger byggetilladelse (læst 28/11 2026)](https://www.fredericia.dk/da/inden-du-soeger-byggetilladelse))
 
 Faktatjekket 28. november 2026. Regler og puljer kan ændre sig, så tjek altid Fredericia Kommunes egne sider, før du skriver under.
 
@@ -64,7 +64,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Fredericia Kommune har 14.927 beboede parcel- og rækkehuse. 35 % er opført i 1960–79, 27 % før 1960, og 19 % er fra 2000 eller senere. 74 % er ejerboliger, og 28 % er række-, kæde- eller dobbelthuse. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredericia Kommune: Bevaringsværdige bygninger i Fredericia Kommune (læst 28/11 2026)](https://www.fredericia.dk/da/borger/byggeri/bevaringsvaerdige-bygninger-i-fredericia-kommune))
 
-**Største byer i Fredericia Kommune** (indbyggere 1. januar 2026): Fredericia 41.761 · Taulov 3.593 · Skærbæk 2.645 · Egeskov 649 · Trelde-Østerby 637 · Pjedsted 601 · Bredstrup 427 · Herslev 346. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Fredericia Kommune** (indbyggere 1. januar 2026): Fredericia 41.761, Taulov 3.593, Skærbæk 2.645, Egeskov 649, Trelde-Østerby 637, Pjedsted 601, Bredstrup 427, Herslev 346. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Fredericia, og skal solceller på foreningens tag? Se også [ejendomsadministration i Fredericia](https://administratortjekket.dk/ejendomsadministration/fredericia/) på Administratortjekket.
 
@@ -107,5 +107,3 @@ Typisk 8-12 uger, herunder ca. 3 ugers naboorientering og 4 ugers klagefrist. Ti
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/fredericia/#lead-form

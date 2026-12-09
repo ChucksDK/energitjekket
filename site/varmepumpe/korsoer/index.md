@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/korsoer/ · Opdateret: 2026-12-08 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 8. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 8. december 2026.
 
 Varmepumpe i Korsør: Envafors' varmeværk i det nordlige Korsør producerer fjernvarmen på halm og solvarme, og i Halsskov er fjernvarmen udrullet. Kommunen er så stor, at 30 % af husene har fjernvarme og 29 % naturgas. Her er status og betydningen for dit valg.
 
@@ -53,7 +53,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (23.356 i 
 
 **Hvem kan svare på spørgsmål om din adresse i Korsør?**
 
-- Envafors (fjernvarme i Slagelse og Korsør): 58 36 25 00 · kontakt@envafors.dk (Kilde: [Envafors: Vi leverer fjernvarme på 95 % VE (læst 8/12 2026)](https://www.envafors.dk/slagelse/klima---milj%c3%b8/vi-leverer-fjernvarme-p%c3%a5-95---ve))
+- Envafors (fjernvarme i Slagelse og Korsør): 58 36 25 00, kontakt@envafors.dk (Kilde: [Envafors: Vi leverer fjernvarme på 95 % VE (læst 8/12 2026)](https://www.envafors.dk/slagelse/klima---milj%c3%b8/vi-leverer-fjernvarme-p%c3%a5-95---ve))
 
 Faktatjekket 8. december 2026. Regler og puljer kan ændre sig, så tjek altid Slagelse Kommunes egne sider, før du skriver under.
 
@@ -79,5 +79,3 @@ Kommunen skriver, at Envafors' varmeværk i det nordlige Korsør bruger et halmf
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Slagelse Kommune: Kan jeg få fjernvarme? – Korsør, Halsskov og Svenstrup (senest opdateret 2/12 2026, læst 8/12 2026)](https://www.slagelse.dk/da/service-og-selvbetjening/bolig-og-byggeri/el-og-varme/fjernvarme/)
 - [Envafors: Vi leverer fjernvarme på 95 % VE (læst 8/12 2026)](https://www.envafors.dk/slagelse/klima---milj%c3%b8/vi-leverer-fjernvarme-p%c3%a5-95---ve)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/korsoer/#lead-form

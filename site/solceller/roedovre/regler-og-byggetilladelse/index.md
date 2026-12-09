@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/roedovre/regler-og-byggetilladelse/ · Opdateret: 2026-11-27 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 27. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 27. november 2026.
 
-I Rødovre Kommune er de fleste boligområder dækket af en lokalplan eller byplanvedtægt, og kommunen har otte retningslinjer for, hvordan solenergianlæg skal se ud. Her er hvad du skal tjekke, hvad en byggesag koster, og hvad der gælder for bevaringsværdige huse.
+Her er hvad du skal tjekke, hvad en byggesag koster, og hvad der gælder for bevaringsværdige huse.
+
+Kræver solceller tilladelse i Rødovre Kommune?
+
+I Rødovre Kommune er de fleste boligområder dækket af en lokalplan eller byplanvedtægt, og kommunen har otte retningslinjer for, hvordan solenergianlæg skal se ud.
+
+Læs reglerne
 
 ## Tjek først: planforhold, bevaring og byggetilladelse
 
@@ -24,10 +30,6 @@ Rødovre har SAVE-registreret enkeltbygninger, etagehuse og rækkehuse i 31 bykv
 
 I 2026 koster byggesagsbehandling 999 kr. pr. medgået time for øvrige bygningstyper (958 kr. i 2025) og 1.229 kr. pr. bygning for simple konstruktioner. Der er ikke gebyr for den første forhåndsdialog. Servicemålet for énfamiliehuse og simple konstruktioner er 40 dage, regnet fra sagen er tilstrækkeligt oplyst. (Kilde: [Rødovre Kommune: Gebyr – byggesagsbehandling, takster 2025 og 2026 (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/byggeri/foer-du-bygger/gebyr-byggesagsbehandling); [Rødovre Kommune: Servicemål for byggesagsbehandling (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/byggeri/foer-du-bygger/servicemaal-for-byggesagsbehandling))
 
-5.010 af de beboede parcel- og rækkehuse i Rødovre Kommune (63 %) er bygget før 1960. Kommunen har SAVE-registreret huse i 31 bykvarterer, og bygninger med bevaringsværdi 1-3 (rækkehuse 1-4) er omfattet af bevaringshensyn i Kommuneplan 2022, så tjek husets SAVE-værdi og lokalplanen, før du bestiller solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Rødovre Kommune: Kulturhistoriske kvaliteter – SAVE-registrering og bevaringsværdige bygninger (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/fysisk-planlaegning-i-roedovre-kommune/kulturhistoriske-kvaliteter))
-
-Faktatjekket 27. november 2026 på Rødovre Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Rødovre
 
 ### Er mit hus i Rødovre omfattet af en lokalplan?
@@ -38,7 +40,11 @@ Sandsynligvis. Kommunen oplyser, at de fleste boligområder er dækket af en lok
 
 40 dage for énfamiliehuse og simple konstruktioner, regnet fra den dato, hvor sagen er tilstrækkeligt oplyst. (Kilde: [Rødovre Kommune: Servicemål for byggesagsbehandling (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/byggeri/foer-du-bygger/servicemaal-for-byggesagsbehandling))
 
-Se også [solceller i Rødovre](https://energitjekket.dk/solceller/roedovre/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+5.010 af de beboede parcel- og rækkehuse i Rødovre Kommune (63 %) er bygget før 1960. Kommunen har SAVE-registreret huse i 31 bykvarterer, og bygninger med bevaringsværdi 1-3 (rækkehuse 1-4) er omfattet af bevaringshensyn i Kommuneplan 2022, så tjek husets SAVE-værdi og lokalplanen, før du bestiller solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Rødovre Kommune: Kulturhistoriske kvaliteter – SAVE-registrering og bevaringsværdige bygninger (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/fysisk-planlaegning-i-roedovre-kommune/kulturhistoriske-kvaliteter))
+
+Faktatjekket 27. november 2026 på Rødovre Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Rødovre](https://energitjekket.dk/solceller/roedovre/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
@@ -47,5 +53,3 @@ Se også [solceller i Rødovre](https://energitjekket.dk/solceller/roedovre/), [
 - [Rødovre Kommune: Gebyr – byggesagsbehandling, takster 2025 og 2026 (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/byggeri/foer-du-bygger/gebyr-byggesagsbehandling)
 - [Rødovre Kommune: Servicemål for byggesagsbehandling (læst 27/11 2026)](https://rk.dk/borger/bolig-og-by/byggeri-og-byplanlaegning/byggeri/foer-du-bygger/servicemaal-for-byggesagsbehandling)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/roedovre/regler-og-byggetilladelse/#lead-form

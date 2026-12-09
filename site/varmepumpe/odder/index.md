@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/varmepumpe/odder/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 9. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
 
 Varmepumpe i Odder: 67 % af parcel- og rækkehusene i Odder Kommune har fjernvarme, og 14 % har varmepumpe. Odder Varmeværk køber størstedelen af varmen til byen fra Kredsløb, men kontrakten udløber i 2030, og værket planlægger sin egen produktion. Her er status og det, du bør spørge om.
 
@@ -54,7 +54,7 @@ Sammenlign med [de andre værker omkring Odder](https://energitjekket.dk/varmepu
 
 **Hvem kan svare på spørgsmål om din adresse i Odder?**
 
-- Odder Forsyning (Odder Varmeværk): 86 56 10 20 · info@odderforsyning.dk (Kilde: [Odder Varmeværk: firmaprofil (læst 9/12 2026)](https://odderforsyning.dk/odder-varmevaerk))
+- Odder Forsyning (Odder Varmeværk): 86 56 10 20, info@odderforsyning.dk (Kilde: [Odder Varmeværk: firmaprofil (læst 9/12 2026)](https://odderforsyning.dk/odder-varmevaerk))
 
 Faktatjekket 9. december 2026. Regler og puljer kan ændre sig, så tjek altid Odder Kommunes egne sider, før du skriver under.
 
@@ -83,5 +83,3 @@ Ikke i områder, der er godkendt efter 1. januar 2019. Bor du i et område, der 
 - [Odder Varmeværk: Nyt varmeværk 2030 (læst 9/12 2026)](https://odderforsyning.dk/nyt-varmevaerk-2030)
 - [Odder Kommune: Jeg har modtaget et brev, hvor der står, at jeg ikke kan få fjernvarme (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/planlaegning/varmeplanlaegning/jeg-har-modtaget-et-brev-hvor-der-staar-at-jeg-ikke-kan-faa-fjernvarme)
 - [Odder Kommune: Jeg har modtaget et brev, hvor der står, at jeg kan få fjernvarme (læst 9/12 2026)](https://odder.dk/borger/teknik-and-miljoe/planlaegning/varmeplanlaegning/jeg-har-modtaget-et-brev-hvor-der-staar-at-jeg-kan-faa-fjernvarme)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/varmepumpe/odder/#lead-form

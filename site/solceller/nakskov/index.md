@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/nakskov/ · Opdateret: 2026-11-17 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 17. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 17. november 2026.
 
 Solceller i Nakskov: Lolland Kommune skriver, at det afhænger af monteringen, om du skal have tilladelse – og at panelerne bør følge tagets hældning og tage hensyn til kviste, skorstene og husets udtryk. Nakskov har samtidig den næsthøjeste solproduktion pr. kWp af byerne på dette site – kun Rønne på Bornholm ligger højere. Her er reglerne, tallene og vejen til et tilbud.
 
@@ -43,7 +43,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 **Hvem kan svare på spørgsmål om din adresse i Nakskov?**
 
-- Lolland Kommune, Bolig og Byggeri: 54 67 64 50 · byggeri@lolland.dk (Kilde: [Lolland Kommune: solcelleanlæg (læst 17/11 2026)](https://www.lolland.dk/borger/bolig-og-byggeri/varme-energi-og-energibesparelse/solcelleanlaeg))
+- Lolland Kommune, Bolig og Byggeri: 54 67 64 50, byggeri@lolland.dk (Kilde: [Lolland Kommune: solcelleanlæg (læst 17/11 2026)](https://www.lolland.dk/borger/bolig-og-byggeri/varme-energi-og-energibesparelse/solcelleanlaeg))
 
 Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid Lolland Kommunes egne sider, før du skriver under.
 
@@ -63,7 +63,7 @@ Faktatjekket 17. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Lolland Kommune har 16.610 beboede parcel- og rækkehuse, og 58 % er bygget før 1960 – den ottendehøjeste andel af de treogfirs byer og mod 34 % på landsplan. Kun 6 % er fra 2000 eller senere. Nakskov har 11.969 indbyggere, Maribo 5.783 og Rødby 1.927. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Lolland Kommune** (indbyggere 1. januar 2026): Nakskov 11.969 · Maribo 5.783 · Rødby 1.927 · Rødbyhavn 1.445 · Holeby 1.352 · Søllested 1.347 · Horslunde 573 · Nørreballe 456. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Lolland Kommune** (indbyggere 1. januar 2026): Nakskov 11.969, Maribo 5.783, Rødby 1.927, Rødbyhavn 1.445, Holeby 1.352, Søllested 1.347, Horslunde 573, Nørreballe 456. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Ofte stillede spørgsmål om solceller i Nakskov
 
@@ -96,5 +96,3 @@ Nej. Lolland Kommune skriver, at ansøgninger om byggetilladelse skal sendes dig
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
 - [Lolland Kommune: generelt om byggeri (læst 17/11 2026)](https://www.lolland.dk/borger/bolig-og-byggeri/byggeri/generelt-om-byggeri)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/nakskov/#lead-form

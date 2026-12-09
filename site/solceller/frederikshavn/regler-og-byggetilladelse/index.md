@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/frederikshavn/regler-og-byggetilladelse/ · Opdateret: 2026-11-04 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 4. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 4. november 2026.
 
-Frederikshavn Kommune kræver som udgangspunkt ikke byggetilladelse til solceller på taget af dit hus, når anlægget overholder bygningsreglementets højde- og afstandskrav. Stativer på jorden, bevaringsværdige og fredede huse og ejendomme inden for bygge- og naturbeskyttelseslinjer kræver tilladelse. Her er reglerne og hvordan du søger.
+Stativer på jorden, bevaringsværdige og fredede huse og ejendomme inden for bygge- og naturbeskyttelseslinjer kræver tilladelse. Her er reglerne og hvordan du søger.
+
+Kræver solceller tilladelse i Frederikshavn Kommune?
+
+Frederikshavn Kommune kræver som udgangspunkt ikke byggetilladelse til solceller på taget af dit hus, når anlægget overholder bygningsreglementets højde- og afstandskrav.
+
+Læs reglerne
 
 ## Her kræver solceller byggetilladelse
 
@@ -25,10 +31,6 @@ Som ejer har du ansvaret for, at anlægget ikke skærmer for eller generer naboe
 
 Kræver anlægget ikke tilladelse, skal du sende **areal og ydelse til BBR**, når det er sat op. Skal du søge, vælger du 'Faste konstruktioner, som ikke er en bygning' i Byg og Miljø. Byg i Center for Teknik og Miljø har telefon 98 45 63 98. (Kilde: [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
 
-8.446 af de beboede huse i Frederikshavn Kommune (38 %) er bygget i 1960-1979. Tjek, om lokalplanen eller en tinglyst deklaration for dit kvarter har regler om tagmaterialer eller refleksioner, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
-
-Faktatjekket 4. november 2026 på Frederikshavn Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Frederikshavn
 
 ### Kræver solceller byggetilladelse i Frederikshavn Kommune?
@@ -43,12 +45,14 @@ Ja. Også når anlægget ikke kræver tilladelse, skal du sende oplysninger om a
 
 Byg i Center for Teknik og Miljø på 98 45 63 98. (Kilde: [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
 
-Se også [solceller i Frederikshavn](https://energitjekket.dk/solceller/frederikshavn/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+8.446 af de beboede huse i Frederikshavn Kommune (38 %) er bygget i 1960-1979. Tjek, om lokalplanen eller en tinglyst deklaration for dit kvarter har regler om tagmaterialer eller refleksioner, før du bestiller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
+
+Faktatjekket 4. november 2026 på Frederikshavn Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Frederikshavn](https://energitjekket.dk/solceller/frederikshavn/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller)
 - [Bygningsreglementet BR18 § 179 (gengivet på Jurabibliotek.dk)](https://www.jurabibliotek.dk/bygningsreglementet/paragraf/179)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/frederikshavn/regler-og-byggetilladelse/#lead-form

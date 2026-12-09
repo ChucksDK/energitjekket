@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/ringsted/ · Opdateret: 2026-12-02 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 2. december 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 2. december 2026.
 
 Solceller i Ringsted: anlæg lagt direkte på tagfladen kræver som udgangspunkt ikke tilladelse, også selv om lokalplanen styrer tagmaterialet – men skråtstillede anlæg, bevaringsværdige huse og mere end halve tagflader er en anden sag. Byggesagsgebyret er afskaffet. Her er reglerne og vejen til et tilbud.
 
@@ -26,7 +26,7 @@ I Ringsted Kommune har 32 % af parcel- og rækkehusene **fibercementtag inkl. as
 
 **Hvem kan svare på spørgsmål om din adresse i Ringsted?**
 
-- Ringsted Kommune, Center for Klima og Vækst – byggesag: 57 62 63 44 · byggesager@ringsted.dk (Kilde: [Ringsted Kommune: Sagsbehandlingstider og bygningsgebyr (læst 2/12 2026)](https://www.ringsted.dk/da/borger/bolig-byggeri/sagsbehandlingstider-og-bygningsgebyr))
+- Ringsted Kommune, Center for Klima og Vækst – byggesag: 57 62 63 44, byggesager@ringsted.dk (Kilde: [Ringsted Kommune: Sagsbehandlingstider og bygningsgebyr (læst 2/12 2026)](https://www.ringsted.dk/da/borger/bolig-byggeri/sagsbehandlingstider-og-bygningsgebyr))
 
 Faktatjekket 2. december 2026. Regler og puljer kan ændre sig, så tjek altid Ringsted Kommunes egne sider, før du skriver under.
 
@@ -62,7 +62,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Selve Ringsted har 23.866 indbyggere. Ringsted Kommune har 10.119 beboede parcel- og rækkehuse, hvoraf 77 % er parcel- og stuehuse og 78 % er ejerboliger. 37 % er bygget før 1960, og 22 % er fra 2000 eller senere. Blandt de øvrige byer er Jystrup, Ørslev, Vetterslev og Kværkeby de største. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3); [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
-**Største byer i Ringsted Kommune** (indbyggere 1. januar 2026): Ringsted 23.866 · Jystrup 853 · Ørslev 677 · Vetterslev 665 · Kværkeby 597 · Vigersted 550 · Høm 449 · Sneslev 408. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Ringsted Kommune** (indbyggere 1. januar 2026): Ringsted 23.866, Jystrup 853, Ørslev 677, Vetterslev 665, Kværkeby 597, Vigersted 550, Høm 449, Sneslev 408. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Ringsted, og skal solceller på foreningens tag? Se også [ejendomsadministration i Ringsted](https://administratortjekket.dk/ejendomsadministration/ringsted/) på Administratortjekket.
 
@@ -101,5 +101,3 @@ Nej. Gebyret er afskaffet for sager, kommunen er begyndt at behandle efter 31. d
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/ringsted/#lead-form

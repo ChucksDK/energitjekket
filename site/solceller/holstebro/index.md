@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/solceller/holstebro/ · Opdateret: 2026-11-16 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 16. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 16. november 2026.
 
 Solceller i Holstebro: et anlæg på taget kræver som udgangspunkt ingen tilladelse fra Holstebro Kommune – men du har selv ansvaret for, at fredning, lokalplan og reglerne ved skel er overholdt. Står panelerne tættere end 2,5 m på skel, må intet blive højere end 2,5 m. Her er reglerne, priserne og vejen til et tilbud.
 
@@ -51,7 +51,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 Holstebro Kommune har 20.576 beboede parcel- og rækkehuse, og 22 % af dem er bygget i 2000 eller senere – den ellevtehøjeste andel af de treogfirs byer og mod 17 % på landsplan. 75 % bebos af ejeren. Holstebro by har 37.533 indbyggere, Vinderup 3.103 og Ulfborg 2.032. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
-**Største byer i Holstebro Kommune** (indbyggere 1. januar 2026): Holstebro 37.533 · Vinderup 3.103 · Ulfborg 2.032 · Tvis 1.380 · Vemb 1.224 · Nørre Felding 735 · Sevel 498 · Skave 497. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+**Største byer i Holstebro Kommune** (indbyggere 1. januar 2026): Holstebro 37.533, Vinderup 3.103, Ulfborg 2.032, Tvis 1.380, Vemb 1.224, Nørre Felding 735, Sevel 498, Skave 497. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 Bor du i en ejer- eller andelsboligforening i Holstebro, og skal solceller på foreningens tag? Se også [ejendomsadministration i Holstebro](https://administratortjekket.dk/ejendomsadministration/holstebro/) på Administratortjekket.
 
@@ -99,5 +99,3 @@ Holstebro Kommune skriver, at du til enhver tid kan henvende dig til Teknik og M
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
 - [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412)
 - [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/holstebro/#lead-form

@@ -2,9 +2,15 @@
 
 URL: https://energitjekket.dk/solceller/greve/regler-og-byggetilladelse/ · Opdateret: 2026-11-01 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 1. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 1. november 2026.
 
-Greve Kommune kræver ikke byggetilladelse til solceller på et skråt tag eller en facade af et enfamilie- eller rækkehus, når bygningsreglementets højder og afstande holdes. Anlæg på terræn og på erhverv kræver altid tilladelse, og over ca. 75 % af en tagflade skal sagen behandles efter lokalplanen. Her er reglerne og hvordan du søger.
+Anlæg på terræn og på erhverv kræver altid tilladelse, og over ca. 75 % af en tagflade skal sagen behandles efter lokalplanen. Her er reglerne og hvordan du søger.
+
+Kræver solceller tilladelse i Greve Kommune?
+
+Greve Kommune kræver ikke byggetilladelse til solceller på et skråt tag eller en facade af et enfamilie- eller rækkehus, når bygningsreglementets højder og afstande holdes.
+
+Læs reglerne
 
 ## Skråt tag på parcel- og rækkehuse: ingen byggetilladelse
 
@@ -26,10 +32,6 @@ Greve Kommune vurderer, at solceller på op til ca. 75 % af en enkelt tagflade i
 
 Solceller og solfangere skal meldes til Bygnings- og Boligregistret på **bbrteam@greve.dk**. Mailen skal indeholde anlæggets størrelse (antal paneler og m²) og ydelsen i kWp. (Kilde: [Greve Kommune: tjekliste før opsætning af solceller (PDF, rev. 21.11.2019)](https://greve.dk/media/psepmnwk/tjekliste-foer-opsaetning-af-solceller-i-greve-kommune.pdf))
 
-9.430 af de beboede huse i Greve Kommune (58 %) er bygget i 1960-1979. Find lokalplanen for dit kvarter og tjek, om den forbyder blanke og reflekterende tagmaterialer: så skal panelerne være antirefleksbehandlede. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Greve Kommune: tjekliste før opsætning af solceller (PDF, rev. 21.11.2019)](https://greve.dk/media/psepmnwk/tjekliste-foer-opsaetning-af-solceller-i-greve-kommune.pdf))
-
-Faktatjekket 1. november 2026 på Greve Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
-
 ## Spørgsmål om solceller og tilladelser i Greve
 
 ### Kræver solceller byggetilladelse i Greve Kommune?
@@ -44,12 +46,14 @@ Kommunen anbefaler det altid for at undgå gener for naboerne, og det er et krav
 
 Byggesagsbehandlingen i Greve Kommune på 43 97 91 96. Spørgsmål om lokalplaner og ansøgninger kan sendes til byg@greve.dk. (Kilde: [Greve Kommune: skal du søge byggetilladelse?](https://greve.dk/by-og-bolig/byggeri/skal-du-soege-byggetilladelse); [Greve Kommune: tjekliste før opsætning af solceller (PDF, rev. 21.11.2019)](https://greve.dk/media/psepmnwk/tjekliste-foer-opsaetning-af-solceller-i-greve-kommune.pdf))
 
-Se også [solceller i Greve](https://energitjekket.dk/solceller/greve/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/).
+9.430 af de beboede huse i Greve Kommune (58 %) er bygget i 1960-1979. Find lokalplanen for dit kvarter og tjek, om den forbyder blanke og reflekterende tagmaterialer: så skal panelerne være antirefleksbehandlede. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Greve Kommune: tjekliste før opsætning af solceller (PDF, rev. 21.11.2019)](https://greve.dk/media/psepmnwk/tjekliste-foer-opsaetning-af-solceller-i-greve-kommune.pdf))
+
+Faktatjekket 1. november 2026 på Greve Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
+
+Se også [solceller i Greve](https://energitjekket.dk/solceller/greve/), [priser](https://energitjekket.dk/solceller/pris/) og [batteri](https://energitjekket.dk/solceller/med-batteri/), og brug [tjeklisten til dit tilbud](https://energitjekket.dk/solceller/#tjekliste).
 
 ## Kilder på siden
 
 - [Greve Kommune: tjekliste før opsætning af solceller (PDF, rev. 21.11.2019)](https://greve.dk/media/psepmnwk/tjekliste-foer-opsaetning-af-solceller-i-greve-kommune.pdf)
 - [Greve Kommune: skal du søge byggetilladelse?](https://greve.dk/by-og-bolig/byggeri/skal-du-soege-byggetilladelse)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
-
-Siden har en tilbudsformular til mennesker: https://energitjekket.dk/solceller/greve/regler-og-byggetilladelse/#lead-form

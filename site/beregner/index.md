@@ -2,7 +2,7 @@
 
 URL: https://energitjekket.dk/beregner/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS · CVR 40086560 · Opdateret 25. oktober 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
 Ret tallene, så de passer til dit hus. Alle standardværdier kommer fra de kilder, der står ved hvert felt. Beregneren gemmer intet og bruger ingen cookies.
 
