@@ -1520,6 +1520,21 @@ def main():
     # site/vercel.json bruges stadig ved fil-deploys (MCP), hvor site/ er roden.
     with open(os.path.join(OUT, "..", "vercel.json"), "w", encoding="utf-8") as f:
         f.write(json.dumps({"framework": None, "buildCommand": "", "installCommand": "", "outputDirectory": "site", **vj, **AA.AgentAccess.vercel_functions()}, indent=2) + "\n")
+    bust_assets()
     print(f"Byggede {len(pages)} sider til {os.path.abspath(OUT)}")
+
+def bust_assets():
+    """CSS og JS caches 7 dage i browseren (vercel.json). Hver fil får derfor ?v=<indholdshash> i alle HTML-sider,
+    så en ændret fil altid hentes på ny, mens en uændret fil stadig kan ligge i cachen."""
+    import hashlib, glob
+    ver = {}
+    for a in ("style.css", "form.js", "elpris.js", "calc.js"):
+        fp = os.path.join(OUT, "assets", a)
+        if os.path.exists(fp): ver[a] = hashlib.md5(open(fp, "rb").read()).hexdigest()[:10]
+    for fp in glob.glob(os.path.join(OUT, "**", "*.html"), recursive=True):
+        h = open(fp, encoding="utf-8").read(); h2 = h
+        for a, v in ver.items():
+            h2 = h2.replace(f'"/assets/{a}"', f'"/assets/{a}?v={v}"')
+        if h2 != h: open(fp, "w", encoding="utf-8").write(h2)
 
 if __name__ == "__main__": main()
