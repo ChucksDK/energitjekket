@@ -8,7 +8,7 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 
 ## Vælg din by
 
-Lokale sider for 83 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 85 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Solceller i Kolding**](https://energitjekket.dk/solceller/kolding/) På enfamiliehuse, sommerhuse og rækkehuse kan solceller på den eksisterende tagflade ofte sættes op uden tilladelse fra Kolding Kommune.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/)
 - [**Solceller i Vejle**](https://energitjekket.dk/solceller/vejle/) Vejle Kommunes egne retningslinjer for solenergi handler mest om store anlæg. De er som udgangspunkt lokalplanpligtige, hvis de producerer m… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/)
@@ -93,6 +93,8 @@ Lokale sider for 83 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Solceller i Grenaa**](https://energitjekket.dk/solceller/grenaa/) Ingen tilladelse på huset: solceller på enfamiliehuse, sommerhuse og sekundære bygninger kræver ikke byggetilladelse, når byggerettens regle… [Regler og byggetilladelse](https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/)
 - [**Solceller i Odder**](https://energitjekket.dk/solceller/odder/) Intet byggesagsgebyr til solceller: kommunen opkræver ikke gebyr for ansøgninger om vedvarende energianlæg, fx solcelleanlæg og solvarmeanlæ… [Regler og byggetilladelse](https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/)
 - [**Solceller i Værløse**](https://energitjekket.dk/solceller/vaerloese/) Hvad der normalt er tilladt: paneler direkte på tagfladen og mindst 2,5 meter fra skel på bl.a. rækkehuse og dobbelthuse, sommerhuse og seku… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vaerloese/regler-og-byggetilladelse/)
+- [**Solceller i Haslev**](https://energitjekket.dk/solceller/haslev/) Haslev ligger i Faxe Kommune, så kommunens regler gælder her. Et anlæg på en bygning kræver ikke tilladelse, hvis det sidder mere end 2,5 m … [Regler og byggetilladelse](https://energitjekket.dk/solceller/haslev/regler-og-byggetilladelse/)
+- [**Solceller i Frederiksværk**](https://energitjekket.dk/solceller/frederiksvaerk/) Uden byggetilladelse: anlæg på ikke-fredede og ikke-bevaringsværdige enfamiliehuse, stuehuse, dobbelthuse, rækkehuse og sommerhuse, som følg… [Regler og byggetilladelse](https://energitjekket.dk/solceller/frederiksvaerk/regler-og-byggetilladelse/)
 
 ## Sådan virker det
 

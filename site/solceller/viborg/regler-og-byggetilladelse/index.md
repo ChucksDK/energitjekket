@@ -50,7 +50,7 @@ Ja. Anlæg på avls- og driftsbygninger kræver altid byggetilladelse, og i land
 
 Teknik & Miljø, Byggeri, på 87 87 52 52: mandag-onsdag kl. 9-14, torsdag kl. 9-17 og fredag kl. 9-13. Du kan også skrive til byggeri@viborg.dk. (Kilde: [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
-32 % af husene i Viborg Kommune er bygget før 1960, den treogfyrretyvendestørste andel af de treogfirs byer på sitet. Er dit hus registreret som bevaringsværdigt, så kontakt kommunen, før du går i gang. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
+32 % af husene i Viborg Kommune er bygget før 1960, den fireogfyrretyvendestørste andel af de femogfirs byer på sitet. Er dit hus registreret som bevaringsværdigt, så kontakt kommunen, før du går i gang. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
 Faktatjekket 26. oktober 2026 på Viborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
 

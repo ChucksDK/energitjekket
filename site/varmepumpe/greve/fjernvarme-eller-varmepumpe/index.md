@@ -29,7 +29,7 @@ Standardhus på 130 m². Sidste kolonne er vores egen udregning: værkets årspr
 
 ## Hvor mange huse har fjernvarme i Greve Kommune?
 
-Kun 24,2 % af de beboede parcel- og rækkehuse i Greve Kommune har fjernvarme, mod 54,5 % i hele landet. 8.561 huse (52,9 %) har naturgas, den niendehøjeste andel af de treogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+Kun 24,2 % af de beboede parcel- og rækkehuse i Greve Kommune har fjernvarme, mod 54,5 % i hele landet. 8.561 huse (52,9 %) har naturgas, den niendehøjeste andel af de femogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ## Fjernvarme eller varmepumpe i Greve: hvad er billigst?
 

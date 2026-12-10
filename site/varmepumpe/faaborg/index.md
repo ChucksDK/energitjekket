@@ -36,7 +36,7 @@ Faktatjekket 31. oktober 2026. Regler og puljer kan ændre sig, så tjek altid F
 
 ## Gas, træpiller og varmepumper i Faaborg-Midtfyn
 
-Kun 35,0 % af de 21.725 beboede parcel- og rækkehuse i Faaborg-Midtfyn Kommune har fjernvarme, mod 54,5 % på landsplan. 5.586 (25,7 %) har naturgas, og 2.306 (10,6 %) har centralvarme med en anden kilde end olie og gas, fx træpiller, den største andel af de treogfirs byer. 3.901 huse (18,0 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Faaborg-Midtfyn Kommune: Varmeplan 2022-2030](https://www.fmk.dk/politik/politikker-planer-og-strategier/varmeplan/))
+Kun 35,0 % af de 21.725 beboede parcel- og rækkehuse i Faaborg-Midtfyn Kommune har fjernvarme, mod 54,5 % på landsplan. 5.586 (25,7 %) har naturgas, og 2.306 (10,6 %) har centralvarme med en anden kilde end olie og gas, fx træpiller, den største andel af de femogfirs byer. 3.901 huse (18,0 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Faaborg-Midtfyn Kommune: Varmeplan 2022-2030](https://www.fmk.dk/politik/politikker-planer-og-strategier/varmeplan/))
 
 ![Søjlediagram: opvarmning af huse i Faaborg-Midtfyn Kommune mod hele landet. Fjernvarme 35,0 % mod 54,5 %; Naturgas 25,7 % mod 17,0 %; Oliefyr 6,2 % mod 5,1 %; Varmepumpe 18,0 % mod 12,6 %; Centralvarme, anden kilde 10,6 % mod 5,2 %; Elvarme 3,8 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-faaborg.svg)
 

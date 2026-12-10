@@ -34,7 +34,7 @@ I Fredensborg by er der efter byrådets beslutning ingen fjernvarme på vej, og 
 
 ## Gas og fjernvarme næsten lige store i Fredensborg
 
-5.127 af de 13.294 beboede parcel- og rækkehuse i Fredensborg Kommune (38,6 %) har naturgas og 4.742 (35,7 %) fjernvarme. 1.914 (14,4 %) har allerede varmepumpe, og 971 (7,3 %) har elvarme – den nittendehøjeste andel af de treogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Fredensborg Kommune: fjernvarme (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/varme/fjernvarme))
+5.127 af de 13.294 beboede parcel- og rækkehuse i Fredensborg Kommune (38,6 %) har naturgas og 4.742 (35,7 %) fjernvarme. 1.914 (14,4 %) har allerede varmepumpe, og 971 (7,3 %) har elvarme – den enogtyvendehøjeste andel af de femogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Fredensborg Kommune: fjernvarme (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/varme/fjernvarme))
 
 ![Søjlediagram: opvarmning af huse i Fredensborg Kommune mod hele landet. Fjernvarme 35,7 % mod 54,5 %; Naturgas 38,6 % mod 17,0 %; Oliefyr 3,0 % mod 5,1 %; Varmepumpe 14,4 % mod 12,6 %; Centralvarme, anden kilde 0,9 % mod 5,2 %; Elvarme 7,3 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-fredensborg.svg)
 

@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Varde: Varde Kommune vil have alle olie- og naturgasf
 
 ## Mange oliefyr tilbage i Varde
 
-1.527 af de 18.944 beboede parcel- og rækkehuse i Varde Kommune (8,1 %) har oliefyr – den trettendehøjeste andel af de treogfirs byer og mod 5,1 % på landsplan. 1.915 har naturgas, og 2.986 har allerede varmepumpe (15,8 %). 56 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Varde Kommune: Varmeplan for Varde Kommune 2023-2030, vedtaget 6/12 2022 (PDF)](https://vardekommune.dk/wp-content/uploads/2023/01/Varmeplan-for-Varde-Kommune-2023-2030.pdf))
+1.527 af de 18.944 beboede parcel- og rækkehuse i Varde Kommune (8,1 %) har oliefyr – den trettendehøjeste andel af de femogfirs byer og mod 5,1 % på landsplan. 1.915 har naturgas, og 2.986 har allerede varmepumpe (15,8 %). 56 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Varde Kommune: Varmeplan for Varde Kommune 2023-2030, vedtaget 6/12 2022 (PDF)](https://vardekommune.dk/wp-content/uploads/2023/01/Varmeplan-for-Varde-Kommune-2023-2030.pdf))
 
 ![Søjlediagram: opvarmning af huse i Varde Kommune mod hele landet. Fjernvarme 56,2 % mod 54,5 %; Naturgas 10,1 % mod 17,0 %; Oliefyr 8,1 % mod 5,1 %; Varmepumpe 15,8 % mod 12,6 %; Centralvarme, anden kilde 5,8 % mod 5,2 %; Elvarme 3,7 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-varde.svg)
 

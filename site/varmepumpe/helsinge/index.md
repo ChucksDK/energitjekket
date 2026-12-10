@@ -4,11 +4,11 @@ URL: https://energitjekket.dk/varmepumpe/helsinge/ · Opdateret: 2026-11-18 · S
 
 > Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 18. november 2026.
 
-Varmepumpe i Helsinge: kun hvert tredje hus i Gribskov Kommune har fjernvarme, og andelen med varmepumpe og med elvarme er den højeste af alle byerne på dette site. I gasområderne Helsinge Øst og Helsinge Vest planlægges fjernvarme, mens resten af kommunen uden for nettene er udlagt til individuel varme. Her er tallene, planerne og priserne.
+Varmepumpe i Helsinge: kun hvert tredje hus i Gribskov Kommune har fjernvarme, og andelen med varmepumpe er den højeste af alle byerne på dette site, mens kun én by har en højere andel med elvarme. I gasområderne Helsinge Øst og Helsinge Vest planlægges fjernvarme, mens resten af kommunen uden for nettene er udlagt til individuel varme. Her er tallene, planerne og priserne.
 
-## Højeste andel med varmepumpe og elvarme: opvarmningen i Gribskov
+## Højeste andel med varmepumpe, næsthøjeste med elvarme: opvarmningen i Gribskov
 
-3.809 af de 14.386 beboede parcel- og rækkehuse i Gribskov Kommune (26,5 %) har varmepumpe – den højeste andel af de treogfirs byer og mod 12,6 % på landsplan. 2.423 (16,8 %) har elvarme, også den højeste andel, og 1.532 (10,6 %) har oliefyr – den næsthøjeste andel. Kun 32,1 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Gribskov Kommune: varmeplanlægning – Varmeplan 2022 (læst 18/11 2026)](https://gribskov.dk/borger/natur-miljoe-klima-og-trafik/varmeplanlaegning))
+3.809 af de 14.386 beboede parcel- og rækkehuse i Gribskov Kommune (26,5 %) har varmepumpe – den højeste andel af de femogfirs byer og mod 12,6 % på landsplan. 2.423 (16,8 %) har elvarme, også den næsthøjeste andel, og 1.532 (10,6 %) har oliefyr – den næsthøjeste andel. Kun 32,1 % har fjernvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Gribskov Kommune: varmeplanlægning – Varmeplan 2022 (læst 18/11 2026)](https://gribskov.dk/borger/natur-miljoe-klima-og-trafik/varmeplanlaegning))
 
 ![Søjlediagram: opvarmning af huse i Gribskov Kommune mod hele landet. Fjernvarme 32,1 % mod 54,5 %; Naturgas 8,8 % mod 17,0 %; Oliefyr 10,6 % mod 5,1 %; Varmepumpe 26,5 % mod 12,6 %; Centralvarme, anden kilde 3,8 % mod 5,2 %; Elvarme 16,8 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-helsinge.svg)
 

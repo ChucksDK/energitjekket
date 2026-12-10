@@ -1,18 +1,20 @@
 # Elprisen i dag og i morgen
 
-URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-08 · Sprog: dansk (da-DK)
 
-> Data fra Energinet (Energi Data Service), hentet 8. december 2026 kl. 13:35. Energitjekket drives af ANGU ApS, CVR 40086560. Opdateret 9. december 2026.
+> Data fra Energinet (Energi Data Service), hentet 8. december 2026 kl. 13:35. Energitjekket drives af ANGU ApS, CVR 40086560. Opdateret 8. december 2026.
 
 Onsdag 9. december 2026 koster strømmen i gennemsnit 2,34 kr. pr. kWh i Vestdanmark og 2,62 kr. i Østdanmark, med nettarif, afgift og moms. Spotprisen er 1,44 og 1,61 kr.
 
 Priserne her er fra onsdag 9. december 2026. Nyere priser kommer, når siden opdateres.
 
+Vi kunne ikke hente nye priser. Tallene er fra onsdag 9. december 2026.
+
 ## Elpriser pr. prisområde
 
 ## Vestdanmark (DK1): Jylland og Fyn
 
-I dag, onsdag 9. december 2026
+Seneste data, onsdag 9. december 2026
 
 2,34kr. pr. kWh, samlet pris, gennemsnit
 
@@ -24,10 +26,10 @@ Samlet pris time for time 9. december 2026, Vestdanmark (DK1): billigst kl. 04-0
 
 0006121824
 
-**Gennemsnit i dag**
+**Gennemsnit seneste data**
 2,34 kr.samlet pris pr. kWh
 
-**Spotpris i dag**
+**Spotpris seneste data**
 1,44 kr.gennemsnit, uden moms
 
 **Billigste time**
@@ -65,11 +67,9 @@ kl. 17-183,17 kr. samlet
 | kl. 22-23 | 1,34 | 1,29 til 1,40 | **2,15** |
 | kl. 23-00 | 1,23 | 1,19 til 1,28 | **2,02** |
 
-Morgendagens priser er ikke offentliggjort endnu. De kommer normalt i løbet af eftermiddagen, og siden opdaterer sig selv. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
-
 ## Østdanmark (DK2): Sjælland, øerne og Bornholm
 
-I dag, onsdag 9. december 2026
+Seneste data, onsdag 9. december 2026
 
 2,62kr. pr. kWh, samlet pris, gennemsnit
 
@@ -81,10 +81,10 @@ Samlet pris time for time 9. december 2026, Østdanmark (DK2): billigst kl. 04-0
 
 0006121824
 
-**Gennemsnit i dag**
+**Gennemsnit seneste data**
 2,62 kr.samlet pris pr. kWh
 
-**Spotpris i dag**
+**Spotpris seneste data**
 1,61 kr.gennemsnit, uden moms
 
 **Billigste time**
@@ -121,8 +121,6 @@ kl. 17-183,67 kr. samlet
 | kl. 21-22 | 1,55 | 1,42 til 1,64 | **2,49** |
 | kl. 22-23 | 1,44 | 1,32 til 1,56 | **2,36** |
 | kl. 23-00 | 1,27 | 1,21 til 1,35 | **2,13** |
-
-Morgendagens priser er ikke offentliggjort endnu. De kommer normalt i løbet af eftermiddagen, og siden opdaterer sig selv. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
 
 ## Prisen hos dit netselskab
 
@@ -167,7 +165,7 @@ Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % mo
 
 Vores bysider viser dagens elpris for byens prisområde.
 
-### Vis alle 83 byer
+### Vis alle 85 byer
 
 - Kolding (DK1)[Solceller i Kolding](https://energitjekket.dk/solceller/kolding/)[Varmepumpe i Kolding](https://energitjekket.dk/varmepumpe/kolding/)
 - Vejle (DK1)[Solceller i Vejle](https://energitjekket.dk/solceller/vejle/)[Varmepumpe i Vejle](https://energitjekket.dk/varmepumpe/vejle/)
@@ -252,6 +250,8 @@ Vores bysider viser dagens elpris for byens prisområde.
 - Grenaa (DK1)[Solceller i Grenaa](https://energitjekket.dk/solceller/grenaa/)[Varmepumpe i Grenaa](https://energitjekket.dk/varmepumpe/grenaa/)
 - Odder (DK1)[Solceller i Odder](https://energitjekket.dk/solceller/odder/)[Varmepumpe i Odder](https://energitjekket.dk/varmepumpe/odder/)
 - Værløse (DK2)[Solceller i Værløse](https://energitjekket.dk/solceller/vaerloese/)[Varmepumpe i Værløse](https://energitjekket.dk/varmepumpe/vaerloese/)
+- Haslev (DK2)[Solceller i Haslev](https://energitjekket.dk/solceller/haslev/)[Varmepumpe i Haslev](https://energitjekket.dk/varmepumpe/haslev/)
+- Frederiksværk (DK2)[Solceller i Frederiksværk](https://energitjekket.dk/solceller/frederiksvaerk/)[Varmepumpe i Frederiksværk](https://energitjekket.dk/varmepumpe/frederiksvaerk/)
 
 ## Ofte stillede spørgsmål om elprisen
 
@@ -281,8 +281,8 @@ Siden 1. oktober 2025 fastsættes day-ahead-prisen pr. kvarter i stedet for pr. 
 
 ## Kilder på siden
 
-- [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices)
 - [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist)
 - [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
 - [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
+- [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices)
 - [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027)

@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Hedensted: hvert femte hus i Hedensted Kommune har al
 
 ## Hvert femte hus har varmepumpe, og hvert femte har naturgas
 
-3.848 af de 19.042 beboede parcel- og rækkehuse i Hedensted Kommune (20,2 %) har allerede varmepumpe, den syvendehøjeste andel af de treogfirs byer, mod 12,6 % på landsplan. 4.012 (21,1 %) har naturgas og kun 36,2 % fjernvarme. 1.897 huse har centralvarme med en anden kilde, fx træpiller. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+3.848 af de 19.042 beboede parcel- og rækkehuse i Hedensted Kommune (20,2 %) har allerede varmepumpe, den ottendehøjeste andel af de femogfirs byer, mod 12,6 % på landsplan. 4.012 (21,1 %) har naturgas og kun 36,2 % fjernvarme. 1.897 huse har centralvarme med en anden kilde, fx træpiller. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Hedensted Kommune mod hele landet. Fjernvarme 36,2 % mod 54,5 %; Naturgas 21,1 % mod 17,0 %; Oliefyr 5,8 % mod 5,1 %; Varmepumpe 20,2 % mod 12,6 %; Centralvarme, anden kilde 10,0 % mod 5,2 %; Elvarme 6,4 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-hedensted.svg)
 

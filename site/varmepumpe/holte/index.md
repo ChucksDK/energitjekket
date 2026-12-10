@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Holte: seks ud af ti huse i Rudersdal Kommune har nat
 
 ## Seks ud af ti huse i Rudersdal har naturgas
 
-8.909 beboede parcel- og rækkehuse i Rudersdal Kommune (59,6 %) har naturgas, den femtehøjeste andel af de treogfirs byer, mod 17,0 % på landsplan. Kun 15,0 % har fjernvarme. 2.747 huse (18,4 %) har allerede varmepumpe, og 461 har oliefyr. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+8.909 beboede parcel- og rækkehuse i Rudersdal Kommune (59,6 %) har naturgas, den femtehøjeste andel af de femogfirs byer, mod 17,0 % på landsplan. Kun 15,0 % har fjernvarme. 2.747 huse (18,4 %) har allerede varmepumpe, og 461 har oliefyr. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Rudersdal Kommune mod hele landet. Fjernvarme 15,0 % mod 54,5 %; Naturgas 59,6 % mod 17,0 %; Oliefyr 3,1 % mod 5,1 %; Varmepumpe 18,4 % mod 12,6 %; Centralvarme, anden kilde 0,3 % mod 5,2 %; Elvarme 3,0 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-holte.svg)
 

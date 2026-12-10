@@ -1744,7 +1744,7 @@ CITIES["helsinge"] = {
     ("Skal jeg søge byggetilladelse til solceller i Helsinge?", "Det afhænger af, om anlægget holder sig inden for byggeretten i bygningsreglementets kapitel 8 og din lokalplan. Kan det ikke det, skal Gribskov Kommune foretage en helhedsvurdering, og du skal søge via Byg og Miljø.", ["hel_byg", "hel_trin"]),
     ("Hvor længe gælder en byggetilladelse i Gribskov Kommune?", "I 1 år. Du skal påbegynde arbejdet, inden tilladelsen udløber, og anmelde til kommunen, at du går i gang.", ["hel_trin"]),
   ],
-  "vp_intro": "Varmepumpe i Helsinge: kun hvert tredje hus i Gribskov Kommune har fjernvarme, og andelen med varmepumpe og med elvarme er den højeste af alle byerne på dette site. I gasområderne Helsinge Øst og Helsinge Vest planlægges fjernvarme, mens resten af kommunen uden for nettene er udlagt til individuel varme. Her er tallene, planerne og priserne.",
+  "vp_intro": "Varmepumpe i Helsinge: kun hvert tredje hus i Gribskov Kommune har fjernvarme, og andelen med varmepumpe er den højeste af alle byerne på dette site, mens kun én by har en højere andel med elvarme. I gasområderne Helsinge Øst og Helsinge Vest planlægges fjernvarme, mens resten af kommunen uden for nettene er udlagt til individuel varme. Her er tallene, planerne og priserne.",
   "vp_facts": [
     ("Varmeplan 2022, godkendt af byrådet <strong>13. december 2022</strong>, viser hvilke dele af kommunen der har kollektiv varme; resten er udlagt til individuel forsyning som fx varmepumpe.", ["hel_vplan"]),
     ("I <strong>Helsinge Øst</strong> (Fuglekvarteret og Nejlinge) og <strong>Helsinge Vest</strong> (Tofte og Skærød) er der planer om at konvertere gasområderne til fjernvarme.", ["hel_fj"]),
@@ -3308,4 +3308,87 @@ CITIES["vaerloese"] = {
 CONTACTS["vaerloese"] = {
   "sol": [("Furesø Kommune, Plan og Byg", "72 35 40 00", "vae_sol")],
   "vp": [("Værløse Varmeværk", "44 48 25 47 · info@v-v-v.dk", "vae_vv")],
+}
+
+# ---------- daglig by-rutine 10. dec. 2026: Haslev (Faxe Kommune, kommunekode 320 delt med Faxe, vp_page True) og Frederiksværk (Halsnæs Kommune, vp_page True) ----------
+S.update({
+ "hsl_sol": ("Faxe Kommune: Solceller og solfangeranlæg (læst 10/12 2026)", "https://www.faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg"),
+ "hsl_ans": ("Faxe Kommune: Ansøg om byggetilladelse (læst 10/12 2026)", "https://www.faxekommune.dk/da/borger/byggeri-bbr/ansoeg-om-byggetilladelse"),
+ "hsl_bbr": ("Faxe Kommune: Byggeri og BBR, landzone (læst 10/12 2026)", "https://faxekommune.dk/da/borger/byggeri-bbr"),
+ "hsl_vp": ("Faxe Kommune: Varmepumpe (læst 10/12 2026)", "https://faxekommune.dk/da/borger/byggeri-bbr/varmepumpe-0"),
+ "hsl_gr": ("Haslev Fjernvarme: Grøn fjernvarme i flere områder (nyhed, læst 10/12 2026)", "https://haslev-fjernvarme.dk/nyheder/groen-fjernvarme-i-flere-omraader"),
+ "hsl_pf": ("Haslev Fjernvarme: Nyt om projektforslag for fjernvarmeforsyning (nyhed uden dato på siden, læst 10/12 2026)", "https://haslev-fjernvarme.dk/nyheder/nyt-om-projektforslag-for-fjernvarmeforsyning"),
+ "hsl_tb": ("Haslev Fjernvarme: Tarifblad 2026 (nyhed, læst 10/12 2026)", "https://haslev-fjernvarme.dk/nyheder/tarifblad-2026"),
+ "fvk_sol": ("Halsnæs Kommune: Skal du bygge – solceller og bygningsreglementet (læst 10/12 2026)", "https://halsnaes.dk/borger/by-og-bolig/byggeri/skal-du-bygge"),
+ "fvk_klima": ("Halsnæs Kommune: Klima- og energivalg – solceller og tilladelser (læst 10/12 2026)", "https://halsnaes.dk/borger/by-og-bolig/byggeri/klima-og-energivalg"),
+ "fvk_gebyr": ("Halsnæs Kommune: Vejledende sagsbehandlingstider og gebyrer (læst 10/12 2026)", "https://halsnaes.dk/borger/by-og-bolig/byggeri/vejledende-sagsbehandlingstider-og-gebyrer"),
+ "fvk_vp": ("Halsnæs Kommune: Støjsvag varmepumpeløsning (læst 10/12 2026)", "https://halsnaes.dk/borger/miljoe-og-affald/stoejgener-kommunens-rolle/stoejsvag-varmepumpeloesning"),
+ "fvk_pris": ("Halsnæs Varme A/S: Priser for varme 2026 (PDF, læst 10/12 2026)", "https://hnf.dk/files/media/document/VARME_halsn%C3%A6s_2026_0.pdf"),
+ "fvk_kan": ("Halsnæs Forsyning: Kan jeg få fjernvarme? (læst 10/12 2026)", "https://hnf.dk/fjernvarme/kan-jeg-faa-fjernvarme"),
+ "fvk_unh": ("Halsnæs Forsyning: Fjernvarmen er på vej til området omkring Unholtvej (læst 10/12 2026)", "https://hnf.dk/unholtvej-fjernvarme"),
+ "fvk_tryg": ("Halsnæs Forsyning: Fjernvarme er det trygge valg (læst 10/12 2026)", "https://hnf.dk/tryg-fjernvarme"),
+})
+CITIES["haslev"] = {
+  "name": "Haslev", "kommune": "Faxe Kommune", "updated": ("10. december 2026", "2026-12-10"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Faxe",
+  "reg_title": "Solceller Haslev: regler og byggetilladelse | Energitjekket",  # unik titel: Haslev deler kommune med Faxe
+  "sol_intro": "Solceller i Haslev følger Faxe Kommunes regler: på en bygning kræves ingen tilladelse, når anlægget sidder mere end 2,5 meter fra skel, mens solceller på jorden kræver byggetilladelse og i landzone en landzonetilladelse. Her er reglerne, hvad der koster ekstra, og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Haslev ligger i Faxe Kommune,</strong> så kommunens regler gælder her. Et anlæg på en bygning kræver ikke tilladelse, hvis det sidder mere end 2,5 m fra skel (5,0 m i sommerhusområde), men bestemmelser i lokalplaner, deklarationer og vedtægter kan alligevel forhindre det.", ["hsl_sol"]),
+    ("<strong>Anlæg på jorden</strong> regnes som et teknisk anlæg og kræver byggetilladelse. Kommunen skriver, at den i landzone normalt giver tilladelse til mindre anlæg til privat brug, hvis de opstilles ved eksisterende bebyggelse på egen ejendom.", ["hsl_sol"]),
+    ("<strong>Landzonetilladelse</strong> får vilkår om, at anlægget nedtages senest 1 år efter, at det tages ud af drift. Tinglysningen sker på ejerens regning, og afgiften er 1.660 kr., som opkræves ved færdigmelding.", ["hsl_bbr"]),
+    ("<strong>Gebyr:</strong> når byggetilladelsen er givet, opkræver kommunen et byggesagsgebyr, og et afslag koster også gebyr for sagsbehandlingen. En byggetilladelse gælder 1 år og bortfalder, hvis byggeriet ikke er påbegyndt.", ["hsl_ans"]),
+  ],
+  "sol_faq": [
+    ("Skal solceller anmeldes, selv om de ikke kræver tilladelse?", "Ja. Faxe Kommune skriver, at anlægget skal anmeldes til BBR, og at kommunen bruger anlæggets størrelse (antal og m²) og ydelse i kW til registreringen, når anlægget er sat op.", ["hsl_sol"]),
+    ("Hvad gælder for solceller i landzone ved Haslev?", "Opførelse af solcelleanlæg står på kommunens liste over det, der kræver landzonetilladelse, og du skal både søge om landzonetilladelse og byggetilladelse. Tilladelsen har vilkår om nedtagning senest 1 år efter, at anlægget er udtjent.", ["hsl_bbr"]),
+  ],
+  "vp_intro": "Varmepumpe i Haslev: 31 % af parcel- og rækkehusene i Faxe Kommune fyrer med naturgas, 23 % har varmepumpe, og 20 % har fjernvarme. Haslev Fjernvarme har flere projektområder i byen, som endnu ikke er realiseret, så spørg værket, om din adresse er med, før du vælger. Her er status og reglerne.",
+  "vp_facts": [
+    ("<strong>Kommunetal, ikke bytal:</strong> ifølge Danmarks Statistik har 31 % af de beboede parcel- og rækkehuse i Faxe Kommune naturgas, 23 % varmepumpe, 20 % fjernvarme og 9 % elvarme. Danmarks Statistik opgør ikke Haslev for sig, så tallene gælder hele kommunen og er de samme som på Faxe-siden.", ["dst_bol102"]),
+    ("<strong>Værkets egne udmeldinger:</strong> Haslev Fjernvarme skriver, at det i 2 områder har holdt stormøder uden at nå de nødvendige 60 % tilslutning. Den 17. marts 2026 sendte værket brev til grundejerforeninger, bl.a. Floraparken, Granparken, Johansgade og området ved Teknikum, og bad dem drøfte lokal grøn fjernvarme.", ["hsl_gr"]),
+    ("<strong>Godkendte projektforslag:</strong> værkets nyhedsside skriver, at projektforslag for bl.a. Floraparken og Pilevang/Bregnevang er godkendt i Teknik & Miljøudvalget, men at projekterne genberegnes, fordi priserne på rør og ydelser stiger kraftigt, og at der ikke er meldt en tidsplan ud. Nyheden er ikke dateret på siden.", ["hsl_pf"]),
+    ("<strong>Lokalplanen først:</strong> kommunen skriver, at en lokalplan kan udlægge området til naturgas eller fjernvarme med tilslutningspligt, og at det så kræver dispensation, hvis du ikke længere vil være tilsluttet. En lokalplan kan også bestemme, hvor en varmepumpe må stå.", ["hsl_vp"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få varmepumpe, hvis min lokalplan kræver fjernvarme eller gas?", "Måske ikke uden dispensation. Faxe Kommune skriver, at en ejendom kan være omfattet af en lokalplan med tilslutningspligt til naturgas eller fjernvarme, og at man i så fald skal have dispensation, hvis man ikke længere ønsker at være tilsluttet.", ["hsl_vp"]),
+    ("Hvordan kommer min vej med i et fjernvarmeprojekt i Haslev?", "Haslev Fjernvarme vil arbejde videre med områder, hvor beboerne ønsker lokal grøn fjernvarme. Værket skriver, at det kan holde stormøde for en grundejerforening, hvis der er opbakning, og at et projekt kræver mindst 60 % tilslutning.", ["hsl_gr"]),
+  ],
+}
+CONTACTS["haslev"] = {
+  "sol": [("Faxe Kommune, Byg", "56 20 30 30 · byg@faxekommune.dk", "hsl_sol")],
+  "vp": [("Haslev Fjernvarme", "56 31 11 41 · post@haslev-fjernvarme.dk", "hsl_gr")],
+}
+CITIES["frederiksvaerk"] = {
+  "name": "Frederiksværk", "kommune": "Halsnæs Kommune", "updated": ("10. december 2026", "2026-12-10"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Halsnæs",
+  "vp_title": "Varmepumpe Frederiksværk: luft til vand og pris | Energitjekket",
+  "fv_title": "Fjernvarme eller varmepumpe i Frederiksværk? 2026 | Energitjekket",
+  "sol_intro": "Solceller i Frederiksværk: Halsnæs Kommune kræver ikke byggetilladelse til anlæg, der følger tagets hældning og holder afstand til skel, og tager ikke gebyr for byggesagsbehandling af vedvarende energi. Står anlægget oprejst på taget eller på jorden, skal du søge. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Uden byggetilladelse:</strong> anlæg på ikke-fredede og ikke-bevaringsværdige enfamiliehuse, stuehuse, dobbelthuse, rækkehuse og sommerhuse, som følger tagets hældning og overholder afstandskravet til skel: 2,5 m i byzone og 5,0 m i sommerhusområde.", ["fvk_sol"]),
+    ("<strong>Kræver byggetilladelse:</strong> anlæg på terræn, anlæg der står oprejst på taget, og anlæg på fredede eller bevaringsværdige bygninger. Ansøgningen sendes via bygogmiljoe.dk, og i landzone kræves også en landzonetilladelse.", ["fvk_klima"]),
+    ("<strong>Gebyr:</strong> kommunen skriver, at byggesagsbehandling i forbindelse med godkendelse af anlæg til vedvarende energi er gebyrfri.", ["fvk_gebyr"]),
+    ("<strong>Lokalplan:</strong> har din ejendom en lokalplan med bestemmelser om tagmaterialer eller forbud mod blanke og reflekterende tagoverflader, skal du søge dispensation uanset anlæggets type og størrelse.", ["fvk_sol"]),
+  ],
+  "sol_faq": [
+    ("Må solcellerne stå på stativ på taget i Frederiksværk?", "Kun med byggetilladelse. Halsnæs Kommune nævner anlæg, der står oprejst på taget, blandt dem, der kræver byggetilladelse via bygogmiljoe.dk, mens anlæg, der følger tagets hældning, normalt ikke kræver det.", ["fvk_klima"]),
+    ("Koster det gebyr at søge om solceller i Halsnæs Kommune?", "Ikke for vedvarende energi. Kommunen skriver, at byggesagsbehandling i forbindelse med godkendelse af anlæg til vedvarende energi er gebyrfri, mens andre byggesager faktureres efter den tid, der bruges på dem.", ["fvk_gebyr", "fvk_sol"]),
+    ("Hvem kontakter jeg om solceller i Frederiksværk?", "Plan og Byg i Halsnæs Kommune, Rådhuspladsen 1, 3300 Frederiksværk. Telefon 47 78 40 00 eller mail@halsnaes.dk.", ["fvk_klima"]),
+  ],
+  "vp_intro": "Varmepumpe i Frederiksværk: næsten hvert andet parcel- og rækkehus i Halsnæs Kommune har fjernvarme, 17 % har varmepumpe, og 17 % har elvarme. Halsnæs Varme udvider nettet i området omkring Unholtvej, så tjek din adresse, før du vælger. Her er status og reglerne.",
+  "vp_facts": [
+    ("<strong>Kommunetal, ikke bytal:</strong> ifølge Danmarks Statistik har 48 % af de beboede parcel- og rækkehuse i Halsnæs Kommune fjernvarme, 17 % varmepumpe, 17 % elvarme og 10 % naturgas. Danmarks Statistik opgør ikke Frederiksværk for sig, så tallene gælder hele kommunen, inklusive Hundested.", ["dst_bol102"]),
+    ("<strong>Unholtvej:</strong> området kan blive tilsluttet fjernvarme, hvis der er nok tilmeldinger. Tilmelder du dig senest 31. januar 2027, er tilslutningsbidraget 5.000 kr. mod normalprisen på 40.436,54 kr. i 2026, og arbejdet forventes at starte i foråret 2027.", ["fvk_unh"]),
+    ("<strong>Andre projekter i kommunen:</strong> Asserbo og Lynæs har vedtaget fjernvarme, Kregme Syd kan få det, hvis tilmeldingerne rækker, og Ølsted og Melby fremgår som områder med fjernvarme.", ["fvk_kan"]),
+    ("<strong>Ingen pligt i nye områder:</strong> bor du i et område, der får eller har fået fjernvarme efter 1. januar 2019, har du ifølge Halsnæs Forsyning hverken tilslutningspligt eller forblivelsespligt, men opsigelsesperioden er 18 måneder, og du betaler en udtrædelsesgodtgørelse.", ["fvk_tryg"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Frederiksværk?", "Det afhænger af adressen. Halsnæs Forsyning har en adressesøgning, der viser, om din adresse ligger i et eksisterende fjernvarmeområde, et projektområde eller uden for. For Unholtvej-området er der åbent for tilmelding til 31. januar 2027.", ["fvk_kan", "fvk_unh"]),
+    ("Hvor meget må en luft til vand-varmepumpe støje i Frederiksværk?", "Halsnæs Kommune oplyser, at en udedel højst må støje 35 dB(A) målt om natten, og at den aldrig er lydløs. Kommunens eksempel har udedelen placeret langt fra skel på en solid sokkel, så vibrationer ikke forplanter sig til huset.", ["fvk_vp"]),
+  ],
+}
+CONTACTS["frederiksvaerk"] = {
+  "sol": [("Halsnæs Kommune, Plan og Byg", "47 78 40 00 · mail@halsnaes.dk", "fvk_klima")],
+  "vp": [("Halsnæs Forsyning", "47 76 07 00 · forsyning@hnf.dk", "fvk_kan")],
 }

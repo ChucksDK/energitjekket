@@ -6,7 +6,7 @@ URL: https://energitjekket.dk/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
 Se kommunens regler, fjernvarmestatus og typiske priser i din by, alt med kilder. Vil du have et tilbud, sender vi din forespørgsel til én installatør.
 
-Elprisen i dag
+Elprisen 9. december 2026
 
 2,34kr. pr. kWh, gennemsnit
 
@@ -55,7 +55,7 @@ Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side vise
 
 ## Find din by
 
-83 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
+85 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
 
 - [Silkeborg](https://energitjekket.dk/solceller/silkeborg/)
 - [Roskilde](https://energitjekket.dk/solceller/roskilde/)
@@ -65,7 +65,7 @@ Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side vise
 - [Aarhus](https://energitjekket.dk/solceller/aarhus/)
 - [Odense](https://energitjekket.dk/solceller/odense/)
 
-### Vis alle 83 byer
+### Vis alle 85 byer
 
 - [Aabenraa](https://energitjekket.dk/solceller/aabenraa/)
 - [Aalborg](https://energitjekket.dk/solceller/aalborg/)
@@ -85,12 +85,14 @@ Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side vise
 - [Frederiksberg](https://energitjekket.dk/solceller/frederiksberg/)
 - [Frederikshavn](https://energitjekket.dk/solceller/frederikshavn/)
 - [Frederikssund](https://energitjekket.dk/solceller/frederikssund/)
+- [Frederiksværk](https://energitjekket.dk/solceller/frederiksvaerk/)
 - [Gentofte](https://energitjekket.dk/solceller/gentofte/)
 - [Gladsaxe](https://energitjekket.dk/solceller/gladsaxe/)
 - [Glostrup](https://energitjekket.dk/solceller/glostrup/)
 - [Grenaa](https://energitjekket.dk/solceller/grenaa/)
 - [Greve](https://energitjekket.dk/solceller/greve/)
 - [Haderslev](https://energitjekket.dk/solceller/haderslev/)
+- [Haslev](https://energitjekket.dk/solceller/haslev/)
 - [Hedehusene](https://energitjekket.dk/solceller/hedehusene/)
 - [Hedensted](https://energitjekket.dk/solceller/hedensted/)
 - [Helsinge](https://energitjekket.dk/solceller/helsinge/)

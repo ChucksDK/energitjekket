@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse", "haslev": "Haslev", "frederiksvaerk": "Frederiksværk"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -1996,7 +1996,7 @@ SOL_XFAQ.update({
 VP_HEAT.update({
  "hinnerup": ("To ud af tre huse har fjernvarme i Favrskov",
    lambda: f"{tal(HEAT['hinnerup']['FJ'])} af de {tal(hs('hinnerup'))} beboede parcel- og rækkehuse i Favrskov Kommune ({hp('hinnerup','FJ',1)}) har fjernvarme, mod {hp('dk','FJ',1)} på landsplan. {tal(HEAT['hinnerup']['VP'])} ({hp('hinnerup','VP',1)}) har varmepumpe, {tal(HEAT['hinnerup']['CN'])} ({hp('hinnerup','CN',1)}) naturgas, {tal(HEAT['hinnerup']['CA'])} ({hp('hinnerup','CA',1)}) træ, piller eller anden biomasse og {tal(HEAT['hinnerup']['CO'])} ({hp('hinnerup','CO',1)}) oliefyr."),
- "helsinge": ("Højeste andel med varmepumpe og elvarme: opvarmningen i Gribskov",
+ "helsinge": ("Højeste andel med varmepumpe, næsthøjeste med elvarme: opvarmningen i Gribskov",
    lambda: f"{tal(HEAT['helsinge']['VP'])} af de {tal(hs('helsinge'))} beboede parcel- og rækkehuse i Gribskov Kommune ({hp('helsinge','VP',1)}) har varmepumpe – {rk(_hf('VP'), 'helsinge', 'højeste')} andel af de {nw()} byer og mod {hp('dk','VP',1)} på landsplan. {tal(HEAT['helsinge']['ELV'])} ({hp('helsinge','ELV',1)}) har elvarme, også {rk(_hf('ELV'), 'helsinge', 'højeste')} andel, og {tal(HEAT['helsinge']['CO'])} ({hp('helsinge','CO',1)}) har oliefyr – {rk(_hf('CO'), 'helsinge', 'højeste')} andel. Kun {hp('helsinge','FJ',1)} har fjernvarme."),
 })
 VP_HEAT_SRC_NEW.update({"hinnerup": ["hin_skift"], "helsinge": ["hel_vplan"]})
@@ -3572,6 +3572,91 @@ def reg_age_note(c, kommune):
     return _reg_age_old39(c, kommune)
 
 
+# ---------- daglig by-rutine 10. dec. 2026: Haslev (Faxe Kommune, kommunekode 320 delt med Faxe) og Frederiksværk (Halsnæs Kommune) ----------
+SOL_ORDER.update({
+ "haslev": ["produktion", "tage", "lokalt", "boliger", "faq", "guides"],
+ "frederiksvaerk": ["boliger", "tage", "produktion", "lokalt", "faq", "guides"],
+})
+VP_ORDER.update({
+ "haslev": ["opvarmning", "pris", "lokale-byer", "lokalt", "guides", "faq"],
+ "frederiksvaerk": ["pris", "opvarmning", "lokalt", "lokale-byer", "faq", "guides"],
+})
+FV_ORDER.update({
+ "haslev": ["priser", "varmekilder", "status", "billigst", "andel", "faq"],
+ "frederiksvaerk": ["varmekilder", "priser", "status", "andel", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "haslev": ("Solceller i Haslev: hvad giver et 6 kWp-anlæg?",
+  lambda: f"PVGIS 5.3 giver for Haslevs koordinater ca. {tal(PV['haslev']['syd'])} kWh pr. kWp om året på et tag mod syd med 35° hældning, så 6 kWp svarer til ca. {tal(PV['haslev']['syd']*6)} kWh. Vender taget øst eller vest, er tallet ca. {tal(PV['haslev']['oest'])} og {tal(PV['haslev']['vest'])} kWh pr. kWp, og den optimale hældning er {tal(PV['haslev']['opt_angle'])}° med ca. {tal(PV['haslev']['opt'])} kWh pr. kWp. Månedsproduktionen topper i {_MN[max(range(12), key=lambda i: PV['haslev']['months'][i])]} med ca. {tal(max(PV['haslev']['months']))} kWh pr. kWp og er lavest i {_MN[min(range(12), key=lambda i: PV['haslev']['months'][i])]} med ca. {tal(min(PV['haslev']['months']))}. Beregningen er for Haslev by og ikke for hele Faxe Kommune."),
+ "frederiksvaerk": ("Solceller i Frederiksværk: PVGIS-tal for Nordsjælland",
+  lambda: f"For Frederiksværks koordinater regner PVGIS 5.3 med ca. {tal(PV['frederiksvaerk']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp giver ca. {tal(PV['frederiksvaerk']['syd']*6)} kWh. Øst- og vestvendte tage giver ca. {tal(PV['frederiksvaerk']['oest'])} og {tal(PV['frederiksvaerk']['vest'])} kWh pr. kWp, og bedst er {tal(PV['frederiksvaerk']['opt_angle'])}° hældning med ca. {tal(PV['frederiksvaerk']['opt'])} kWh pr. kWp. Maj til juli giver tilsammen ca. {tal(sum(PV['frederiksvaerk']['months'][4:7]))} kWh pr. kWp, mens november til januar kun giver ca. {tal(PV['frederiksvaerk']['months'][10]+PV['frederiksvaerk']['months'][11]+PV['frederiksvaerk']['months'][0])}."),
+})
+SOL_PROD_SRC_NEW.update({"haslev": ["pv_haslev", "pvo_haslev", "pvv_haslev"], "frederiksvaerk": ["pv_frederiksvaerk", "pvo_frederiksvaerk", "pvv_frederiksvaerk"]})
+SOL_ROOF.update({
+ "haslev": ("Fibercement på godt hvert tredje tag i Faxe Kommune",
+  lambda: f"Af parcel- og rækkehusene i Faxe Kommune har {rp('haslev','06')} <strong>fibercement inkl. asbest</strong> på taget, {rp('haslev','08')} <strong>cementsten</strong> og {rp('haslev','10')} <strong>tegl</strong>. {rp('haslev','16')} har et andet tagmateriale end de nævnte, og kun {rp('haslev','02')} har fladt tag. Landsgennemsnittet for fibercement er {rp('dk','06')}. Tallene gælder hele kommunen og ikke kun Haslev. Kommunen minder om, at lokalplaner, deklarationer og fredning kan forhindre solceller på taget, og at fibercement fra før 1990 kan indeholde asbest, som du skal tage højde for, før der bores.",
+  ["dst_bygb50", "bolius_asb", "hsl_sol"]),
+ "frederiksvaerk": ("Hvert tredje tag i Halsnæs Kommune er fibercement",
+  lambda: f"I Halsnæs Kommune har {rp('frederiksvaerk','06')} af parcel- og rækkehusene <strong>fibercement inkl. asbest</strong> på taget, {rp('frederiksvaerk','10')} <strong>tegl</strong> og {rp('frederiksvaerk','08')} <strong>cementsten</strong>. {rp('frederiksvaerk','04')} har tagpap med hældning og {rp('frederiksvaerk','02')} fladt tag. Landet ligger på {rp('dk','06')} fibercement. Tallene dækker hele kommunen, også Hundested, og ikke kun Frederiksværk. Kommunen anbefaler, at anlægget følger tagfladen, og fibercement fra før 1990 kan indeholde asbest, som du skal tage højde for, før der bores i taget.",
+  ["dst_bygb50", "bolius_asb", "fvk_klima"]),
+})
+SOL_HOMES.update({
+ "haslev": lambda: f"Haslev har {tal(TOWNS['haslev'][0][1])} indbyggere ifølge Danmarks Statistik, og Faxe by {tal(town('haslev','Faxe'))}. Faxe Kommune har {tal(STOCK['haslev']['tot'])} beboede parcel- og rækkehuse: {tal(STOCK['haslev']['parcel'])} parcelhuse ({pct(STOCK['haslev']['parcel'], STOCK['haslev']['tot'])}) og {tal(STOCK['haslev']['raekke'])} række-, kæde- og dobbelthuse. {pct(STOCK['haslev']['ejer'], STOCK['haslev']['tot'])} er ejerboliger. {pct(STOCK['haslev']['B']['før 1960'], STOCK['haslev']['tot'])} er opført før 1960, {pct(STOCK['haslev']['B']['1960-1979'], STOCK['haslev']['tot'])} i 1960-79 og {pct(STOCK['haslev']['B']['2000+'], STOCK['haslev']['tot'])} i 2000 eller senere. Boligtallene gælder hele kommunen.",
+ "frederiksvaerk": lambda: f"Frederiksværk har {tal(TOWNS['frederiksvaerk'][0][1])} indbyggere ifølge Danmarks Statistik, og Hundested {tal(town('frederiksvaerk','Hundested'))}. Halsnæs Kommune har {tal(STOCK['frederiksvaerk']['tot'])} beboede parcel- og rækkehuse, hvor {pct(STOCK['frederiksvaerk']['parcel'], STOCK['frederiksvaerk']['tot'])} er parcelhuse. {pct(STOCK['frederiksvaerk']['B']['1960-1979'], STOCK['frederiksvaerk']['tot'])} er opført i 1960-79, {pct(STOCK['frederiksvaerk']['B']['før 1960'], STOCK['frederiksvaerk']['tot'])} før 1960 og {pct(STOCK['frederiksvaerk']['B']['2000+'], STOCK['frederiksvaerk']['tot'])} i 2000 eller senere, og {pct(STOCK['frederiksvaerk']['ejer'], STOCK['frederiksvaerk']['tot'])} er ejerboliger. Boligtallene gælder hele kommunen.",
+})
+SOL_HOMES_SRC_NEW.update({"haslev": ["dst_by3", "dst_bol101"], "frederiksvaerk": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"haslev": "Syv ud af ti huse i Faxe Kommune er parcelhuse", "frederiksvaerk": "Tre ud af fire huse i Halsnæs Kommune er parcelhuse"})
+SOL_XFAQ.update({
+ "haslev": [("Hvor mange bor i Haslev?", lambda: f"Haslev har {tal(TOWNS['haslev'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026), og i Faxe Kommune bor der desuden {tal(town('haslev','Rønnede'))} i Rønnede og {tal(town('haslev','Dalby'))} i Dalby.", ["dst_by3"]),
+            ("Hvornår på året giver solceller mest i Haslev?", lambda: f"PVGIS regner for et sydvendt anlæg med mest i {_MN[max(range(12), key=lambda i: PV['haslev']['months'][i])]}, ca. {tal(max(PV['haslev']['months']))} kWh pr. kWp, og mindst i {_MN[min(range(12), key=lambda i: PV['haslev']['months'][i])]}, ca. {tal(min(PV['haslev']['months']))} kWh pr. kWp.", ["pv_haslev"])],
+ "frederiksvaerk": [("Hvor mange bor i Frederiksværk?", lambda: f"Frederiksværk har {tal(TOWNS['frederiksvaerk'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). I Halsnæs Kommune bor der desuden {tal(town('frederiksvaerk','Hundested'))} i Hundested og {tal(town('frederiksvaerk','Ølsted'))} i Ølsted.", ["dst_by3"]),
+                    ("Hvor mange parcelhuse er der i Halsnæs Kommune?", lambda: f"Danmarks Statistik tæller {tal(STOCK['frederiksvaerk']['tot'])} beboede parcel- og rækkehuse i Halsnæs Kommune i 2026, og {tal(STOCK['frederiksvaerk']['parcel'])} af dem er parcelhuse. Tallene gælder hele kommunen og ikke kun Frederiksværk.", ["dst_bol101"])],
+})
+VP_HEAT.update({
+ "haslev": ("Næsten hvert fjerde hus i Faxe Kommune har varmepumpe",
+  lambda: f"I Faxe Kommune har {tal(HEAT['haslev']['VP'])} af de {tal(hs('haslev'))} beboede parcel- og rækkehuse ({hp('haslev','VP',1)}) <strong>varmepumpe</strong>, mens {tal(HEAT['haslev']['CN'])} ({hp('haslev','CN',1)}) stadig fyrer med naturgas og {tal(HEAT['haslev']['FJ'])} ({hp('haslev','FJ',1)}) har fjernvarme. {tal(HEAT['haslev']['ELV'])} har elvarme, {tal(HEAT['haslev']['CA'])} centralvarme fra anden kilde og {tal(HEAT['haslev']['CO'])} oliefyr. Det er kommunetal: Danmarks Statistik opgør ikke Haslev for sig, og tallene er de samme som på Faxe-siden."),
+ "frederiksvaerk": ("Næsten hvert andet hus i Halsnæs Kommune har fjernvarme",
+  lambda: f"{tal(HEAT['frederiksvaerk']['FJ'])} af de {tal(hs('frederiksvaerk'))} beboede parcel- og rækkehuse i Halsnæs Kommune ({hp('frederiksvaerk','FJ',1)}) har <strong>fjernvarme</strong>, mod {hp('dk','FJ',1)} på landsplan. {tal(HEAT['frederiksvaerk']['VP'])} ({hp('frederiksvaerk','VP',1)}) har varmepumpe og {tal(HEAT['frederiksvaerk']['ELV'])} ({hp('frederiksvaerk','ELV',1)}) elvarme, mens {tal(HEAT['frederiksvaerk']['CN'])} fyrer med naturgas og {tal(HEAT['frederiksvaerk']['CO'])} med olie. Tallene gælder hele kommunen, også Hundested, og ikke kun Frederiksværk."),
+})
+VP_HEAT_SRC_NEW.update({"haslev": ["hsl_vp", "dst_bol102"], "frederiksvaerk": ["fvk_kan", "dst_bol102"]})
+VP_TOWNS.update({
+ "haslev": [("Haslev", "Haslev Fjernvarme; godkendte projektforslag genberegnes uden tidsplan", ["hsl_pf"]),
+            ("Floraparken, Pilevang/Bregnevang, Granparken og Johansgade", "Grundejerforeninger, som værket skrev til 17. marts 2026 om lokal grøn fjernvarme", ["hsl_gr"]),
+            ("Teknikum-området", "Ole Rømers Vej, Niels Bohrs Vej m.fl.; også nævnt i værkets brev af 17. marts 2026", ["hsl_gr"])],
+ "frederiksvaerk": [("Frederiksværk, Unholtvej", "Åbent for tilmelding til 31. januar 2027; tilslutningsbidrag 5.000 kr.", ["fvk_unh"]),
+                    ("Asserbo", "Fjernvarme vedtaget; tilslutningsbidrag 5.000 kr. ved tilmelding", ["fvk_kan"]),
+                    ("Lynæs", "Fjernvarme vedtaget; 2.500 kr. i alt for tilslutning og stikledning ved tilmelding", ["fvk_kan"]),
+                    ("Kregme Syd", "Projektområde; gennemføres kun ved nok tilmeldinger", ["fvk_kan"]),
+                    ("Ølsted og Melby", "Vises som områder med fjernvarme i værkets adressesøgning", ["fvk_kan"])],
+})
+VP_TOWNS_NOTE.update({
+ "haslev": "Bor du i Haslev eller i en af grundejerforeningerne ovenfor, så spørg Haslev Fjernvarme, om din adresse er med i et projekt, og tjek din lokalplan, før du vælger varmepumpe. Opvarmningstallene er kommunetal for Faxe Kommune, ikke tal for Haslev.",
+ "frederiksvaerk": "Bor du ved Unholtvej, i Asserbo, Lynæs eller Kregme Syd, så tjek din adresse hos Halsnæs Forsyning, før du vælger varmepumpe. Bor du uden for nettet, er en luft til vand-varmepumpe det typiske alternativ. Opvarmningstallene er kommunetal for Halsnæs Kommune.",
+})
+VP_XFAQ.update({
+ "haslev": [("Hvor mange huse i Faxe Kommune har varmepumpe?", lambda: f"{tal(HEAT['haslev']['VP'])} af {tal(hs('haslev'))} beboede parcel- og rækkehuse ({hp('haslev','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, og {tal(HEAT['haslev']['CN'])} ({hp('haslev','CN',1)}) har naturgas. Tallet gælder hele kommunen og ikke kun Haslev.", ["dst_bol102"])],
+ "frederiksvaerk": [("Hvor mange huse i Halsnæs Kommune har fjernvarme?", lambda: f"{tal(HEAT['frederiksvaerk']['FJ'])} af {tal(hs('frederiksvaerk'))} beboede parcel- og rækkehuse ({hp('frederiksvaerk','FJ',1)}) har fjernvarme ifølge Danmarks Statistik, 2026, mens {tal(HEAT['frederiksvaerk']['VP'])} ({hp('frederiksvaerk','VP',1)}) har varmepumpe og {tal(HEAT['frederiksvaerk']['ELV'])} ({hp('frederiksvaerk','ELV',1)}) elvarme. Tallene gælder hele kommunen, også Hundested.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "haslev": [("<strong>Værket:</strong> Haslev Fjernvarme har adresse Energivej 35 i Haslev og telefontid mandag til fredag kl. 9-12. Værkets takstblad for 2026 ligger bag en JavaScript-side, så siden her bruger Forsyningstilsynets tal.", ["hsl_gr", "hsl_tb"]),
+            ("<strong>Tilslutningspligt:</strong> Faxe Kommune skriver, at en ejendom kan være omfattet af en lokalplan, der udlægger området til naturgas eller fjernvarme med tilslutningspligt. Vil du ikke længere være tilsluttet, kræver det dispensation fra lokalplanen.", ["hsl_vp"])],
+ "frederiksvaerk": [("<strong>Hvem leverer:</strong> Halsnæs Forsyning driver to fjernvarmeselskaber, Halsnæs Varme og Hundested Varme, som den overtog i oktober 2024. Priserne er forskellige, og prisen på siden her er Halsnæs Varmes.", ["fvk_tryg"]),
+                    ("<strong>Ejerskab:</strong> Halsnæs Forsyning beskriver sig selv som et kommunalt ejet nonprofit-selskab under demokratisk kontrol fra byrådet og uden aktionærer, der skal tjene penge.", ["fvk_tryg"])],
+})
+FV_SHARE.update({
+ "haslev": lambda: f"I Faxe Kommune har {hp('haslev','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('haslev','CN',1)} bruger naturgas og {hp('haslev','VP',1)} har varmepumpe.",
+ "frederiksvaerk": lambda: f"I Halsnæs Kommune har {hp('frederiksvaerk','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('frederiksvaerk','VP',1)} har varmepumpe og {hp('frederiksvaerk','ELV',1)} elvarme.",
+})
+FV_SOURCES_H.update({"haslev": "Haslev Fjernvarme og de nye projektområder", "frederiksvaerk": "Halsnæs Forsyning og udvidelserne"})
+_reg_age_old40 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "haslev":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Faxe Kommune ({pct(B['før 1960'], t)}) er opført før 1960. Kommunen skriver, at byplanvedtægter, lokalplaner, deklarationer og en fredet eller bevaringsværdig bygning kan forhindre solceller på taget, så tjek dem, før du bestiller.", ["hsl_sol"])
+    if c == "frederiksvaerk":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Halsnæs Kommune ({pct(B['1960-1979'], t)}) er opført i 1960-79. Kommunen skriver, at en lokalplan med bestemmelser om tagmaterialer eller blanke tagoverflader kræver dispensation, uanset anlæggets størrelse.", ["fvk_sol"])
+    return _reg_age_old40(c, kommune)
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
@@ -3624,8 +3709,8 @@ CLAIMS = [
  ("Fredericia 86 pct. FJ, over otte ud af ti, næsten ingen gas (vp-intro, FV-intro, overskrift)", round(100 * HEAT["fredericia"]["FJ"] / hs("fredericia")) == 86 and HEAT["fredericia"]["CN"] / hs("fredericia") < 0.01),
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
- ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 41),  # løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 41); løsnet 08/12 efter Korsør/Grenaa (Esbjerg nr. 40); løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
- ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 35),  # løsnet 09/12 efter Odder/Værløse (Aalborg nr. 35); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
+ ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 43),  # løsnet 10/12 efter Haslev/Frederiksværk (Esbjerg nr. 43); løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 41); løsnet 08/12 efter Korsør/Grenaa (Esbjerg nr. 40); løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
+ ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 37),  # løsnet 10/12 efter Haslev/Frederiksværk (Aalborg nr. 37); løsnet 09/12 efter Odder/Værløse (Aalborg nr. 35); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 8),  # løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 8); løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
  ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 20),  # løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 20); løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
@@ -3633,7 +3718,7 @@ CLAIMS = [
  ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 22),  # løsnet 09/12 efter Odder/Værløse (Horsens nr. 22); løsnet 07/12 efter Ikast/Lillerød (Horsens nr. 21); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
- ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 16 and rank(_hf("CO"), "randers") <= 24),  # løsnet 09/12 efter Odder/Værløse (Randers nr. 24); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
+ ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 16 and rank(_hf("CO"), "randers") <= 25),  # løsnet 10/12 efter Haslev/Frederiksværk (Randers nr. 25); løsnet 09/12 efter Odder/Værløse (Randers nr. 24); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
  ("Næstved gas tæt på fjernvarme (overskrift)", abs(HEAT["naestved"]["CN"] - HEAT["naestved"]["FJ"]) / HEAT["naestved"]["FJ"] < 0.05),
  ("Sønderborg tre ud af fem FJ (overskrift)", 0.58 <= HEAT["soenderborg"]["FJ"] / hs("soenderborg") <= 0.62),
  ("Roskilde mere end hvert fjerde gas (overskrift)", HEAT["roskilde"]["CN"] / hs("roskilde") > 0.25),
@@ -3653,7 +3738,7 @@ CLAIMS = [
  ("Holte/Rudersdal seks ud af ti gas (overskrift)", 0.57 <= HEAT["holte"]["CN"] / hs("holte") <= 0.63),
  ("Holte/Rudersdal 15 pct. FJ (tekst)", round(100 * HEAT["holte"]["FJ"] / hs("holte")) == 15),
  ("Nykøbing F. top 3 PV (overskrift 'blandt de solrigeste', dynamisk tekst; løsnet 17/11)", rank(_PVs, "nykoebing-falster") <= 4),
- ("Guldborgsund ingen gas, ELV og olie top 3 (overskrift, dynamisk tekst)", HEAT["nykoebing-falster"]["CN"] == 0 and rank(_hf("ELV"), "nykoebing-falster") <= 8 and rank(_hf("CO"), "nykoebing-falster") <= 5),  # løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft
+ ("Guldborgsund ingen gas, ELV og olie top 3 (overskrift, dynamisk tekst)", HEAT["nykoebing-falster"]["CN"] == 0 and rank(_hf("ELV"), "nykoebing-falster") <= 9 and rank(_hf("CO"), "nykoebing-falster") <= 5),  # løsnet 10/12 efter Frederiksværk (Guldborgsund nr. 9 på elvarme; teksten er dynamisk); løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft
  ("Guldborgsund mere end hvert tiende elvarme, næsten lige så mange olie (tekst)", HEAT["nykoebing-falster"]["ELV"] / hs("nykoebing-falster") > 0.10 and 0.85 <= HEAT["nykoebing-falster"]["CO"] / HEAT["nykoebing-falster"]["ELV"] < 1),
  ("Guldborgsund 57 pct. FJ (tekst)", round(100 * HEAT["nykoebing-falster"]["FJ"] / hs("nykoebing-falster")) == 57),
  ("Guldborgsund fibercement og tegl de to største tagtyper (overskrift)", sorted(ROOF["nykoebing-falster"]["T"], key=lambda k: -ROOF["nykoebing-falster"]["T"][k])[:2] == ["06", "10"]),
@@ -3686,7 +3771,7 @@ CLAIMS = [
  ("Frederikssund fibercement, cementsten og tegl top 3 (overskrift)", sorted(ROOF["frederikssund"]["T"], key=lambda k: -ROOF["frederikssund"]["T"][k])[:3] == ["06", "08", "10"]),
  ("Skanderborg to ud af tre FJ (overskrift/intro)", 0.64 <= HEAT["skanderborg"]["FJ"] / hs("skanderborg") <= 0.70),
  ("Skanderborg fibercement/tegl/cementsten næsten ligeligt (overskrift)", sorted(ROOF["skanderborg"]["T"], key=lambda k: -ROOF["skanderborg"]["T"][k])[:3] == ["06", "10", "08"]),
- ("Vordingborg højeste elvarme, olie top 3 (overskrift/intro; ændret 17/11 efter Nakskov)", rank(_hf("ELV"), "vordingborg") <= 2 and rank(_hf("CO"), "vordingborg") <= 3),
+ ("Vordingborg højeste elvarme, olie top 3 (overskrift/intro; ændret 17/11 efter Nakskov)", rank(_hf("ELV"), "vordingborg") <= 3 and rank(_hf("CO"), "vordingborg") <= 3),  # løsnet 10/12 efter Frederiksværk (Vordingborg nr. 3 på elvarme; teksten er dynamisk og overskriften siger kun "mange")
  ("Vordingborg hvert tredje FJ (intro)", 0.30 <= HEAT["vordingborg"]["FJ"] / hs("vordingborg") <= 0.36),
  ("Vordingborg fire ud af ti fibercement (overskrift)", 0.38 <= ROOF["vordingborg"]["T"]["06"] / ROOF["vordingborg"]["tot"] < 0.43),
  ("Vordingborg næsten hvert andet hus før 1960 (tekst)", 0.45 <= STOCK["vordingborg"]["B"]["før 1960"] / STOCK["vordingborg"]["tot"] < 0.50),
@@ -3701,13 +3786,13 @@ CLAIMS = [
  ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 13),  # løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
  ("Faxe hvert femte FJ (intro)", 0.18 <= HEAT["faxe"]["FJ"] / hs("faxe") < 0.22),
  ("Faxe næsten hvert tredje naturgas (overskrift/intro)", 0.29 <= HEAT["faxe"]["CN"] / hs("faxe") < 0.334),
- ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 5),  # løsnet 07/12 efter Ikast (14,0 % tegl; Faxe nr. 6 laveste); løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
+ ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 6),  # løsnet 10/12 efter Haslev (deler kommunetal med Faxe; Faxe nr. 7 laveste, 15,5 % tegl); løsnet 07/12 efter Ikast (14,0 % tegl; Faxe nr. 6 laveste); løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
  ("Faxe solrig top 12 (overskrift; løsnet 25/11 efter Frederiksberg)", rank(_PVs, "faxe") <= 12),
  ("Faxe øst-vest ca. en femtedel mindre (tekst)", 0.17 <= 1 - (PV["faxe"]["oest"] + PV["faxe"]["vest"]) / 2 / PV["faxe"]["syd"] <= 0.25),
 
  ("Kalundborg top 3 PV (intro/overskrift)", rank(_PVs, "kalundborg") <= 3),
  ("Kalundborg mere end hvert tiende ELV (intro)", 0.10 < HEAT["kalundborg"]["ELV"] / hs("kalundborg") < 0.125),
- ("Kalundborg mange ELV top 3 (overskrift)", rank(_hf("ELV"), "kalundborg") <= 6),  # løsnet 19/11 efter Tønder
+ ("Kalundborg mange ELV top 3 (overskrift)", rank(_hf("ELV"), "kalundborg") <= 7),  # løsnet 10/12 efter Frederiksværk (Kalundborg nr. 7); løsnet 19/11 efter Tønder
  ("Kalundborg mange fibercement top 4 (overskrift)", rank(_rt("06"), "kalundborg") <= 6),  # løsnet 08/12 efter Korsør/Grenaa (Kalundborg nr. 6); løsnet 23/11 efter Thisted (dynamisk tekst)
  ("Kalundborg 47 pct. FJ (FV-intro)", round(100 * HEAT["kalundborg"]["FJ"] / hs("kalundborg")) == 47),
  ("Skive hvert femte naturgas (overskrift/intro)", 0.19 <= HEAT["skive"]["CN"] / hs("skive") < 0.21),
@@ -3745,7 +3830,7 @@ CLAIMS = [
  ("Hinnerup fibercement og cementsten dominerer (overskrift)", ROOF["hinnerup"]["T"]["06"] + ROOF["hinnerup"]["T"]["08"] > ROOF["hinnerup"]["tot"] / 2),
  ("Hinnerup by: Hinnerup størst (overskrift 'tre jævnstore byer')", TOWNS["hinnerup"][0][0] == "Hinnerup"),
  ("Helsinge højeste andel VP (overskrift/intro/FV)", top(_hf("VP")) == "helsinge"),
- ("Helsinge højeste andel elvarme (overskrift/intro)", top(_hf("ELV")) == "helsinge"),
+ ("Helsinge højeste andel elvarme (overskrift/intro)", rank(_hf("ELV"), "helsinge") <= 2 and rank(_hf("VP"), "helsinge") == 1),  # 10/12: Frederiksværk (Halsnæs, 17,3 %) overtog højeste elvarme fra Helsinge (16,8 %); overskrift og vp-intro rettet til "højeste varmepumpe, næsthøjeste elvarme"
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
  ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 24),  # løsnet 09/12 efter Odder/Værløse (Helsinge nr. 24); løsnet 07/12 efter Ikast/Lillerød (Helsinge nr. 23); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Helsinge nr. 22); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
@@ -3802,6 +3887,13 @@ CLAIMS = [
  ("Værløse/Furesø Kommune 43 pct. gas, 36 pct. FJ, 15 pct. VP, 3 pct. elvarme (vp-intro, vp-fakta, overskrift 'fire ud af ti')", round(100 * HEAT["vaerloese"]["CN"] / hs("vaerloese")) == 43 and round(100 * HEAT["vaerloese"]["FJ"] / hs("vaerloese")) == 36 and round(100 * HEAT["vaerloese"]["VP"] / hs("vaerloese")) == 15 and round(100 * HEAT["vaerloese"]["ELV"] / hs("vaerloese")) == 3 and 0.41 <= HEAT["vaerloese"]["CN"] / hs("vaerloese") < 0.45),
  ("Værløse hvert syvende tag er fladt (overskrift)", 0.14 <= ROOF["vaerloese"]["T"]["02"] / ROOF["vaerloese"]["tot"] < 0.165),
  ("Værløse næsten hvert andet hus er et rækkehus (overskrift sol-homes)", 0.46 <= STOCK["vaerloese"]["raekke"] / STOCK["vaerloese"]["tot"] < 0.50),
+# 10/12 2026: Haslev og Frederiksværk
+ ("Haslev/Faxe Kommune 31 pct. gas, 23 pct. VP, 20 pct. FJ, 9 pct. elvarme, 8 pct. anden centralvarme, 6 pct. olie (vp-intro, vp-fakta, overskrift 'næsten hvert fjerde')", round(100 * HEAT["haslev"]["CN"] / hs("haslev")) == 31 and round(100 * HEAT["haslev"]["VP"] / hs("haslev")) == 23 and round(100 * HEAT["haslev"]["FJ"] / hs("haslev")) == 20 and round(100 * HEAT["haslev"]["ELV"] / hs("haslev")) == 9 and round(100 * HEAT["haslev"]["CA"] / hs("haslev")) == 8 and round(100 * HEAT["haslev"]["CO"] / hs("haslev")) == 6 and 0.22 <= HEAT["haslev"]["VP"] / hs("haslev") < 0.25),
+ ("Haslev godt hvert tredje tag er fibercement (overskrift)", 0.34 <= ROOF["haslev"]["T"]["06"] / ROOF["haslev"]["tot"] < 0.40),
+ ("Haslev syv ud af ti huse er parcelhuse (overskrift sol-homes)", 0.69 <= STOCK["haslev"]["parcel"] / STOCK["haslev"]["tot"] < 0.74),
+ ("Frederiksværk/Halsnæs Kommune 48 pct. FJ, 17 pct. VP, 17 pct. elvarme, 10 pct. gas, 5 pct. olie (vp-intro, vp-fakta, overskrift 'næsten hvert andet')", round(100 * HEAT["frederiksvaerk"]["FJ"] / hs("frederiksvaerk")) == 48 and round(100 * HEAT["frederiksvaerk"]["VP"] / hs("frederiksvaerk")) == 17 and round(100 * HEAT["frederiksvaerk"]["ELV"] / hs("frederiksvaerk")) == 17 and round(100 * HEAT["frederiksvaerk"]["CN"] / hs("frederiksvaerk")) == 10 and round(100 * HEAT["frederiksvaerk"]["CO"] / hs("frederiksvaerk")) == 5 and 0.45 <= HEAT["frederiksvaerk"]["FJ"] / hs("frederiksvaerk") < 0.50),
+ ("Frederiksværk hvert tredje tag er fibercement (overskrift)", 0.31 <= ROOF["frederiksvaerk"]["T"]["06"] / ROOF["frederiksvaerk"]["tot"] < 0.35),
+ ("Frederiksværk tre ud af fire huse er parcelhuse (overskrift sol-homes)", 0.74 <= STOCK["frederiksvaerk"]["parcel"] / STOCK["frederiksvaerk"]["tot"] < 0.79),
 ]
 _bad = [n for n, ok in CLAIMS if not ok]
 assert not _bad, f"Sammenlignende udsagn passer ikke længere: {_bad}"

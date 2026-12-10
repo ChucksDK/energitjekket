@@ -21,7 +21,7 @@ Faktatjekket 10. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Næsten hvert femte hus har naturgas i Vejen
 
-3.203 af de 17.266 beboede parcel- og rækkehuse i Vejen Kommune (18,6 %) har naturgas, mod 17,0 % på landsplan, og 1.284 har oliefyr. Kun 45 % har fjernvarme. 2.556 har allerede varmepumpe (14,8 %) – den otteogtyvendehøjeste andel af de treogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Vejen Kommune: fjernvarmeforsyning – værkerne i kommunen (læst 10/11 2026)](https://vejen.dk/kontakt/akut-hjaelp/fjernvarmeforsyning))
+3.203 af de 17.266 beboede parcel- og rækkehuse i Vejen Kommune (18,6 %) har naturgas, mod 17,0 % på landsplan, og 1.284 har oliefyr. Kun 45 % har fjernvarme. 2.556 har allerede varmepumpe (14,8 %) – den tredivtehøjeste andel af de femogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Vejen Kommune: fjernvarmeforsyning – værkerne i kommunen (læst 10/11 2026)](https://vejen.dk/kontakt/akut-hjaelp/fjernvarmeforsyning))
 
 ![Søjlediagram: opvarmning af huse i Vejen Kommune mod hele landet. Fjernvarme 44,9 % mod 54,5 %; Naturgas 18,6 % mod 17,0 %; Oliefyr 7,4 % mod 5,1 %; Varmepumpe 14,8 % mod 12,6 %; Centralvarme, anden kilde 9,4 % mod 5,2 %; Elvarme 4,5 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-vejen.svg)
 

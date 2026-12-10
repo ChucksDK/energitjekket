@@ -1,14 +1,14 @@
 # Energitjekket
 
-> Uafhængig formidling af tilbud på solceller og varmepumper. Lokale guides til solceller og luft til vand-varmepumper i 83 danske byer: byggetilladelse, fjernvarme, tilskud, priser og elpris. Alle tal har et kildelink. Siden er på dansk.
+> Uafhængig formidling af tilbud på solceller og varmepumper. Lokale guides til solceller og luft til vand-varmepumper i 85 danske byer: byggetilladelse, fjernvarme, tilskud, priser og elpris. Alle tal har et kildelink. Siden er på dansk.
 
 Energitjekket er en formidlingstjeneste drevet af ANGU ApS (CVR 40086560), ikke en installatør. Hver side findes også som ren markdown: læg index.md efter sidens adresse. Tal og regler er senest faktatjekket 23. oktober 2026; den enkelte side viser sin egen opdateringsdato. Alle sider og kilder som JSON: https://energitjekket.dk/api/sider.json
 
 ## Hovedsider
 
-- [Lokale regler og tilbud på solceller og varmepumpe](https://energitjekket.dk/index.md): Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 83 byer, fra Kolding til Værløse.
-- [Solceller i din by: lokale regler, priser og tilbud](https://energitjekket.dk/solceller/index.md): Solceller i 83 byer fra Kolding til Værløse: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.
-- [Luft til vand-varmepumpe: fjernvarme, tilskud og tilbud i din by](https://energitjekket.dk/varmepumpe/index.md): Luft til vand-varmepumpe i 83 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.
+- [Lokale regler og tilbud på solceller og varmepumpe](https://energitjekket.dk/index.md): Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 85 byer, fra Kolding til Frederiksværk.
+- [Solceller i din by: lokale regler, priser og tilbud](https://energitjekket.dk/solceller/index.md): Solceller i 85 byer fra Kolding til Frederiksværk: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.
+- [Luft til vand-varmepumpe: fjernvarme, tilskud og tilbud i din by](https://energitjekket.dk/varmepumpe/index.md): Luft til vand-varmepumpe i 85 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.
 - [Beregner: kan solceller eller en varmepumpe betale sig?](https://energitjekket.dk/beregner/index.md): Regn selv på tilbagebetalingstiden for solceller og luft til vand-varmepumpe. Ret alle tal, og se kilden bag hver standardværdi. Intet gemmes.
 - [Elprisen i dag og i morgen](https://energitjekket.dk/elpris/index.md): Elprisen 9. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.
 - [Om os og vores metode](https://energitjekket.dk/om-os/index.md): Hvem står bag Energitjekket, hvordan vi vælger installatører, og hvordan vi faktatjekker regler, priser og tilskud.
@@ -35,7 +35,7 @@ Energitjekket er en formidlingstjeneste drevet af ANGU ApS (CVR 40086560), ikke 
 - [Luft til vand varmepumpe: sådan virker den, pris og tilskud](https://energitjekket.dk/varmepumpe/luft-til-vand/index.md): Luft til vand varmepumpe: sådan virker den, pris for et hus på 150 og 200 m², status på tilskud, støjregler og tilbagebetalingstid.
 - [Omregning af træpiller til kWh](https://energitjekket.dk/varmepumpe/traepiller-til-kwh/index.md): 1 ton træpiller indeholder ca. 4.861 kWh og 1 kg ca. 4,86 kWh (Energistyrelsens brændværdi 17,5 GJ/ton). Se tabel, sammenligning med olie og gas og varmepumpe.
 
-## Byer (83)
+## Byer (85)
 
 Pr. by: solceller, regler og byggetilladelse, varmepumpe og fjernvarme-eller-varmepumpe (byer med over 90 % fjernvarme har kun fjernvarmesiden).
 
@@ -122,14 +122,16 @@ Pr. by: solceller, regler og byggetilladelse, varmepumpe og fjernvarme-eller-var
 - Grenaa (Norddjurs Kommune): [Solceller](https://energitjekket.dk/solceller/grenaa/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/grenaa/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/grenaa/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/index.md)
 - Odder (Odder Kommune): [Solceller](https://energitjekket.dk/solceller/odder/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/odder/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/odder/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/odder/fjernvarme-eller-varmepumpe/index.md)
 - Værløse (Furesø Kommune): [Solceller](https://energitjekket.dk/solceller/vaerloese/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/vaerloese/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/vaerloese/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/vaerloese/fjernvarme-eller-varmepumpe/index.md)
+- Haslev (Faxe Kommune): [Solceller](https://energitjekket.dk/solceller/haslev/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/haslev/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/haslev/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/haslev/fjernvarme-eller-varmepumpe/index.md)
+- Frederiksværk (Halsnæs Kommune): [Solceller](https://energitjekket.dk/solceller/frederiksvaerk/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/frederiksvaerk/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/frederiksvaerk/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/frederiksvaerk/fjernvarme-eller-varmepumpe/index.md)
 
 ## Hvor tallene kommer fra
 
 Hver påstand på siderne har et kildelink og en læst-dato. Kilder brugt på sitet (værter, antal sider hvor de bruges):
 
-- Danmarks Statistik (Statistikbanken): boliger, bygninger, opvarmning og indbyggertal (statistikbanken.dk, 330 sider)
-- Forsyningstilsynet: fjernvarmepriser (forsyningstilsynet.dk, 164 sider)
-- PVGIS (EU-Kommissionen): sol- og produktionsberegninger (re.jrc.ec.europa.eu, 84 sider)
+- Danmarks Statistik (Statistikbanken): boliger, bygninger, opvarmning og indbyggertal (statistikbanken.dk, 338 sider)
+- Forsyningstilsynet: fjernvarmepriser (forsyningstilsynet.dk, 168 sider)
+- PVGIS (EU-Kommissionen): sol- og produktionsberegninger (re.jrc.ec.europa.eu, 86 sider)
 - Dansk Fjernvarme: oplysninger om fjernvarme (danskfjernvarme.dk, 21 sider)
 - Plandata.dk: lokalplaner og kommuneplaner (kort.plandata.dk, 13 sider)
 - Skatteforvaltningen: skat og håndværkerfradrag (skat.dk, 9 sider)

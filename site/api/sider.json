@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 351,
+ "antal_sider": 359,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 83 byer, fra Kolding til Værløse.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 85 byer, fra Kolding til Frederiksværk.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": [
@@ -32,8 +32,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 83 byer | Energitjekket",
-   "beskrivelse": "Solceller i 83 byer fra Kolding til Værløse: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 85 byer | Energitjekket",
+   "beskrivelse": "Solceller i 85 byer fra Kolding til Frederiksværk: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -67,8 +67,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 83 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 83 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 85 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 85 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -4803,6 +4803,128 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/haslev/",
+   "md_url": "https://energitjekket.dk/solceller/haslev/index.md",
+   "titel": "Solceller Haslev 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Haslev: hvad Faxe Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Haslev",
+   "kommune": "Faxe Kommune",
+   "opdateret": "2026-12-10",
+   "kilder": [
+    {
+     "titel": "PVGIS 5.3-beregning for Haslev (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3166&lon=11.966&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Haslev (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3166&lon=11.966&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Haslev (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3166&lon=11.966&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Faxe Kommune: Solceller og solfangeranlæg (læst 10/12 2026)",
+     "url": "https://www.faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg"
+    },
+    {
+     "titel": "Faxe Kommune: Byggeri og BBR, landzone (læst 10/12 2026)",
+     "url": "https://faxekommune.dk/da/borger/byggeri-bbr"
+    },
+    {
+     "titel": "Faxe Kommune: Ansøg om byggetilladelse (læst 10/12 2026)",
+     "url": "https://www.faxekommune.dk/da/borger/byggeri-bbr/ansoeg-om-byggetilladelse"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/frederiksvaerk/",
+   "md_url": "https://energitjekket.dk/solceller/frederiksvaerk/index.md",
+   "titel": "Solceller Frederiksværk 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Frederiksværk: hvad Halsnæs Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Frederiksværk",
+   "kommune": "Halsnæs Kommune",
+   "opdateret": "2026-12-10",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Halsnæs Kommune: Klima- og energivalg – solceller og tilladelser (læst 10/12 2026)",
+     "url": "https://halsnaes.dk/borger/by-og-bolig/byggeri/klima-og-energivalg"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Frederiksværk (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9712&lon=12.0231&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Frederiksværk (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9712&lon=12.0231&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Frederiksværk (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9712&lon=12.0231&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Halsnæs Kommune: Skal du bygge – solceller og bygningsreglementet (læst 10/12 2026)",
+     "url": "https://halsnaes.dk/borger/by-og-bolig/byggeri/skal-du-bygge"
+    },
+    {
+     "titel": "Halsnæs Kommune: Vejledende sagsbehandlingstider og gebyrer (læst 10/12 2026)",
+     "url": "https://halsnaes.dk/borger/by-og-bolig/byggeri/vejledende-sagsbehandlingstider-og-gebyrer"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -8642,6 +8764,92 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/haslev/",
+   "md_url": "https://energitjekket.dk/varmepumpe/haslev/index.md",
+   "titel": "Varmepumpe Haslev: luft til vand, tilskud og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Haslev: fjernvarmestatus i Faxe Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Haslev",
+   "kommune": "Faxe Kommune",
+   "opdateret": "2026-12-10",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Faxe Kommune: Varmepumpe (læst 10/12 2026)",
+     "url": "https://faxekommune.dk/da/borger/byggeri-bbr/varmepumpe-0"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Haslev Fjernvarme: Grøn fjernvarme i flere områder (nyhed, læst 10/12 2026)",
+     "url": "https://haslev-fjernvarme.dk/nyheder/groen-fjernvarme-i-flere-omraader"
+    },
+    {
+     "titel": "Haslev Fjernvarme: Nyt om projektforslag for fjernvarmeforsyning (nyhed uden dato på siden, læst 10/12 2026)",
+     "url": "https://haslev-fjernvarme.dk/nyheder/nyt-om-projektforslag-for-fjernvarmeforsyning"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/frederiksvaerk/",
+   "md_url": "https://energitjekket.dk/varmepumpe/frederiksvaerk/index.md",
+   "titel": "Varmepumpe Frederiksværk: luft til vand og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Frederiksværk: fjernvarmestatus i Halsnæs Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Frederiksværk",
+   "kommune": "Halsnæs Kommune",
+   "opdateret": "2026-12-10",
+   "kilder": [
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Halsnæs Forsyning: Kan jeg få fjernvarme? (læst 10/12 2026)",
+     "url": "https://hnf.dk/fjernvarme/kan-jeg-faa-fjernvarme"
+    },
+    {
+     "titel": "Halsnæs Forsyning: Fjernvarmen er på vej til området omkring Unholtvej (læst 10/12 2026)",
+     "url": "https://hnf.dk/unholtvej-fjernvarme"
+    },
+    {
+     "titel": "Halsnæs Forsyning: Fjernvarme er det trygge valg (læst 10/12 2026)",
+     "url": "https://hnf.dk/tryg-fjernvarme"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Halsnæs Kommune: Støjsvag varmepumpeløsning (læst 10/12 2026)",
+     "url": "https://halsnaes.dk/borger/miljoe-og-affald/stoejgener-kommunens-rolle/stoejsvag-varmepumpeloesning"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -10977,6 +11185,64 @@
     {
      "titel": "Furesø Kommune: Andre faste konstruktioner – herunder solceller (læst 9/12 2026)",
      "url": "https://www.furesoe.dk/borger/byggeri-og-projekter/andre-faste-konstruktioner-herunder-solceller"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/haslev/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/haslev/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Haslev: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Faxe Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 10. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Haslev",
+   "kommune": "Faxe Kommune",
+   "opdateret": "2026-12-10",
+   "kilder": [
+    {
+     "titel": "Faxe Kommune: Solceller og solfangeranlæg (læst 10/12 2026)",
+     "url": "https://www.faxekommune.dk/da/borger/byggeri-bbr/solceller-solfangeranlaeg"
+    },
+    {
+     "titel": "Faxe Kommune: Byggeri og BBR, landzone (læst 10/12 2026)",
+     "url": "https://faxekommune.dk/da/borger/byggeri-bbr"
+    },
+    {
+     "titel": "Faxe Kommune: Ansøg om byggetilladelse (læst 10/12 2026)",
+     "url": "https://www.faxekommune.dk/da/borger/byggeri-bbr/ansoeg-om-byggetilladelse"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/frederiksvaerk/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/frederiksvaerk/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Halsnæs Kommune: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Halsnæs Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 10. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Frederiksværk",
+   "kommune": "Halsnæs Kommune",
+   "opdateret": "2026-12-10",
+   "kilder": [
+    {
+     "titel": "Halsnæs Kommune: Klima- og energivalg – solceller og tilladelser (læst 10/12 2026)",
+     "url": "https://halsnaes.dk/borger/by-og-bolig/byggeri/klima-og-energivalg"
+    },
+    {
+     "titel": "Halsnæs Kommune: Skal du bygge – solceller og bygningsreglementet (læst 10/12 2026)",
+     "url": "https://halsnaes.dk/borger/by-og-bolig/byggeri/skal-du-bygge"
+    },
+    {
+     "titel": "Halsnæs Kommune: Vejledende sagsbehandlingstider og gebyrer (læst 10/12 2026)",
+     "url": "https://halsnaes.dk/borger/by-og-bolig/byggeri/vejledende-sagsbehandlingstider-og-gebyrer"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -15292,6 +15558,104 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/haslev/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/haslev/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Haslev? Priser 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Haslev? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Haslev",
+   "kommune": "Faxe Kommune",
+   "opdateret": "2026-12-10",
+   "kilder": [
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Haslev Fjernvarme: Grøn fjernvarme i flere områder (nyhed, læst 10/12 2026)",
+     "url": "https://haslev-fjernvarme.dk/nyheder/groen-fjernvarme-i-flere-omraader"
+    },
+    {
+     "titel": "Haslev Fjernvarme: Tarifblad 2026 (nyhed, læst 10/12 2026)",
+     "url": "https://haslev-fjernvarme.dk/nyheder/tarifblad-2026"
+    },
+    {
+     "titel": "Faxe Kommune: Varmepumpe (læst 10/12 2026)",
+     "url": "https://faxekommune.dk/da/borger/byggeri-bbr/varmepumpe-0"
+    },
+    {
+     "titel": "Haslev Fjernvarme: Nyt om projektforslag for fjernvarmeforsyning (nyhed uden dato på siden, læst 10/12 2026)",
+     "url": "https://haslev-fjernvarme.dk/nyheder/nyt-om-projektforslag-for-fjernvarmeforsyning"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/frederiksvaerk/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/frederiksvaerk/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Frederiksværk? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Frederiksværk? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Frederiksværk",
+   "kommune": "Halsnæs Kommune",
+   "opdateret": "2026-12-10",
+   "kilder": [
+    {
+     "titel": "Halsnæs Forsyning: Fjernvarme er det trygge valg (læst 10/12 2026)",
+     "url": "https://hnf.dk/tryg-fjernvarme"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Halsnæs Varme A/S: Priser for varme 2026 (PDF, læst 10/12 2026)",
+     "url": "https://hnf.dk/files/media/document/VARME_halsn%C3%A6s_2026_0.pdf"
+    },
+    {
+     "titel": "Halsnæs Forsyning: Fjernvarmen er på vej til området omkring Unholtvej (læst 10/12 2026)",
+     "url": "https://hnf.dk/unholtvej-fjernvarme"
+    },
+    {
+     "titel": "Halsnæs Forsyning: Kan jeg få fjernvarme? (læst 10/12 2026)",
+     "url": "https://hnf.dk/fjernvarme/kan-jeg-faa-fjernvarme"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/pris/",
    "md_url": "https://energitjekket.dk/solceller/pris/index.md",
    "titel": "Solceller pris 2026: hvad koster et anlæg inkl. montering?",
@@ -15990,12 +16354,8 @@
    "titel": "Elpris i dag og i morgen: timepriser DK1 og DK2 | Energitjekket",
    "beskrivelse": "Elprisen 9. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
    "type": "vaerktoej",
-   "opdateret": "2026-12-09",
+   "opdateret": "2026-12-08",
    "kilder": [
-    {
-     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
-     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
-    },
     {
      "titel": "Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift",
      "url": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist"
@@ -16007,6 +16367,10 @@
     {
      "titel": "SparEnergi: få gratis strøm fra solceller",
      "url": "https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller"
+    },
+    {
+     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
+     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
     },
     {
      "titel": "Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027",

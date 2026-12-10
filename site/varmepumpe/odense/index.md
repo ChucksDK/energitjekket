@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Odense og omegn: i selve Odense er fjernvarmen udbred
 
 ## Luft til vand-varmepumpe i Odense: kun få huse uden fjernvarme
 
-I Odense Kommune har 96,6 % af de beboede parcel- og rækkehuse fjernvarme, den tredjehøjeste andel af de treogfirs byer. Kun 265 huse har oliefyr, 148 har naturgas, og 793 har varmepumpe. En luft til vand-varmepumpe er derfor kun aktuel for få huse i Odense, primært uden for fjernvarmenettet. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+I Odense Kommune har 96,6 % af de beboede parcel- og rækkehuse fjernvarme, den tredjehøjeste andel af de femogfirs byer. Kun 265 huse har oliefyr, 148 har naturgas, og 793 har varmepumpe. En luft til vand-varmepumpe er derfor kun aktuel for få huse i Odense, primært uden for fjernvarmenettet. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Odense Kommune mod hele landet. Fjernvarme 96,6 % mod 54,5 %; Naturgas 0,3 % mod 17,0 %; Oliefyr 0,5 % mod 5,1 %; Varmepumpe 1,4 % mod 12,6 %; Centralvarme, anden kilde 0,9 % mod 5,2 %; Elvarme 0,2 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-odense.svg)
 

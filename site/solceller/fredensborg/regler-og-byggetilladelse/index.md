@@ -37,7 +37,7 @@ Som udgangspunkt ikke. Fredensborg Kommune giver som udgangspunkt ikke tilladels
 
 Fredensborg Kommune skriver, at den mest optimale placering er mod syd med en hældning på 45 grader, men at øst- og vestvendte tage også kan være gode, fordi de producerer morgen og aften, når mange er hjemme. (Kilde: [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
 
-Kun 2.458 af de beboede huse i Fredensborg Kommune (18 %) er bygget før 1960 – den tolvtelaveste andel af de treogfirs byer. Bevaringsværdige bygninger kan ses på kommunens kort, og ved SAVE 1-4 gives der som udgangspunkt ikke tilladelse til solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
+Kun 2.458 af de beboede huse i Fredensborg Kommune (18 %) er bygget før 1960 – den tolvtelaveste andel af de femogfirs byer. Bevaringsværdige bygninger kan ses på kommunens kort, og ved SAVE 1-4 gives der som udgangspunkt ikke tilladelse til solceller. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller))
 
 Faktatjekket 16. november 2026 på Fredensborg Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
 

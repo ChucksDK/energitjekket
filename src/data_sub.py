@@ -4215,3 +4215,106 @@ FV_PAGE["vaerloese"] = {
     ("Hvem leverer fjernvarme i Værløse?", "Både Værløse Varmeværk og Vestforbrænding. Kommunen skriver, at udrulningen i Værløse udføres af Vestforbrænding med Aarsleff som entreprenør, mens mindre områder, bl.a. Drengevejene, Mosegård Park, Fiskebækvej og Sækkedamsvej, hører under Værløse Varmeværk.", ["vae_fjv"]),
   ],
 }
+
+# ---------- 10. dec. 2026: Haslev og Frederiksværk ----------
+# Forsyningstilsynets CSV (aug. 2026, hentet 10/12 2026): Haslev Fjernvarme A.m.b.a. (4690) er værket i Haslev; Halsnæs Varme A/S (3300) er værket i Frederiksværk. Faxe-siden bruger sin egen tabel (jan. 2026) og er ikke ændret.
+FV_PRICES["haslev"] = [("Haslev Fjernvarme (aug. 2026)", "4690", "21.199", "861")]
+FV_PRICES["frederiksvaerk"] = [("Halsnæs Varme (aug. 2026)", "3300", "18.949", "825")]
+SOL_REG["haslev"] = {
+  "kw": "solceller haslev / byggetilladelse solceller faxe kommune / solceller på jorden landzone haslev",
+  "evidence": "Faxe Kommunes sider om solceller og solfangeranlæg, om at ansøge om byggetilladelse og om byggeri og landzone (tjekket 10/12 2026).",
+  "intro": "Solceller i Haslev følger Faxe Kommunes regler. På en bygning er det tilladt uden ansøgning, når anlægget sidder mere end 2,5 meter fra skel, mens solceller på jorden kræver byggetilladelse. Her er rækkefølgen, du skal gennem, og hvad der kan koste ekstra.",
+  "sections": [
+    ("Tjek først, om noget forbyder det", [
+      ("ul", [
+        ("<strong>Lokalplan eller byplanvedtægt:</strong> bestemmelser om tagets farve, materiale, hældning og blankhed kan gøre, at du skal søge dispensation, før du går i gang.", ["hsl_sol"]),
+        ("<strong>Deklarationer og vedtægter:</strong> deklarationer kan du finde på tinglysning.dk, og grundejerforeningens vedtægter kan også sætte grænser.", ["hsl_sol"]),
+        ("<strong>Bevaring og beskyttelse:</strong> en fredet eller bevaringsværdig bygning og beskyttelseslinjer efter naturbeskyttelsesloven kan forhindre et anlæg på taget.", ["hsl_sol"]),
+      ]),
+    ]),
+    ("Bygningsreglementet gælder altid", [
+      ("p", "Også når der ikke skal søges tilladelse, skal anlægget overholde bygningsreglementet for højde, afstand til skel og skråplan mod naboen. Er afstands- og højdekravene ikke overholdt, kræver det en helhedsvurdering, som du ansøger om via Byg og Miljø. Solcellerne må heller ikke give generende refleksioner for naboer og trafikanter.", ["hsl_sol"]),
+    ]),
+    ("På jorden og i landzone", [
+      ("p", "Et anlæg på jorden regnes som et teknisk anlæg og kræver byggetilladelse, og i landzone også landzonetilladelse. Kommunen giver normalt tilladelse til mindre anlæg til privat brug ved eksisterende bebyggelse på egen ejendom, hvis de ikke virker skæmmende eller reflekterende i landskabet, og den kan kræve skærmende beplantning. I områder med særlige natur-, kulturhistoriske eller landskabelige beskyttelseshensyn giver kommunen normalt afslag.", ["hsl_sol"]),
+      ("p", "Landzonetilladelsen får vilkår om nedtagning senest 1 år efter, at anlægget tages ud af drift. Tinglysningen koster 1.660 kr. for ejeren og opkræves ved færdigmelding.", ["hsl_bbr"]),
+    ]),
+    ("Sådan søger du, og hvad det koster", [
+      ("p", "Kommunen modtager kun byggeansøgninger via Byg og Miljø, hvor du logger ind med MitID, kan gemme sagen og se, hvilke oplysninger der kræves. Du skal bruge anlæggets størrelse (antal og m²) og ydelse i kW. Når tilladelsen er givet, kommer et byggesagsgebyr, og et afslag koster også gebyr. Tilladelsen gælder 1 år.", ["hsl_ans", "hsl_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvor søger jeg om byggetilladelse til solceller i Haslev?", "Via selvbetjeningsløsningen Byg og Miljø. Faxe Kommune skriver, at den siden 1. januar 2017 kun modtager byggeansøgninger sendt den vej, og at du logger ind med MitID og kan oprette og gemme sagen til senere.", ["hsl_ans"]),
+    ("Hvor længe gælder en byggetilladelse?", "1 år. Kommunen skriver, at tilladelsen bortfalder, hvis byggeriet ikke er påbegyndt inden for det år.", ["hsl_ans"]),
+    ("Hvad koster tinglysningen af en landzonetilladelse i Faxe Kommune?", "1.660 kr. Kommunen skriver, at tinglysningen sker på ejerens regning, og at afgiften opkræves, når anlægget færdigmeldes.", ["hsl_bbr"]),
+  ],
+}
+FV_PAGE["haslev"] = {
+  "kw": "haslev fjernvarme pris / fjernvarme haslev / varmepumpe haslev",
+  "evidence": "Forsyningstilsynets prisstatistik pr. 31. august 2026 for Haslev Fjernvarme, værkets nyheder om tarifblad, nye områder og projektforslag samt Faxe Kommunes sag om fjernvarme i Haslev (tjekket 10/12 2026).",
+  "intro": "Haslev Fjernvarme tager 21.199 kr. om året for et standardhus ifølge Forsyningstilsynets statistik pr. 31. august 2026, 5,1 % mere end i august 2025. Kun hvert femte parcel- og rækkehus i Faxe Kommune har fjernvarme, og flere projektområder i Haslev venter stadig på afklaring. Her er prisen, status og regnestykket mod en varmepumpe.",
+  "status": [
+    ("<strong>Pris (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset til 21.199 kr. om året og 861 kr. pr. MWh inkl. moms, og en lejlighed til 16.679 kr. Regnet fra de billigste er værket nr. 311 af 375 i statistikken.", ["ft_aug26"]),
+    ("<strong>Prisudvikling:</strong> standardhuset er 1.035 kr. (5,1 %) dyrere end i august 2025 og 4.253 kr. (25,1 %) dyrere end i august 2023.", ["ft_aug26"]),
+    ("<strong>Takstblad:</strong> værket skriver, at der er et nyt tarifblad pr. 1. januar 2026 for regnskabsperioden 1.1.-31.12.2026. Det ligger under fanen Priser på værkets hjemmeside, som vi ikke har kunnet læse automatisk, så siden viser ikke takstbladets enkelte satser eller tilslutningsbidrag.", ["hsl_tb"]),
+    ("<strong>Nye områder:</strong> værket skriver, at det i 2 områder ikke har nået de nødvendige 60 % tilslutning, og at det vil arbejde videre med områder, der ønsker lokal grøn fjernvarme. Brevet af 17. marts 2026 gik bl.a. til grundejerforeningerne Floraparken, Pilevang/Bregnevang, Granparken, Johansgade og Teknikum-området.", ["hsl_gr"]),
+    ("<strong>Genberegning:</strong> værkets nyhedsside om godkendte projektforslag skriver, at projekterne genberegnes, fordi priserne på fjernvarmerør og ydelser er stærkt stigende, og at der ikke er en tidsplan. Siden er ikke dateret.", ["hsl_pf"]),
+  ],
+  "local_take": "Prisen i tabellen er Forsyningstilsynets standardhuspris for Haslev Fjernvarme, som er værket med postnummer 4690 i statistikken. Bor du i et projektområde, så spørg værket og kommunen om status, før du vælger varmepumpe. Bor du uden for et projektområde og fyrer med gas, er en luft til vand-varmepumpe det typiske alternativ.",
+  "contact": ("Haslev Fjernvarme", "56 31 11 41 · post@haslev-fjernvarme.dk", "hsl_gr"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Haslev Fjernvarme?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 21.199 kr. om året inkl. moms og varmeprisen til 861 kr. pr. MWh. En lejlighed på 75 m² kostede 16.679 kr.", ["ft_aug26"]),
+    ("Er fjernvarmen i Haslev blevet dyrere?", "Ja. Ifølge statistikken er standardhuset 1.035 kr. (5,1 %) dyrere end i august 2025 og 4.253 kr. (25,1 %) dyrere end i august 2023.", ["ft_aug26"]),
+    ("Hvornår kommer der fjernvarme til mit område i Haslev?", "Det kan værket ikke love. Det skriver, at et område kræver mindst 60 % tilslutning, at det i 2 områder ikke nåede det, og at de godkendte projekter genberegnes uden en meldt tidsplan.", ["hsl_gr", "hsl_pf"]),
+  ],
+}
+SOL_REG["frederiksvaerk"] = {
+  "kw": "solceller frederiksværk / byggetilladelse solceller halsnæs kommune / gebyr solceller halsnæs",
+  "evidence": "Halsnæs Kommunes sider Skal du bygge, Klima- og energivalg og Vejledende sagsbehandlingstider og gebyrer (tjekket 10/12 2026).",
+  "intro": "Halsnæs Kommune, hvor Frederiksværk ligger, lader dig sætte solceller op uden byggetilladelse, hvis de følger tagets hældning og holder afstand til skel. Står de oprejst på taget eller på jorden, skal du søge, og byggesagsbehandling af anlæg til vedvarende energi er gebyrfri. Her er de tre spørgsmål, du skal svare på, før du bestiller.",
+  "sections": [
+    ("Tre spørgsmål, før du bestiller", [
+      ("ul", [
+        ("<strong>Følger anlægget tagets hældning?</strong> Står det oprejst på taget, kræver det byggetilladelse, som søges via bygogmiljoe.dk.", ["fvk_klima"]),
+        ("<strong>Er huset fredet eller bevaringsværdigt?</strong> Så kræver anlægget byggetilladelse. Undtagelsen gælder kun ikke-fredede og ikke-bevaringsværdige enfamiliehuse, stuehuse, dobbelthuse, rækkehuse og sommerhuse.", ["fvk_sol", "fvk_klima"]),
+        ("<strong>Er afstanden til skel i orden?</strong> Kravet er 2,5 meter i byzone og 5,0 meter i sommerhusområder.", ["fvk_sol"]),
+      ]),
+    ]),
+    ("Lokalplan og dispensation", [
+      ("p", "Har din ejendom en lokalplan eller byplanvedtægt med bestemmelser om tagmaterialer eller forbud mod blanke og reflekterende tagoverflader, skal du søge dispensation uanset anlæggets størrelse. Ansøgningen sendes til mail@halsnaes.dk og skal indeholde en situationsplan, tegninger af placeringen og specifikationer på anlægget. Store anlæg, der producerer mere strøm end til eget forbrug, kræver som regel en lokalplan.", ["fvk_klima"]),
+    ]),
+    ("Hvad koster det?", [
+      ("p", "Kommunen skriver, at byggesagsbehandling i forbindelse med godkendelse af anlæg til vedvarende energi er gebyrfri. Øvrige byggesager faktureres efter tidsforbruget, også ved afslag eller hvis ansøgningen trækkes tilbage.", ["fvk_gebyr", "fvk_sol"]),
+    ]),
+    ("Gode råd og registrering", [
+      ("ul", [
+        ("Anlægget bør følge tagfladen eller være integreret i den, have en mat overflade for at undgå refleksioner og have en ramme i samme farve som cellerne.", ["fvk_klima"]),
+        ("Du skal indberette anlægget til Bygnings- og Boligregisteret (BBR).", ["fvk_klima"]),
+      ]),
+    ]),
+  ],
+  "faq": [
+    ("Skal jeg have landzonetilladelse til solceller i Halsnæs Kommune?", "Kun hvis anlægget ligger i landzone. Kommunen skriver, at det så kræver en landzonetilladelse ud over eventuel byggetilladelse, og at den søges via mail@halsnaes.dk.", ["fvk_sol"]),
+    ("Skal solcellerne indberettes, selv om de ikke kræver tilladelse?", "Ja. Halsnæs Kommune skriver, at du skal indberette solcelleanlægget til Bygnings- og Boligregisteret (BBR).", ["fvk_klima"]),
+    ("Hvad gælder for et anlæg, der dækker under halvdelen af taget?", "Klima- og energivalg-siden nævner anlæg, der dækker under halvdelen af tagfladen, som eksempel på anlæg uden krav om byggetilladelse, mens siden Skal du bygge opstiller tre betingelser: ikke-fredet hus, følger tagets hældning og afstand til skel. Spørg Plan og Byg, hvis du er i tvivl.", ["fvk_klima", "fvk_sol"]),
+  ],
+}
+FV_PAGE["frederiksvaerk"] = {
+  "kw": "fjernvarme frederiksværk / halsnæs varme pris / varmepumpe frederiksværk",
+  "evidence": "Forsyningstilsynets prisstatistik pr. 31. august 2026 for Halsnæs Varme, værkets prisblad for 2026 og Halsnæs Forsynings sider om projektområder, Unholtvej og pligt til fjernvarme (tjekket 10/12 2026).",
+  "intro": "Næsten hvert andet parcel- og rækkehus i Halsnæs Kommune har fjernvarme, og Halsnæs Varme tager 18.949 kr. om året for et standardhus ifølge Forsyningstilsynets statistik pr. 31. august 2026, 8,1 % mindre end i august 2023. Nettet udvides ved Unholtvej, og tilmelder du dig senest 31. januar 2027, er tilslutningsbidraget 5.000 kr. Her er prisen, status og regnestykket mod en varmepumpe.",
+  "status": [
+    ("<strong>Pris (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset til 18.949 kr. om året og 825 kr. pr. MWh inkl. moms, og en lejlighed til 15.006 kr. Standardhuset er 1.664 kr. (8,1 %) billigere end i august 2023 og 339 kr. (1,8 %) billigere end i august 2025. Regnet fra de billigste er værket nr. 236 af 375.", ["ft_aug26"]),
+    ("<strong>Takster 2026 (inkl. moms):</strong> prisbladet har et variabelt bidrag på 0,83 kr. pr. kWh (0,66 kr. ekskl. moms). Det faste bidrag for et almindeligt enfamiliehus er 34,62 kr. pr. m² for de første 100 m² og 17,33 kr. pr. m² derefter, og unitordningen koster 250 kr. pr. måned.", ["fvk_pris"]),
+    ("<strong>Tilslutning (2026, inkl. moms):</strong> investeringsbidraget under 35 kW er 40.436,54 kr., og stikledningen på privat grund koster 1.186,96 kr. pr. meter. Privatkunder kan afdrage tilslutningsbidrag og stikledning over 5 år.", ["fvk_pris"]),
+    ("<strong>Unholtvej i Frederiksværk:</strong> der er åbent for tilmelding til fjernvarme, og tilmeldingen er uforpligtende. Tilmelder du dig senest 31. januar 2027, er tilslutningsbidraget 5.000 kr., og du betaler selv stikledningen fra skel. Arbejdet forventes at begynde i begyndelsen af foråret 2027.", ["fvk_unh"]),
+    ("<strong>Resten af kommunen:</strong> Asserbo har kampagnepris på 5.000 kr. i tilslutningsbidrag, Lynæs 2.500 kr. i alt for tilslutning og stikledning, og Kregme Syd kan få fjernvarme, hvis tilmeldingerne rækker. Ølsted og Melby fremgår som områder med fjernvarme.", ["fvk_kan"]),
+  ],
+  "local_take": "Prisen i tabellen er Forsyningstilsynets standardhuspris for Halsnæs Varme, som er værket med postnummer 3300 i statistikken. Hundested Varme, som Halsnæs Forsyning overtog i oktober 2024, har en højere pris, men forsyner Hundested. Har du fjernvarme i Frederiksværk, er en varmepumpe sjældent økonomisk oplagt. Bor du uden for nettet, så tjek din adresse hos Halsnæs Forsyning, før du vælger.",
+  "contact": ("Halsnæs Forsyning", "47 76 07 00 · forsyning@hnf.dk", "fvk_kan"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Halsnæs Varme?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 18.949 kr. om året og varmeprisen til 825 kr. pr. MWh inkl. moms. Prisbladet for 2026 har et variabelt bidrag på 0,83 kr. pr. kWh og et fast bidrag på 34,62 kr. pr. m² for de første 100 m².", ["ft_aug26", "fvk_pris"]),
+    ("Hvad koster det at blive tilsluttet fjernvarme i Frederiksværk?", "Investeringsbidraget under 35 kW er 40.436,54 kr. i 2026 inkl. moms, og stikledningen på privat grund koster 1.186,96 kr. pr. meter. I Unholtvej-området er tilslutningsbidraget 5.000 kr. ved tilmelding senest 31. januar 2027.", ["fvk_pris", "fvk_unh"]),
+    ("Skal jeg tilsluttes, hvis der kommer fjernvarme på min vej?", "Ikke i områder, der får eller har fået fjernvarme efter 1. januar 2019, skriver Halsnæs Forsyning: dér er der hverken tilslutningspligt eller forblivelsespligt. Opsigelsesperioden er 18 måneder, og du betaler en udtrædelsesgodtgørelse.", ["fvk_tryg"]),
+  ],
+}

@@ -37,7 +37,7 @@ Faktatjekket 29. oktober 2026. Regler og puljer kan ændre sig, så tjek altid R
 
 ## Naturgas i mere end hvert fjerde hus i Roskilde Kommune
 
-6.789 beboede parcel- og rækkehuse i Roskilde Kommune (28,1 %) har naturgas, den enogtredivtehøjeste andel af de treogfirs byer, mens 44,4 % har fjernvarme. 3.877 huse (16,1 %) har allerede varmepumpe, mod 12,6 % på landsplan. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/))
+6.789 beboede parcel- og rækkehuse i Roskilde Kommune (28,1 %) har naturgas, den toogtredivtehøjeste andel af de femogfirs byer, mens 44,4 % har fjernvarme. 3.877 huse (16,1 %) har allerede varmepumpe, mod 12,6 % på landsplan. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Roskilde Kommune: varmeforsyning (opdateret 28/9 2026)](https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/))
 
 ![Søjlediagram: opvarmning af huse i Roskilde Kommune mod hele landet. Fjernvarme 44,4 % mod 54,5 %; Naturgas 28,1 % mod 17,0 %; Oliefyr 2,6 % mod 5,1 %; Varmepumpe 16,1 % mod 12,6 %; Centralvarme, anden kilde 1,7 % mod 5,2 %; Elvarme 6,8 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-roskilde.svg)
 
