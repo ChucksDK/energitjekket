@@ -6,24 +6,24 @@ URL: https://energitjekket.dk/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
 Se kommunens regler, fjernvarmestatus og typiske priser i din by, alt med kilder. Vil du have et tilbud, sender vi din forespørgsel til én installatør.
 
-Elprisen 9. december 2026
+Elprisen i dag
 
-2,34kr. pr. kWh, gennemsnit
+2,25kr. pr. kWh, gennemsnit
 
-Samlet pris time for time 9. december 2026, Vestdanmark (DK1): billigst kl. 04-05 (1,74 kr.), dyrest kl. 17-18 (3,17 kr.).
-
-0006121824
-Billigst i dag**kl. 04-05, 1,74 kr.**
-Dyrest i dag**kl. 17-18, 3,17 kr.**
-2,62kr. pr. kWh, gennemsnit
-
-Samlet pris time for time 9. december 2026, Østdanmark (DK2): billigst kl. 04-05 (1,76 kr.), dyrest kl. 17-18 (3,67 kr.).
+Samlet pris time for time 10. december 2026, Vestdanmark (DK1): billigst kl. 04-05 (1,61 kr.), dyrest kl. 17-18 (3,00 kr.).
 
 0006121824
-Billigst i dag**kl. 04-05, 1,76 kr.**
-Dyrest i dag**kl. 17-18, 3,67 kr.**
+Billigst i dag**kl. 04-05, 1,61 kr.**
+Dyrest i dag**kl. 17-18, 3,00 kr.**
+2,44kr. pr. kWh, gennemsnit
 
-Onsdag 9. december 2026. Samlet pris med nettarif og moms. Kilde: Energinet.[Se hele dagen](https://energitjekket.dk/elpris/)
+Samlet pris time for time 10. december 2026, Østdanmark (DK2): billigst kl. 04-05 (1,65 kr.), dyrest kl. 17-18 (3,50 kr.).
+
+0006121824
+Billigst i dag**kl. 04-05, 1,65 kr.**
+Dyrest i dag**kl. 17-18, 3,50 kr.**
+
+Torsdag 10. december 2026. Samlet pris med nettarif og moms. Kilde: Energinet.[Se hele dagen](https://energitjekket.dk/elpris/)
 
 ## Solceller
 
