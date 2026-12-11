@@ -37,6 +37,8 @@ Odder har 13.644 indbyggere ifølge Danmarks Statistik, og Hov 1.778. Odder Komm
 
 **Største byer i Odder Kommune** (indbyggere 1. januar 2026): Odder 13.644, Hov 1.778, Saksild 910, Ørting 654, Gylling 640, Hundslund 535, Bovlstrup 287, Torrild 214. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
+Bor du i en ejer- eller andelsboligforening i Odder, og skal solceller på foreningens tag? Se også [ejendomsadministration i Odder](https://administratortjekket.dk/ejendomsadministration/odder/) på Administratortjekket.
+
 ## Solceller i Odder: PVGIS-tal for Østjylland
 
 For Odders koordinater giver PVGIS 5.3 ca. 1.038 kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp svarer til ca. 6.228 kWh. På et øst- eller vestvendt tag er det ca. 801 og 809 kWh pr. kWp, og den bedste hældning er 42° med ca. 1.043 kWh pr. kWp. (Kilde: [PVGIS 5.3-beregning for Odder (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9733&lon=10.1517&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Odder (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9733&lon=10.1517&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Odder (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9733&lon=10.1517&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))

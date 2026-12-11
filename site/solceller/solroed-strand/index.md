@@ -65,6 +65,8 @@ Solrød Strand har 17.964 indbyggere ifølge Danmarks Statistik, og Havdrup-byom
 
 **Største byer i Solrød Kommune** (indbyggere 1. januar 2026): Solrød Strand 17.964, Havdrup-byområdet (delen i Solrød Kommune) 4.597, Jersie 548, Solrød 546. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
+Bor du i en ejer- eller andelsboligforening i Solrød Strand, og skal solceller på foreningens tag? Se også [ejendomsadministration i Solrød Strand](https://administratortjekket.dk/ejendomsadministration/solroed/) på Administratortjekket.
+
 ## Ofte stillede spørgsmål om solceller i Solrød Strand
 
 ### Skal jeg søge byggetilladelse til solceller i Solrød Strand?
