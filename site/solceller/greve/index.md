@@ -21,7 +21,7 @@ Faktatjekket 1. november 2026. Regler og puljer kan ændre sig, så tjek altid G
 
 ## Flade tage og fibercement i Greve
 
-7,8 % af parcel- og rækkehusene i Greve Kommune har **fladt tag**, den sekstendehøjeste andel af de femogfirs byer, mod 4,6 % i hele landet. 38 % har fibercement, 20 % cementsten og 18 % tegl. Greve Kommunes tjekliste for anlæg uden byggetilladelse gælder kun tage, der ikke er flade, så har du fladt tag, så kontakt kommunen, før du bestiller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Greve Kommune: tjekliste før opsætning af solceller (PDF, rev. 21.11.2019)](https://greve.dk/media/psepmnwk/tjekliste-foer-opsaetning-af-solceller-i-greve-kommune.pdf))
+7,8 % af parcel- og rækkehusene i Greve Kommune har **fladt tag**, den sekstendehøjeste andel af de syvogfirs byer, mod 4,6 % i hele landet. 38 % har fibercement, 20 % cementsten og 18 % tegl. Greve Kommunes tjekliste for anlæg uden byggetilladelse gælder kun tage, der ikke er flade, så har du fladt tag, så kontakt kommunen, før du bestiller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Greve Kommune: tjekliste før opsætning af solceller (PDF, rev. 21.11.2019)](https://greve.dk/media/psepmnwk/tjekliste-foer-opsaetning-af-solceller-i-greve-kommune.pdf))
 
 | Tagtype | Greve Kommune | Hele landet |
 |---|---|---|
@@ -61,7 +61,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Ejerboliger fra Greve Strand til Tune
 
-80 % af de 16.177 beboede parcel- og rækkehuse i Greve Kommune er ejerboliger, den trettendehøjeste andel af de femogfirs kommuner, og 58 % er bygget i 1960-1979, den fjerdestørste andel på sitet. Byområdet Greve Strand har 46.106 indbyggere ifølge Danmarks Statistik. Siden gælder også Tune (5.681), Greve Landsby og Kildebrønde. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+80 % af de 16.177 beboede parcel- og rækkehuse i Greve Kommune er ejerboliger, den fjortendehøjeste andel af de syvogfirs kommuner, og 58 % er bygget i 1960-1979, den fjerdestørste andel på sitet. Byområdet Greve Strand har 46.106 indbyggere ifølge Danmarks Statistik. Siden gælder også Tune (5.681), Greve Landsby og Kildebrønde. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Greve Kommune** (indbyggere 1. januar 2026): Greve Strand (del af Hovedstadsområdet) 46.106, Tune 5.681, Greve 725, Kildebrønde 386. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

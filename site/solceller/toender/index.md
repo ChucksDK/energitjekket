@@ -8,7 +8,7 @@ Solceller i Tønder: på taget eller facaden af et enfamiliehus, rækkehus eller
 
 ## Ældre huse og fire mindre byer: boligerne i Tønder Kommune
 
-Tønder Kommune har 14.680 beboede parcel- og rækkehuse, og kun 6,6 % er bygget i 2000 eller senere – den femtelaveste andel af de femogfirs byer. 43 % er fra før 1960. Tønder har 7.481 indbyggere, Løgumkloster 3.458, Toftlund 3.252 og Skærbæk 3.217. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+Tønder Kommune har 14.680 beboede parcel- og rækkehuse, og kun 6,6 % er bygget i 2000 eller senere – den femtelaveste andel af de syvogfirs byer. 43 % er fra før 1960. Tønder har 7.481 indbyggere, Løgumkloster 3.458, Toftlund 3.252 og Skærbæk 3.217. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 **Største byer i Tønder Kommune** (indbyggere 1. januar 2026): Tønder 7.481, Løgumkloster 3.458, Toftlund 3.252, Skærbæk 3.217, Bredebro 1.428, Agerskov 1.159, Højer 1.034, Møgeltønder 732. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -16,7 +16,7 @@ Bor du i en ejer- eller andelsboligforening i Tønder, og skal solceller på for
 
 ## Fibercement og stråtage i Tønder Kommune
 
-39 % af parcel- og rækkehusene i Tønder Kommune har **fibercement**, 24 % cementsten og 22 % tegl. 534 huse (4,0 %) har **stråtag** – den sjettehøjeste andel af de femogfirs byer. Er huset fredet eller bevaringsværdigt, skal du søge Tønder Kommune om tilladelse, og et ældre fibercementtag bør vurderes for asbest, før der monteres solceller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Tønder Kommune: solenergianlæg (opdateret 3/7 2026, læst 19/11 2026)](https://www.toender.dk/service-og-selvbetjening/bolig-byggeri-og-affald/byggeri/solenergianlaeg/); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+39 % af parcel- og rækkehusene i Tønder Kommune har **fibercement**, 24 % cementsten og 22 % tegl. 534 huse (4,0 %) har **stråtag** – den sjettehøjeste andel af de syvogfirs byer. Er huset fredet eller bevaringsværdigt, skal du søge Tønder Kommune om tilladelse, og et ældre fibercementtag bør vurderes for asbest, før der monteres solceller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Tønder Kommune: solenergianlæg (opdateret 3/7 2026, læst 19/11 2026)](https://www.toender.dk/service-og-selvbetjening/bolig-byggeri-og-affald/byggeri/solenergianlaeg/); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Tønder Kommune | Hele landet |
 |---|---|---|

@@ -8,7 +8,7 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 
 ## Vælg din by
 
-Lokale sider for 85 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 87 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Solceller i Kolding**](https://energitjekket.dk/solceller/kolding/) På enfamiliehuse, sommerhuse og rækkehuse kan solceller på den eksisterende tagflade ofte sættes op uden tilladelse fra Kolding Kommune.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/)
 - [**Solceller i Vejle**](https://energitjekket.dk/solceller/vejle/) Vejle Kommunes egne retningslinjer for solenergi handler mest om store anlæg. De er som udgangspunkt lokalplanpligtige, hvis de producerer m… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/)
@@ -95,6 +95,8 @@ Lokale sider for 85 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Solceller i Værløse**](https://energitjekket.dk/solceller/vaerloese/) Hvad der normalt er tilladt: paneler direkte på tagfladen og mindst 2,5 meter fra skel på bl.a. rækkehuse og dobbelthuse, sommerhuse og seku… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vaerloese/regler-og-byggetilladelse/)
 - [**Solceller i Haslev**](https://energitjekket.dk/solceller/haslev/) Haslev ligger i Faxe Kommune, så kommunens regler gælder her. Et anlæg på en bygning kræver ikke tilladelse, hvis det sidder mere end 2,5 m … [Regler og byggetilladelse](https://energitjekket.dk/solceller/haslev/regler-og-byggetilladelse/)
 - [**Solceller i Frederiksværk**](https://energitjekket.dk/solceller/frederiksvaerk/) Uden byggetilladelse: anlæg på ikke-fredede og ikke-bevaringsværdige enfamiliehuse, stuehuse, dobbelthuse, rækkehuse og sommerhuse, som følg… [Regler og byggetilladelse](https://energitjekket.dk/solceller/frederiksvaerk/regler-og-byggetilladelse/)
+- [**Solceller i Brønderslev**](https://energitjekket.dk/solceller/broenderslev/) Ingen kommunal solcelleside: vi har ikke fundet en side på bronderslev.dk, der tager stilling til solceller på privathuse. Energistyrelsen a… [Regler og byggetilladelse](https://energitjekket.dk/solceller/broenderslev/regler-og-byggetilladelse/)
+- [**Solceller i Dragør**](https://energitjekket.dk/solceller/dragoer/) Egen bolig: solceller på taget af din egen bolig kræver ikke byggetilladelse, men du kan få brug for dispensation, hvis huset er fredet elle… [Regler og byggetilladelse](https://energitjekket.dk/solceller/dragoer/regler-og-byggetilladelse/)
 
 ## Sådan virker det
 

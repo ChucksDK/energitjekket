@@ -47,7 +47,7 @@ Har ejendommen bevaringsværdi 1-4 i kommuneplanen, kan du ifølge kommunen ikke
 
 Mandag-onsdag kl. 9-15, torsdag kl. 9-17 og fredag kl. 9-13 på 76 29 29 29. (Kilde: [Horsens Kommune: solceller på dit tag](https://horsens.dk/bolig/byggeriogejendom/solceller))
 
-Horsens har den toogtyvendestørste ejerandel blandt de femogfirs kommuner på sitet: 77 % af de beboede huse er ejerboliger. Som lejer skal du altid have udlejers accept først. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Horsens har den treogtyvendestørste ejerandel blandt de syvogfirs kommuner på sitet: 77 % af de beboede huse er ejerboliger. Som lejer skal du altid have udlejers accept først. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 Faktatjekket 4. november 2026 på Horsens Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
 

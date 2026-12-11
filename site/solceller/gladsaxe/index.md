@@ -8,7 +8,7 @@ Solceller i Gladsaxe: på et fritliggende enfamiliehus kræver solceller ikke by
 
 ## Rækkehuse og villaer i Gladsaxe Kommune
 
-Gladsaxe Kommune har 13.224 beboede parcel- og rækkehuse, og 6.542 af dem (49 %) er række-, kæde- eller dobbelthuse – den syvendehøjeste andel af de femogfirs byer og mod 28 % på landsplan. Netop her skal du kontakte Byggesag, før du sætter solceller op. 65 % af husene er bygget før 1960. Gladsaxe-delen af hovedstadsområdet har 71.057 indbyggere, og siden gælder hele kommunen, også Søborg, Buddinge, Mørkhøj og Bagsværd. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Gladsaxe Kommune: før du bygger – solvarme- og solcelleanlæg (læst 13/11 2026)](https://gladsaxe.dk/borger/bolig-vand-og-varme/byggeri/foer-du-bygger))
+Gladsaxe Kommune har 13.224 beboede parcel- og rækkehuse, og 6.542 af dem (49 %) er række-, kæde- eller dobbelthuse – den syvendehøjeste andel af de syvogfirs byer og mod 28 % på landsplan. Netop her skal du kontakte Byggesag, før du sætter solceller op. 65 % af husene er bygget før 1960. Gladsaxe-delen af hovedstadsområdet har 71.057 indbyggere, og siden gælder hele kommunen, også Søborg, Buddinge, Mørkhøj og Bagsværd. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Gladsaxe Kommune: før du bygger – solvarme- og solcelleanlæg (læst 13/11 2026)](https://gladsaxe.dk/borger/bolig-vand-og-varme/byggeri/foer-du-bygger))
 
 **Største byer i Gladsaxe Kommune** (indbyggere 1. januar 2026): Gladsaxe (kommunens del af hovedstadsområdet) 71.057. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -29,7 +29,7 @@ Faktatjekket 13. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Tegl og fibercement på Gladsaxes tage
 
-48 % af parcel- og rækkehusene i Gladsaxe Kommune har **tegltag** – den sjettehøjeste andel af de femogfirs byer og mod 26 % på landsplan. 22 % har **fibercement**, og 13 % har fladt tag eller tagpap. På et fladt tag monteres panelerne på et stativ, og bølgeplader fra før 1984 kan indeholde asbest. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+48 % af parcel- og rækkehusene i Gladsaxe Kommune har **tegltag** – den sjettehøjeste andel af de syvogfirs byer og mod 26 % på landsplan. 22 % har **fibercement**, og 13 % har fladt tag eller tagpap. På et fladt tag monteres panelerne på et stativ, og bølgeplader fra før 1984 kan indeholde asbest. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 | Tagtype | Gladsaxe Kommune | Hele landet |
 |---|---|---|

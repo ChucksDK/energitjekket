@@ -4318,3 +4318,108 @@ FV_PAGE["frederiksvaerk"] = {
     ("Skal jeg tilsluttes, hvis der kommer fjernvarme på min vej?", "Ikke i områder, der får eller har fået fjernvarme efter 1. januar 2019, skriver Halsnæs Forsyning: dér er der hverken tilslutningspligt eller forblivelsespligt. Opsigelsesperioden er 18 måneder, og du betaler en udtrædelsesgodtgørelse.", ["fvk_tryg"]),
   ],
 }
+
+# ---------- 11. dec. 2026: Brønderslev og Dragør ----------
+# Forsyningstilsynets CSV (aug. 2026, hentet 11/12 2026): Brønderslev Varme A/S (9700) er værket i Brønderslev; i Dragør Kommune er der intet værk i statistikken, så nabokommunens værk vises til sammenligning.
+FV_PRICES["broenderslev"] = [("Brønderslev Varme (aug. 2026)", "9700", "17.028", "758"),
+                             ("Hjallerup Fjernvarmeværk (aug. 2026)", "9320", "16.898", "737"),
+                             ("Dronninglund Fjernvarme (aug. 2026)", "9330", "18.819", "818"),
+                             ("Asaa Fjernvarme (aug. 2026)", "9340", "13.891", "471"),
+                             ("Agersted Varmeværk (aug. 2026)", "9330", "14.735", "600"),
+                             ("Hallund Kraftvarmeværk (aug. 2026)", "9700", "21.613", "835"),
+                             ("Manna-Thise Kraftvarmeværk (aug. 2026)", "9700", "25.599", "1020")]
+FV_PRICES["dragoer"] = [("Tårnbyforsyning Varme i nabokommunen Tårnby (aug. 2026, ikke et tilbud i Dragør)", "2770", "15.449", "478")]
+SOL_REG["broenderslev"] = {
+  "kw": "solceller brønderslev / byggetilladelse solceller brønderslev kommune / landzone solceller brønderslev",
+  "evidence": "Brønderslev Kommunes sider om byggeri og byggetilladelse (inkl. takster 2026) og Energistyrelsens guide til solceller på tage (tjekket 11/12 2026).",
+  "intro": "Brønderslev Kommune har ikke en egen vejledning om solceller på privathuse, som vi har kunnet finde. Her er de regler, kommunens byggeside og Energistyrelsen faktisk skriver, hvad det koster at få en sag behandlet, og hvad du skal tjekke, før du bestiller.",
+  "sections": [
+    ("Tjek først, hvad der gælder for din adresse", [
+      ("ul", [
+        ("<strong>Lokalplan eller byplanvedtægt:</strong> kommunen skriver, at du selv skal sikre, at byggeriet overholder den lokalplan, der gælder for din ejendom. Energistyrelsen nævner, at solceller fx kan kræve dispensation, hvis de ikke følger lokalplanens bestemmelser om tagmateriale.", ["bro_byg"]),
+        ("<strong>Fredning, servitutter og beskyttelseslinjer:</strong> Energistyrelsen nævner byplanvedtægter, fredninger og tinglyste servitutter som forhold, der kan have indflydelse på, om du må sætte solceller på taget.", ["bro_ens"]),
+        ("<strong>Tilbygget bygning:</strong> kommunen skriver, at en bygning, der ikke kræver tilladelse, alligevel skal registreres i BBR, når den er opført.", ["bro_byg"]),
+      ]),
+    ]),
+    ("Kontakt kommunen før du bestiller", [
+      ("p", "Energistyrelsen skriver, at du altid bør kontakte kommunen, før du sætter solceller på taget. Brønderslev Kommune tilbyder en forhåndsdialog med byggesagsafdelingen, før du søger. Kommunens byggeside nævner ikke solceller, så få svaret på, om dit anlæg kræver tilladelse, skriftligt for din adresse.", ["bro_ens", "bro_byg"]),
+    ]),
+    ("Sådan søger du, og hvad det koster", [
+      ("p", "Ansøgninger om byggetilladelse sendes gennem Byg og Miljø, hvor du bliver guidet til den dokumentation, kommunen skal bruge. Byggesagsbehandling koster 1.011 kr. pr. time i 2026. Får du tilladelse, gælder den i et år, og du skal give kommunen besked, når du går i gang.", ["bro_byg"]),
+    ]),
+    ("Landzone", [
+      ("p", "Bor du i landzone, skal du måske også bruge en landzonetilladelse. Kommunen skriver, at nyt byggeri som tommelfingerregel skal ligge højst ca. 20 m fra eksisterende bygninger, og at en landzonetilladelse ofte skal i 2 ugers nabohøring og derefter 4 ugers offentlig høring, før byggetilladelsen behandles.", ["bro_byg"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster en byggesag i Brønderslev Kommune?", "Kommunen tager 1.011 kr. pr. time for byggesagsbehandling i 2026. Der er ikke en fast pris på solceller på kommunens takstside, så spørg byggesagen, hvor mange timer din sag forventes at tage.", ["bro_byg"]),
+    ("Gælder en byggetilladelse for evigt?", "Nej. Kommunen skriver, at en godkendt byggetilladelse gælder i et år, og at du skal give besked, når du går i gang med byggeprojektet.", ["bro_byg"]),
+    ("Hvem kan jeg tale med inden jeg søger?", "Byggesagsafdelingen i Plan og Byg på Rådhusgade 5 i Dronninglund, telefon 99 45 46 85. Kommunen anbefaler en forhåndsdialog, hvis du har spørgsmål, inden du går i gang.", ["bro_byg"]),
+  ],
+}
+FV_PAGE["broenderslev"] = {
+  "kw": "fjernvarme brønderslev pris / brønderslev varme takster / varmepumpe brønderslev",
+  "evidence": "Forsyningstilsynets prisstatistik pr. 31. august 2026 for fjernvarmeværkerne i Brønderslev Kommune, Brønderslev Forsynings takster for varme 2026 og 2027 og private værker samt kommunens varmeplan (tjekket 11/12 2026).",
+  "intro": "Brønderslev Varme tager 17.028 kr. om året for et standardhus ifølge Forsyningstilsynets statistik pr. 31. august 2026, 7,9 % mindre end i august 2025. To ud af tre parcel- og rækkehuse i Brønderslev Kommune har fjernvarme, og priserne mellem kommunens værker spænder fra 13.891 til 25.599 kr. Her er prisen, tilslutningen og regnestykket mod en varmepumpe.",
+  "status": [
+    ("<strong>Pris (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset hos Brønderslev Varme til 17.028 kr. om året og 758 kr. pr. MWh inkl. moms, og en lejlighed til 13.668 kr. Regnet fra de billigste er værket nr. 164 af 375 i statistikken.", ["ft_aug26"]),
+    ("<strong>Prisudvikling:</strong> standardhuset er 1.462 kr. (7,9 %) billigere end i august 2025, men 4.013 kr. (30,8 %) dyrere end i august 2023.", ["ft_aug26"]),
+    ("<strong>Takster 2026 (inkl. moms):</strong> varme koster 758,25 kr. pr. MWh, og arealbidraget for en boligenhed er 18,35 kr. pr. m². Den faste afgift inkl. målerbidrag er 918,75 kr. for den mindste måler og 1.560 kr. for en QP 2,5-måler. Forbrugere i Ø. Brønderslev, der blev tilsluttet før 1. december 2022, betaler desuden et kraftvarmetillæg på 3.997,50 kr. om året. Værket har allerede offentliggjort takster for 2027, og varmeprisen og de faste afgifter er uændrede.", ["bro_t26", "bro_t27"]),
+    ("<strong>Tilslutning (2026, inkl. moms):</strong> 26.625 kr. for et parcelhus med stikledning op til 15 m fra skel, plus 875 kr. pr. påbegyndt meter derudover. To eller flere boligenheder pr. matrikel, rækkehuse og klyngehuse afregnes efter faktiske omkostninger.", ["bro_t26"]),
+    ("<strong>Andre værker i kommunen:</strong> Brønderslev Forsyning afregner også for Hallund Kraftvarmeværk (fast afgift 6.500 kr. om året og 0,835 kr. pr. kWh inkl. moms) og Manna-Thise Kraftvarmeværk (1,02 kr. pr. kWh for de første 40.000 kWh). Hjallerup, Dronninglund, Asaa og Agersted fremgår som egne værker i Forsyningstilsynets statistik.", ["bro_pv", "ft_aug26"]),
+  ],
+  "local_take": "Den første række i tabellen er Brønderslev Varme, som forsyner Brønderslev og Ø. Brønderslev. Bor du i Hjallerup, Dronninglund, Asaa, Agersted, Hallund eller Tise, er det de andre rækker, der gælder, og prisforskellen er stor. Er du på et af de dyreste værker, er en luft til vand-varmepumpe værd at regne på, og tjek først din lokalplan og dit værks vilkår for udmelding.",
+  "contact": ("Brønderslev Forsyning", "98 80 15 89 · forsyning@bronderslevforsyning.dk", "bro_bv"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Brønderslev Varme?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 17.028 kr. om året inkl. moms og varmeprisen til 758 kr. pr. MWh. Værkets takstblad for 2026 har en varmepris på 758,25 kr. pr. MWh inkl. moms og et arealbidrag på 18,35 kr. pr. m² for en boligenhed.", ["ft_aug26", "bro_t26"]),
+    ("Er fjernvarmen i Brønderslev blevet dyrere?", "Siden august 2025 er den blevet 1.462 kr. (7,9 %) billigere for standardhuset, men siden august 2023 er den 4.013 kr. (30,8 %) dyrere.", ["ft_aug26"]),
+    ("Hvilke værker er der i Brønderslev Kommune?", "Forsyningstilsynets statistik viser bl.a. Brønderslev Varme, Hjallerup Fjernvarmeværk, Dronninglund Fjernvarme, Asaa Fjernvarme, Agersted Varmeværk, Hallund Kraftvarmeværk og Manna-Thise Kraftvarmeværk. Årspriserne spænder fra 13.891 til 25.599 kr. for standardhuset.", ["ft_aug26"]),
+  ],
+}
+SOL_REG["dragoer"] = {
+  "kw": "solceller dragør / byggetilladelse solceller dragør kommune / solceller bevarende lokalplan dragør / solceller lufthavn",
+  "evidence": "Dragør Kommunes sider om solcelleanlæg og om at bygge, inkl. gebyrer og sagsbehandling 2026 (tjekket 11/12 2026).",
+  "intro": "I Dragør Kommune kræver solceller på taget af din egen bolig ifølge kommunen ikke byggetilladelse, men et anlæg på stativ eller på jorden gør, og tre bevarende lokalplaner betyder, at du ikke kan regne med tilladelse i bl.a. den gamle by. Nærheden til Københavns Lufthavn giver desuden en særlig høringsregel. Her er reglerne og prisen.",
+  "sections": [
+    ("Hvornår kræver det byggetilladelse?", [
+      ("ul", [
+        ("<strong>Ikke byggetilladelse:</strong> solceller på taget af din egen bolig. Kommunen skriver dog, at du kan få brug for dispensation, hvis huset er fredet eller bevaringsværdigt, ligger inden for naturbeskyttelseslovens beskyttelseslinjer, eller en lokalplan stiller krav til materialer, konstruktioner eller højde.", ["dra_sol"]),
+        ("<strong>Byggetilladelse som udgangspunkt:</strong> solceller på stativer på terræn og solceller på taget, der ikke følger tagets hældning. Det samme gælder etageejendomme, offentlige institutioner og erhvervsbyggeri, hvor kommunen vurderer tagets statik.", ["dra_sol"]),
+        ("<strong>Konstruktionen:</strong> ændrer solcellerne bygningens højde eller afstand til skel, eller påvirker de tagets bærende evne, skal du kontakte kommunen på forhånd.", ["dra_sol"]),
+      ]),
+    ]),
+    ("Bevarende lokalplaner og den gamle by", [
+      ("p", "Dragør Kommune har tre bevarende lokalplaner: nr. 3, 25 og 42. Ligger din ejendom i en af dem, skriver kommunen, at du ikke kan forvente at få tilladelse til at opsætte solceller. Tjek lokalplanen for din adresse på kommunens hjemmeside, før du bestiller.", ["dra_sol"]),
+    ]),
+    ("Tæt på Københavns Lufthavn", [
+      ("p", "Er dit solcelleanlæg større end 150 m² og ligger inden for 3 km fra lufthavnens område, skal det i høring hos Københavns Lufthavn. Alle anlæg inden for indflyvningsplanerne skal i høring, uanset størrelse. Kommunens side har et kort, hvor du kan indtaste adresse eller matrikel.", ["dra_sol"]),
+    ]),
+    ("Pris og sagsbehandling", [
+      ("p", "En byggetilladelse eller anmeldelse koster 1.230 kr. i fast pris i 2026, og timeprisen er 725 kr. Gebyret er momsfrit og betales, når du får tilladelsen. Du kan få op til 30 minutters gratis sparring med en byggesagsbehandler. Kommunen forsøger at screene ansøgningen inden for 21 dage og har et servicemål på en afgørelse inden for 40 dage efter en komplet ansøgning.", ["dra_byg"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster byggetilladelsen til solceller i Dragør?", "Kun hvis du skal søge. Kommunen opkræver 1.230 kr. fast for en byggetilladelse eller anmeldelse i 2026, og timeprisen er 725 kr. Gebyret er momsfrit.", ["dra_byg"]),
+    ("Hvor søger jeg om byggetilladelse i Dragør?", "Via portalen Byg og Miljø. Kommunen skriver, at den er den eneste måde at indsende en ansøgning på, og at du logger ind med MitID. Hvis du ikke ejer ejendommen, skal du have en fuldmagt fra ejeren.", ["dra_byg"]),
+    ("Hvorfor skal solceller tæt på lufthavnen i høring?", "Kommunen skriver, at anlæg på over 150 m² inden for 3 km fra Københavns Lufthavns område skal i høring, og at alle anlæg inden for indflyvningsplanerne skal i høring uanset størrelse.", ["dra_sol"]),
+  ],
+}
+FV_PAGE["dragoer"] = {
+  "kw": "fjernvarme dragør / dragør fjernvarme projekt / varmepumpe dragør gasfyr",
+  "evidence": "Dragør Kommunes sider om fjernvarmeprojektet, ophævelsen af fjernvarmeområderne og varmeforsyning samt Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 11/12 2026).",
+  "intro": "Dragør Kommune har ikke et fjernvarmeværk i Forsyningstilsynets statistik, og kommunens fjernvarmeprojekt blev stoppet i juni 2025. Tabellen viser derfor til sammenligning nabokommunen Tårnbys værk, som ikke er et tilbud i Dragør. Her er, hvad kommunen skriver om projektet, og hvad det betyder for dig, der fyrer med gas.",
+  "status": [
+    ("<strong>Projektet blev stoppet:</strong> kommunalbestyrelsen besluttede 26. juni 2025 ikke at arbejde videre med fjernvarmeprojektet. Tilmeldingerne svarede til 35 % af varmebehovet i Dragør og Store Magleby mod et mål på mindst 65 %, og det var i høj grad store boligforeninger og kommunens egne institutioner, der havde tilmeldt sig, ud over godt 600 husstande.", ["dra_fv"]),
+    ("<strong>Økonomien:</strong> en vurdering fra PwC viste, at selskabet Dragør Fjernvarme A/S var underfinansieret med ca. 25-50 %. En gennemsnitsbolig ville ifølge kommunen koste 25.000-31.000 kr. om året ekskl. abonnementsordning mod kampagneprisen på ca. 20.500 kr.", ["dra_st"]),
+    ("<strong>Områderne er ophævet:</strong> kommunalbestyrelsen besluttede 28. august 2025, at de tidligere udpegede fjernvarmeområder er ophævet, og at Dragør Fjernvarme A/S er fritaget for at levere fjernvarme til kommunen.", ["dra_op"]),
+    ("<strong>Regningen for projektet:</strong> kommunen opgør de afholdte udgifter til i alt 17,91 mio. kr., hvoraf 11,6 mio. kr. hos Dragør Fjernvarme, 4,7 mio. kr. til CTR's projektering og 1,41 mio. kr. til kommunens varmeplanlægning (foreløbig opgørelse).", ["dra_fv"]),
+    ("<strong>Nogle huse har fjernvarme alligevel:</strong> Danmarks Statistik registrerer 196 af de beboede parcel- og rækkehuse i kommunen (4 %) med fjernvarme. Vi har ikke fundet en kilde til, hvilket anlæg der leverer til dem.", ["dst_bol102"]),
+  ],
+  "local_take": "Prisen i tabellen er Forsyningstilsynets standardhuspris for nabokommunen Tårnbys værk og er kun med som en pejling af, hvad fjernvarme kan koste i Storkøbenhavn. Den er ikke et tilbud i Dragør, hvor kommunen har opgivet projektet. Fyrer du med naturgas, er en luft til vand-varmepumpe det oplagte alternativ. Tjek først din lokalplan, især hvis du bor i den gamle by.",
+  "contact": ("Dragør Kommune, Center for Plan, Teknik og Erhverv", "32 89 01 00", "dra_fv"),
+  "faq": [
+    ("Hvorfor blev fjernvarmeprojektet i Dragør stoppet?", "Kommunalbestyrelsen skriver, at der kun var tilmeldinger svarende til 35 % af varmebehovet mod et mål på 65 %, og at en vurdering fra PwC viste, at selskabsøkonomien ikke var bæredygtig, fordi varmeprisen skulle være 25-50 % højere.", ["dra_fv"]),
+    ("Hvad koster fjernvarme i nabokommunen Tårnby?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Tårnbyforsyning Varme til 15.449 kr. om året inkl. moms og 478 kr. pr. MWh. Det er et tal fra nabokommunen og ikke en pris, du kan få i Dragør.", ["ft_aug26"]),
+    ("Kan jeg få tilskud til en varmepumpe i Dragør?", "Kommunen skrev 5. september 2025, at de tidligere fjernvarmeområder var ophævet, og at gasfyrsejere derfor kunne søge tilskud fra Energistyrelsens varmepumpepulje. Puljens vilkår og åbningstider ændrer sig, så tjek tilskudssiden.", ["dra_op"]),
+  ],
+}

@@ -21,7 +21,7 @@ Faktatjekket 31. oktober 2026. Regler og puljer kan ændre sig, så tjek altid A
 
 ## Elvarme i hvert ellevte hus i Aabenraa Kommune
 
-1.985 beboede parcel- og rækkehuse i Aabenraa Kommune (9,0 %) har elvarme, den trettendehøjeste andel af de femogfirs byer, mod 5,0 % på landsplan. 51,8 % har fjernvarme, 3.682 naturgas og 1.285 oliefyr. Elvarme er en af de varmekilder, Varmepumpepuljen giver tilskud til at skifte ud. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
+1.985 beboede parcel- og rækkehuse i Aabenraa Kommune (9,0 %) har elvarme, den trettendehøjeste andel af de syvogfirs byer, mod 5,0 % på landsplan. 51,8 % har fjernvarme, 3.682 naturgas og 1.285 oliefyr. Elvarme er en af de varmekilder, Varmepumpepuljen giver tilskud til at skifte ud. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe))
 
 ![Søjlediagram: opvarmning af huse i Aabenraa Kommune mod hele landet. Fjernvarme 51,8 % mod 54,5 %; Naturgas 16,8 % mod 17,0 %; Oliefyr 5,8 % mod 5,1 %; Varmepumpe 11,1 % mod 12,6 %; Centralvarme, anden kilde 5,2 % mod 5,2 %; Elvarme 9,0 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-aabenraa.svg)
 

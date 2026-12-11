@@ -8,7 +8,7 @@ Solceller i Helsingør: på et enfamiliehus, dobbelthus, rækkehus eller sommerh
 
 ## Mange rækkehuse i Helsingør, Espergærde og Hornbæk
 
-35 % af de 15.640 beboede parcel- og rækkehuse i Helsingør Kommune er række-, kæde- eller dobbelthuse, den femogtyvendehøjeste andel af de femogfirs byer, og 77 % bebos af ejeren. Helsingør-byområdet har 48.352 indbyggere, og siden gælder også Hellebæk (5.765), Hornbæk-Dronningmølle (3.605), Saunte og Kvistgård. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+35 % af de 15.640 beboede parcel- og rækkehuse i Helsingør Kommune er række-, kæde- eller dobbelthuse, den femogtyvendehøjeste andel af de syvogfirs byer, og 77 % bebos af ejeren. Helsingør-byområdet har 48.352 indbyggere, og siden gælder også Hellebæk (5.765), Hornbæk-Dronningmølle (3.605), Saunte og Kvistgård. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Helsingør Kommune** (indbyggere 1. januar 2026): Helsingør-byområdet (inkl. Espergærde) 48.352, Hellebæk 5.765, Hornbæk-Dronningmølle 3.605, Saunte 1.379, Kvistgård 1.235, Tikøb 701, Gurre 422, Langesø 349. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -29,7 +29,7 @@ Faktatjekket 5. november 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 ## Mange flade tage og tagpap i Helsingør
 
-15 % af parcel- og rækkehusene i Helsingør Kommune har fladt tag eller tagpap, den nittendehøjeste andel af de femogfirs byer, mod 10 % på landsplan. 30 % har **tegl** og 29 % **fibercement**. På et fladt tag kommer panelerne typisk på stativ, og så skal anlægget stadig overholde byggerettens højde- og afstandsbestemmelser for at være undtaget for byggetilladelse. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Helsingør Kommune: energiløsninger, vejledning om solceller (læst 5/11 2026)](https://www.helsingor.dk/borger/byggeri/nye-energiloesninger))
+15 % af parcel- og rækkehusene i Helsingør Kommune har fladt tag eller tagpap, den nittendehøjeste andel af de syvogfirs byer, mod 10 % på landsplan. 30 % har **tegl** og 29 % **fibercement**. På et fladt tag kommer panelerne typisk på stativ, og så skal anlægget stadig overholde byggerettens højde- og afstandsbestemmelser for at være undtaget for byggetilladelse. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Helsingør Kommune: energiløsninger, vejledning om solceller (læst 5/11 2026)](https://www.helsingor.dk/borger/byggeri/nye-energiloesninger))
 
 | Tagtype | Helsingør Kommune | Hele landet |
 |---|---|---|

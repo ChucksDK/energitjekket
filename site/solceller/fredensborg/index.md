@@ -8,13 +8,13 @@ Solceller i Fredensborg: et anlæg på dit private tag kræver som udgangspunkt 
 
 ## Rækkehusene præger boligerne i Fredensborg Kommune
 
-Fredensborg Kommune har 13.294 beboede parcel- og rækkehuse, og 6.884 af dem (52 %) er række-, kæde- eller dobbelthuse – den fjerdehøjeste andel af de femogfirs byer og mod 28 % på landsplan. 48 % er bygget 1960-1979. De største byområder er Kokkedal-delen af Hørsholm-byområdet (10.470 indbyggere), Humlebæk (9.802), Fredensborg (8.941) og Nivå (8.816). (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+Fredensborg Kommune har 13.294 beboede parcel- og rækkehuse, og 6.884 af dem (52 %) er række-, kæde- eller dobbelthuse – den fjerdehøjeste andel af de syvogfirs byer og mod 28 % på landsplan. 48 % er bygget 1960-1979. De største byområder er Kokkedal-delen af Hørsholm-byområdet (10.470 indbyggere), Humlebæk (9.802), Fredensborg (8.941) og Nivå (8.816). (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 **Største byer i Fredensborg Kommune** (indbyggere 1. januar 2026): Hørsholm-byområdet (delen i Fredensborg Kommune, Kokkedal) 10.470, Humlebæk 9.802, Fredensborg 8.941, Nivå 8.816, Sørup 558, Karlebo 262. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 ## Tegl, tagpap og flade tage i Fredensborg
 
-36 % af parcel- og rækkehusene i Fredensborg Kommune har **tegltag**, og 16 % har fladt tag eller tagpap. Kun 20 % har fibercement – den tiendelaveste andel af de femogfirs byer og mod 33 % på landsplan. På flade tage monteres panelerne på stativ, og ved dispensation anbefaler kommunen matte paneler, der følger tagfladen. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+36 % af parcel- og rækkehusene i Fredensborg Kommune har **tegltag**, og 16 % har fladt tag eller tagpap. Kun 20 % har fibercement – den tiendelaveste andel af de syvogfirs byer og mod 33 % på landsplan. På flade tage monteres panelerne på stativ, og ved dispensation anbefaler kommunen matte paneler, der følger tagfladen. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Fredensborg Kommune: solceller (læst 16/11 2026)](https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 | Tagtype | Fredensborg Kommune | Hele landet |
 |---|---|---|

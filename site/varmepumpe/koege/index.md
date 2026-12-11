@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Køge: halvdelen af husene i kommunen varmes op med n
 
 ## Halvdelen af husene i Køge Kommune har naturgas
 
-9.205 beboede parcel- og rækkehuse i Køge Kommune (49,6 %) har naturgas, den ellevtehøjeste andel af de femogfirs byer, mod 17,0 % på landsplan. Kun 14,4 % har fjernvarme. 3.428 huse (18,5 %) har allerede varmepumpe, og 1.282 har stadig oliefyr. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Køge Kommune: energikilder og opvarmning (solenergi, varmepumpe, naturgas, oliefyr)](https://www.koege.dk/borger/bolig-og-byggeri/energi-varme-og-miljoe/energikilder-og-opvarmning))
+9.205 beboede parcel- og rækkehuse i Køge Kommune (49,6 %) har naturgas, den tolvtehøjeste andel af de syvogfirs byer, mod 17,0 % på landsplan. Kun 14,4 % har fjernvarme. 3.428 huse (18,5 %) har allerede varmepumpe, og 1.282 har stadig oliefyr. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Køge Kommune: energikilder og opvarmning (solenergi, varmepumpe, naturgas, oliefyr)](https://www.koege.dk/borger/bolig-og-byggeri/energi-varme-og-miljoe/energikilder-og-opvarmning))
 
 ![Søjlediagram: opvarmning af huse i Køge Kommune mod hele landet. Fjernvarme 14,4 % mod 54,5 %; Naturgas 49,6 % mod 17,0 %; Oliefyr 6,9 % mod 5,1 %; Varmepumpe 18,5 % mod 12,6 %; Centralvarme, anden kilde 4,5 % mod 5,2 %; Elvarme 5,6 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-koege.svg)
 

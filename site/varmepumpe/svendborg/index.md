@@ -23,7 +23,7 @@ Bor du på Thurø, Tåsinge eller i en landsby, så slå adressen op på kommune
 
 ## Gas, varmepumper og fjernvarme i Svendborg Kommune
 
-35,9 % af de 21.017 beboede parcel- og rækkehuse i Svendborg Kommune har naturgas, og 24,5 % har fjernvarme. 4.857 huse (23,1 %) har allerede varmepumpe, den femtehøjeste andel af de femogfirs byer, mod 12,6 % på landsplan. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Svendborg Kommune: kommer der fjernvarme i dit område? (revideret Varmeplan 2030)](https://www.svendborg.dk/nyheder/kommer-der-fjernvarme-i-dit-omraade/))
+35,9 % af de 21.017 beboede parcel- og rækkehuse i Svendborg Kommune har naturgas, og 24,5 % har fjernvarme. 4.857 huse (23,1 %) har allerede varmepumpe, den femtehøjeste andel af de syvogfirs byer, mod 12,6 % på landsplan. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [Svendborg Kommune: kommer der fjernvarme i dit område? (revideret Varmeplan 2030)](https://www.svendborg.dk/nyheder/kommer-der-fjernvarme-i-dit-omraade/))
 
 ![Søjlediagram: opvarmning af huse i Svendborg Kommune mod hele landet. Fjernvarme 24,5 % mod 54,5 %; Naturgas 35,9 % mod 17,0 %; Oliefyr 5,2 % mod 5,1 %; Varmepumpe 23,1 % mod 12,6 %; Centralvarme, anden kilde 6,4 % mod 5,2 %; Elvarme 4,2 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-svendborg.svg)
 

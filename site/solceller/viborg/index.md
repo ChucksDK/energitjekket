@@ -21,7 +21,7 @@ Faktatjekket 26. oktober 2026. Regler og puljer kan ændre sig, så tjek altid V
 
 ## Giver solceller mindre i Viborg end ved kysten?
 
-Lidt. Viborg får ca. 959 kWh pr. kWp om året for et sydvendt anlæg på 35° (PVGIS), det femtelaveste af de femogfirs byer på dette site. Esbjerg ved Vestkysten får 1.012 kWh. Forskellen er ca. 5 %, svarende til ca. 318 kWh om året for et 6 kWp-anlæg. Tagets retning og skygge betyder mere end beliggenheden. (Kilde: [PVGIS 5.3-beregning for Viborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4532&lon=9.402&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Esbjerg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4765&lon=8.4594&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
+Lidt. Viborg får ca. 959 kWh pr. kWp om året for et sydvendt anlæg på 35° (PVGIS), det femtelaveste af de syvogfirs byer på dette site. Esbjerg ved Vestkysten får 1.012 kWh. Forskellen er ca. 5 %, svarende til ca. 318 kWh om året for et 6 kWp-anlæg. Tagets retning og skygge betyder mere end beliggenheden. (Kilde: [PVGIS 5.3-beregning for Viborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.4532&lon=9.402&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Esbjerg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4765&lon=8.4594&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -49,7 +49,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Ældre huse i Viborg Kommune
 
-32 % af de 34.597 beboede parcel- og rækkehuse i Viborg Kommune er bygget før 1960, den fireogfyrretyvendestørste andel af de femogfirs byer. Er huset fredet eller registreret som bevaringsværdigt, skal du kontakte kommunen, før du går i gang. Siden gælder også Bjerringbro, Stoholm, Karup, Løgstrup og Frederiks. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
+32 % af de 34.597 beboede parcel- og rækkehuse i Viborg Kommune er bygget før 1960, den femogfyrretyvendestørste andel af de syvogfirs byer. Er huset fredet eller registreret som bevaringsværdigt, skal du kontakte kommunen, før du går i gang. Siden gælder også Bjerringbro, Stoholm, Karup, Løgstrup og Frederiks. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Viborg Kommune: solceller (opdateret 13/10 2026)](https://viborg.dk/borger/byggeri-og-bolig/byg-nyt-eller-byg-om/solceller/))
 
 **Største byer i Viborg Kommune** (indbyggere 1. januar 2026): Viborg 44.021, Bjerringbro 7.407, Stoholm 2.544, Karup 2.182, Løgstrup 1.881, Frederiks 1.775, Rødkærsbro 1.760, Skals 1.748. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

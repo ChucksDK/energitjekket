@@ -3392,3 +3392,86 @@ CONTACTS["frederiksvaerk"] = {
   "sol": [("Halsnæs Kommune, Plan og Byg", "47 78 40 00 · mail@halsnaes.dk", "fvk_klima")],
   "vp": [("Halsnæs Forsyning", "47 76 07 00 · forsyning@hnf.dk", "fvk_kan")],
 }
+
+# ---------- daglig by-rutine 11. dec. 2026: Brønderslev (Brønderslev Kommune, vp_page True) og Dragør (Dragør Kommune, vp_page True) ----------
+S.update({
+ "bro_byg": ("Brønderslev Kommune: Byggeri og byggetilladelse, inkl. takster for byggesagsbehandling 2026 (læst 11/12 2026)", "https://www.bronderslev.dk/erhverv/byggeri/byggeri-og-byggetilladelse"),
+ "bro_ens": ("Energistyrelsen: Sådan opstiller du solceller på tage (læst 11/12 2026)", "https://ens.dk/energikilder/solenergi/saadan-opstiller-du-solceller-paa-tage"),
+ "bro_vp": ("Brønderslev Kommune: Varmeplan (læst 11/12 2026)", "https://www.bronderslev.dk/demokrati/politikker-strategier-og-planer/planer/varmeplan"),
+ "bro_ve": ("Brønderslev Kommune: Vedvarende energi (læst 11/12 2026)", "https://www.bronderslev.dk/borger/flyt-byg-og-bolig/byggeri/vedvarende-energi"),
+ "bro_bv": ("Brønderslev Forsyning: Varme – Brønderslev Varme A/S (læst 11/12 2026)", "https://bronderslevforsyning.dk/varme"),
+ "bro_fl": ("Brønderslev Forsyning: Flisværket (læst 11/12 2026)", "https://bronderslevforsyning.dk/varme/flisvaerket"),
+ "bro_t26": ("Brønderslev Forsyning: Takster Varme 2026 (læst 11/12 2026)", "https://bronderslevforsyning.dk/kundeservice/takster-priser/takster-varme-2026"),
+ "bro_t27": ("Brønderslev Forsyning: Takster Varme 2027 (læst 11/12 2026)", "https://bronderslevforsyning.dk/kundeservice/takster-priser/takster-varme-2027"),
+ "bro_pv": ("Brønderslev Forsyning: Takster private vand- og varmeværker 2026 (læst 11/12 2026)", "https://bronderslevforsyning.dk/kundeservice/takster-priser/takster-private-vand-og-varmevaerker-2026"),
+ "dra_sol": ("Dragør Kommune: Solcelleanlæg (læst 11/12 2026)", "https://www.dragoer.dk/by-og-bolig/klima-og-miljoe/solcelleanlaeg"),
+ "dra_byg": ("Dragør Kommune: Skal du bygge? – gebyrer og sagsbehandling 2026 (læst 11/12 2026)", "https://www.dragoer.dk/by-og-bolig/byg/skal-du-bygge"),
+ "dra_vp": ("Dragør Kommune: Varmepumpe (læst 11/12 2026)", "https://www.dragoer.dk/by-og-bolig/klima-og-miljoe/varmepumpe"),
+ "dra_fv": ("Dragør Kommune: Spørgsmål/svar om fjernvarme (læst 11/12 2026)", "https://www.dragoer.dk/by-og-bolig/varmeforsyning-i-dragoer-kommune/spoergsmaalsvar-om-fjernvarme"),
+ "dra_op": ("Dragør Kommune: Udpegede fjernvarmeområder er ophævet (5/9 2025, læst 11/12 2026)", "https://www.dragoer.dk/nyheder/2025/udpegede-fjernvarmeomraader-er-ophaevet"),
+ "dra_st": ("Dragør Kommune: Fjernvarme: Status og resultat af ekstern undersøgelse (23/6 2025, læst 11/12 2026)", "https://www.dragoer.dk/nyheder/2025/fjernvarme-status-og-resultat-af-ekstern-undersoegelse"),
+ "dra_vf": ("Dragør Kommune: Varmeforsyning i Dragør Kommune (læst 11/12 2026)", "https://www.dragoer.dk/by-og-bolig/varmeforsyning-i-dragoer-kommune"),
+})
+CITIES["broenderslev"] = {
+  "name": "Brønderslev", "kommune": "Brønderslev Kommune", "updated": ("11. december 2026", "2026-12-11"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Brønderslev",
+  "vp_title": "Varmepumpe Brønderslev: luft til vand, tilskud, pris | Energitjekket", "fv_title": "Fjernvarme eller varmepumpe i Brønderslev? Pris 2026 | Energitjekket",
+  "sol_intro": "Solceller i Brønderslev: kommunen har ikke en egen solcelleguide til privathuse, så udgangspunktet er bygningsreglementet, din lokalplan og en snak med byggesagen. Byggesagsbehandling koster 1.011 kr. i timen i 2026, og i landzone kan du også få brug for en landzonetilladelse. Her er, hvad du skal afklare, og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Ingen kommunal solcelleside:</strong> vi har ikke fundet en side på bronderslev.dk, der tager stilling til solceller på privathuse. Energistyrelsen anbefaler, at du altid kontakter kommunen, før du sætter solceller på taget, fordi lokalplaner, byplanvedtægter, fredninger og tinglyste servitutter kan have betydning.", ["bro_ens"]),
+    ("<strong>Byggetilladelse:</strong> ansøgninger sendes gennem Byg og Miljø, og du kan få en forhåndsdialog med byggesagsafdelingen først. Kommunens side nævner ikke solceller, så spørg byggesagen, om dit anlæg kræver tilladelse, før du bestiller.", ["bro_byg"]),
+    ("<strong>Gebyr:</strong> byggesagsbehandling koster 1.011 kr. pr. time i 2026. En byggetilladelse gælder i et år, så husk at melde til kommunen, når du går i gang.", ["bro_byg"]),
+    ("<strong>Landzone:</strong> bor du i landzone, skal du måske også have en landzonetilladelse ud over byggetilladelsen. Den skal ofte i 2 ugers nabohøring og derefter 4 ugers offentlig høring, før kommunen tager stilling til byggetilladelsen.", ["bro_byg"]),
+  ],
+  "sol_faq": [
+    ("Hvem kontakter jeg om solceller i Brønderslev Kommune?", "Plan og Byg – Byggesag på Rådhusgade 5 i Dronninglund. Telefon 99 45 46 85 eller raadhus@99454545.dk.", ["bro_byg"]),
+    ("Skal jeg kontakte kommunen, før jeg bestiller solceller i Brønderslev?", "Ja, det er klogt. Energistyrelsen skriver, at du altid bør kontakte kommunen, før du sætter solceller på taget. Kommunen skriver desuden, at du selv skal sikre, at byggeriet overholder den lokalplan, der gælder for din ejendom, og at en bygning, der ikke kræver tilladelse, alligevel skal registreres i BBR.", ["bro_ens", "bro_byg"]),
+  ],
+  "vp_intro": "Varmepumpe i Brønderslev: to ud af tre parcel- og rækkehuse i Brønderslev Kommune har fjernvarme, 10 % har varmepumpe, og 9 % har oliefyr. Brønderslev Varme leverer fjernvarme til mere end 5.600 husstande, virksomheder og institutioner i Brønderslev og Ø. Brønderslev, mens andre værker dækker de omkringliggende byer. Her er status, priser og reglerne.",
+  "vp_facts": [
+    ("<strong>Kommunetal, ikke bytal:</strong> ifølge Danmarks Statistik har 66 % af de beboede parcel- og rækkehuse i Brønderslev Kommune fjernvarme, 10 % varmepumpe, 10 % anden centralvarme og 9 % oliefyr, mens 2 % har naturgas og 2 % elvarme. Danmarks Statistik opgør ikke Brønderslev by for sig, så tallene gælder hele kommunen, også Hjallerup og Dronninglund.", ["dst_bol102"]),
+    ("<strong>Varmeplanen:</strong> kommunen har sammen med rådgivende ingeniører udarbejdet en varmeplan, som blev sendt i høring i december 2022. Den bygger på statens aftaler om at planlægge for grøn varme i gasforsynede områder og om at informere ejere af gas- og oliefyr om mulighederne.", ["bro_vp"]),
+    ("<strong>Brønderslev Varme:</strong> værket skriver, at det producerer 95 % af fjernvarmen med fossilfri og bæredygtige teknologier. Solvarme høstes om sommeren, træflis fra en radius på 50 km tager over om vinteren, og gasmotorer og en elkedel bruges efter elprisen.", ["bro_bv"]),
+    ("<strong>Tilslutning:</strong> for et parcelhus med stikledning op til 15 m fra skel er tilslutningsbidraget 26.625 kr. inkl. moms i 2026, plus 875 kr. inkl. moms pr. påbegyndt meter derudover. Varmeprisen er 758,25 kr. pr. MWh inkl. moms.", ["bro_t26"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Brønderslev?", "Det afhænger af adressen. Brønderslev Varme leverer i Brønderslev og Ø. Brønderslev, og værket kan hjælpe med at beregne, hvad du sparer ved at skifte. Plandata.dk viser, hvilket område din adresse hører til.", ["bro_bv", "plandata"]),
+    ("Hvad koster det at blive tilsluttet hos Brønderslev Varme?", "26.625 kr. inkl. moms for et parcelhus med stikledning op til 15 m fra skel, og 875 kr. inkl. moms for hver påbegyndt meter derudover. Rækkehuse og klyngehuse afregnes efter faktiske omkostninger.", ["bro_t26"]),
+  ],
+}
+CONTACTS["broenderslev"] = {
+  "sol": [("Brønderslev Kommune, Plan og Byg – Byggesag", "99 45 46 85 · raadhus@99454545.dk", "bro_byg")],
+  "vp": [("Brønderslev Forsyning (Brønderslev Varme)", "98 80 15 89 · forsyning@bronderslevforsyning.dk", "bro_bv")],
+}
+CITIES["dragoer"] = {
+  "name": "Dragør", "kommune": "Dragør Kommune", "updated": ("11. december 2026", "2026-12-11"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Dragør",
+  "sol_intro": "Solceller i Dragør: på taget af din egen bolig kræver det ifølge kommunen ikke byggetilladelse, men i de tre bevarende lokalplaner, bl.a. i den gamle by, kan du ikke regne med tilladelse. Står anlægget på stativ eller på jorden, skal du søge, og tæt på Københavns Lufthavn kan anlægget skulle i høring. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Egen bolig:</strong> solceller på taget af din egen bolig kræver ikke byggetilladelse, men du kan få brug for dispensation, hvis huset er fredet eller bevaringsværdigt, ligger inden for en beskyttelseslinje, eller en lokalplan stiller krav til materialer eller højde.", ["dra_sol"]),
+    ("<strong>Bevarende lokalplaner:</strong> Dragør har tre (nr. 3, 25 og 42). Ligger din ejendom i en af dem, skriver kommunen, at du ikke kan forvente at få tilladelse til solceller.", ["dra_sol"]),
+    ("<strong>Stativ eller jord:</strong> monteres solcellerne på stativer på terræn, eller følger de ikke tagets hældning, kræver det som udgangspunkt byggetilladelse.", ["dra_sol"]),
+    ("<strong>Københavns Lufthavn:</strong> overstiger solcellerne 150 m² inden for 3 km fra lufthavnens område, skal anlægget i høring. Alle anlæg inden for indflyvningsplanerne skal i høring, uanset størrelse.", ["dra_sol"]),
+    ("<strong>Gebyr:</strong> kommunen opkræver 1.230 kr. fast for en byggetilladelse eller anmeldelse i 2026 (momsfrit). Timeprisen er 725 kr., og den første halve time forhåndsdialog er gratis.", ["dra_byg"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg anmelde solceller til BBR i Dragør?", "Ja. Dragør Kommune skriver, at solceller eller solfangere altid skal anmeldes til BBR med ejendommens adresse og anlæggets areal.", ["dra_sol"]),
+    ("Hvor lang tid tager en byggesag i Dragør?", "Kommunen forsøger at screene en ansøgning inden for 21 dage og har et servicemål på en afgørelse inden for 40 dage efter en komplet ansøgning. Servicemålet er et gennemsnit, og sager med naboorientering eller partshøring kan tage længere.", ["dra_byg"]),
+    ("Hvem kontakter jeg om solceller i Dragør?", "Plan og Byg i Center for Plan, Teknik og Erhverv, telefon 32 89 03 20, med telefontid mandag, onsdag og fredag kl. 10-13 og torsdag kl. 14-16. Du kan også sende digital post til centeret.", ["dra_byg"]),
+  ],
+  "vp_intro": "Varmepumpe i Dragør: tre ud af fire parcel- og rækkehuse i Dragør Kommune fyrer med naturgas, 12 % har varmepumpe, og kun 4 % har fjernvarme. Kommunen opgav fjernvarmeprojektet i juni 2025 og ophævede de udpegede fjernvarmeområder i august 2025, så en varmepumpe er det oplagte skifte fra gas. Her er status og reglerne.",
+  "vp_facts": [
+    ("<strong>Kommunetal:</strong> ifølge Danmarks Statistik har 75 % af de beboede parcel- og rækkehuse i Dragør Kommune naturgas, 12 % varmepumpe, 6 % elvarme og 4 % fjernvarme, mens 1 % har oliefyr. Tallene gælder hele kommunen og er de samme for Dragør og Søvang.", ["dst_bol102"]),
+    ("<strong>Fjernvarmeprojektet blev stoppet:</strong> kommunalbestyrelsen besluttede 26. juni 2025 ikke at arbejde videre med projektet. Tilmeldingerne svarede til 35 % af varmebehovet i Dragør og Store Magleby mod et mål på mindst 65 %, og en vurdering fra PwC viste, at selskabsøkonomien ikke var bæredygtig.", ["dra_fv"]),
+    ("<strong>Områderne er ophævet:</strong> kommunalbestyrelsen besluttede 28. august 2025, at de udpegede fjernvarmeområder er ophævet, og Dragør Fjernvarme A/S er fritaget for at levere fjernvarme til kommunen. Kommunen skrev i september 2025, at gasfyrsejere derfor kunne søge tilskud fra Energistyrelsens varmepumpepulje; se tilskudssiden for puljens aktuelle vilkår.", ["dra_op"]),
+    ("<strong>Tilladelse og støj:</strong> en luft til vand-varmepumpe kræver som regel ikke kommunens tilladelse, men ligger huset i en af de tre bevarende lokalplaner, bl.a. i den gamle by, skal du have lokalplansgodkendelse først. Støjen må som tommelfingerregel højst være 35 dB ved skel om natten (22.00-07.00), og kommunen anbefaler mindst 5 m til skel mod kravet på 2,5 m.", ["dra_vp"]),
+  ],
+  "vp_faq": [
+    ("Kommer der fjernvarme til Dragør?", "Ikke efter de nuværende planer. Kommunen skriver, at fjernvarmeprojektet blev droppet i juni 2025, og at de udpegede fjernvarmeområder er ophævet. Varmeplanen fra 2022 gælder, indtil kommunalbestyrelsen beslutter andet, og kommunen ville se på at revidere den.", ["dra_vf", "dra_fv"]),
+    ("Må jeg installere en varmepumpe i den gamle by i Dragør?", "Kun med lokalplansgodkendelse. Kommunen skriver, at en ejendom i de bevarende lokalplaner 3, 25 eller 42, hvor den gamle by er et eksempel, skal have en lokalplansgodkendelse, før en varmepumpe kan installeres.", ["dra_vp"]),
+  ],
+}
+CONTACTS["dragoer"] = {
+  "sol": [("Dragør Kommune, Plan og Byg", "32 89 03 20", "dra_byg")],
+  "vp": [("Dragør Kommune, Center for Plan, Teknik og Erhverv", "32 89 01 00", "dra_fv")],
+}

@@ -1,7 +1,7 @@
 {
  "name": "energitjekket",
  "title": "Energitjekket",
- "description": "Energitjekket er en dansk formidlingstjeneste, der samler lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 85 byer. Skrivebeskyttet MCP-server uden login. Den læser kun sitets offentlige sider.",
+ "description": "Energitjekket er en dansk formidlingstjeneste, der samler lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 87 byer. Skrivebeskyttet MCP-server uden login. Den læser kun sitets offentlige sider.",
  "url": "https://energitjekket.dk/mcp",
  "transport": "streamable-http",
  "auth": "none",

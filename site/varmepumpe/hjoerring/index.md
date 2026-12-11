@@ -23,7 +23,7 @@ Bor du i en af landsbyerne, hvor Hjørring Varmeforsyning har opgivet fjernvarme
 
 ## Næsten to ud af tre huse har fjernvarme i Hjørring Kommune
 
-63,4 % af de 24.066 beboede parcel- og rækkehuse i Hjørring Kommune har fjernvarme, mod 54,5 % på landsplan. 1.730 huse (7,2 %) har stadig oliefyr, den attendehøjeste andel af de femogfirs byer, og 2.101 har centralvarme med en anden kilde, fx træpiller. Kun 1.189 har naturgas, og 2.779 (11,5 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+63,4 % af de 24.066 beboede parcel- og rækkehuse i Hjørring Kommune har fjernvarme, mod 54,5 % på landsplan. 1.730 huse (7,2 %) har stadig oliefyr, den nittendehøjeste andel af de syvogfirs byer, og 2.101 har centralvarme med en anden kilde, fx træpiller. Kun 1.189 har naturgas, og 2.779 (11,5 %) har allerede varmepumpe. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ![Søjlediagram: opvarmning af huse i Hjørring Kommune mod hele landet. Fjernvarme 63,4 % mod 54,5 %; Naturgas 4,9 % mod 17,0 %; Oliefyr 7,2 % mod 5,1 %; Varmepumpe 11,5 % mod 12,6 %; Centralvarme, anden kilde 8,7 % mod 5,2 %; Elvarme 3,8 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-hjoerring.svg)
 

@@ -8,7 +8,7 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 
 ## Vælg din by
 
-Lokale sider for 85 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 87 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Varmepumpe i Kolding**](https://energitjekket.dk/varmepumpe/kolding/) Kolding Kommune har et kort, hvor du kan se, om din ejendom ligger i et område med fjernvarme eller naturgas, har tilslutningspligt eller er… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Vejle**](https://energitjekket.dk/varmepumpe/vejle/) Vejle Kommunes fjernvarmekort viser tre farver. Gul betyder fjernvarme i dag. Blå betyder, at selskaberne er i gang med at udrulle eller for… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/)
@@ -95,6 +95,8 @@ Lokale sider for 85 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Varmepumpe i Værløse**](https://energitjekket.dk/varmepumpe/vaerloese/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 43 % af de beboede parcel- og rækkehuse i Furesø Kommune naturgas, 36 % fjernvarme og … [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vaerloese/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Haslev**](https://energitjekket.dk/varmepumpe/haslev/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 31 % af de beboede parcel- og rækkehuse i Faxe Kommune naturgas, 23 % varmepumpe, 20 %… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/haslev/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Frederiksværk**](https://energitjekket.dk/varmepumpe/frederiksvaerk/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 48 % af de beboede parcel- og rækkehuse i Halsnæs Kommune fjernvarme, 17 % varmepumpe,… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/frederiksvaerk/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Brønderslev**](https://energitjekket.dk/varmepumpe/broenderslev/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 66 % af de beboede parcel- og rækkehuse i Brønderslev Kommune fjernvarme, 10 % varmepu… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/broenderslev/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Dragør**](https://energitjekket.dk/varmepumpe/dragoer/) Kommunetal: ifølge Danmarks Statistik har 75 % af de beboede parcel- og rækkehuse i Dragør Kommune naturgas, 12 % varmepumpe, 6 % elvarme og… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/dragoer/fjernvarme-eller-varmepumpe/)
 
 ## Sådan virker det
 

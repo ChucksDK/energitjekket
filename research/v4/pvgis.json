@@ -7308,5 +7308,177 @@
    "angle": 42,
    "db": "PVGIS-SARAH3"
   }
+ },
+ "broenderslev": {
+  "syd35": {
+   "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.27021&lon=9.94102&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json",
+   "E_y": 999.8,
+   "H_y": 1238.46,
+   "months": [
+    20.48,
+    40.67,
+    87.94,
+    128.13,
+    142.26,
+    139.89,
+    134.55,
+    116.25,
+    90.76,
+    58.21,
+    25.63,
+    15.04
+   ],
+   "angle": 35,
+   "db": "PVGIS-SARAH3"
+  },
+  "oest_vest": {
+   "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.27021&lon=9.94102&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json",
+   "E_y": 764.67,
+   "H_y": 963.23,
+   "months": [
+    8.22,
+    22.12,
+    57.72,
+    97.83,
+    121.96,
+    123.83,
+    119.29,
+    97.49,
+    65.79,
+    34.53,
+    10.94,
+    4.95
+   ],
+   "angle": 35,
+   "db": "PVGIS-SARAH3"
+  },
+  "vest": {
+   "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.27021&lon=9.94102&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json",
+   "E_y": 783.23,
+   "H_y": 988.79,
+   "months": [
+    8.27,
+    21.28,
+    58.87,
+    99.9,
+    125.79,
+    131.27,
+    123.4,
+    97.81,
+    66.97,
+    33.48,
+    11.46,
+    4.73
+   ],
+   "angle": 35,
+   "db": "PVGIS-SARAH3"
+  },
+  "opt": {
+   "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.27021&lon=9.94102&peakpower=1&loss=14&optimalangles=1&outputformat=json",
+   "E_y": 1005.62,
+   "H_y": 1243.98,
+   "months": [
+    22.29,
+    43.07,
+    90.71,
+    128.87,
+    139.86,
+    136.22,
+    131.43,
+    115.38,
+    92.43,
+    61.07,
+    27.71,
+    16.59
+   ],
+   "angle": 42,
+   "db": "PVGIS-SARAH3"
+  }
+ },
+ "dragoer": {
+  "syd35": {
+   "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.5928&lon=12.67221&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json",
+   "E_y": 1035.99,
+   "H_y": 1275.7,
+   "months": [
+    25.42,
+    43.9,
+    89.91,
+    128.19,
+    144.38,
+    142.0,
+    138.76,
+    121.85,
+    97.08,
+    60.62,
+    26.74,
+    17.15
+   ],
+   "angle": 35,
+   "db": "PVGIS-SARAH3"
+  },
+  "oest_vest": {
+   "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.5928&lon=12.67221&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json",
+   "E_y": 793.92,
+   "H_y": 994.74,
+   "months": [
+    10.63,
+    24.68,
+    59.62,
+    99.17,
+    122.85,
+    127.13,
+    121.87,
+    100.58,
+    70.81,
+    36.9,
+    12.97,
+    6.71
+   ],
+   "angle": 35,
+   "db": "PVGIS-SARAH3"
+  },
+  "vest": {
+   "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.5928&lon=12.67221&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json",
+   "E_y": 801.01,
+   "H_y": 1007.41,
+   "months": [
+    10.35,
+    23.58,
+    60.39,
+    99.74,
+    126.61,
+    130.22,
+    125.77,
+    101.09,
+    68.98,
+    35.64,
+    12.48,
+    6.17
+   ],
+   "angle": 35,
+   "db": "PVGIS-SARAH3"
+  },
+  "opt": {
+   "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.5928&lon=12.67221&peakpower=1&loss=14&optimalangles=1&outputformat=json",
+   "E_y": 1040.81,
+   "H_y": 1279.99,
+   "months": [
+    27.43,
+    46.18,
+    92.33,
+    128.56,
+    142.05,
+    138.42,
+    135.74,
+    121.01,
+    98.69,
+    63.2,
+    28.54,
+    18.65
+   ],
+   "angle": 42,
+   "db": "PVGIS-SARAH3"
+  }
  }
 }

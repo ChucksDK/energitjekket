@@ -8,7 +8,7 @@ Luft til vand-varmepumpe i Sønderborg: tre ud af fem huse har allerede fjernvar
 
 ## Tre ud af fem huse har fjernvarme i Sønderborg Kommune
 
-59,7 % af de 26.095 beboede parcel- og rækkehuse i Sønderborg Kommune har fjernvarme, mod 54,5 % på landsplan. 3.841 har naturgas, 1.144 oliefyr og 1.460 anden centralvarme end olie og gas. Kun 9,0 % har varmepumpe, den enogtyvendelaveste andel af de femogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [ProjectZero: skift til grønnere varme (varmekilde og forsyningsselskab pr. by i Sønderborg Kommune)](https://projectzero.dk/skift-til-groen-varme-2/))
+59,7 % af de 26.095 beboede parcel- og rækkehuse i Sønderborg Kommune har fjernvarme, mod 54,5 % på landsplan. 3.841 har naturgas, 1.144 oliefyr og 1.460 anden centralvarme end olie og gas. Kun 9,0 % har varmepumpe, den enogtyvendelaveste andel af de syvogfirs byer. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102); [ProjectZero: skift til grønnere varme (varmekilde og forsyningsselskab pr. by i Sønderborg Kommune)](https://projectzero.dk/skift-til-groen-varme-2/))
 
 ![Søjlediagram: opvarmning af huse i Sønderborg Kommune mod hele landet. Fjernvarme 59,7 % mod 54,5 %; Naturgas 14,7 % mod 17,0 %; Oliefyr 4,4 % mod 5,1 %; Varmepumpe 9,0 % mod 12,6 %; Centralvarme, anden kilde 5,6 % mod 5,2 %; Elvarme 6,1 % mod 5,0 %.](https://energitjekket.dk/assets/charts/opvarmning-soenderborg.svg)
 

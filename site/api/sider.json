@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 359,
+ "antal_sider": 367,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 85 byer, fra Kolding til Frederiksværk.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 87 byer, fra Kolding til Dragør.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": [
@@ -32,8 +32,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 85 byer | Energitjekket",
-   "beskrivelse": "Solceller i 85 byer fra Kolding til Frederiksværk: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 87 byer | Energitjekket",
+   "beskrivelse": "Solceller i 87 byer fra Kolding til Dragør: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -67,8 +67,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 85 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 85 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 87 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 87 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -4925,6 +4925,120 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/broenderslev/",
+   "md_url": "https://energitjekket.dk/solceller/broenderslev/index.md",
+   "titel": "Solceller Brønderslev 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Brønderslev: hvad Brønderslev Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Brønderslev",
+   "kommune": "Brønderslev Kommune",
+   "opdateret": "2026-12-11",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Energistyrelsen: Sådan opstiller du solceller på tage (læst 11/12 2026)",
+     "url": "https://ens.dk/energikilder/solenergi/saadan-opstiller-du-solceller-paa-tage"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Brønderslev (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.27021&lon=9.94102&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Brønderslev (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.27021&lon=9.94102&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Brønderslev (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.27021&lon=9.94102&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Brønderslev Kommune: Byggeri og byggetilladelse, inkl. takster for byggesagsbehandling 2026 (læst 11/12 2026)",
+     "url": "https://www.bronderslev.dk/erhverv/byggeri/byggeri-og-byggetilladelse"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/dragoer/",
+   "md_url": "https://energitjekket.dk/solceller/dragoer/index.md",
+   "titel": "Solceller Dragør 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Dragør: hvad Dragør Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Dragør",
+   "kommune": "Dragør Kommune",
+   "opdateret": "2026-12-11",
+   "kilder": [
+    {
+     "titel": "Dragør Kommune: Solcelleanlæg (læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/by-og-bolig/klima-og-miljoe/solcelleanlaeg"
+    },
+    {
+     "titel": "Dragør Kommune: Skal du bygge? – gebyrer og sagsbehandling 2026 (læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/by-og-bolig/byg/skal-du-bygge"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Dragør (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.5928&lon=12.67221&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Dragør (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.5928&lon=12.67221&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Dragør (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.5928&lon=12.67221&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -8850,6 +8964,96 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/broenderslev/",
+   "md_url": "https://energitjekket.dk/varmepumpe/broenderslev/index.md",
+   "titel": "Varmepumpe Brønderslev: luft til vand, tilskud, pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Brønderslev: fjernvarmestatus i Brønderslev Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Brønderslev",
+   "kommune": "Brønderslev Kommune",
+   "opdateret": "2026-12-11",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Brønderslev Kommune: Varmeplan (læst 11/12 2026)",
+     "url": "https://www.bronderslev.dk/demokrati/politikker-strategier-og-planer/planer/varmeplan"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Brønderslev Forsyning: Varme – Brønderslev Varme A/S (læst 11/12 2026)",
+     "url": "https://bronderslevforsyning.dk/varme"
+    },
+    {
+     "titel": "Brønderslev Forsyning: Takster Varme 2026 (læst 11/12 2026)",
+     "url": "https://bronderslevforsyning.dk/kundeservice/takster-priser/takster-varme-2026"
+    },
+    {
+     "titel": "Plandata.dk: kort over fjernvarmeområder",
+     "url": "https://kort.plandata.dk/spatialmap"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/dragoer/",
+   "md_url": "https://energitjekket.dk/varmepumpe/dragoer/index.md",
+   "titel": "Varmepumpe Dragør: luft til vand, tilskud og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Dragør: fjernvarmestatus i Dragør Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Dragør",
+   "kommune": "Dragør Kommune",
+   "opdateret": "2026-12-11",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Dragør Kommune: Spørgsmål/svar om fjernvarme (læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/by-og-bolig/varmeforsyning-i-dragoer-kommune/spoergsmaalsvar-om-fjernvarme"
+    },
+    {
+     "titel": "Dragør Kommune: Udpegede fjernvarmeområder er ophævet (5/9 2025, læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/nyheder/2025/udpegede-fjernvarmeomraader-er-ophaevet"
+    },
+    {
+     "titel": "Dragør Kommune: Varmepumpe (læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/by-og-bolig/klima-og-miljoe/varmepumpe"
+    },
+    {
+     "titel": "Dragør Kommune: Varmeforsyning i Dragør Kommune (læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/by-og-bolig/varmeforsyning-i-dragoer-kommune"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -11243,6 +11447,56 @@
     {
      "titel": "Halsnæs Kommune: Vejledende sagsbehandlingstider og gebyrer (læst 10/12 2026)",
      "url": "https://halsnaes.dk/borger/by-og-bolig/byggeri/vejledende-sagsbehandlingstider-og-gebyrer"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/broenderslev/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/broenderslev/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Brønderslev Kommune: regler og tilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Brønderslev Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 11. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Brønderslev",
+   "kommune": "Brønderslev Kommune",
+   "opdateret": "2026-12-11",
+   "kilder": [
+    {
+     "titel": "Brønderslev Kommune: Byggeri og byggetilladelse, inkl. takster for byggesagsbehandling 2026 (læst 11/12 2026)",
+     "url": "https://www.bronderslev.dk/erhverv/byggeri/byggeri-og-byggetilladelse"
+    },
+    {
+     "titel": "Energistyrelsen: Sådan opstiller du solceller på tage (læst 11/12 2026)",
+     "url": "https://ens.dk/energikilder/solenergi/saadan-opstiller-du-solceller-paa-tage"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/dragoer/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/dragoer/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Dragør Kommune: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Dragør Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 11. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Dragør",
+   "kommune": "Dragør Kommune",
+   "opdateret": "2026-12-11",
+   "kilder": [
+    {
+     "titel": "Dragør Kommune: Solcelleanlæg (læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/by-og-bolig/klima-og-miljoe/solcelleanlaeg"
+    },
+    {
+     "titel": "Dragør Kommune: Skal du bygge? – gebyrer og sagsbehandling 2026 (læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/by-og-bolig/byg/skal-du-bygge"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -15656,6 +15910,100 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/broenderslev/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/broenderslev/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Brønderslev? Pris 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Brønderslev? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Brønderslev",
+   "kommune": "Brønderslev Kommune",
+   "opdateret": "2026-12-11",
+   "kilder": [
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Brønderslev Forsyning: Takster Varme 2026 (læst 11/12 2026)",
+     "url": "https://bronderslevforsyning.dk/kundeservice/takster-priser/takster-varme-2026"
+    },
+    {
+     "titel": "Brønderslev Forsyning: Takster Varme 2027 (læst 11/12 2026)",
+     "url": "https://bronderslevforsyning.dk/kundeservice/takster-priser/takster-varme-2027"
+    },
+    {
+     "titel": "Brønderslev Forsyning: Takster private vand- og varmeværker 2026 (læst 11/12 2026)",
+     "url": "https://bronderslevforsyning.dk/kundeservice/takster-priser/takster-private-vand-og-varmevaerker-2026"
+    },
+    {
+     "titel": "Brønderslev Forsyning: Varme – Brønderslev Varme A/S (læst 11/12 2026)",
+     "url": "https://bronderslevforsyning.dk/varme"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/dragoer/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/dragoer/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Dragør? Priser 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Dragør? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Dragør",
+   "kommune": "Dragør Kommune",
+   "opdateret": "2026-12-11",
+   "kilder": [
+    {
+     "titel": "Dragør Kommune: Spørgsmål/svar om fjernvarme (læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/by-og-bolig/varmeforsyning-i-dragoer-kommune/spoergsmaalsvar-om-fjernvarme"
+    },
+    {
+     "titel": "Dragør Kommune: Fjernvarme: Status og resultat af ekstern undersøgelse (23/6 2025, læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/nyheder/2025/fjernvarme-status-og-resultat-af-ekstern-undersoegelse"
+    },
+    {
+     "titel": "Dragør Kommune: Udpegede fjernvarmeområder er ophævet (5/9 2025, læst 11/12 2026)",
+     "url": "https://www.dragoer.dk/nyheder/2025/udpegede-fjernvarmeomraader-er-ophaevet"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/pris/",
    "md_url": "https://energitjekket.dk/solceller/pris/index.md",
    "titel": "Solceller pris 2026: hvad koster et anlæg inkl. montering?",
@@ -16352,10 +16700,14 @@
    "url": "https://energitjekket.dk/elpris/",
    "md_url": "https://energitjekket.dk/elpris/index.md",
    "titel": "Elpris i dag og i morgen: timepriser DK1 og DK2 | Energitjekket",
-   "beskrivelse": "Elprisen 10. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
+   "beskrivelse": "Elprisen 11. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
    "type": "vaerktoej",
-   "opdateret": "2026-12-10",
+   "opdateret": "2026-12-11",
    "kilder": [
+    {
+     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
+     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
+    },
     {
      "titel": "Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift",
      "url": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist"
@@ -16367,10 +16719,6 @@
     {
      "titel": "SparEnergi: få gratis strøm fra solceller",
      "url": "https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller"
-    },
-    {
-     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
-     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
     },
     {
      "titel": "Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027",

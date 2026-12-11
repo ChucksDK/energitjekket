@@ -8,7 +8,7 @@ Solceller i Næstved: følger panelerne tagets hældning på et enfamilie-, somm
 
 ## Mere sol på Sydsjælland: produktion i Næstved
 
-PVGIS beregner ca. **1.058 kWh pr. kWp om året** for et sydvendt tag med 35° hældning i Næstved, den syvendehøjeste af de femogfirs byer på dette site. Et 6 kWp-anlæg giver dermed ca. 6.348 kWh. Maj og juni giver hver ca. 870 kWh fra 6 kWp, mens december kun giver ca. 102 kWh. (Kilde: [PVGIS 5.3-beregning for Næstved (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2299&lon=11.7609&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
+PVGIS beregner ca. **1.058 kWh pr. kWp om året** for et sydvendt tag med 35° hældning i Næstved, den syvendehøjeste af de syvogfirs byer på dette site. Et 6 kWp-anlæg giver dermed ca. 6.348 kWh. Maj og juni giver hver ca. 870 kWh fra 6 kWp, mens december kun giver ca. 102 kWh. (Kilde: [PVGIS 5.3-beregning for Næstved (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.2299&lon=11.7609&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -49,7 +49,7 @@ Faktatjekket 27. oktober 2026. Regler og puljer kan ændre sig, så tjek altid N
 
 ## Gamle huse i Næstved Kommune
 
-34 % af de 28.476 beboede parcel- og rækkehuse i Næstved Kommune er bygget før 1960, den niogtredivtestørste andel af de femogfirs byer. Næstved Kommune kræver altid byggetilladelse til solceller på fredede og bevaringsværdige bygninger. Siden gælder også Fensmark, Fuglebjerg, Glumsø, Mogenstrup og Karrebæksminde. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Næstved Kommune: byggeri, herunder krav til opsætning af solcelleanlæg](https://www.naestved.dk/bolig-og-miljoe/byg/byggeri))
+34 % af de 28.476 beboede parcel- og rækkehuse i Næstved Kommune er bygget før 1960, den fyrretyvendestørste andel af de syvogfirs byer. Næstved Kommune kræver altid byggetilladelse til solceller på fredede og bevaringsværdige bygninger. Siden gælder også Fensmark, Fuglebjerg, Glumsø, Mogenstrup og Karrebæksminde. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Næstved Kommune: byggeri, herunder krav til opsætning af solcelleanlæg](https://www.naestved.dk/bolig-og-miljoe/byg/byggeri))
 
 **Største byer i Næstved Kommune** (indbyggere 1. januar 2026): Næstved 45.522, Fensmark 5.203, Fuglebjerg 2.321, Glumsø 2.269, Mogenstrup 2.090, Karrebæksminde 1.775, Tappernøje 1.686, Herlufmagle 1.423. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -57,7 +57,7 @@ Bor du i en ejer- eller andelsboligforening i Næstved, og skal solceller på fo
 
 ## Stråtage og eternit i Næstved Kommune
 
-Fibercement er det mest udbredte tag på parcel- og rækkehusene i Næstved Kommune (34 % mod 33 % i hele landet). 588 huse har **stråtag** (2,5 %), den trettendehøjeste andel af de femogfirs kommuner på sitet. Står et stråtagshus i et bevaringsværdigt kulturmiljø, kan lokalplanen helt forbyde solceller: i Appenæs stadfæstede Planklagenævnet i 2026 et afslag på solcelletagsten i stedet for stråtag. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Planklagenævnet 18/2 2026: solcelletagsten i Appenæs, lokalplan nr. 102 (gengivet på Lovguiden.dk)](https://www.lovguiden.dk/dokument/planklagenaevnet/18-02-2026-afslag-paa-dispensation-til-solcelletagsten-i-bevaringsvaerdigt-kulturmiljoe-i-appenaes-25-09812))
+Fibercement er det mest udbredte tag på parcel- og rækkehusene i Næstved Kommune (34 % mod 33 % i hele landet). 588 huse har **stråtag** (2,5 %), den trettendehøjeste andel af de syvogfirs kommuner på sitet. Står et stråtagshus i et bevaringsværdigt kulturmiljø, kan lokalplanen helt forbyde solceller: i Appenæs stadfæstede Planklagenævnet i 2026 et afslag på solcelletagsten i stedet for stråtag. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Planklagenævnet 18/2 2026: solcelletagsten i Appenæs, lokalplan nr. 102 (gengivet på Lovguiden.dk)](https://www.lovguiden.dk/dokument/planklagenaevnet/18-02-2026-afslag-paa-dispensation-til-solcelletagsten-i-bevaringsvaerdigt-kulturmiljoe-i-appenaes-25-09812))
 
 | Tagtype | Næstved Kommune | Hele landet |
 |---|---|---|

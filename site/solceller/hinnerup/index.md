@@ -8,7 +8,7 @@ Solceller i Hinnerup: Favrskov Kommune har ingen særskilt solcelleside, så det
 
 ## Nye huse og tre jævnstore byer i Favrskov
 
-Favrskov Kommune har 18.299 beboede parcel- og rækkehuse, og 23 % er bygget i 2000 eller senere – den niendehøjeste andel af de femogfirs byer og mod 17 % på landsplan. 77 % bebos af ejeren. Hinnerup har 8.628 indbyggere, Hadsten 8.551, Hammel 7.373 og Søften 3.169. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+Favrskov Kommune har 18.299 beboede parcel- og rækkehuse, og 23 % er bygget i 2000 eller senere – den niendehøjeste andel af de syvogfirs byer og mod 17 % på landsplan. 77 % bebos af ejeren. Hinnerup har 8.628 indbyggere, Hadsten 8.551, Hammel 7.373 og Søften 3.169. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 **Største byer i Favrskov Kommune** (indbyggere 1. januar 2026): Hinnerup 8.628, Hadsten 8.551, Hammel 7.373, Søften 3.169, Ulstrup 1.908, Thorsø 1.753, Folby 1.192, Laurbjerg 950. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

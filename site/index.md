@@ -8,22 +8,22 @@ Se kommunens regler, fjernvarmestatus og typiske priser i din by, alt med kilder
 
 Elprisen i dag
 
-2,25kr. pr. kWh, gennemsnit
+2,27kr. pr. kWh, gennemsnit
 
-Samlet pris time for time 10. december 2026, Vestdanmark (DK1): billigst kl. 04-05 (1,61 kr.), dyrest kl. 17-18 (3,00 kr.).
-
-0006121824
-Billigst i dag**kl. 04-05, 1,61 kr.**
-Dyrest i dag**kl. 17-18, 3,00 kr.**
-2,44kr. pr. kWh, gennemsnit
-
-Samlet pris time for time 10. december 2026, Østdanmark (DK2): billigst kl. 04-05 (1,65 kr.), dyrest kl. 17-18 (3,50 kr.).
+Samlet pris time for time 11. december 2026, Vestdanmark (DK1): billigst kl. 05-06 (1,65 kr.), dyrest kl. 18-19 (3,14 kr.).
 
 0006121824
-Billigst i dag**kl. 04-05, 1,65 kr.**
-Dyrest i dag**kl. 17-18, 3,50 kr.**
+Billigst i dag**kl. 05-06, 1,65 kr.**
+Dyrest i dag**kl. 18-19, 3,14 kr.**
+2,37kr. pr. kWh, gennemsnit
 
-Torsdag 10. december 2026. Samlet pris med nettarif og moms. Kilde: Energinet.[Se hele dagen](https://energitjekket.dk/elpris/)
+Samlet pris time for time 11. december 2026, Østdanmark (DK2): billigst kl. 04-05 (1,69 kr.), dyrest kl. 18-19 (3,37 kr.).
+
+0006121824
+Billigst i dag**kl. 04-05, 1,69 kr.**
+Dyrest i dag**kl. 18-19, 3,37 kr.**
+
+Fredag 11. december 2026. Samlet pris med nettarif og moms. Kilde: Energinet.[Se hele dagen](https://energitjekket.dk/elpris/)
 
 ## Solceller
 
@@ -55,7 +55,7 @@ Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side vise
 
 ## Find din by
 
-85 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
+87 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
 
 - [Silkeborg](https://energitjekket.dk/solceller/silkeborg/)
 - [Roskilde](https://energitjekket.dk/solceller/roskilde/)
@@ -65,7 +65,7 @@ Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side vise
 - [Aarhus](https://energitjekket.dk/solceller/aarhus/)
 - [Odense](https://energitjekket.dk/solceller/odense/)
 
-### Vis alle 85 byer
+### Vis alle 87 byer
 
 - [Aabenraa](https://energitjekket.dk/solceller/aabenraa/)
 - [Aalborg](https://energitjekket.dk/solceller/aalborg/)
@@ -75,6 +75,8 @@ Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side vise
 - [Ballerup](https://energitjekket.dk/solceller/ballerup/)
 - [Birkerød](https://energitjekket.dk/solceller/birkeroed/)
 - [Brøndby](https://energitjekket.dk/solceller/broendby/)
+- [Brønderslev](https://energitjekket.dk/solceller/broenderslev/)
+- [Dragør](https://energitjekket.dk/solceller/dragoer/)
 - [Ebeltoft](https://energitjekket.dk/solceller/ebeltoft/)
 - [Esbjerg](https://energitjekket.dk/solceller/esbjerg/)
 - [Faaborg](https://energitjekket.dk/solceller/faaborg/)
