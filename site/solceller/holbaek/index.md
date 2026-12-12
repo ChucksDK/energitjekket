@@ -21,7 +21,7 @@ Faktatjekket 28. oktober 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 ## Huse og lokalplaner i Holbæk Kommune
 
-Holbæk Kommune har 23.593 beboede parcel- og rækkehuse, og 36 % er bygget før 1960, den fireogtredivtestørste andel af de syvogfirs byer. Søger du dispensation fra en lokalplan til solceller, orienterer kommunen naboerne, før den træffer afgørelse. Siden gælder også Jyderup, Tølløse, Svinninge, Vipperød og Mørkøv. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Holbæk Kommune, Udvalget for Klima og Miljø 22/11 2011: retningslinjer for dispensationer til solceller (PDF)](https://cdn1.gopublic.dk/holbaekkommune/media/65468/kmu_solceller.pdf))
+Holbæk Kommune har 23.593 beboede parcel- og rækkehuse, og 36 % er bygget før 1960, den fireogtredivtestørste andel af de niogfirs byer. Søger du dispensation fra en lokalplan til solceller, orienterer kommunen naboerne, før den træffer afgørelse. Siden gælder også Jyderup, Tølløse, Svinninge, Vipperød og Mørkøv. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Holbæk Kommune, Udvalget for Klima og Miljø 22/11 2011: retningslinjer for dispensationer til solceller (PDF)](https://cdn1.gopublic.dk/holbaekkommune/media/65468/kmu_solceller.pdf))
 
 **Største byer i Holbæk Kommune** (indbyggere 1. januar 2026): Holbæk 31.112, Jyderup 4.207, Tølløse 4.028, Svinninge 2.891, Vipperød 2.803, Mørkøv 1.899, Regstrup 1.650, Gislinge 1.576. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -41,7 +41,7 @@ Fibercement er det mest udbredte tag på parcel- og rækkehusene i Holbæk Kommu
 
 ## Solproduktion ved Holbæk Fjord
 
-For et sydvendt tag med 35° hældning i Holbæk beregner PVGIS ca. 995 kWh pr. kWp om året, den treogtresindstyvendehøjeste af de syvogfirs byer på dette site. Et 6 kWp-anlæg giver dermed ca. 5.970 kWh. Vender taget mod øst eller vest, falder det til ca. 772 og 780 kWh pr. kWp. (Kilde: [PVGIS 5.3-beregning for Holbæk (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7177&lon=11.713&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Holbæk (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7177&lon=11.713&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Holbæk (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7177&lon=11.713&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
+For et sydvendt tag med 35° hældning i Holbæk beregner PVGIS ca. 995 kWh pr. kWp om året, den fireogtresindstyvendehøjeste af de niogfirs byer på dette site. Et 6 kWp-anlæg giver dermed ca. 5.970 kWh. Vender taget mod øst eller vest, falder det til ca. 772 og 780 kWh pr. kWp. (Kilde: [PVGIS 5.3-beregning for Holbæk (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7177&lon=11.713&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Holbæk (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7177&lon=11.713&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Holbæk (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.7177&lon=11.713&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|

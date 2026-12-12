@@ -66,6 +66,16 @@
       "source": "/varmepumpe/albertslund/",
       "destination": "/varmepumpe/albertslund/fjernvarme-eller-varmepumpe/",
       "permanent": false
+    },
+    {
+      "source": "/varmepumpe/lystrup",
+      "destination": "/varmepumpe/lystrup/fjernvarme-eller-varmepumpe/",
+      "permanent": false
+    },
+    {
+      "source": "/varmepumpe/lystrup/",
+      "destination": "/varmepumpe/lystrup/fjernvarme-eller-varmepumpe/",
+      "permanent": false
     }
   ],
   "headers": [

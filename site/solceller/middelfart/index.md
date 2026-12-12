@@ -21,7 +21,7 @@ Faktatjekket 19. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 ## Mange cementstenstage i Middelfart
 
-32 % af parcel- og rækkehusene i Middelfart Kommune har tag af **cementsten** – den fjerdehøjeste andel af de syvogfirs byer. 27 % har tegl og 26 % fibercement. Middelfart Kommune vil have en redegørelse for, om solcellerne øger lasten på bygningen med mere end 5 % – få derfor installatøren til at vurdere tagkonstruktionen, inden du får et tilbud. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Middelfart Kommune: byggetilladelser – solceller, jordvarme og gebyrer (læst 19/11 2026)](https://middelfart.dk/bolig/byggetilladelser); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+32 % af parcel- og rækkehusene i Middelfart Kommune har tag af **cementsten** – den fjerdehøjeste andel af de niogfirs byer. 27 % har tegl og 26 % fibercement. Middelfart Kommune vil have en redegørelse for, om solcellerne øger lasten på bygningen med mere end 5 % – få derfor installatøren til at vurdere tagkonstruktionen, inden du får et tilbud. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Middelfart Kommune: byggetilladelser – solceller, jordvarme og gebyrer (læst 19/11 2026)](https://middelfart.dk/bolig/byggetilladelser); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 | Tagtype | Middelfart Kommune | Hele landet |
 |---|---|---|
@@ -61,7 +61,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Gamle bykerner og nye kvarterer: boligerne i Middelfart
 
-Middelfart Kommune har 15.832 beboede parcel- og rækkehuse. 40 % er bygget før 1960, men 24 % er fra 2000 eller senere – den ottendehøjeste andel af de syvogfirs byer. 67 % bebos af ejeren. Middelfart har 16.958 indbyggere, Strib 5.285, Nørre Aaby 3.129 og Ejby 2.181. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
+Middelfart Kommune har 15.832 beboede parcel- og rækkehuse. 40 % er bygget før 1960, men 24 % er fra 2000 eller senere – den niendehøjeste andel af de niogfirs byer. 67 % bebos af ejeren. Middelfart har 16.958 indbyggere, Strib 5.285, Nørre Aaby 3.129 og Ejby 2.181. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
 **Største byer i Middelfart Kommune** (indbyggere 1. januar 2026): Middelfart 16.958, Strib 5.285, Nørre Aaby 3.129, Ejby 2.181, Gelsted 1.666, Brenderup 1.481, Båring 960, Harndrup 611. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

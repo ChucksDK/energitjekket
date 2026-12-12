@@ -8,7 +8,7 @@ Solceller i Hedensted: på taget af dit hus kræver solceller hverken byggetilla
 
 ## Mange nyere huse i Hedensted, Juelsminde og Tørring
 
-Hedensted Kommune har 19.042 beboede parcel- og rækkehuse, og 25 % af dem er bygget i 2000 eller senere, den syvendehøjeste andel af de syvogfirs byer, mod 17 % i hele landet. Hedensted by har 13.562 indbyggere, og siden gælder også Juelsminde (3.998), Tørring (2.917), Hornsyld (1.649) og Uldum. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
+Hedensted Kommune har 19.042 beboede parcel- og rækkehuse, og 25 % af dem er bygget i 2000 eller senere, den ottendehøjeste andel af de niogfirs byer, mod 17 % i hele landet. Hedensted by har 13.562 indbyggere, og siden gælder også Juelsminde (3.998), Tørring (2.917), Hornsyld (1.649) og Uldum. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Hedensted Kommune** (indbyggere 1. januar 2026): Hedensted 13.562, Juelsminde 3.998, Tørring 2.917, Hornsyld 1.649, Lindved 1.466, Uldum 1.414, Øster Snede 1.214, Rask Mølle 1.158. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
@@ -57,7 +57,7 @@ Faktatjekket 4. november 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 ## Cementsten er det mest udbredte tag i Hedensted
 
-34 % af parcel- og rækkehusene i Hedensted Kommune har tag af **cementsten**, den højeste andel af de syvogfirs byer og mod 22 % i hele landet. 32 % har **fibercement** og 17 % **tegl**. Kommunen kræver, at panelerne følger tagets hældning og ikke er af reflekterende materiale, hvis du vil slippe for tilladelse. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Hedensted Kommune: solceller (læst 4/11 2026)](https://www.hedensted.dk/service-og-selvbetjening/affald-bolig-og-miljoe/energi/solceller))
+34 % af parcel- og rækkehusene i Hedensted Kommune har tag af **cementsten**, den højeste andel af de niogfirs byer og mod 22 % i hele landet. 32 % har **fibercement** og 17 % **tegl**. Kommunen kræver, at panelerne følger tagets hældning og ikke er af reflekterende materiale, hvis du vil slippe for tilladelse. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Hedensted Kommune: solceller (læst 4/11 2026)](https://www.hedensted.dk/service-og-selvbetjening/affald-bolig-og-miljoe/energi/solceller))
 
 | Tagtype | Hedensted Kommune | Hele landet |
 |---|---|---|

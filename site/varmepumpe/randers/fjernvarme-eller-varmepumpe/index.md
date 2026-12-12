@@ -38,7 +38,7 @@ Udmelding af fjernvarmen kan koste udtrædelsesgodtgørelse, ofte 10.000-100.000
 
 ## Hvor mange huse har fjernvarme i Randers Kommune?
 
-Kun 53 % af husene i Randers Kommune har fjernvarme, den otteogfyrretyvendelaveste andel blandt de syvogfirs byer på dette site. 6.984 huse har gas- eller oliefyr. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+Kun 53 % af husene i Randers Kommune har fjernvarme, den niogfyrretyvendelaveste andel blandt de niogfirs byer på dette site. 6.984 huse har gas- eller oliefyr. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ## Biomasse fra Randers Kraftvarmeværk
 

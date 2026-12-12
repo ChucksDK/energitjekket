@@ -41,7 +41,8 @@ FP_ANALYTICS_SITE = "energitjekket.dk"
 # Krydslinks til administratortjekket.dk (samme ejer). Kun bysider, der svarede 200 live uden noindex (curl), tjekket 27/10 2026.
 # Bruges som én inline-tekstlink i "boliger"-afsnittet på solcelle-bysiden. Tilføj en by først, når siden er live.
 CROSS_SITE_URL = "https://administratortjekket.dk"
-CROSS_CITY_LINKS = {"solroed-strand": "/ejendomsadministration/solroed/", "odder": "/ejendomsadministration/odder/",  # 11/12 2026 (AT-siderne live 200 uden noindex, curl; Solrød Strand peger på Solrød-siden, samme kommune)
+CROSS_CITY_LINKS = {"jyllinge": "/ejendomsadministration/roskilde/", "lystrup": "/ejendomsadministration/aarhus/",  # 12/12 2026 (live 200 uden noindex, curl; Jyllinge peger på Roskilde-siden og Lystrup på Aarhus-siden, samme kommune)
+    "solroed-strand": "/ejendomsadministration/solroed/", "odder": "/ejendomsadministration/odder/",  # 11/12 2026 (AT-siderne live 200 uden noindex, curl; Solrød Strand peger på Solrød-siden, samme kommune)
     "broenderslev": "/ejendomsadministration/broenderslev/", "haslev": "/ejendomsadministration/faxe/", "frederiksvaerk": "/ejendomsadministration/halsnaes/",  # 10/12 2026 (live 200 uden noindex, curl; Haslev peger på Faxe-siden, samme kommune; Frederiksværk på Halsnæs-siden)
     "vaerloese": "/ejendomsadministration/furesoe/", "lilleroed": "/ejendomsadministration/alleroed/",  # 09/12 2026 (live 200 uden noindex, curl; Værløse peger på Furesø-siden, samme kommune som Farum; Lillerød peger på Allerød-siden, live 9/12; Odder: AT-siden gik live 11/12)
     "korsoer": "/ejendomsadministration/slagelse/", "grenaa": "/ejendomsadministration/norddjurs/",  # 08/12 2026 (live 200 uden noindex, curl; Korsør peger på Slagelse-siden, samme kommune)

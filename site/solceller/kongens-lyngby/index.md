@@ -8,7 +8,7 @@ Solceller i Kongens Lyngby: Lyngby-Taarbæks kommuneplan tillader solceller på 
 
 ## Over halvdelen tegltage: tagene i Kongens Lyngby
 
-54 % af parcel- og rækkehusene i Lyngby-Taarbæk Kommune har **tegltag** – den tredjehøjeste andel af de syvogfirs byer på dette site og mod 26 % på landsplan. 21 % har fladt tag eller tagpap, og kun 13 % har fibercement. Kommuneplanen kræver, at tagmateriale højst har glansværdi 15. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Lyngby-Taarbæk Kommuneplan 2025: generelle rammer (solceller, bevaringsværdig bebyggelse, tagmateriale; læst 13/11 2026)](https://ltk.cowiplan.dk/kommuneplan-2025/hvad-gaelder/generelle-rammer/); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
+54 % af parcel- og rækkehusene i Lyngby-Taarbæk Kommune har **tegltag** – den tredjehøjeste andel af de niogfirs byer på dette site og mod 26 % på landsplan. 21 % har fladt tag eller tagpap, og kun 13 % har fibercement. Kommuneplanen kræver, at tagmateriale højst har glansværdi 15. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Lyngby-Taarbæk Kommuneplan 2025: generelle rammer (solceller, bevaringsværdig bebyggelse, tagmateriale; læst 13/11 2026)](https://ltk.cowiplan.dk/kommuneplan-2025/hvad-gaelder/generelle-rammer/); [Bolius: placering og montering af solceller](https://www.bolius.dk/placering-og-montering-af-solceller-27566))
 
 | Tagtype | Lyngby-Taarbæk Kommune | Hele landet |
 |---|---|---|
@@ -51,7 +51,7 @@ Ja. I områder med rækkehuse og dobbelthuse må solceller kun opsættes efter e
 
 ## Ældre ejerboliger i Lyngby-Taarbæk
 
-Lyngby-Taarbæk Kommune har 11.278 beboede parcel- og rækkehuse, og 85 % bebos af ejeren – den niendehøjeste andel af de syvogfirs byer. 69 % er bygget før 1960, mod 34 % på landsplan, og en del af dem har høj bevaringsværdi. Kommunens del af hovedstadsområdet har 58.304 indbyggere, og siden gælder hele kommunen, også Virum, Sorgenfri, Lundtofte og Taarbæk. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Lyngby-Taarbæk Kommuneplan 2025: generelle rammer (solceller, bevaringsværdig bebyggelse, tagmateriale; læst 13/11 2026)](https://ltk.cowiplan.dk/kommuneplan-2025/hvad-gaelder/generelle-rammer/))
+Lyngby-Taarbæk Kommune har 11.278 beboede parcel- og rækkehuse, og 85 % bebos af ejeren – den niendehøjeste andel af de niogfirs byer. 69 % er bygget før 1960, mod 34 % på landsplan, og en del af dem har høj bevaringsværdi. Kommunens del af hovedstadsområdet har 58.304 indbyggere, og siden gælder hele kommunen, også Virum, Sorgenfri, Lundtofte og Taarbæk. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Lyngby-Taarbæk Kommuneplan 2025: generelle rammer (solceller, bevaringsværdig bebyggelse, tagmateriale; læst 13/11 2026)](https://ltk.cowiplan.dk/kommuneplan-2025/hvad-gaelder/generelle-rammer/))
 
 **Største byer i Lyngby-Taarbæk Kommune** (indbyggere 1. januar 2026): Lyngby-Taarbæk (kommunens del af hovedstadsområdet) 58.304. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

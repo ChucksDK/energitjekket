@@ -37,7 +37,7 @@ Det afhænger af monteringen. Kommunens solcelleside siger, at du i visse tilfæ
 
 Ja. Kommunen anbefaler, at du undersøger, om taget er bygget til at kunne modstå den ekstra vægt af et solcelleanlæg. (Kilde: [Lolland Kommune: solcelleanlæg (læst 17/11 2026)](https://www.lolland.dk/borger/bolig-og-byggeri/varme-energi-og-energibesparelse/solcelleanlaeg))
 
-9.673 af de beboede huse i Lolland Kommune (58 %) er bygget før 1960 – den ottendehøjeste andel af de syvogfirs byer. Kommunen beder dig tjekke, om huset er bevaringsværdigt eller fredet, og om taget kan bære den ekstra vægt. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Lolland Kommune: solcelleanlæg (læst 17/11 2026)](https://www.lolland.dk/borger/bolig-og-byggeri/varme-energi-og-energibesparelse/solcelleanlaeg))
+9.673 af de beboede huse i Lolland Kommune (58 %) er bygget før 1960 – den ottendehøjeste andel af de niogfirs byer. Kommunen beder dig tjekke, om huset er bevaringsværdigt eller fredet, og om taget kan bære den ekstra vægt. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Lolland Kommune: solcelleanlæg (læst 17/11 2026)](https://www.lolland.dk/borger/bolig-og-byggeri/varme-energi-og-energibesparelse/solcelleanlaeg))
 
 Faktatjekket 17. november 2026 på Lolland Kommunes egne sider. Reglerne kan ændre sig, og lokalplanen for din adresse går altid forud.
 

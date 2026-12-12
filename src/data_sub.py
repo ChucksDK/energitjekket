@@ -4423,3 +4423,112 @@ FV_PAGE["dragoer"] = {
     ("Kan jeg få tilskud til en varmepumpe i Dragør?", "Kommunen skrev 5. september 2025, at de tidligere fjernvarmeområder var ophævet, og at gasfyrsejere derfor kunne søge tilskud fra Energistyrelsens varmepumpepulje. Puljens vilkår og åbningstider ændrer sig, så tjek tilskudssiden.", ["dra_op"]),
   ],
 }
+
+# ---------- 12. dec. 2026: Jyllinge og Lystrup ----------
+# Forsyningstilsynets CSV (pr. 31. aug. 2026, hentet 12/12 2026): Jyllinge har intet fjernvarmeværk (projektgodkendelsen bortfaldt 5/8 2026), så Roskilde Kommunes to værker vises til sammenligning.
+# Lystrup Fjernvarme (8520) er værket i Lystrup; Kredsløb og Løgten-Skødstrup er naboværker i Aarhus Kommune.
+FV_PRICES["jyllinge"] = [("Fors Varme Roskilde A/S (aug. 2026, Roskilde by – ikke et tilbud i Jyllinge)", "4000", "18.367", "704"),
+                         ("Svogerslev Fjernvarmecentral (aug. 2026, Svogerslev – ikke et tilbud i Jyllinge)", "4000", "14.575", "735")]
+FV_PRICES["lystrup"] = [("Lystrup Fjernvarme (aug. 2026)", "8520", "18.751", "825"),
+                        ("Kredsløb Fjernvarme (aug. 2026)", "8220", "16.229", "667"),
+                        ("Løgten-Skødstrup Fjernvarmeværk (aug. 2026)", "8541", "17.097", "787"),
+                        ("Tranbjerg Varmeværk (aug. 2026)", "8310", "19.549", "921")]
+SOL_REG["jyllinge"] = {
+  "kw": "solceller jyllinge / byggetilladelse solceller jyllinge / solceller roskilde kommune jyllinge",
+  "evidence": "Roskilde Kommunes byggeside med afsnittet om solceller/solfangere og kommunens side om gebyr for byggesagsbehandling (tjekket 12/12 2026).",
+  "intro": "Bor du i Jyllinge, er det Roskilde Kommune, der behandler byggesager. Kommunen skriver, at solceller på det eksisterende tag på et enfamiliehus som udgangspunkt ikke kræver tilladelse efter byggeloven, men at lokale forhold kan kræve tilladelse eller dispensation. Her er, hvad du skal gennemgå, hvad en sag koster, og hvordan du søger.",
+  "sections": [
+    ("Taget på dit enfamiliehus", [
+      ("ul", [
+        ("<strong>Som udgangspunkt ingen tilladelse:</strong> opsætning af solceller eller solfangere på dit enfamiliehus kræver ifølge kommunen som udgangspunkt ikke tilladelse efter byggeloven, hvis de opsættes på det eksisterende bygningstag.", ["jyl_byg"]),
+        ("<strong>Højde og afstand:</strong> anlægget må ikke være i strid med de bygningsregulerende bestemmelser om højde og afstandsforhold i bygningsreglementet.", ["jyl_byg"]),
+        ("<strong>Erhvervsbygninger:</strong> anlæg på erhvervsbygninger kræver altid byggetilladelse. Solceller og solfangere betragtes i denne sammenhæng som det samme.", ["jyl_byg"]),
+      ]),
+    ]),
+    ("Fire ting at gennemgå før opsætning", [
+      ("p", "Kommunen beder dig gennemgå bestemmelser i eventuelle lokalplaner, bestemmelser i eventuelle tinglyste deklarationer, bestemmelser om eventuel fredning eller bevaring af bygninger og bestemmelser om eventuel naturbeskyttelse. Der kan være lokale forhold, der gør, at anlægget kræver tilladelse eller dispensation efter anden lovgivning. Er bygningen bevaringsværdig, skriver kommunen, at du skal søge om tilladelse til at udskifte taget, så spørg Byggesag, hvis du er i tvivl om dit hus.", ["jyl_byg"]),
+    ]),
+    ("Gebyr og forhåndsdialog", [
+      ("p", "For sager modtaget efter 1. januar 2026 er gebyret for byggesagsbehandling af fritliggende enfamiliehuse, dobbelthuse mv. og sekundære bygninger fastsat til 1.233 kr. Gebyret dækker bl.a. byggetilladelser, dispensationer og helhedsvurderinger i sager, der ikke kræver tilladelse. Ejeren opkræves over den kommunale bidragsopgørelse. Kommunen anbefaler, at du aftaler en forhåndsdialog med Byggesag, når du overvejer at bygge.", ["jyl_geb", "jyl_byg"]),
+    ]),
+    ("Sådan søger du", [
+      ("p", "Ansøgninger sendes gennem Byg og Miljø. Skal du søge om dispensation, er det ejerens pligt at søge de nødvendige dispensationer og dermed også at undersøge, om der skal søges. Kommunen kan forlange de oplysninger og tegninger, den finder nødvendige for at give dispensationen.", ["jyl_byg"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster en byggesag i Roskilde Kommune i 2026?", "Gebyret er fastsat til 1.233 kr. for sager om fritliggende enfamiliehuse og dobbelthuse modtaget efter 1. januar 2026. I 2025 var det 1.192 kr.", ["jyl_geb"]),
+    ("Kan en lokalplan i Jyllinge forhindre solceller?", "Den kan kræve tilladelse eller dispensation. Roskilde Kommune skriver, at lokale forhold kan gøre, at anlægget kræver tilladelse eller dispensation efter anden lovgivning, og beder dig gennemgå lokalplaner og tinglyste deklarationer, før du sætter solceller op.", ["jyl_byg"]),
+    ("Hvem behandler byggesager for Jyllinge?", "Roskilde Kommunes Byggesag, Rådhusbuen 1, 4000 Roskilde, telefon 46 31 30 00 på hverdage kl. 9-14 eller byggesag@roskilde.dk.", ["jyl_byg"]),
+  ],
+}
+FV_PAGE["jyllinge"] = {
+  "kw": "fjernvarme jyllinge / jyllinge fjernvarme aflyst / varmepumpe jyllinge gasfyr",
+  "evidence": "Roskilde Kommunes afgørelse af 5. august 2026 om bortfald af projektgodkendelsen for fjernvarme i Jyllinge, kommunens side om varmeforsyning (opdateret 7/12 2026) og Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 12/12 2026).",
+  "intro": "Jyllinge har ikke fjernvarme, og det får byen ikke efter de nuværende planer: Roskilde Kommune traf 5. august 2026 afgørelse om, at godkendelsen af fjernvarmeprojektet for Jyllinge er bortfaldet. Tabellen viser derfor kun til sammenligning de to værker i Roskilde Kommune, som ikke er et tilbud i Jyllinge. Her er, hvad afgørelsen betyder for dig.",
+  "status": [
+    ("<strong>Afgørelsen:</strong> Fors Varme Roskilde A/S bad 29. juni 2026 kommunen om at lade godkendelsen af fjernvarmeprojekterne for Jyllinge, Gadstrup/Snoldelev, Store Valby/Ågerup og Viby bortfalde. Kommunen traf 5. august 2026 afgørelse for Jyllinge om, at projektgodkendelsen af 8. november 2023 må anses for bortfaldet.", ["jyl_afg"]),
+    ("<strong>Begrundelsen:</strong> projektforslaget forudsatte en tilslutning på 70 % af kunderne, og selskabet oplyste, at den ikke kan opnås. Kommunen vurderede derfor, at vilkåret for godkendelsen ikke længere var opfyldt.", ["jyl_afg"]),
+    ("<strong>Tilbage til naturgas:</strong> områdets varmeforsyningsstatus falder tilbage til den status, der gjaldt før projektgodkendelsen, dvs. naturgas. Kommunen skriver, at områderne ikke længere er udlagt til planlagt fjernvarmeforsyning.", ["jyl_afg", "jyl_varme"]),
+    ("<strong>Individuel varme:</strong> i områder uden fjernvarme skal boligejere ifølge kommunen som udgangspunkt vælge individuelle varmeløsninger, fx varmepumpe eller jordvarme. Kommunen skriver, at varmepumpe for de fleste vil være den oplagte løsning, og at opvarmning med gas og olie udfases.", ["jyl_varme"]),
+    ("<strong>Kommunetal:</strong> i hele Roskilde Kommune har 44 % af de beboede parcel- og rækkehuse fjernvarme, 28 % naturgas og 16 % varmepumpe. Tallene gælder kommunen og ikke Jyllinge alene.", ["dst_bol102"]),
+  ],
+  "local_take": "Priserne i tabellen er Forsyningstilsynets standardhuspriser for Fors Varme Roskilde og Svogerslev Fjernvarmecentral. De viser, hvad fjernvarme koster andre steder i kommunen, men de er ikke et tilbud i Jyllinge, hvor fjernvarmeprojektet er bortfaldet. Fyrer du med naturgas i Jyllinge, er en luft til vand-varmepumpe det oplagte alternativ ifølge kommunen. Tjek først din lokalplan, og se tilskudssiden for Varmepumpepuljens aktuelle status.",
+  "contact": ("Roskilde Kommune, Klima- og Energiteamet", "46 31 30 00 · klima@roskilde.dk", "jyl_varme"),
+  "faq": [
+    ("Hvorfor blev fjernvarmeprojektet i Jyllinge droppet?", "Fordi den forudsatte tilslutning på 70 % af kunderne ikke kunne opnås. Fors Varme Roskilde A/S oplyste, at tilslutningsprocenten i de fire projektområder kun havde ændret sig i nedadgående retning i 2026, og kommunen konstaterede derfor, at godkendelsen var bortfaldet.", ["jyl_afg"]),
+    ("Hvad koster fjernvarme i Roskilde by?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Fors Varme Roskilde A/S til 18.367 kr. om året inkl. moms og 704 kr. pr. MWh, og hos Svogerslev Fjernvarmecentral til 14.575 kr. Det er priser fra andre byer i kommunen og ikke et tilbud i Jyllinge.", ["ft_aug26"]),
+    ("Kan jeg få tilskud til varmepumpe i Jyllinge?", "Kommunen skriver, at borgere i de berørte områder kan søge om tilskud til varmepumpe gennem Varmepumpepuljen, hvis de i øvrigt opfylder puljens betingelser. Varmepumpepuljen 2026 er lukket og forlænges i 2027.", ["jyl_varme", "se_vpp_luk", "kefm_vpp27"]),
+  ],
+}
+SOL_REG["lystrup"] = {
+  "kw": "solceller lystrup / byggetilladelse solceller lystrup / solceller aarhus kommune regler",
+  "evidence": "Aarhus Kommunes vejledning om solceller på grunde med énfamiliehus og rækkehuse og kommunens side om byggesagsgebyr (tjekket 12/12 2026).",
+  "intro": "Lystrup ligger i Aarhus Kommune, og kommunens solcellevejledning gælder derfor også her. Som ejer har du selv ansvaret for at overholde reglerne, og selv om anlægget ikke kræver byggetilladelse, kan lokalplaner, servitutter, naturbeskyttelse og fredninger gælde. Her er grænserne for tag, terræn og landzone, og hvad en sag koster.",
+  "sections": [
+    ("Solceller på huset", [
+      ("ul", [
+        ("<strong>Afstand til skel:</strong> solcelleanlæg må ikke placeres på bygninger tættere på skel end 2,5 meter (5,0 meter i sommerhusområder ved nabo- og stiskel). Ønsker du at komme tættere på, skal der ansøges om byggetilladelse.", ["lys_sol"]),
+        ("<strong>Flade tage:</strong> anlæg på flade tage, der er højere end 1 meter over den eksisterende tagflade, vurderes som en bygningslignende konstruktion og kræver byggetilladelse.", ["lys_sol"]),
+        ("<strong>Tagets bæreevne:</strong> du skal være sikker på, at tagkonstruktionen kan bære den ekstra vægt, og anbringe og fastgøre solcellerne, så konstruktionen er sikkerhedsmæssigt forsvarlig.", ["lys_sol"]),
+      ]),
+    ]),
+    ("Solceller på terræn og i landzone", [
+      ("p", "Solcelleanlæg på terræn kræver som udgangspunkt byggetilladelse. Undtaget er anlæg i byzone og sommerhuszone med en højde på maksimalt 1,8 meter. Ligger ejendommen i landzone, kræver et anlæg på terræn både byggetilladelse og landzonetilladelse. Kommunen giver ofte tilladelse, hvis anlægget placeres i tilknytning til ejendommens bygninger, som tommelfingerregel inden for ca. 20 meter fra stuehuset, men sjældent i det åbne land.", ["lys_sol"]),
+    ]),
+    ("Lokalplan, fredning og bevaring", [
+      ("ul", [
+        ("<strong>Lokalplan:</strong> står der, at anlæg til indvinding af solenergi skal indgå som en del af tagfladen, skal solcellerne eftermonteres parallelt med tagfladen og højst 15 cm over den på eksisterende byggeri. Kommunen betragter ikke solceller som reflekterende materialer.", ["lys_sol"]),
+        ("<strong>Fredning og beskyttelseslinjer:</strong> ligger ejendommen i et fredet område eller inden for naturbeskyttelseslovens beskyttelseslinjer, fx ved sø, å, skov eller strand, kan det kræve dispensation.", ["lys_sol"]),
+        ("<strong>Bevaringsværdi:</strong> er ejendommen optaget i kommuneplanen med bevaringsværdi 1-4, kan du ikke forvente at få tilladelse, og på fredede bygninger må der som udgangspunkt ikke opsættes solceller.", ["lys_sol"]),
+      ]),
+    ]),
+    ("Gebyr, BBR og ansøgning", [
+      ("p", "Du søger om tilladelse via Byg og Miljø. Søger du om solceller på et eksisterende byggeri eller på terræn, opkræver Aarhus Kommune et selvstændigt gebyr, mens der ikke er et selvstændigt gebyr, hvis du søger sammen med byggetilladelsen til et nyt hus. Byggesager afregnes efter tidsforbrug, og timeprisen er 1.065 kr. pr. 1. januar 2026. Solcelleanlæg skal altid anmeldes til BBR med adresse, areal og samlet effekt i kW.", ["lys_sol", "lys_geb"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster en byggesag om solceller i Aarhus Kommune?", "Byggesager afregnes efter tidsforbrug til 1.065 kr. i timen pr. 1. januar 2026. Kommunen opkræver et selvstændigt gebyr for solceller på et eksisterende byggeri eller på terræn, men ikke hvis du søger sammen med byggetilladelsen til et nyt hus.", ["lys_geb", "lys_sol"]),
+    ("Må jeg stille solceller op i haven i Lystrup?", "I byzone kræver et anlæg på terræn ikke byggetilladelse, hvis det er højst 1,8 meter højt og står mindst 2,5 meter fra skel. I landzone kræver det både byggetilladelse og landzonetilladelse.", ["lys_sol"]),
+    ("Skal solceller anmeldes til BBR i Lystrup?", "Ja. Aarhus Kommune skriver, at du ved opførelse af solcelleanlæg altid skal anmelde det til BBR med ejendommens adresse, anlæggets areal og den samlede effekt i kW.", ["lys_sol"]),
+  ],
+}
+FV_PAGE["lystrup"] = {
+  "kw": "fjernvarme lystrup pris / lystrup fjernvarme prisblad / varmepumpe lystrup",
+  "evidence": "Lystrup Fjernvarmes prisblad pr. 1. januar 2026, fjernvarmedeklaration 2025 og historie, Forsyningstilsynets prisstatistik pr. 31. august 2026 og Aarhus Kommunes sider om fjernvarme og Energiplan 2026-2046 (tjekket 12/12 2026).",
+  "intro": "Lystrup Fjernvarme leverer fjernvarme i Lystrup, og Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 18.751 kr. om året inkl. moms, 792 kr. mindre end året før. I hele Aarhus Kommune har 93 % af de beboede parcel- og rækkehuse fjernvarme; det er kommunetal, ikke tal for Lystrup alene. Her er prisen, varmen bag og hvornår en varmepumpe giver mening.",
+  "status": [
+    ("<strong>Pris (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset hos Lystrup Fjernvarme til 18.751 kr. om året og 825 kr. pr. MWh inkl. moms, og en standardlejlighed til 15.093 kr. Regnet fra de billigste er værket nr. 230 af 375 i statistikken.", ["ft_aug26"]),
+    ("<strong>Prisudvikling:</strong> standardhuset er 792 kr. (4,1 %) billigere end i august 2025, men 3.507 kr. (23,0 %) dyrere end i august 2023.", ["ft_aug26"]),
+    ("<strong>Prisblad 2026 (inkl. moms):</strong> varmen koster 825 kr. pr. MWh, abonnementsbidraget er 1.218,75 kr. om året, og effektbidraget er 20 kr. pr. m² boligareal efter BBR (10 kr. pr. m² kælder). For lavenergibyggeri efter bygningsreglementets energiramme reduceres effektbidraget med 50 %.", ["lys_pris"]),
+    ("<strong>Tilslutning (2026, inkl. moms):</strong> tilslutningsafgiften er 22.500 kr. for et fritliggende parcelhus, 15.000 kr. for kæde- og rækkehuse og 11.250 kr. pr. bolig i etageboliger. Dertil kommer stikledning med et grundbeløb på 3.125 kr. og 1.062,50 kr. pr. kanalmeter samt en måler til 3.750 kr.", ["lys_pris"]),
+    ("<strong>Varmen bag:</strong> Lystrup Fjernvarme blev i 1984 tilsluttet det overordnede ledningsnet fra Studstrupværket. Fjernvarmedeklarationen for 2025 angiver 38 % træpiller, 24 % affald og biogas, 21 % halm, 10 % el, 4 % andet (brændselsfrit), 2 % træflis og 1 % olie og vurderer CO2-udledningen som grøn, dvs. mindre end fra en luft til vand-varmepumpe.", ["lys_hist", "lys_dek"]),
+    ("<strong>Planlægning:</strong> Aarhus Kommunes Energiplan 2026-2046 beskriver, hvor og hvordan fjernvarmen skal udbygges i kommunen. Kommunen skriver, at du i dag frit kan vælge andre opvarmningsformer end fjernvarme.", ["lys_ep", "lys_fv"]),
+  ],
+  "local_take": "Første række i tabellen er Lystrup Fjernvarme, som forsyner Lystrup. De andre rækker er naboværker i Aarhus Kommune til sammenligning. Lystrup ligger 2.522 kr. over Kredsløb for et standardhus, men har stadig fjernvarme i langt de fleste huse i kommunen, og værkets deklaration vurderer CO2-udledningen som lavere end fra en luft til vand-varmepumpe. En varmepumpe er derfor mest relevant, hvis dit hus ikke har fjernvarmestik. Tallene for opvarmning er kommunetal for Aarhus Kommune.",
+  "contact": ("Lystrup Fjernvarme A.m.b.A.", "86 22 16 99 · lystrupfjernvarme.dk", "lys_kont"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Lystrup Fjernvarme?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 18.751 kr. om året inkl. moms og 825 kr. pr. MWh. Prisbladet pr. 1. januar 2026 har samme varmepris, 825 kr. pr. MWh inkl. moms, plus 1.218,75 kr. i abonnement og 20 kr. pr. m² i effektbidrag.", ["ft_aug26", "lys_pris"]),
+    ("Hvad koster det at blive tilsluttet Lystrup Fjernvarme?", "Tilslutningsafgiften er 22.500 kr. inkl. moms for et fritliggende parcelhus og 15.000 kr. for et kæde- eller rækkehus. Stikledningen koster 3.125 kr. i grundbeløb plus 1.062,50 kr. pr. kanalmeter, målt fra skel til indføringen i huset.", ["lys_pris"]),
+    ("Hvor kommer varmen i Lystrup fra?", "Lystrup Fjernvarme har siden 1984 købt varme fra det overordnede ledningsnet fra Studstrupværket. Deklarationen for 2025 fordeler brændslerne på 38 % træpiller, 24 % affald og biogas, 21 % halm, 10 % el og mindre andele andet, træflis og olie.", ["lys_hist", "lys_dek"]),
+  ],
+}

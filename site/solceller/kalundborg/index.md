@@ -8,7 +8,7 @@ Solceller i Kalundborg: PVGIS beregner en af de højeste solcelleproduktioner af
 
 ## Blandt de solrigeste byer på sitet: produktion i Kalundborg
 
-PVGIS beregner ca. **1.085 kWh pr. kWp om året** for et sydvendt tag med 35° hældning i Kalundborg – den tredjehøjeste af de syvogfirs byer på dette site. Et 6 kWp-anlæg giver ca. 6.510 kWh om året, og ved den bedste hældning på 42° ca. 6.552 kWh. Maj giver ca. 894 kWh og juni ca. 888 kWh, december kun ca. 114 kWh. (Kilde: [PVGIS 5.3-beregning for Kalundborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6795&lon=11.0886&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Kalundborg (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6795&lon=11.0886&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Kalundborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6795&lon=11.0886&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
+PVGIS beregner ca. **1.085 kWh pr. kWp om året** for et sydvendt tag med 35° hældning i Kalundborg – den tredjehøjeste af de niogfirs byer på dette site. Et 6 kWp-anlæg giver ca. 6.510 kWh om året, og ved den bedste hældning på 42° ca. 6.552 kWh. Maj giver ca. 894 kWh og juni ca. 888 kWh, december kun ca. 114 kWh. (Kilde: [PVGIS 5.3-beregning for Kalundborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6795&lon=11.0886&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json); [PVGIS 5.3-beregning for Kalundborg (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6795&lon=11.0886&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json); [PVGIS 5.3-beregning for Kalundborg (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.6795&lon=11.0886&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|
@@ -36,7 +36,7 @@ Et 6 kWp-anlæg koster typisk ca. 90.000-95.000 kr. inkl. montering. (Kilde: [En
 
 ## Mange fibercement-tage i Kalundborg
 
-45 % af parcel- og rækkehusene i Kalundborg Kommune har tag af **fibercement** – den sjettehøjeste andel af de syvogfirs byer og mod 33 % på landsplan. 26 % har **tegl** og 16 % **cementsten**. Bølgeplader fra før 1984 kan indeholde asbest, så få tagets tilstand vurderet, før der monteres solceller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+45 % af parcel- og rækkehusene i Kalundborg Kommune har tag af **fibercement** – den sjettehøjeste andel af de niogfirs byer og mod 33 % på landsplan. 26 % har **tegl** og 16 % **cementsten**. Bølgeplader fra før 1984 kan indeholde asbest, så få tagets tilstand vurderet, før der monteres solceller. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Kalundborg Kommune | Hele landet |
 |---|---|---|

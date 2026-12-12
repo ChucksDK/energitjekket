@@ -8,7 +8,7 @@ I Sønderborg Kommune har tre ud af fem huse fjernvarme, og Sønderborg Varme ud
 
 ## Hvor mange huse har fjernvarme i Sønderborg Kommune?
 
-59,7 % af de beboede parcel- og rækkehuse i Sønderborg Kommune har fjernvarme, den tredivtehøjeste andel af de syvogfirs byer på dette site, mod 54,5 % i hele landet. 6.579 huse har gas, olie eller elvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
+59,7 % af de beboede parcel- og rækkehuse i Sønderborg Kommune har fjernvarme, den enogtredivtehøjeste andel af de niogfirs byer på dette site, mod 54,5 % i hele landet. 6.579 huse har gas, olie eller elvarme. (Kilde: [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102))
 
 ## Status for fjernvarmen i Sønderborg
 

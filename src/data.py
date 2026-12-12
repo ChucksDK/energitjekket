@@ -3475,3 +3475,81 @@ CONTACTS["dragoer"] = {
   "sol": [("Dragør Kommune, Plan og Byg", "32 89 03 20", "dra_byg")],
   "vp": [("Dragør Kommune, Center for Plan, Teknik og Erhverv", "32 89 01 00", "dra_fv")],
 }
+
+# ---------- daglig by-rutine 12. dec. 2026: Jyllinge (Roskilde Kommune, kommunekode 265 delt med Roskilde, vp_page True) og Lystrup (Aarhus Kommune, kommunekode 751 delt med Aarhus, vp_page False) ----------
+S.update({
+ "jyl_byg": ("Roskilde Kommune: Jeg vil bygge nyt hus eller bygge til mit hus, afsnit om solceller/solfangere (læst 12/12 2026)", "https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/byggeri/byg-og-miljo-jeg-vil-bygge-nyt-hus-eller-bygge-til-mit-hus/"),
+ "jyl_geb": ("Roskilde Kommune: Gebyr for byggesagsbehandling (opdateret 7/5 2026, læst 12/12 2026)", "https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/byggeri/gebyr-for-byggesagsbehandling/"),
+ "jyl_varme": ("Roskilde Kommune: Varmeforsyning (opdateret 7/12 2026, læst 12/12 2026)", "https://www.roskilde.dk/da-dk/service-og-selvbetjening/borger/bolig-og-byggeri/energi-og-miljo/varmeforsyning/"),
+ "jyl_afg": ("Roskilde Kommune 5/8 2026: Konstaterende afgørelse om bortfald af projektgodkendelse for fjernvarmeforsyning af Jyllinge (PDF, læst 12/12 2026)", "https://www.roskilde.dk/media/sdokjnhm/afgorelse-om-bortfald-af-projektgodkendelse-for-fjernvarmeforsyning-jyllinge.pdf"),
+ "lys_sol": ("Aarhus Kommune: Skal du have solceller? (Grunde med énfamiliehus, rækkehuse mv.) (læst 12/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv"),
+ "lys_geb": ("Aarhus Kommune: Skal du betale byggesagsgebyr? (opdateret 20/4 2026, læst 12/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/gebyr/"),
+ "lys_fv": ("Aarhus Kommune: Fjernvarme (opdateret 4/6 2026, læst 12/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/for-grundejere/fjernvarme"),
+ "lys_ep": ("Aarhus Kommune: Energiplan – Fremtidens Fjernvarme, Energiplan 2026-2046 (opdateret 21/10 2026, læst 12/12 2026)", "https://aarhus.dk/demokrati/politikker-og-planer/klima-energi-og-forsyning/energiplan-fremtidens-fjernvarme"),
+ "lys_pris": ("Lystrup Fjernvarme: Prisblad pr. 1. januar 2026 (PDF, læst 12/12 2026)", "https://lystrupfjernvarme.dk/p/Lystrup%20Fjernvarme/Priser/Prisblad-For-Lystrup-Pr.-1.-januar-2026.pdf"),
+ "lys_dek": ("Lystrup Fjernvarme: Fjernvarmedeklaration 2025 (PDF, læst 12/12 2026)", "https://lystrupfjernvarme.dk/profil/fjernvarmedeklaration-miljoedeklaration"),
+ "lys_hist": ("Lystrup Fjernvarme: Historie (læst 12/12 2026)", "https://www.lystrupfjernvarme.dk/profil/om-os/historie/"),
+ "lys_kont": ("Lystrup Fjernvarme: kontakt (læst 12/12 2026)", "https://lystrupfjernvarme.dk/"),
+})
+CITIES["jyllinge"] = {
+  "name": "Jyllinge", "kommune": "Roskilde Kommune", "updated": ("12. december 2026", "2026-12-12"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Roskilde",
+  "reg_title": "Solceller Jyllinge: regler og byggetilladelse | Energitjekket",  # unik titel: Jyllinge deler kommune med Roskilde
+  "sol_intro": "Solceller i Jyllinge: Roskilde Kommune skriver, at solceller på det eksisterende tag på et enfamiliehus som udgangspunkt ikke kræver tilladelse efter byggeloven, men lokalplan, deklarationer og bevaring kan ændre billedet. Jyllinge deler kommune med Roskilde, så bolig- og tagtallene på siden er kommunetal. Her er reglerne, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Udgangspunktet:</strong> kommunen skriver, at solceller eller solfangere på dit enfamiliehus som udgangspunkt ikke kræver tilladelse efter byggeloven, hvis de sættes op på det eksisterende bygningstag og ikke strider mod bygningsreglementets regler om højde og afstand.", ["jyl_byg"]),
+    ("<strong>Lokale forhold:</strong> før du sætter anlægget op, beder kommunen dig gennemgå lokalplaner, tinglyste deklarationer, regler om fredning eller bevaring og regler om naturbeskyttelse. Et anlæg på en erhvervsbygning kræver altid byggetilladelse.", ["jyl_byg"]),
+    ("<strong>Gebyr:</strong> for sager modtaget efter 1. januar 2026 er gebyret for byggesagsbehandling af fritliggende enfamiliehuse og dobbelthuse fastsat til 1.233 kr. Det gælder bl.a. byggetilladelser og dispensationer i sager, der ikke kræver tilladelse.", ["jyl_geb"]),
+    ("<strong>Kommunetal:</strong> Danmarks Statistik opgør boliger og tage for hele Roskilde Kommune. Tallene om parcel- og rækkehuse og tagmaterialer på denne side gælder derfor kommunen og ikke Jyllinge alene, mens indbyggertallet og solindstrålingen er for Jyllinge.", ["dst_bol101", "dst_bygb50", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge tilladelse til solceller på mit tag i Jyllinge?", "Som udgangspunkt ikke, hvis panelerne sidder på det eksisterende tag på et enfamiliehus og overholder bygningsreglementets højde- og afstandsregler. Kommunen beder dig dog først tjekke lokalplan, tinglyste deklarationer, fredning eller bevaring og naturbeskyttelse, som kan kræve tilladelse eller dispensation.", ["jyl_byg"]),
+    ("Hvem kontakter jeg om solceller i Jyllinge?", "Roskilde Kommunes Byggesag på Rådhusbuen 1 i Roskilde, telefon 46 31 30 00 eller byggesag@roskilde.dk på hverdage kl. 9-14. Du kan også booke en forhåndsdialog med Byggesag.", ["jyl_byg"]),
+  ],
+  "vp_intro": "Varmepumpe i Jyllinge: Roskilde Kommune traf 5. august 2026 afgørelse om, at godkendelsen af fjernvarmeprojektet for Jyllinge er bortfaldet, og området er igen udlagt til naturgas. I hele Roskilde Kommune fyrer 28 % af parcel- og rækkehusene med naturgas, og 16 % har varmepumpe. Her er status og reglerne.",
+  "vp_facts": [
+    ("<strong>Fjernvarmeprojektet er bortfaldet:</strong> kommunen konstaterede 5. august 2026, at projektgodkendelsen fra 8. november 2023 for fjernvarmeforsyning af Jyllinge er bortfaldet, fordi den forudsatte tilslutning på 70 % af kunderne ikke kunne opnås. Områdets varmeforsyningsstatus falder tilbage til den, der gjaldt før, dvs. naturgas.", ["jyl_afg"]),
+    ("<strong>Varmepumpen er det oplagte valg:</strong> kommunen skriver, at boligejere i områder uden fjernvarme selv skal vælge en individuel varmeløsning, fx varmepumpe eller jordvarme, at varmepumpe for de fleste vil være den oplagte løsning, og at gas og olie udfases.", ["jyl_varme"]),
+    ("<strong>Tilskud:</strong> kommunen skriver, at borgere i de berørte områder kan søge tilskud til varmepumpe gennem Varmepumpepuljen, hvis de i øvrigt opfylder betingelserne. Puljen for 2026 er lukket og forlænges i 2027.", ["jyl_varme", "se_vpp_luk", "kefm_vpp27"]),
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 44 % af de beboede parcel- og rækkehuse i Roskilde Kommune fjernvarme, 28 % naturgas og 16 % varmepumpe, mens 7 % har elvarme. Tallene gælder hele kommunen, også Roskilde by, og ikke Jyllinge alene.", ["dst_bol102"]),
+  ],
+  "vp_faq": [
+    ("Kommer der fjernvarme til Jyllinge?", "Ikke efter de nuværende planer. Roskilde Kommune har truffet endelig afgørelse om, at projektgodkendelsen for fjernvarmeforsyning i Jyllinge er bortfaldet, fordi der ikke kunne opnås tilstrækkelig tilslutning, og området er ikke længere udlagt til planlagt fjernvarme.", ["jyl_varme", "jyl_afg"]),
+    ("Kan jeg få tilskud til en varmepumpe i Jyllinge?", "Kommunen skriver, at borgere i de aflyste fjernvarmeområder, herunder Jyllinge, kan søge om tilskud til varmepumpe gennem Varmepumpepuljen, hvis de i øvrigt opfylder puljens betingelser. Varmepumpepuljen 2026 er lukket og forlænges i 2027.", ["jyl_varme", "se_vpp_luk", "kefm_vpp27"]),
+  ],
+}
+CONTACTS["jyllinge"] = {
+  "sol": [("Roskilde Kommune, Byggesag", "46 31 30 00 · byggesag@roskilde.dk", "jyl_byg")],
+  "vp": [("Roskilde Kommune, Klima- og Energiteamet", "46 31 30 00 · klima@roskilde.dk", "jyl_varme")],
+}
+CITIES["lystrup"] = {
+  "name": "Lystrup", "kommune": "Aarhus Kommune", "updated": ("12. december 2026", "2026-12-12"),
+  "vp_page": False, "price_area": "DK1", "cross_name": "Aarhus",
+  "reg_title": "Solceller Lystrup: regler og byggetilladelse | Energitjekket",  # unik titel: Lystrup deler kommune med Aarhus
+  "sol_intro": "Solceller i Lystrup: Aarhus Kommune har konkrete grænser for parcel- og rækkehuse, fx 2,5 meter til skel og 1 meter over flade tage, og lykkes dit anlæg ikke uden sag, koster byggesagen 1.065 kr. i timen i 2026. Lystrup deler kommune med Aarhus, så bolig- og tagtallene på siden er kommunetal. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Afstand til skel:</strong> kommunen skriver, at solcelleanlæg ikke må sidde på bygninger tættere end 2,5 meter på skel (5 meter i sommerhusområder ved nabo- og stiskel). Vil du tættere på, skal du søge byggetilladelse.", ["lys_sol"]),
+    ("<strong>Flade tage og terræn:</strong> et anlæg på et fladt tag, der er højere end 1 meter over tagfladen, kræver byggetilladelse. Solceller på terræn kræver som udgangspunkt byggetilladelse, men ikke i byzone og sommerhuszone, hvis de er højst 1,8 meter høje.", ["lys_sol"]),
+    ("<strong>Lokalplan og bevaring:</strong> står der i lokalplanen, at solenergianlæg skal indgå i tagfladen, må panelerne på eksisterende huse sidde parallelt med taget og højst 15 cm over det. Er huset optaget i kommuneplanen med bevaringsværdi 1-4, kan du ikke forvente tilladelse.", ["lys_sol"]),
+    ("<strong>Gebyr og BBR:</strong> søger du om solceller på et eksisterende hus eller på terræn, opkræver kommunen et selvstændigt gebyr, og byggesager afregnes efter tidsforbrug til 1.065 kr. i timen pr. 1. januar 2026. Anlægget skal altid anmeldes til BBR med areal og samlet effekt i kW.", ["lys_sol", "lys_geb"]),
+  ],
+  "sol_faq": [
+    ("Kræver solceller på mit hus i Lystrup byggetilladelse?", "Ikke nødvendigvis. Aarhus Kommune kræver byggetilladelse, hvis bygningen står tættere end 2,5 meter på skel, eller hvis anlægget på et fladt tag er højere end 1 meter over tagfladen. Lokalplan, servitutter og bevaringsværdi kan også kræve tilladelse.", ["lys_sol"]),
+    ("Hvem kontakter jeg om solceller i Lystrup?", "Aarhus Kommune, Teknik og Miljø, Byggeri, Karen Blixens Boulevard 7 i Brabrand, telefon 89 40 22 13 på hverdage kl. 9.30-11.30 eller byggesag@mtm.aarhus.dk.", ["lys_sol"]),
+  ],
+  "vp_intro": "Varmepumpe i Lystrup: Lystrup har haft fjernvarme siden 1960'erne og blev i 1984 tilsluttet ledningsnettet fra Studstrupværket, og i hele Aarhus Kommune har 93 % af de beboede parcel- og rækkehuse fjernvarme. Tallene er kommunetal for Aarhus Kommune og ikke for Lystrup alene. Her er priserne, varmekilderne og regnestykket for de få uden fjernvarme.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 65.868 af de 70.889 beboede parcel- og rækkehuse i Aarhus Kommune fjernvarme (93 %), mens 2.598 har varmepumpe og 1.036 oliefyr. Kun 1 hus er registreret med naturgas. Danmarks Statistik opgør ikke Lystrup for sig.", ["dst_bol102"]),
+    ("<strong>Lystrup Fjernvarme:</strong> andelsselskabet blev stiftet 22. november 1961 og blev i 1984 tilsluttet det overordnede ledningsnet fra Studstrupværket. Fjernvarmedeklarationen for 2025 opgør varmen via Varmeplan Aarhus med 38 % træpiller, 24 % affald og biogas, 21 % halm, 10 % el, 4 % andet, 2 % træflis og 1 % olie.", ["lys_hist", "lys_dek"]),
+    ("<strong>Pris 2026:</strong> Lystrup Fjernvarmes prisblad pr. 1. januar 2026 har en varmepris på 825 kr. pr. MWh inkl. moms, et abonnementsbidrag på 1.218,75 kr. om året og et effektbidrag på 20 kr. pr. m² boligareal. Tilslutning af et fritliggende parcelhus koster 22.500 kr. inkl. moms.", ["lys_pris"]),
+    ("<strong>Frit valg:</strong> Aarhus Kommune skriver, at det tidligere var lovpligtigt at være tilsluttet fjernvarmen, når der var udlagt fjernvarme i boligområdet, men at du i dag frit kan vælge andre opvarmningsformer.", ["lys_fv"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg skifte fjernvarmen ud med en varmepumpe i Lystrup?", "Aarhus Kommune skriver, at du i dag frit kan vælge andre opvarmningsformer. Med 93 % af parcel- og rækkehusene i Aarhus Kommune på fjernvarme er varmepumpen dog mest relevant for huse uden fjernvarmestik. Spørg Lystrup Fjernvarme om vilkårene for udmeldelse.", ["lys_fv", "dst_bol102"]),
+    ("Hvem leverer fjernvarme i Lystrup?", "Lystrup Fjernvarme A.m.b.A. på Hovmarken 2 i 8520 Lystrup, telefon 86 22 16 99 eller lystrup@lystrupfjernvarme.dk på hverdage kl. 9-12. Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Lystrup Fjernvarme til 18.751 kr. om året inkl. moms.", ["lys_kont", "ft_aug26"]),
+  ],
+}
+CONTACTS["lystrup"] = {
+  "sol": [("Aarhus Kommune, Teknik og Miljø, Byggeri", "89 40 22 13 · byggesag@mtm.aarhus.dk", "lys_sol")],
+  "vp": [("Lystrup Fjernvarme A.m.b.A.", "86 22 16 99 · lystrupfjernvarme.dk", "lys_kont")],
+}
