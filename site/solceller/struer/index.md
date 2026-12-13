@@ -52,6 +52,8 @@ Struer har 9.840 indbyggere ifølge Danmarks Statistik og er den største by i S
 
 **Største byer i Struer Kommune** (indbyggere 1. januar 2026): Struer 9.840, Bremdal 1.629, Hjerm 1.107, Hvidbjerg 1.067, Humlum 785, Linde 368, Asp 337, Resenstad 274. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 
+Bor du i en ejer- eller andelsboligforening i Struer, og skal solceller på foreningens tag? Se også [ejendomsadministration i Struer](https://administratortjekket.dk/ejendomsadministration/struer/) på Administratortjekket.
+
 ## Det skal du vide om solceller i Struer
 
 - **Uden byggetilladelse:** ejer du et énfamiliehus, rækkehus, sommerhus og lignende, må du ifølge kommunen sætte solfangere eller solceller op uden at søge byggetilladelse, når de monteres, så de følger taghældningen. Solceller betragtes som et teknisk anlæg oven på tagmaterialet. (Kilde: [Struer Kommune: Solceller på taget (læst 13/12 2026)](https://www.struer.dk/borger/miljoe-natur-og-klima/energi-varme-og-klima/solcelleanlaeg/solceller-paa-taget))
