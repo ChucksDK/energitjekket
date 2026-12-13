@@ -1,28 +1,29 @@
-Sider: 376 | interne links tjekket: 360398 (556 unikke URL) | brudte: 0
-JSON-LD blokke OK: 376 | fejl: 0 []
-Schema-typer: {'Organization': 376, 'WebPage': 374, 'WebSite': 376, 'BreadcrumbList': 375, 'Dataset': 1, 'FAQPage': 370, 'WebApplication': 1, 'CollectionPage': 2, 'ItemList': 2, 'Service': 351}
-Eksterne kildelinks (unikke): 1029
+Sider: 384 | interne links tjekket: 375754 (568 unikke URL) | brudte: 0
+JSON-LD blokke OK: 384 | fejl: 0 []
+Schema-typer: {'Organization': 384, 'WebPage': 382, 'WebSite': 384, 'BreadcrumbList': 383, 'WebApplication': 1, 'CollectionPage': 2, 'FAQPage': 378, 'ItemList': 2, 'Service': 359, 'Dataset': 1}
+Eksterne kildelinks (unikke): 1058
 On-page issues: [('/404.html', 'description 18 tegn'), ('/tak/', 'description 32 tegn')]
-Interlink-krav opfyldt (173 bysider, 178 lokale undersider, 16 guides, 2 hubs)
+Interlink-krav opfyldt (177 bysider, 182 lokale undersider, 16 guides, 2 hubs)
 og:image+twitter+dato på alle sider: ja | billedstørrelser: {(1200, 630)} | byer uden diagrammer: ingen
-Sider uden indgående links: ingen | min. indgående for undersider: 375
-Sitemap: 374 URL | mangler: ingen
+Sider uden indgående links: ingen | min. indgående for undersider: 383
+Sitemap: 382 URL | mangler: ingen
 Lighed, GAMMEL metode (hele siden minus header/footer/form/links)
   Bysider solceller: lighed gns 43%, maks 59% | ord 1160-1556
-  Undersider regler-og-byggetilladelse: lighed gns 31%, maks 55% | ord 438-994
+  Undersider regler-og-byggetilladelse: lighed gns 30%, maks 55% | ord 438-994
   Bysider varmepumpe: lighed gns 41%, maks 58% | ord 1021-1699
   Undersider fjernvarme-eller-varmepumpe: lighed gns 33%, maks 50% | ord 709-2074
   Guides (4 nationale): lighed gns 18%, maks 26% | ord 677-1139
   Alle guides og tilbudssider (16): lighed gns 17%, maks 48% | ord 655-1445
   Byside vs egen underside: gns 23%, maks 40%
-  Nye sider (jyllinge, lystrup) mod de eksisterende sider af samme type:
-    /solceller/jyllinge/: gns 39%, maks 51% (/solceller/solroed-strand/) | 1543 ord
-    /solceller/lystrup/: gns 41%, maks 49% (/solceller/frederiksvaerk/) | 1528 ord
-    /solceller/jyllinge/regler-og-byggetilladelse/: gns 28%, maks 38% (/solceller/roskilde/regler-og-byggetilladelse/) | 715 ord
-    /solceller/lystrup/regler-og-byggetilladelse/: gns 26%, maks 37% (/solceller/aarhus/regler-og-byggetilladelse/) | 829 ord
-    /varmepumpe/jyllinge/: gns 39%, maks 51% (/varmepumpe/dragoer/) | 1380 ord
-    /varmepumpe/jyllinge/fjernvarme-eller-varmepumpe/: gns 30%, maks 47% (/varmepumpe/dragoer/fjernvarme-eller-varmepumpe/) | 1129 ord
-    /varmepumpe/lystrup/fjernvarme-eller-varmepumpe/: gns 22%, maks 36% (/varmepumpe/aarhus/fjernvarme-eller-varmepumpe/) | 2074 ord
+  Nye sider (struer, stoevring) mod de eksisterende sider af samme type:
+    /solceller/struer/: gns 43%, maks 50% (/solceller/vejen/) | 1449 ord
+    /solceller/stoevring/: gns 40%, maks 48% (/solceller/jyllinge/) | 1462 ord
+    /solceller/struer/regler-og-byggetilladelse/: gns 29%, maks 35% (/solceller/stenloese/regler-og-byggetilladelse/) | 707 ord
+    /solceller/stoevring/regler-og-byggetilladelse/: gns 28%, maks 35% (/solceller/fredericia/regler-og-byggetilladelse/) | 669 ord
+    /varmepumpe/struer/: gns 40%, maks 50% (/varmepumpe/nyborg/) | 1297 ord
+    /varmepumpe/stoevring/: gns 41%, maks 48% (/varmepumpe/noerresundby/) | 1285 ord
+    /varmepumpe/struer/fjernvarme-eller-varmepumpe/: gns 32%, maks 42% (/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/) | 1057 ord
+    /varmepumpe/stoevring/fjernvarme-eller-varmepumpe/: gns 32%, maks 41% (/varmepumpe/odder/fjernvarme-eller-varmepumpe/) | 1108 ord
 Lighed, NY metode (kun hovedindhold; uden nav, TOC, side-CTA, trust-linje, hero-knapper, formular, linkblok, CTA-boks, footer)
   Bysider solceller: lighed gns 29%, maks 50% | ord 861-1256
   Undersider regler-og-byggetilladelse: lighed gns 22%, maks 48% | ord 362-918
@@ -31,14 +32,15 @@ Lighed, NY metode (kun hovedindhold; uden nav, TOC, side-CTA, trust-linje, hero-
   Guides (4 nationale): lighed gns 12%, maks 18% | ord 599-1054
   Alle guides og tilbudssider (16): lighed gns 12%, maks 45% | ord 599-1357
   Byside vs egen underside: gns 11%, maks 32%
-  Nye sider (jyllinge, lystrup) mod de eksisterende sider af samme type:
-    /solceller/jyllinge/: gns 25%, maks 39% (/solceller/solroed-strand/) | 1243 ord
-    /solceller/lystrup/: gns 27%, maks 39% (/solceller/frederiksvaerk/) | 1229 ord
-    /solceller/jyllinge/regler-og-byggetilladelse/: gns 20%, maks 32% (/solceller/roskilde/regler-og-byggetilladelse/) | 639 ord
-    /solceller/lystrup/regler-og-byggetilladelse/: gns 19%, maks 32% (/solceller/aarhus/regler-og-byggetilladelse/) | 753 ord
-    /varmepumpe/jyllinge/: gns 24%, maks 38% (/varmepumpe/dragoer/) | 1054 ord
-    /varmepumpe/jyllinge/fjernvarme-eller-varmepumpe/: gns 22%, maks 40% (/varmepumpe/dragoer/fjernvarme-eller-varmepumpe/) | 966 ord
-    /varmepumpe/lystrup/fjernvarme-eller-varmepumpe/: gns 16%, maks 29% (/varmepumpe/broenderslev/fjernvarme-eller-varmepumpe/) | 1761 ord
+  Nye sider (struer, stoevring) mod de eksisterende sider af samme type:
+    /solceller/struer/: gns 29%, maks 39% (/solceller/frederiksvaerk/) | 1150 ord
+    /solceller/stoevring/: gns 25%, maks 37% (/solceller/jyllinge/) | 1163 ord
+    /solceller/struer/regler-og-byggetilladelse/: gns 21%, maks 26% (/solceller/stenloese/regler-og-byggetilladelse/) | 630 ord
+    /solceller/stoevring/regler-og-byggetilladelse/: gns 19%, maks 27% (/solceller/fredericia/regler-og-byggetilladelse/) | 592 ord
+    /varmepumpe/struer/: gns 25%, maks 36% (/varmepumpe/nyborg/) | 987 ord
+    /varmepumpe/stoevring/: gns 26%, maks 36% (/varmepumpe/herlev/) | 966 ord
+    /varmepumpe/struer/fjernvarme-eller-varmepumpe/: gns 23%, maks 35% (/varmepumpe/grenaa/fjernvarme-eller-varmepumpe/) | 909 ord
+    /varmepumpe/stoevring/fjernvarme-eller-varmepumpe/: gns 24%, maks 34% (/varmepumpe/odder/fjernvarme-eller-varmepumpe/) | 951 ord
 Elpris: side, links og bokse på alle bysider: ok
 Google-verifikationsfil: OK
 GATE: OK
