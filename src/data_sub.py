@@ -4532,3 +4532,106 @@ FV_PAGE["lystrup"] = {
     ("Hvor kommer varmen i Lystrup fra?", "Lystrup Fjernvarme har siden 1984 købt varme fra det overordnede ledningsnet fra Studstrupværket. Deklarationen for 2025 fordeler brændslerne på 38 % træpiller, 24 % affald og biogas, 21 % halm, 10 % el og mindre andele andet, træflis og olie.", ["lys_hist", "lys_dek"]),
   ],
 }
+
+# ---------- 13. dec. 2026: Struer og Støvring ----------
+# Forsyningstilsynets CSV (pr. 31. aug. 2026, hentet 13/12 2026): Struer Energi Fjernvarme (7600) forsyner Struer; Søndbjerg Fjernvarme ligger også i Struer Kommune (Thyholm). Hvidbjerg Fjernvarme har ingen pris i statistikken.
+# Støvring Kraftvarmeværk (9530) forsyner Støvring; Øster Hornum Varmeværk (9530), Skørping Varmeværk og Terndrup Fjernvarme er andre værker i Rebild Kommune.
+FV_PRICES["struer"] = [("Struer Energi Fjernvarme (aug. 2026)", "7600", "15.787", "725"),
+                       ("Søndbjerg Fjernvarme (aug. 2026, Thyholm)", "7790", "23.156", "812")]
+FV_PRICES["stoevring"] = [("Støvring Kraftvarmeværk (aug. 2026)", "9530", "13.253", "468"),
+                          ("Skørping Varmeværk (aug. 2026)", "9520", "18.275", "750"),
+                          ("Terndrup Fjernvarme (aug. 2026)", "9575", "18.401", "710"),
+                          ("Øster Hornum Varmeværk (aug. 2026)", "9530", "19.118", "562")]
+SOL_REG["struer"] = {
+  "kw": "solceller struer / byggetilladelse solceller struer / solceller struer kommune regler",
+  "evidence": "Struer Kommunes vejledning om solceller på taget, kommunens side om byggetilladelse og kommunens side om dispensation fra lokalplan (tjekket 13/12 2026).",
+  "intro": "I Struer Kommune må du som ejer af et enfamiliehus eller rækkehus sætte solceller på taget uden byggetilladelse, når de følger taghældningen. Men byggeretten, lokalplaner og deklarationer kan stille krav. Her er kommunens regler, og hvem du spørger.",
+  "sections": [
+    ("Taget på dit hus", [
+      ("ul", [
+        ("<strong>Skrå tage:</strong> ejer du et énfamiliehus, rækkehus, sommerhus og lignende, må du sætte solfangere eller solceller op uden at søge byggetilladelse, når de monteres på taget, så de følger taghældningen.", ["str_sol"]),
+        ("<strong>Flade tage:</strong> solceller placeret på stativ på flade tage må monteres uden byggetilladelse, hvis højden på anlægget ikke overstiger 1,5 meter.", ["str_sol"]),
+        ("<strong>Teknisk anlæg:</strong> kommunen betragter ikke solceller som et tagmateriale, men som et teknisk anlæg, der monteres oven på tagmaterialet. Kommunen beder dig tage hensyn til naboer og have respekt for husets arkitektur og landskabet.", ["str_sol"]),
+      ]),
+    ]),
+    ("Byggeretten sætter grænsen", [
+      ("p", "Solfangere og solcelleanlæg må ikke overskride byggeretten, fx det skrå højdegrænseplan, placering mindst 2,5 meter fra skel og den maksimale bygningshøjde. Kan du ikke overholde byggeretten, kræver anlægget en byggetilladelse. Det gælder også, selv om anlægget ellers ville være uden for kravet om tilladelse.", ["str_sol", "str_byg"]),
+    ]),
+    ("Lokalplan, deklaration og bevaring", [
+      ("p", "Ligger huset i byen eller i et sommerhusområde, skal du være opmærksom på, om du er omfattet af en lokalplan med regler om solfangere eller solcelleanlæg. En lokalplan eller deklaration kan have regler, der tilsidesætter de generelle regler, og der kan være fastsat regler om maksimal bygningshøjde. Der kan også gælde særlige regler for ejendomme omfattet af naturbeskyttelsesloven og for fredede og bevaringsværdige bygninger. Strider projektet mod lokalplanen, skal du søge dispensation, og du må ikke gå i gang, før den er givet.", ["str_sol", "str_disp"]),
+    ]),
+    ("BBR og ansøgning", [
+      ("p", "Kommunen skriver, at du skal registrere dit byggeri i BBR, selv om det ikke kræver tilladelse, og at du sender tegning og beskrivelse til BBR på mail. Ansøgninger om byggeri sendes via Byg og Miljø. Er du i tvivl om dit anlæg, skriver kommunen: Er du i tvivl, så spørg os.", ["str_byg", "str_disp", "str_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvor højt må solceller på et fladt tag være i Struer uden byggetilladelse?", "Højst 1,5 meter. Struer Kommune skriver, at solfangere og solceller på stativ på flade tage må monteres uden byggetilladelse, hvis anlægget ikke er højere end 1,5 meter, og byggeretten er overholdt.", ["str_sol"]),
+    ("Kan en lokalplan i Struer kræve noget særligt af solceller?", "Ja. Kommunen skriver, at en lokalplan eller deklaration kan have regler om solfangere og solcelleanlæg, som tilsidesætter de generelle regler. Strider projektet mod lokalplanen, skal du søge om dispensation.", ["str_sol", "str_disp"]),
+    ("Hvem behandler byggesager i Struer?", "Struer Kommunes Byggekontor, telefon 96 84 84 48 eller byggesag@struer.dk. Planafdelingen kan kontaktes på 96 84 84 07 eller pm@struer.dk.", ["str_byg", "str_sol"]),
+  ],
+}
+FV_PAGE["struer"] = {
+  "kw": "fjernvarme struer pris / struer energi fjernvarme pris / varmepumpe struer",
+  "evidence": "Struer Kommunes side om varmeplan og Varmeplan 2024 (PDF), Struer Energi Fjernvarmes tarifblad 2026 og fjernvarmedeklaration 2025 samt Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 13/12 2026).",
+  "intro": "Struer har fjernvarme fra Struer Energi, som også forsyner Hjerm, Bremdal, Vejrum og Humlum. I Struer Kommune har 69 % af de beboede parcel- og rækkehuse fjernvarme. Her er priserne, hvad varmen laves af, og hvad kommunen anbefaler, hvis du ikke kan få fjernvarme.",
+  "status": [
+    ("<strong>Forsyningsområde:</strong> Struer Energi oplyser, at selskabet leverer fjernvarme til Struer by, Hjerm, Bremdal, Vejrum og Humlum, og at fjernvarme i dag er langt den mest udbredte opvarmning i området.", ["str_fv"]),
+    ("<strong>Varmeplan 2024:</strong> planen blev godkendt 18. juni 2024. Den fastholder Asp som potentielt fjernvarmeområde og udlægger havneområdet i Struer som potentielt fjernvarmeområde, mens størstedelen af kommunens areal er udlagt til individuel forsyning med fx varmepumpe eller jordvarme.", ["str_vp", "str_vp24"]),
+    ("<strong>Nye leverancer:</strong> Struer Kommune godkendte i november 2026 et projekt om varmeleverance fra Ausumgaard Biogen A/S til Struer Energi Fjernvarme, og Struer Energi har planlagt en ny 3 MW varmepumpe på Struergårdvej.", ["str_godk", "str_vp3"]),
+    ("<strong>Uden fjernvarme:</strong> kommunen skriver, at en varmepumpe er en nem, billig og miljøvenlig varmekilde, som er billigere og lettere at installere end jordvarme, hvis du ikke kan få fjernvarme, og at jordvarme kræver et grundareal på mindst 300 m². I landsbyer langt fra fjernvarme kan et fælles jordvarmeanlæg, et termonet, være en mulighed.", ["str_vp"]),
+  ],
+  "local_take": "Første række i tabellen er Struer Energi Fjernvarme, der forsyner Struer. Anden række er Søndbjerg Fjernvarme på Thyholm, som også ligger i Struer Kommune. Hvidbjerg Fjernvarme har ingen pris i Forsyningstilsynets statistik for august 2026. Har du fjernvarme i Struer, er spørgsmålet om varmepumpe mest relevant, hvis du overvejer at skifte, mens huse uden for fjernvarmenettet ifølge kommunen typisk kan bruge en varmepumpe.",
+  "contact": ("Struer Energi Fjernvarme A/S", "96 84 22 30 · kundeservice@struerenergi.dk", "str_dek"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Struer Energi?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 15.787 kr. om året inkl. moms og 725 kr. pr. MWh. Tarifbladet for 2026 har en energipris på 0,725 kr. pr. kWh inkl. moms, et måler- og administrationsbidrag på 975 kr. pr. måler og et abonnementsbidrag på 10,25 kr. pr. m² bolig for standardisoleret byggeri.", ["ft_aug26", "str_pris"]),
+    ("Hvad koster det at blive tilsluttet fjernvarmen i Struer?", "For et enfamiliehus i en udstykning er byggemodningsbidraget 25.000 kr. inkl. moms og stikledningsbidraget 15.000 kr. inkl. moms, som omfatter op til 10 meter stikledning.", ["str_pris"]),
+    ("Hvor kommer fjernvarmen i Struer fra?", "Ifølge fjernvarmedeklarationen for 2025 kom 58,9 % af varmen fra affald, 12,7 % fra træflis, 11,8 % fra naturgas, 7,9 % fra halm, 4,4 % fra elektricitet, 3,7 % fra biogas og 0,6 % fra biobrændsler. Andelen af vedvarende energi var 67 %.", ["str_dek"]),
+  ],
+}
+SOL_REG["stoevring"] = {
+  "kw": "solceller støvring / byggetilladelse solceller støvring / solceller rebild kommune regler",
+  "evidence": "Rebild Kommunes sider om byggesager, byggesagsgebyr og servicemål for byggesager, takstbladet for byggesagsbehandling 2026 og kommunens praksis for landzoneadministration (tjekket 13/12 2026).",
+  "intro": "Støvring ligger i Rebild Kommune, så det er Rebild Kommune, der behandler byggesager her. Kommunen har ikke en særskilt vejledning om solceller på boligtage, men beskriver gebyr, sagsbehandlingstid og regler for landzone. Her er, hvad kommunen oplyser, og hvem du spørger.",
+  "sections": [
+    ("Sådan søger du", [
+      ("p", "I Rebild Kommune skal du bruge selvbetjeningsløsningen Byg og Miljø, når du vil bygge nyt, bygge til, bygge om eller søge om miljøtilladelser. En eventuel ansøgning om landzonetilladelse skal søges via kommunens hjemmeside. Kommunen anbefaler, at du inden byggeriet er opmærksom på lokalplaner, fredninger og tinglysninger, og at du altid sørger for, at de generelle regler i bygningsreglementet er overholdt.", ["stv_byg"]),
+    ]),
+    ("Solceller i landzone", [
+      ("ul", [
+        ("<strong>På taget:</strong> kommunens praksis for landzoneadministration nævner, at opsætning af solenergianlæg, der er nedfældet eller monteret på tag med samme hældning som taget, ikke kræver landzonetilladelse.", ["stv_lz"]),
+        ("<strong>På terræn:</strong> der meddeles normalt landzonetilladelse til mindre solenergianlæg på terræn til privat brug i umiddelbar tilknytning til eksisterende bebyggelse, og anlægget må maksimalt være 25 meter fra eksisterende bygninger.", ["stv_lz"]),
+        ("<strong>Uden tilknytning:</strong> der meddeles normalt ikke landzonetilladelse til solenergianlæg på jorden uden tilknytning til eksisterende bebyggelse eller til anlæg, der strider mod natur-, miljø-, planmæssige, kulturhistoriske og landskabelige hensyn.", ["stv_lz"]),
+      ]),
+    ]),
+    ("Gebyr", [
+      ("p", "Rebild Kommune opkræver et fast timegebyr for alle typer byggesager, dog med undtagelse af klagesager, afviste ansøgninger og forhåndsdialoger, hvor den første time er gratis. Timesatsen er 676 kr. i 2026. Gebyret opkræves som udgangspunkt hos den tinglyste ejer, og der opkræves ikke gebyr for sagsbehandling efter anden lovgivning end byggeloven.", ["stv_geb", "stv_takst"]),
+    ]),
+    ("Sagsbehandlingstid", [
+      ("p", "Kommunens servicemål for fritliggende enfamiliehuse, rækkehuse, dobbelthuse og sommerhuse er 4 uger, regnet fra modtagelse af fyldestgørende materiale. Behandlingstiden forlænges, hvis sagen skal behandles efter anden lovgivning, fx hvis projektet kræver dispensation, naboorientering eller landzonetilladelse.", ["stv_serv", "stv_byg"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster en byggesag i Rebild Kommune i 2026?", "Timesatsen er 676 kr. i 2026. Kommunen opkræver gebyret for alle typer byggesager undtagen bl.a. klagesager og afviste ansøgninger, og den første time i en forhåndsdialog er gratis.", ["stv_geb"]),
+    ("Kræver solceller på taget landzonetilladelse i Rebild Kommune?", "Ikke hvis de er nedfældet eller monteret på taget med samme hældning som taget, ifølge kommunens praksis for landzoneadministration. Solceller på terræn i landzone vurderes efter, om de står i tilknytning til eksisterende bebyggelse.", ["stv_lz"]),
+    ("Hvor lang tid tager en byggesag i Rebild Kommune?", "Servicemålet er 4 uger for fritliggende enfamiliehuse, rækkehuse, dobbelthuse og sommerhuse, regnet fra modtagelse af fyldestgørende materiale. Tiden kan blive længere, hvis sagen kræver dispensation eller landzonetilladelse.", ["stv_serv"]),
+  ],
+}
+FV_PAGE["stoevring"] = {
+  "kw": "fjernvarme støvring pris / støvring kraftvarmeværk pris 2026 / varmepumpe støvring",
+  "evidence": "Støvring Kraftvarmeværks takstblad 2026, fjernvarmedeklaration 2025 og varsling om prisstigninger fra 2027, Rebild Kommunes klimaplan samt Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 13/12 2026).",
+  "intro": "Støvring har fjernvarme fra Støvring Kraftvarmeværk, og Forsyningstilsynet opgjorde standardhuset til 13.253 kr. om året i august 2026, under landsmedianen på 17.758 kr. Værket har dog varslet prisstigninger fra 1. januar 2027. Her er priserne, hvad varmen laves af, og hvornår en varmepumpe er relevant.",
+  "status": [
+    ("<strong>Pris 2026:</strong> takstbladet for 2026 har en forbrugspris på 468,75 kr. pr. MWh inkl. moms, et abonnementsbidrag på 1.250 kr. om året og et effektbidrag på 27,50 kr. pr. m² for de første 120 m². Forsyningstilsynet opgjorde standardhuset til 13.253 kr. om året pr. 31. august 2026.", ["stv_pris", "ft_aug26"]),
+    ("<strong>Prisstigning 2027:</strong> værket har varslet, at forbrugsprisen stiger fra 468,75 til 575,00 kr. pr. MWh fra 1. januar 2027, og at effektbidraget stiger 15,0 %. For et standardhus svarer det ifølge værket til 1.935,63 kr. eller 17,7 % mere om året. Det endelige takstblad for 2027 offentliggøres ved udgangen af december 2026.", ["stv_2027"]),
+    ("<strong>Varmekilder:</strong> fjernvarmedeklarationen 2025 bygger på data fra 2024 og fordeler brændslerne på 38,8 % elektricitet, 31,3 % brændselsfrit, 18,5 % naturgas og 11,4 % biogas. Klima Rebild skriver, at Støvring har tre store varmepumper.", ["stv_dek", "stv_net"]),
+    ("<strong>Varmeplan:</strong> Rebild Kommunes klimaplan fra 2023 nævner, at en ny varmeplan blev godkendt ultimo 2022 med fokus på at udvide de eksisterende fjernvarmeområder i samarbejde med fjernvarmeværkerne og understøtte fossilfri initiativer som solceller og varmepumper.", ["stv_klima"]),
+    ("<strong>Opvarmning i kommunen:</strong> i hele Rebild Kommune har 62 % af de beboede parcel- og rækkehuse fjernvarme, 13 % varmepumpe og 13 % centralvarme fra anden kilde. Tallene er kommunetal og ikke tal for Støvring alene.", ["dst_bol102"]),
+  ],
+  "local_take": "Første række i tabellen er Støvring Kraftvarmeværk, som forsyner Støvring. De andre rækker er Skørping, Terndrup og Øster Hornum, som er andre værker i Rebild Kommune. Støvring ligger 5.022 kr. under Skørping for et standardhus i august 2026, men den varslede stigning fra 2027 betyder, at regnestykket ændrer sig. En varmepumpe er mest relevant, hvis dit hus ikke har fjernvarme.",
+  "contact": ("Støvring Kraftvarmeværk a.m.b.a.", "98 37 21 71 · stoevring-varme.dk", "stv_kont"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Støvring Kraftvarmeværk?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 13.253 kr. om året inkl. moms og 468 kr. pr. MWh. Takstbladet for 2026 har en forbrugspris på 468,75 kr. pr. MWh inkl. moms.", ["ft_aug26", "stv_pris"]),
+    ("Stiger fjernvarmeprisen i Støvring i 2027?", "Ja, ifølge værkets varsling. Fra 1. januar 2027 stiger forbrugsprisen fra 468,75 til 575,00 kr. pr. MWh inkl. moms, og effektbidraget stiger 15,0 %. Værket begrunder det med væsentlige prisstigninger på el og naturgas.", ["stv_2027"]),
+    ("Hvad koster det at blive tilsluttet fjernvarmen i Støvring?", "Takstbladet for 2026 angiver et grundbeløb på 5.625 kr. inkl. moms for stikledningen samt 1.218,75 kr. pr. meter kanal i dimension til og med 26 mm, og et investeringsbidrag på 161,25 kr. pr. m² bruttoetageareal.", ["stv_pris"]),
+  ],
+}

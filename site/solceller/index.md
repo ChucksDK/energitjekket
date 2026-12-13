@@ -8,7 +8,7 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 
 ## Vælg din by
 
-Lokale sider for 89 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 91 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Solceller i Kolding**](https://energitjekket.dk/solceller/kolding/) På enfamiliehuse, sommerhuse og rækkehuse kan solceller på den eksisterende tagflade ofte sættes op uden tilladelse fra Kolding Kommune.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/)
 - [**Solceller i Vejle**](https://energitjekket.dk/solceller/vejle/) Vejle Kommunes egne retningslinjer for solenergi handler mest om store anlæg. De er som udgangspunkt lokalplanpligtige, hvis de producerer m… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/)
@@ -99,6 +99,8 @@ Lokale sider for 89 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Solceller i Dragør**](https://energitjekket.dk/solceller/dragoer/) Egen bolig: solceller på taget af din egen bolig kræver ikke byggetilladelse, men du kan få brug for dispensation, hvis huset er fredet elle… [Regler og byggetilladelse](https://energitjekket.dk/solceller/dragoer/regler-og-byggetilladelse/)
 - [**Solceller i Jyllinge**](https://energitjekket.dk/solceller/jyllinge/) Udgangspunktet: kommunen skriver, at solceller eller solfangere på dit enfamiliehus som udgangspunkt ikke kræver tilladelse efter byggeloven… [Regler og byggetilladelse](https://energitjekket.dk/solceller/jyllinge/regler-og-byggetilladelse/)
 - [**Solceller i Lystrup**](https://energitjekket.dk/solceller/lystrup/) Afstand til skel: kommunen skriver, at solcelleanlæg ikke må sidde på bygninger tættere end 2,5 meter på skel (5 meter i sommerhusområder ve… [Regler og byggetilladelse](https://energitjekket.dk/solceller/lystrup/regler-og-byggetilladelse/)
+- [**Solceller i Struer**](https://energitjekket.dk/solceller/struer/) Uden byggetilladelse: ejer du et énfamiliehus, rækkehus, sommerhus og lignende, må du ifølge kommunen sætte solfangere eller solceller op ud… [Regler og byggetilladelse](https://energitjekket.dk/solceller/struer/regler-og-byggetilladelse/)
+- [**Solceller i Støvring**](https://energitjekket.dk/solceller/stoevring/) Ansøgning: Rebild Kommune bruger selvbetjeningen Byg og Miljø til byggesager, og en eventuel landzonetilladelse søges via kommunens hjemmesi… [Regler og byggetilladelse](https://energitjekket.dk/solceller/stoevring/regler-og-byggetilladelse/)
 
 ## Sådan virker det
 

@@ -8,7 +8,7 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 
 ## Vælg din by
 
-Lokale sider for 89 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 91 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Varmepumpe i Kolding**](https://energitjekket.dk/varmepumpe/kolding/) Kolding Kommune har et kort, hvor du kan se, om din ejendom ligger i et område med fjernvarme eller naturgas, har tilslutningspligt eller er… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Vejle**](https://energitjekket.dk/varmepumpe/vejle/) Vejle Kommunes fjernvarmekort viser tre farver. Gul betyder fjernvarme i dag. Blå betyder, at selskaberne er i gang med at udrulle eller for… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/)
@@ -99,6 +99,8 @@ Lokale sider for 89 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Varmepumpe i Dragør**](https://energitjekket.dk/varmepumpe/dragoer/) Kommunetal: ifølge Danmarks Statistik har 75 % af de beboede parcel- og rækkehuse i Dragør Kommune naturgas, 12 % varmepumpe, 6 % elvarme og… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/dragoer/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Jyllinge**](https://energitjekket.dk/varmepumpe/jyllinge/) Fjernvarmeprojektet er bortfaldet: kommunen konstaterede 5. august 2026, at projektgodkendelsen fra 8. november 2023 for fjernvarmeforsyning… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/jyllinge/fjernvarme-eller-varmepumpe/)
 - [**Fjernvarme eller varmepumpe i Lystrup**](https://energitjekket.dk/varmepumpe/lystrup/fjernvarme-eller-varmepumpe/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 65.868 af de 70.889 beboede parcel- og rækkehuse i Aarhus Kommune fjernvarme (93 %)…
+- [**Varmepumpe i Struer**](https://energitjekket.dk/varmepumpe/struer/) Fjernvarme først: Struer Kommune anbefaler, at du bruger fjernvarme, hvis du bor i et område, hvor du kan få det, fordi det er en driftssikk… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/struer/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Støvring**](https://energitjekket.dk/varmepumpe/stoevring/) Opvarmning i kommunen: ifølge Danmarks Statistik har 7.344 af de 11.890 beboede parcel- og rækkehuse i Rebild Kommune fjernvarme (62 %), men… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/stoevring/fjernvarme-eller-varmepumpe/)
 
 ## Sådan virker det
 

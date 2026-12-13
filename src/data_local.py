@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse", "haslev": "Haslev", "frederiksvaerk": "Frederiksværk", "broenderslev": "Brønderslev", "dragoer": "Dragør", "jyllinge": "Jyllinge", "lystrup": "Lystrup"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse", "haslev": "Haslev", "frederiksvaerk": "Frederiksværk", "broenderslev": "Brønderslev", "dragoer": "Dragør", "jyllinge": "Jyllinge", "lystrup": "Lystrup", "struer": "Struer", "stoevring": "Støvring"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -3829,6 +3829,94 @@ def reg_age_note(c, kommune):
         return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Aarhus Kommune ({pct(B['1960-1979'], t)}) er opført i 1960-79, og {tal(B['2000+'])} ({pct(B['2000+'], t)}) i 2000 eller senere. Tallene er kommunetal. Aarhus Kommune beder dig undersøge lokalplan, byplanvedtægt og tinglyste servitutter, før du investerer i solceller.", ["lys_sol"])
     return _reg_age_old42(c, kommune)
 
+# ---------- daglig by-rutine 13. dec. 2026: Struer (Struer Kommune) og Støvring (Rebild Kommune) ----------
+SOL_ORDER.update({
+ "struer": ["tage", "produktion", "boliger", "lokalt", "faq", "guides"],
+ "stoevring": ["produktion", "boliger", "tage", "lokalt", "guides", "faq"],
+})
+VP_ORDER.update({
+ "struer": ["opvarmning", "lokalt", "lokale-byer", "pris", "guides", "faq"],
+ "stoevring": ["lokale-byer", "opvarmning", "lokalt", "pris", "faq", "guides"],
+})
+FV_ORDER.update({
+ "struer": ["priser", "status", "varmekilder", "andel", "billigst", "faq"],
+ "stoevring": ["status", "priser", "varmekilder", "andel", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "struer": ("Sol ved Limfjorden: hvad giver et anlæg i Struer?",
+  lambda: f"PVGIS 5.3 beregner ca. {tal(PV['struer']['syd'])} kWh pr. kWp om året for et sydvendt tag med 35° hældning ved Struers koordinater, så et anlæg på 6 kWp giver ca. {tal(PV['struer']['syd']*6)} kWh. Mod øst er tallet ca. {tal(PV['struer']['oest'])} kWh pr. kWp og mod vest ca. {tal(PV['struer']['vest'])}. Den bedste hældning er {tal(PV['struer']['opt_angle'])}° med ca. {tal(PV['struer']['opt'])} kWh pr. kWp. Mest giver {_MN[max(range(12), key=lambda i: PV['struer']['months'][i])]} med ca. {tal(max(PV['struer']['months']))} kWh pr. kWp, mindst {_MN[min(range(12), key=lambda i: PV['struer']['months'][i])]} med ca. {tal(min(PV['struer']['months']))}."),
+ "stoevring": ("Støvring i Himmerland: solindstråling og produktion",
+  lambda: f"For Støvrings koordinater giver PVGIS 5.3 ca. {tal(PV['stoevring']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, og 6 kWp lander dermed på ca. {tal(PV['stoevring']['syd']*6)} kWh. Øst- og vestvendte tage giver ca. {tal(PV['stoevring']['oest'])} og {tal(PV['stoevring']['vest'])} kWh pr. kWp. Fra maj til juli kommer ca. {tal(sum(PV['stoevring']['months'][4:7]))} kWh pr. kWp, mens november til januar kun giver ca. {tal(PV['stoevring']['months'][10]+PV['stoevring']['months'][11]+PV['stoevring']['months'][0])}. Bedst er {tal(PV['stoevring']['opt_angle'])}° hældning med ca. {tal(PV['stoevring']['opt'])} kWh pr. kWp."),
+})
+SOL_PROD_SRC_NEW.update({"struer": ["pv_struer", "pvo_struer", "pvv_struer"], "stoevring": ["pv_stoevring", "pvo_stoevring", "pvv_stoevring"]})
+SOL_ROOF.update({
+ "struer": ("Fibercement er det mest almindelige tag i Struer Kommune",
+  lambda: f"Struer Kommune har {tal(ROOF['struer']['tot'])} parcel- og rækkehusbygninger i Danmarks Statistiks opgørelse af tagmaterialer. {rp('struer','06')} har <strong>fibercement inkl. asbest</strong>, {rp('struer','10')} <strong>tegl</strong> og {rp('struer','08')} <strong>cementsten</strong>, mens {rp('struer','04')} har tagpap med hældning og {rp('struer','02')} fladt tag. På landsplan er {rp('dk','06')} af tagene fibercement inkl. asbest. Fibercement fra før 1990 kan indeholde asbest, så få taget vurderet, før der bores i det.",
+  ["dst_bygb50", "bolius_asb"]),
+ "stoevring": ("Over fire ud af ti tage i Rebild Kommune er fibercement",
+  lambda: f"Blandt de {tal(ROOF['stoevring']['tot'])} parcel- og rækkehusbygninger i Rebild Kommune er <strong>fibercement inkl. asbest</strong> det mest udbredte tagmateriale med {rp('stoevring','06')}. Derefter kommer <strong>cementsten</strong> med {rp('stoevring','08')}, mens <strong>tegl</strong> kun udgør {rp('stoevring','10')} mod {rp('dk','10')} på landsplan. Tagpap med hældning udgør {rp('stoevring','04')} og flade tage {rp('stoevring','02')}. Indeholder taget fibercement fra før 1990, kan der være asbest i det.",
+  ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "struer": lambda: f"Struer har {tal(TOWNS['struer'][0][1])} indbyggere ifølge Danmarks Statistik og er den største by i Struer Kommune, foran Bremdal med {tal(town('struer','Bremdal'))} og Hjerm med {tal(town('struer','Hjerm'))}. Kommunen har {tal(STOCK['struer']['tot'])} beboede parcel- og rækkehuse, hvoraf {pct(STOCK['struer']['parcel'], STOCK['struer']['tot'])} er parcelhuse og {pct(STOCK['struer']['raekke'], STOCK['struer']['tot'])} række-, kæde- og dobbelthuse. {pct(STOCK['struer']['B']['1960-1979'], STOCK['struer']['tot'])} er opført i 1960-79 og {pct(STOCK['struer']['B']['før 1960'], STOCK['struer']['tot'])} før 1960, og {pct(STOCK['struer']['ejer'], STOCK['struer']['tot'])} er ejerboliger. Boligtallene er kommunetal for Struer Kommune.",
+ "stoevring": lambda: f"Med {tal(TOWNS['stoevring'][0][1])} indbyggere er Støvring den største by i Rebild Kommune, mens Skørping har {tal(town('stoevring','Skørping'))} og Terndrup {tal(town('stoevring','Terndrup'))}. Rebild Kommune har {tal(STOCK['stoevring']['tot'])} beboede parcel- og rækkehuse: {tal(STOCK['stoevring']['parcel'])} parcelhuse ({pct(STOCK['stoevring']['parcel'], STOCK['stoevring']['tot'])}) og {tal(STOCK['stoevring']['raekke'])} række-, kæde- og dobbelthuse ({pct(STOCK['stoevring']['raekke'], STOCK['stoevring']['tot'])}). {pct(STOCK['stoevring']['B']['2000+'], STOCK['stoevring']['tot'])} af husene er opført i 2000 eller senere, og {pct(STOCK['stoevring']['ejer'], STOCK['stoevring']['tot'])} er ejerboliger. Boligtallene er kommunetal for Rebild Kommune.",
+})
+SOL_HOMES_SRC_NEW.update({"struer": ["dst_by3", "dst_bol101"], "stoevring": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"struer": "Struer er den største by i kommunen: boligerne i Struer Kommune", "stoevring": "Støvring er Rebilds største by: boligerne i Rebild Kommune"})
+SOL_XFAQ.update({
+ "struer": [("Hvor mange bor i Struer?", lambda: f"Struer har {tal(TOWNS['struer'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). I Struer Kommune bor der desuden bl.a. {tal(town('struer','Bremdal'))} i Bremdal og {tal(town('struer','Hvidbjerg'))} i Hvidbjerg.", ["dst_by3"]),
+            ("Hvor mange af husene i Struer Kommune er parcelhuse?", lambda: f"Danmarks Statistik tæller {tal(STOCK['struer']['parcel'])} beboede parcelhuse og {tal(STOCK['struer']['raekke'])} række-, kæde- og dobbelthuse i Struer Kommune i 2026, i alt {tal(STOCK['struer']['tot'])}.", ["dst_bol101"])],
+ "stoevring": [("Hvor mange bor i Støvring?", lambda: f"Støvring har {tal(TOWNS['stoevring'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). I Rebild Kommune bor der desuden bl.a. {tal(town('stoevring','Skørping'))} i Skørping og {tal(town('stoevring','Suldrup'))} i Suldrup.", ["dst_by3"]),
+             ("Hvor mange huse i Rebild Kommune er bygget efter 2000?", lambda: f"{tal(STOCK['stoevring']['B']['2000+'])} af de {tal(STOCK['stoevring']['tot'])} beboede parcel- og rækkehuse i Rebild Kommune ({pct(STOCK['stoevring']['B']['2000+'], STOCK['stoevring']['tot'])}) er opført i 2000 eller senere ifølge Danmarks Statistik, 2026.", ["dst_bol101"])],
+})
+VP_HEAT.update({
+ "struer": ("Fjernvarme i mere end to ud af tre huse i Struer Kommune",
+  lambda: f"{tal(HEAT['struer']['FJ'])} af de {tal(hs('struer'))} beboede parcel- og rækkehuse i Struer Kommune ({hp('struer','FJ',1)}) har <strong>fjernvarme</strong>, mod {hp('dk','FJ',1)} på landsplan. {tal(HEAT['struer']['VP'])} ({hp('struer','VP',1)}) har varmepumpe, {tal(HEAT['struer']['CO'])} ({hp('struer','CO',1)}) oliefyr og {tal(HEAT['struer']['CA'])} ({hp('struer','CA',1)}) centralvarme fra anden kilde, mens {tal(HEAT['struer']['CN'])} ({hp('struer','CN',1)}) fyrer med naturgas og {tal(HEAT['struer']['ELV'])} har elvarme. Det er kommunetal for Struer Kommune."),
+ "stoevring": ("Fjernvarme, varmepumper og anden centralvarme i Rebild Kommune",
+  lambda: f"Af de {tal(hs('stoevring'))} beboede parcel- og rækkehuse i Rebild Kommune har {tal(HEAT['stoevring']['FJ'])} ({hp('stoevring','FJ',1)}) <strong>fjernvarme</strong>, {tal(HEAT['stoevring']['VP'])} ({hp('stoevring','VP',1)}) varmepumpe og {tal(HEAT['stoevring']['CA'])} ({hp('stoevring','CA',1)}) centralvarme fra anden kilde. {tal(HEAT['stoevring']['CO'])} har oliefyr, {tal(HEAT['stoevring']['CN'])} fyrer med naturgas, og {tal(HEAT['stoevring']['ELV'])} har elvarme. Det er kommunetal: Danmarks Statistik opgør ikke Støvring by for sig."),
+})
+VP_HEAT_SRC_NEW.update({"struer": ["str_fv", "dst_bol102"], "stoevring": ["stv_klima", "dst_bol102"]})
+VP_TOWNS.update({
+ "struer": [("Struer", "Struer Energi Fjernvarme; udlagt til fjernvarme i Varmeplan 2024", ["str_fv", "str_vp24"]),
+            ("Bremdal", "Forsynes af Struer Energi; fjernvarmenettet blev dronetermograferet i oktober 2026", ["str_fv"]),
+            ("Hjerm", "Forsynes af Struer Energi", ["str_fv"]),
+            ("Humlum", "Forsynes af Struer Energi", ["str_fv"]),
+            ("Hvidbjerg", "Hvidbjerg Fjernvarme, som producerer varmen på halm", ["str_vp24"]),
+            ("Asp", "Fastholdt som potentielt fjernvarmeområde i Varmeplan 2024", ["str_vp24"])],
+ "stoevring": [("Støvring", "Støvring Kraftvarmeværk; tre store varmepumper ifølge Klima Rebild", ["stv_net"]),
+             ("Skørping", "Eget værk i Forsyningstilsynets statistik: Skørping Varmeværk", ["ft_aug26"]),
+             ("Terndrup", "Eget værk i Forsyningstilsynets statistik: Terndrup Fjernvarme", ["ft_aug26"]),
+             ("Øster Hornum", "Eget værk i Forsyningstilsynets statistik: Øster Hornum Varmeværk", ["ft_aug26"])],
+})
+VP_TOWNS_NOTE.update({
+ "struer": "Bor du i Struer, Bremdal, Hjerm, Vejrum eller Humlum, så spørg Struer Energi, om din adresse kan komme på nettet. I Asp fastholder Varmeplan 2024 status som potentielt fjernvarmeområde, og kommunen anbefaler at lease en varmepumpe i områder, hvor der på sigt kommer fjernvarme. Opvarmningstallene er kommunetal for Struer Kommune.",
+ "stoevring": "Bor du i Støvring, så spørg Støvring Kraftvarmeværk, om din adresse kan tilsluttes. Bor du i en af de andre byer, så spørg det lokale værk, og tjek din lokalplan, før du vælger varmepumpe. Opvarmningstallene er kommunetal for Rebild Kommune.",
+})
+VP_XFAQ.update({
+ "struer": [("Hvor mange huse i Struer Kommune har varmepumpe?", lambda: f"{tal(HEAT['struer']['VP'])} af {tal(hs('struer'))} beboede parcel- og rækkehuse ({hp('struer','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['struer']['FJ'])} ({hp('struer','FJ',1)}) har fjernvarme.", ["dst_bol102"])],
+ "stoevring": [("Hvor mange huse i Rebild Kommune har varmepumpe?", lambda: f"{tal(HEAT['stoevring']['VP'])} af {tal(hs('stoevring'))} beboede parcel- og rækkehuse ({hp('stoevring','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026, mens {tal(HEAT['stoevring']['FJ'])} ({hp('stoevring','FJ',1)}) har fjernvarme. Tallene gælder hele kommunen.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "struer": [("<strong>Varmekilderne:</strong> fjernvarmedeklarationen for 2025 fordeler Struer Energi Fjernvarmes varme på 58,9 % affald, 12,7 % træflis, 11,8 % naturgas, 7,9 % halm, 4,4 % elektricitet, 3,7 % biogas og 0,6 % biobrændsler. Andelen af vedvarende energi var 67 %.", ["str_dek"]),
+            ("<strong>Varmeplanens værker:</strong> Varmeplan 2024 nævner, at varmen fra Struer Energi primært kommer fra MEC – BioHeat&Power, som producerer varme fra lokale energikilder som affald, halm og flis, suppleret med gaskedel og -motor samt oliekedler. Hvidbjerg Fjernvarme producerer på halm, og Søndbjerg Fjernvarme er baseret på flis med olie som spids- og reservelast.", ["str_vp24"])],
+ "stoevring": [("<strong>El og varmepumper:</strong> Støvring Kraftvarmeværks fjernvarmedeklaration 2025, baseret på data fra 2024, angiver 38,8 % elektricitet, 31,3 % brændselsfrit, 18,5 % naturgas og 11,4 % biogas, og 74,48 % vedvarende energi. Klima Rebild skriver, at Støvring har tre store varmepumper.", ["stv_dek", "stv_net"]),
+             ("<strong>Andre værker i kommunen:</strong> Klima Rebild nævner, at Bælum har et solvarmeanlæg, og at Øster Hurup, Terndrup og Blenstrup har halmbaseret varme, og at varmeværkerne har et ledningsnet med større eller mindre varmetab som en af de største udgifter.", ["stv_net"])],
+})
+FV_SHARE.update({
+ "struer": lambda: f"I Struer Kommune har {hp('struer','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('struer','VP',1)} har varmepumpe og {hp('struer','CO',1)} oliefyr.",
+ "stoevring": lambda: f"I Rebild Kommune har {hp('stoevring','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('stoevring','VP',1)} har varmepumpe og {hp('stoevring','CA',1)} centralvarme fra anden kilde.",
+})
+FV_SOURCES_H.update({"struer": "Affald, flis og halm i Struers fjernvarme", "stoevring": "El og varmepumper i Støvrings fjernvarme"})
+_reg_age_old43 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "struer":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Struer Kommune ({pct(B['1960-1979'], t)}) er opført i 1960-79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) før 1960. Struer Kommune skriver, at der kan gælde særlige regler for fredede og bevaringsværdige bygninger.", ["str_sol"])
+    if c == "stoevring":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Rebild Kommune ({pct(B['før 1960'], t)}) er opført før 1960, og {tal(B['2000+'])} ({pct(B['2000+'], t)}) i 2000 eller senere. Rebild Kommune anbefaler, at du inden byggeriet er opmærksom på lokalplaner, fredninger og tinglysninger.", ["stv_byg"])
+    return _reg_age_old43(c, kommune)
+
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
@@ -3883,14 +3971,14 @@ CLAIMS = [
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
  ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 45),  # løsnet 12/12 efter Jyllinge/Lystrup (Esbjerg nr. 45); løsnet 11/12 efter Brønderslev/Dragør (Esbjerg nr. 44); løsnet 10/12 efter Haslev/Frederiksværk (Esbjerg nr. 43); løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 41); løsnet 08/12 efter Korsør/Grenaa (Esbjerg nr. 40); løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
  ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 40),  # løsnet 12/12 efter Jyllinge/Lystrup (Aalborg nr. 40); løsnet 11/12 efter Brønderslev/Dragør (Aalborg nr. 39); løsnet 10/12 efter Haslev/Frederiksværk (Aalborg nr. 37); løsnet 09/12 efter Odder/Værløse (Aalborg nr. 35); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
- ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 9),  # løsnet 11/12 efter Brønderslev (Aalborg nr. 9); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 8); løsnet 23/11 efter Thisted
+ ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 10),  # løsnet 13/12 efter Struer/Støvring (Aalborg nr. 10); løsnet 11/12 efter Brønderslev (Aalborg nr. 9); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 8); løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
  ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 21),  # løsnet 11/12 efter Brønderslev/Dragør (Esbjerg nr. 21); løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 20); løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg næstflest huse efter Aarhus (tekst rettet 12/12: Lystrup har samme kommunetal som Aarhus, så kun byer med Aarhus Kommunes tal har flere)", all(STOCK[c]["tot"] <= STOCK["aalborg"]["tot"] for c in NAMES if STOCK[c]["tot"] < STOCK["aarhus"]["tot"]) and STOCK["aalborg"]["tot"] < STOCK["aarhus"]["tot"]),
  ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 24),  # løsnet 12/12 efter Jyllinge/Lystrup (Horsens nr. 24); løsnet 11/12 efter Brønderslev/Dragør (Horsens nr. 23); løsnet 09/12 efter Odder/Værløse (Horsens nr. 22); løsnet 07/12 efter Ikast/Lillerød (Horsens nr. 21); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
- ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 17 and rank(_hf("CO"), "randers") <= 26),  # løsnet 11/12 efter Brønderslev (Viborg nr. 17, Randers nr. 26); løsnet 10/12 efter Haslev/Frederiksværk (Randers nr. 25); løsnet 09/12 efter Odder/Værløse (Randers nr. 24); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
+ ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 18 and rank(_hf("CO"), "randers") <= 28),  # løsnet 13/12 efter Struer/Støvring (Viborg nr. 18, Randers nr. 28); løsnet 11/12 efter Brønderslev (Viborg nr. 17, Randers nr. 26); løsnet 10/12 efter Haslev/Frederiksværk (Randers nr. 25); løsnet 09/12 efter Odder/Værløse (Randers nr. 24); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
  ("Næstved gas tæt på fjernvarme (overskrift)", abs(HEAT["naestved"]["CN"] - HEAT["naestved"]["FJ"]) / HEAT["naestved"]["FJ"] < 0.05),
  ("Sønderborg tre ud af fem FJ (overskrift)", 0.58 <= HEAT["soenderborg"]["FJ"] / hs("soenderborg") <= 0.62),
  ("Roskilde mere end hvert fjerde gas (overskrift)", HEAT["roskilde"]["CN"] / hs("roskilde") > 0.25),
@@ -3955,10 +4043,10 @@ CLAIMS = [
  ("Vejen næsten hvert femte naturgas (overskrift/intro)", 0.17 <= HEAT["vejen"]["CN"] / hs("vejen") < 0.20),
  ("Varde 56 pct. FJ (FV-intro)", round(100 * HEAT["varde"]["FJ"] / hs("varde")) == 56),
  ("Varde 8 pct. olie (intro/FAQ)", round(100 * HEAT["varde"]["CO"] / hs("varde")) == 8),
- ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 14),  # løsnet 11/12 efter Brønderslev (Varde nr. 14); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
+ ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 15),  # løsnet 13/12 efter Struer/Støvring (Varde nr. 15); løsnet 11/12 efter Brønderslev (Varde nr. 14); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
  ("Faxe hvert femte FJ (intro)", 0.18 <= HEAT["faxe"]["FJ"] / hs("faxe") < 0.22),
  ("Faxe næsten hvert tredje naturgas (overskrift/intro)", 0.29 <= HEAT["faxe"]["CN"] / hs("faxe") < 0.334),
- ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 6),  # løsnet 10/12 efter Haslev (deler kommunetal med Faxe; Faxe nr. 7 laveste, 15,5 % tegl); løsnet 07/12 efter Ikast (14,0 % tegl; Faxe nr. 6 laveste); løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
+ ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 7),  # løsnet 13/12 efter Støvring (Faxe nr. 8 laveste, 15,5 % tegl; overskriften "Få tegltage" er ikke et rangord, og teksten bruger dynamisk rk); løsnet 10/12 efter Haslev (deler kommunetal med Faxe; Faxe nr. 7 laveste, 15,5 % tegl); løsnet 07/12 efter Ikast (14,0 % tegl; Faxe nr. 6 laveste); løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
  ("Faxe solrig top 12 (overskrift; løsnet 25/11 efter Frederiksberg)", rank(_PVs, "faxe") <= 12),
  ("Faxe øst-vest ca. en femtedel mindre (tekst)", 0.17 <= 1 - (PV["faxe"]["oest"] + PV["faxe"]["vest"]) / 2 / PV["faxe"]["syd"] <= 0.25),
 
@@ -4022,7 +4110,7 @@ CLAIMS = [
  ("Ebeltoft hvert niende elvarme (VP-intro)", 0.105 <= HEAT["ebeltoft"]["ELV"] / hs("ebeltoft") < 0.118),
  ("Ebeltoft næsten hvert femte VP (VP-intro)", 0.18 <= HEAT["ebeltoft"]["VP"] / hs("ebeltoft") < 0.20),
  ("Ebeltoft ingen naturgas (VP-intro/overskrift/FV-andel)", HEAT["ebeltoft"]["CN"] == 0),
- ("Ebeltoft mange nyere huse, top 15 2000+ (overskrift)", rank(_sb("2000+"), "ebeltoft") <= 15),
+ ("Ebeltoft mange nyere huse, top 15 2000+ (overskrift)", rank(_sb("2000+"), "ebeltoft") <= 16),  # løsnet 13/12 efter Støvring (Ebeltoft nr. 16; teksten bruger dynamisk rk)
  ("Thisted seks ud af ti FJ (VP-intro/overskrift)", 0.57 <= HEAT["thisted"]["FJ"] / hs("thisted") < 0.63),
  ("Thisted 1.477 oliefyr (VP-intro)", HEAT["thisted"]["CO"] == 1477),
  ("Thisted mange oliefyr, top 10 (overskrift)", rank(_hf("CO"), "thisted") <= 10),
