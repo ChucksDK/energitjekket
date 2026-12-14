@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 382,
+ "antal_sider": 390,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 91 byer, fra Kolding til Støvring.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 93 byer, fra Kolding til Grindsted.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": [
@@ -32,8 +32,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 91 byer | Energitjekket",
-   "beskrivelse": "Solceller i 91 byer fra Kolding til Støvring: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 93 byer | Energitjekket",
+   "beskrivelse": "Solceller i 93 byer fra Kolding til Grindsted: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -67,8 +67,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 91 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 91 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 93 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 93 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -5283,6 +5283,120 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/humlebaek/",
+   "md_url": "https://energitjekket.dk/solceller/humlebaek/index.md",
+   "titel": "Solceller Humlebæk 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Humlebæk: hvad Fredensborg Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Humlebæk",
+   "kommune": "Fredensborg Kommune",
+   "opdateret": "2026-12-14",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Humlebæk (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9618&lon=12.5341&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Humlebæk (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9618&lon=12.5341&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Humlebæk (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.9618&lon=12.5341&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "Fredensborg Kommune: solceller (læst 14/12 2026)",
+     "url": "https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Fredensborg Kommune: Gebyrinstruks for byggesager (byrådets beslutning 22/6 2026, læst 14/12 2026)",
+     "url": "https://fredensborg.dk/borger/bolig-og-byggeri/gebyrinstruks-for-byggesager"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/grindsted/",
+   "md_url": "https://energitjekket.dk/solceller/grindsted/index.md",
+   "titel": "Solceller Grindsted 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Grindsted: hvad Billund Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Grindsted",
+   "kommune": "Billund Kommune",
+   "opdateret": "2026-12-14",
+   "kilder": [
+    {
+     "titel": "PVGIS 5.3-beregning for Grindsted (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.75726&lon=8.9275&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Grindsted (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.75726&lon=8.9275&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Grindsted (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.75726&lon=8.9275&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Billund Kommune: Sol og vind (læst 14/12 2026)",
+     "url": "https://www.billund.dk/borger/bolig-og-byggeri/energi/sol-og-vind/"
+    },
+    {
+     "titel": "Billund Kommune: Skal du bygge eller rive ned? (læst 14/12 2026)",
+     "url": "https://www.billund.dk/borger/bolig-og-byggeri/byg-og-riv-ned/skal-du-bygge-eller-rive-ned/"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -9445,6 +9559,108 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/humlebaek/",
+   "md_url": "https://energitjekket.dk/varmepumpe/humlebaek/index.md",
+   "titel": "Varmepumpe Humlebæk: luft til vand, tilskud og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Humlebæk: fjernvarmestatus i Fredensborg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Humlebæk",
+   "kommune": "Fredensborg Kommune",
+   "opdateret": "2026-12-14",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Fredensborg Kommune: Godkendelse af projektforslag for fjernvarme i Humlebæk (fem nye områder, læst 14/12 2026)",
+     "url": "https://fredensborg.dk/HearingMedia/godkendelse_af_projektforslag_for_fjernvarme_i_humleb%C3%A6k_0lfE.pdf"
+    },
+    {
+     "titel": "TjekFredensborg 1/6 2026: Status på fjernvarme: 1380 boliger venter uden tidsplan (læst 14/12 2026)",
+     "url": "https://tjekfredensborg.dk/2026/06/status-paa-fjernvarme-1380-boliger-venter-uden-tidsplan"
+    },
+    {
+     "titel": "Fredensborg Kommune: varmepumpe – regler, støj og placering (læst 14/12 2026)",
+     "url": "https://fredensborg.dk/borger/klima-og-energi/varme/varmepumpe"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Norfors: fjernvarme i Fredensborg Kommune (læst 14/12 2026)",
+     "url": "https://norfors.dk/borger/fjernvarme/fredensborg-kommune"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad, læst 14/12 2026)",
+     "url": "https://www.monrad.app/agenda_items/5991"
+    },
+    {
+     "titel": "Norfors: Takstblad 1. januar 2027 (PDF, læst 14/12 2026)",
+     "url": "https://backend.norfors.dk/sites/default/files/2026-10/norfors-fjernvarme-takstblad-2027.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/grindsted/",
+   "md_url": "https://energitjekket.dk/varmepumpe/grindsted/index.md",
+   "titel": "Varmepumpe Grindsted: luft til vand, tilskud og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Grindsted: fjernvarmestatus i Billund Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Grindsted",
+   "kommune": "Billund Kommune",
+   "opdateret": "2026-12-14",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Billund Kommune: Varmeplan 2022, godkendt 13/12 2022 (PDF, læst 14/12 2026)",
+     "url": "https://www.billundkommune.dk/media/1sbjj5yq/varmeplan-2022-billund-kommune-godkendt-13122022.pdf"
+    },
+    {
+     "titel": "Billund Kommune: Sådan får du jordvarme (læst 14/12 2026)",
+     "url": "https://www.billund.dk/borger/bolig-og-byggeri/energi/jordvarme/"
+    },
+    {
+     "titel": "GEV: GEV Varme A/S – fjernvarme i Grindsted, Stenderup-Krogager og Vorbasse (læst 14/12 2026)",
+     "url": "https://www.gev.dk/fjernvarme/"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "GEV Varme A/S: Takstblad gældende fra 1. november 2026 (PDF, læst 14/12 2026)",
+     "url": "https://www.gev.dk/wp-content/uploads/2026/09/2026-11-01-Takstblad-GEV-Varme.pdf"
+    },
+    {
+     "titel": "GEV Varme A/S: Takstblad gældende fra 1. marts 2027 (PDF, læst 14/12 2026)",
+     "url": "https://www.gev.dk/wp-content/uploads/2026/11/2027-03-01-Takstblad-GEV-Varme.pdf"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -12004,6 +12220,60 @@
     {
      "titel": "Rebild Kommune: Servicemål for byggesager (læst 13/12 2026)",
      "url": "https://rebild.dk/borger/byggeri/servicemaal-byggesager"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/humlebaek/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/humlebaek/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Humlebæk: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Fredensborg Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 14. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Humlebæk",
+   "kommune": "Fredensborg Kommune",
+   "opdateret": "2026-12-14",
+   "kilder": [
+    {
+     "titel": "Fredensborg Kommune: solceller (læst 14/12 2026)",
+     "url": "https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller"
+    },
+    {
+     "titel": "Fredensborg Kommune: Gebyrinstruks for byggesager (byrådets beslutning 22/6 2026, læst 14/12 2026)",
+     "url": "https://fredensborg.dk/borger/bolig-og-byggeri/gebyrinstruks-for-byggesager"
+    },
+    {
+     "titel": "Fredensborg Kommune: Byggetilladelse og godkendelse (læst 14/12 2026)",
+     "url": "https://fredensborg.dk/borger/bolig-og-byggeri/byggetilladelse-og-godkendelse"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/grindsted/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/grindsted/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Billund Kommune: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Billund Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 14. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Grindsted",
+   "kommune": "Billund Kommune",
+   "opdateret": "2026-12-14",
+   "kilder": [
+    {
+     "titel": "Billund Kommune: Sol og vind (læst 14/12 2026)",
+     "url": "https://www.billund.dk/borger/bolig-og-byggeri/energi/sol-og-vind/"
+    },
+    {
+     "titel": "Billund Kommune: Skal du bygge eller rive ned? (læst 14/12 2026)",
+     "url": "https://www.billund.dk/borger/bolig-og-byggeri/byg-og-riv-ned/skal-du-bygge-eller-rive-ned/"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -16743,6 +17013,132 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/humlebaek/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/humlebaek/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Humlebæk? Priser 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Humlebæk? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Humlebæk",
+   "kommune": "Fredensborg Kommune",
+   "opdateret": "2026-12-14",
+   "kilder": [
+    {
+     "titel": "Fredensborg Kommune: Godkendelse af projektforslag for fjernvarme i Humlebæk (fem nye områder, læst 14/12 2026)",
+     "url": "https://fredensborg.dk/HearingMedia/godkendelse_af_projektforslag_for_fjernvarme_i_humleb%C3%A6k_0lfE.pdf"
+    },
+    {
+     "titel": "Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad, læst 14/12 2026)",
+     "url": "https://www.monrad.app/agenda_items/5991"
+    },
+    {
+     "titel": "TjekFredensborg 1/6 2026: Status på fjernvarme: 1380 boliger venter uden tidsplan (læst 14/12 2026)",
+     "url": "https://tjekfredensborg.dk/2026/06/status-paa-fjernvarme-1380-boliger-venter-uden-tidsplan"
+    },
+    {
+     "titel": "Fredensborg Dagblad 10/12 2026: Analyse skal finde ny fjernvarme til 60.000 borgere i stedet for affald (læst 14/12 2026)",
+     "url": "https://fredensborgdagblad.dk/article/analyse-skal-finde-ny-fjernvarme-til-60000-borgere-i-stedet-for-affald-73392"
+    },
+    {
+     "titel": "Fredensborg Kommune: fjernvarme (læst 14/12 2026)",
+     "url": "https://fredensborg.dk/borger/klima-og-energi/varme/fjernvarme"
+    },
+    {
+     "titel": "Norfors: fjernvarme i Fredensborg Kommune (læst 14/12 2026)",
+     "url": "https://norfors.dk/borger/fjernvarme/fredensborg-kommune"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Norfors: Takstblad 1. januar 2026 (PDF, læst 14/12 2026)",
+     "url": "https://backend.norfors.dk/sites/default/files/2025-12/Norfors%20Takstblad%202026_0.pdf"
+    },
+    {
+     "titel": "Norfors: Takstblad 1. januar 2027 (PDF, læst 14/12 2026)",
+     "url": "https://backend.norfors.dk/sites/default/files/2026-10/norfors-fjernvarme-takstblad-2027.pdf"
+    },
+    {
+     "titel": "Norfors: Tilslutningstakstblad 1. januar 2027 (PDF, læst 14/12 2026)",
+     "url": "https://backend.norfors.dk/sites/default/files/2026-10/norfors-fjernvarme-tilslutningsblad-2027.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/grindsted/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/grindsted/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Grindsted? Priser 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Grindsted? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Grindsted",
+   "kommune": "Billund Kommune",
+   "opdateret": "2026-12-14",
+   "kilder": [
+    {
+     "titel": "Billund Kommune: Varmeplan 2022, godkendt 13/12 2022 (PDF, læst 14/12 2026)",
+     "url": "https://www.billundkommune.dk/media/1sbjj5yq/varmeplan-2022-billund-kommune-godkendt-13122022.pdf"
+    },
+    {
+     "titel": "GEV: GEV Varme A/S – fjernvarme i Grindsted, Stenderup-Krogager og Vorbasse (læst 14/12 2026)",
+     "url": "https://www.gev.dk/fjernvarme/"
+    },
+    {
+     "titel": "GEV Varme A/S: Takstblad gældende fra 1. november 2026 (PDF, læst 14/12 2026)",
+     "url": "https://www.gev.dk/wp-content/uploads/2026/09/2026-11-01-Takstblad-GEV-Varme.pdf"
+    },
+    {
+     "titel": "GEV Varme A/S: Takstblad gældende fra 1. marts 2027 (PDF, læst 14/12 2026)",
+     "url": "https://www.gev.dk/wp-content/uploads/2026/11/2027-03-01-Takstblad-GEV-Varme.pdf"
+    },
+    {
+     "titel": "GEV: Fjernvarmeprisen stiger (læst 14/12 2026)",
+     "url": "https://www.gev.dk/fjernvarme/fjernvarmeprisen-stiger/"
+    },
+    {
+     "titel": "Billund Kommune: Sådan får du jordvarme (læst 14/12 2026)",
+     "url": "https://www.billund.dk/borger/bolig-og-byggeri/energi/jordvarme/"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/pris/",
    "md_url": "https://energitjekket.dk/solceller/pris/index.md",
    "titel": "Solceller pris 2026: hvad koster et anlæg inkl. montering?",
@@ -17439,10 +17835,14 @@
    "url": "https://energitjekket.dk/elpris/",
    "md_url": "https://energitjekket.dk/elpris/index.md",
    "titel": "Elpris i dag og i morgen: timepriser DK1 og DK2 | Energitjekket",
-   "beskrivelse": "Elprisen 13. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
+   "beskrivelse": "Elprisen 14. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
    "type": "vaerktoej",
-   "opdateret": "2026-12-13",
+   "opdateret": "2026-12-14",
    "kilder": [
+    {
+     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
+     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
+    },
     {
      "titel": "Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift",
      "url": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist"
@@ -17454,10 +17854,6 @@
     {
      "titel": "SparEnergi: få gratis strøm fra solceller",
      "url": "https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller"
-    },
-    {
-     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
-     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
     },
     {
      "titel": "Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027",

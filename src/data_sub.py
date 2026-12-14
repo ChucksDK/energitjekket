@@ -4635,3 +4635,106 @@ FV_PAGE["stoevring"] = {
     ("Hvad koster det at blive tilsluttet fjernvarmen i Støvring?", "Takstbladet for 2026 angiver et grundbeløb på 5.625 kr. inkl. moms for stikledningen samt 1.218,75 kr. pr. meter kanal i dimension til og med 26 mm, og et investeringsbidrag på 161,25 kr. pr. m² bruttoetageareal.", ["stv_pris"]),
   ],
 }
+
+# ---------- 14. dec. 2026: Humlebæk og Grindsted ----------
+# Forsyningstilsynets CSV (pr. 31. aug. 2026, hentet 14/12 2026): Norfors forsyner Humlebæk. GEV Varme A/S (7200) er værket i Grindsted; Billund, Hejnsvig og Sdr. Omme er andre værker i Billund Kommune.
+FV_PRICES["humlebaek"] = [("I/S Norfors - Norfors Fjernvarme (aug. 2026)", "2970", "25.084", "937")]
+FV_PRICES["grindsted"] = [("GEV Varme A/S (aug. 2026)", "7200", "9.709", "290"),
+                          ("Billund Varmeværk (aug. 2026)", "7190", "10.022", "525"),
+                          ("Hejnsvig Varmeværk (aug. 2026)", "7250", "14.655", "550"),
+                          ("Sdr. Omme Varmeværk (aug. 2026)", "7260", "18.408", "530")]
+SOL_REG["humlebaek"] = {
+  "kw": "solceller humlebæk / byggetilladelse solceller humlebæk / solceller fredensborg kommune humlebæk",
+  "evidence": "Fredensborg Kommunes side om solceller (tilladelse, dispensation, bevaringsværdige bygninger og landzone) og kommunens gebyrinstruks for byggesager (tjekket 14/12 2026).",
+  "intro": "Bor du i Humlebæk, er det Fredensborg Kommune, der behandler byggesager. Kommunen skriver, at solceller på dit private tag som udgangspunkt ikke kræver byggetilladelse, men at lokalplaner, beskyttelseslinjer og bevaringsværdi kan kræve dispensation. Her er reglerne, hvad en sag koster, og hvordan du søger.",
+  "sections": [
+    ("Taget på dit private hus", [
+      ("ul", [
+        ("<strong>Som udgangspunkt ingen byggetilladelse:</strong> et solcelleanlæg på dit private tag kræver ifølge kommunen som udgangspunkt ikke byggetilladelse.", ["hum_sol"]),
+        ("<strong>Afstand til skel:</strong> uanset om du bor i et område med lokalplan, skal anlægget overholde bygningsreglementets krav om afstande til skel (BR18 § 179).", ["hum_sol"]),
+        ("<strong>Egnethed:</strong> kommunen nævner, at huset skal have egnede tagflader, der ikke vender mod nord og ikke ligger i for meget skygge, og at taget skal være stort nok til den ønskede produktion.", ["hum_sol"]),
+      ]),
+    ]),
+    ("Hvornår kan dispensation være nødvendig?", [
+      ("p", "På mange ejendomme kan der opføres solceller uden ansøgning, men lokalplaner, byplanvedtægter eller tinglyste deklarationer kan indeholde bestemmelser, der kræver dispensation. Det kan være nødvendigt, hvis ejendommen er omfattet af en bevarende lokalplan, af bestemmelser om tagmaterialer eller anlæg til vedvarende energi eller af naturbeskyttelseslovens beskyttelseslinjer ved sø, å, skov og strand. Kommunen skriver, at den som udgangspunkt er positivt indstillet over for solceller, og at mange dispensationsansøgninger imødekommes, så vidt det er muligt, hvis det ikke strider mod lokalplanens principper.", ["hum_sol"]),
+    ]),
+    ("Bevaringsværdige og fredede bygninger", [
+      ("p", "På bevaringsværdige bygninger (SAVE 1-4) gives der som udgangspunkt ikke tilladelse til solceller på taget; bygningerne kan ses på kommunens kort. Ved dispensationer lægges der vægt på, at solcellerne tilpasses bygningen eller kvarteret og ikke generer naboerne, og kommunen anbefaler matte, antirefleksbehandlede paneler, der er sorte eller har tagets farve og følger tagfladens hældning. Er ejendommen fredet, kan kommunen ikke give dispensation; det kræver tilladelse fra Slots- og Kulturstyrelsen.", ["hum_sol"]),
+    ]),
+    ("Gebyr fra 23. juni 2026", [
+      ("p", "Fredensborg Kommunes gebyrinstruks gennemfører byrådets beslutning af 22. juni 2026. For ansøgninger indsendt fra 23. juni 2026 opkræves gebyr for sager, hvor der træffes afgørelse efter byggeloven, efter faktisk anvendt tid pr. færdiggjort kvarter. Timeprisen er 768,00 kr. for ansøgninger i 2026 og 791,00 kr. i 2027. Gebyret faktureres i to rater, første ved afgørelse om byggetilladelse og anden ved færdigmelding. Der opkræves ikke gebyr for sagsbehandling efter planloven, fx en dispensation fra en lokalplan, men screening af gældende regler er en del af byggesagsbehandlingen.", ["hum_geb"]),
+    ]),
+    ("Landzone, ansøgning og BBR", [
+      ("p", "Solceller på terræn eller driftsbygninger i landzone kræver landzonetilladelse og derefter byggetilladelse. Ansøgninger om dispensation, landzone- og byggetilladelse sendes via Byg og Miljø. Når anlægget er sat op, skal du skrive til kommunen på byggesager@fredensborg.dk og oplyse anlæggets størrelse i m², effekten i kW og årstallet for opsætningen, så det kan registreres i BBR.", ["hum_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster en byggesag i Fredensborg Kommune?", "For ansøgninger indsendt fra 23. juni 2026 betaler du efter den tid, kommunen bruger, med 768,00 kr. i timen i 2026 og 791,00 kr. i 2027. Tiden opgøres pr. færdiggjort kvarter, og der opkræves ikke gebyr ved helt afslag eller i klagesager.", ["hum_geb"]),
+    ("Må jeg sætte solceller på et bevaringsværdigt hus i Humlebæk?", "Som udgangspunkt ikke. Fredensborg Kommune giver som udgangspunkt ikke tilladelse til solceller på tagene af bevaringsværdige bygninger (SAVE 1-4). Se husets bevaringsværdi på kommunens kort, før du bestiller.", ["hum_sol"]),
+    ("Hvem behandler byggesager for Humlebæk?", "Fredensborg Kommunes afdeling Byg, som kan kontaktes på byggesager@fredensborg.dk. Kommunens hovednummer er 72 56 50 00, og adressen er Egevangen 3 B, 2980 Kokkedal.", ["hum_sol", "hum_byg"]),
+  ],
+}
+FV_PAGE["humlebaek"] = {
+  "kw": "fjernvarme humlebæk / norfors humlebæk / fjernvarme eller varmepumpe humlebæk",
+  "evidence": "Fredensborg Kommunes godkendelse af projektforslaget for fjernvarme i Humlebæk, kommunens sider om fjernvarme og varmepumper, orienteringen til udvalget 11/11 2025, TjekFredensborg 1/6 2026, Fredensborg Dagblad 10/12 2026, Norfors' takstblade for 2026 og 2027 og Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 14/12 2026).",
+  "intro": "Dele af Humlebæk har fjernvarme fra Norfors, men de fem nye områder, som kommunen godkendte til fjernvarme, venter stadig på kapacitet. I hele Fredensborg Kommune har 35,7 % af de beboede parcel- og rækkehuse fjernvarme og 38,6 % naturgas; tallene er kommunetal. Her er status, prisen og regnestykket mod en varmepumpe.",
+  "status": [
+    ("<strong>Projektforslaget:</strong> Norfors søgte om at konvertere fem nye områder i Humlebæk fra naturgas til fjernvarme. Ved 75 % tilslutning svarer det til 990 kunder og ca. 22.000 MWh om året.", ["hum_proj"]),
+    ("<strong>Varmen:</strong> de første 15.000 MWh om året antages leveret via transmissionsledningen fra Helsingør Kraftvarmeværk, der løber gennem Humlebæk, og resten forventes produceret af en ny varmepumpe.", ["hum_proj"]),
+    ("<strong>Status november 2025:</strong> kommunen oplyste, at de nye fjernvarmeområder i Humlebæk, der blev godkendt i 2024, vil blive forsynet med varme fra Helsingør, og at Norfors forventede at kontakte boligejerne i 2026.", ["hum_monrad"]),
+    ("<strong>Status juni 2026:</strong> TjekFredensborg skrev 1. juni 2026, at projekterne til op mod 1.000 boliger i Humlebæk og knap 400 i Kokkedal afventer yderligere produktionskapacitet hos Norfors. Norfors oplyste, at det var kendt ved godkendelsen, at der skulle findes kapacitet uden for Usserødværket, men at planerne for den kapacitet ikke er gennemført.", ["hum_tjek"]),
+    ("<strong>Fremtidig produktion:</strong> Fredensborg Dagblad skrev 10. december 2026, at kunderne i Humlebæk og Nivå i dag får varme fra HØK, og at en analyse af, hvordan Norfors' varme kan produceres, når affaldsforbrændingen på Usserødværket ikke kan fortsætte, ventes afsluttet i begyndelsen af 2028.", ["hum_fd"]),
+    ("<strong>Tilslutning:</strong> kommunen skriver, at der ikke længere kan pålægges ny tilslutningspligt til fjernvarme, men at enkelte områder, der allerede er udlagt til fjernvarme, kan have tilslutningspligt i lokalplanen.", ["hum_fv"]),
+  ],
+  "local_take": "Norfors er blandt de dyreste værker i Forsyningstilsynets statistik: et standardhus koster 25.084 kr. om året inkl. moms, og fra 2027 stiger den variable energiafgift til 993,84 kr. pr. MWh. Bor du i et af de nye områder i Humlebæk, er der ingen tidsplan for fjernvarmen, så fyrer du med gas, er en luft til vand-varmepumpe værd at regne på nu. Tjek støjgrænsen på 35 dB om natten i skel og afstanden på mindst 2,5 m til skel.",
+  "contact": ("Norfors", "45 16 05 00 · norfors@norfors.dk", "hum_nf"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Norfors i 2026 og 2027?", "Takstbladet for 2026 har en variabel energiafgift på 937,58 kr. pr. MWh inkl. moms, en fast målerafgift på 1.269,35 kr. om året og en fast arealafgift på 52,66 kr. pr. m² op til 800 m². Fra 1. januar 2027 er tallene 993,84 kr. pr. MWh, 1.345,51 kr. og 55,81 kr. pr. m².", ["hum_takst26", "hum_takst27"]),
+    ("Hvad koster det at blive tilsluttet Norfors?", "Tilslutningstakstbladet for 2027 har en grundafgift på 1.345,51 kr. inkl. moms og en arealafgift på 55,81 kr. pr. m² op til 800 m². Stikledningen betales efter aktuelle omkostninger.", ["hum_tils27"]),
+    ("Hvornår får de nye områder i Humlebæk fjernvarme?", "Der er ingen tidsplan. I juni 2026 oplyste Norfors, at projekterne afventer yderligere produktionskapacitet, og at planerne for kapacitet uden for Usserødværket ikke er gennemført. Spørg Norfors om status for din adresse.", ["hum_tjek", "hum_nf"]),
+  ],
+}
+SOL_REG["grindsted"] = {
+  "kw": "solceller grindsted / byggetilladelse solceller grindsted / solceller billund kommune",
+  "evidence": "Billund Kommunes side 'Sol og vind' og kommunens side 'Skal du bygge eller rive ned?' (tjekket 14/12 2026).",
+  "intro": "Billund Kommune, der har rådhus i Grindsted, skriver, at solceller som udgangspunkt kræver tilladelse, men at anlæg i plan med taget på et enfamiliehus eller stuehus kan sættes op uden byggetilladelse, hvis de ikke strider mod en servitut eller lokalplan. Her er reglerne, og hvordan du søger.",
+  "sections": [
+    ("Udgangspunkt og undtagelse", [
+      ("ul", [
+        ("<strong>Som udgangspunkt tilladelse:</strong> når du ønsker at sætte solceller, solfangere eller vindmøller op, kræver det ifølge kommunen som udgangspunkt en tilladelse.", ["gri_sol"]),
+        ("<strong>Servitut og lokalplan:</strong> der kan også være krav i en servitut eller lokalplan, som betyder, at du skal søge tilladelse eller dispensation.", ["gri_sol"]),
+        ("<strong>I plan med taget:</strong> placerer du solcellerne eller solfangeranlægget i plan med taget på dit enfamiliehus eller stuehus, og er placeringen ikke i strid med en servitut eller lokalplan, kan anlægget sættes op uden byggetilladelse eller dispensation.", ["gri_sol"]),
+      ]),
+    ]),
+    ("BBR og ansøgning", [
+      ("p", "Kommunen beder dig huske at indberette det færdige anlæg til BBR, når det ikke kræver tilladelse, og henviser til tinglysning.dk for servitutter. Skal du søge tilladelse, sker det på bygogmiljoe.dk, og kommunen skriver, at det er gratis at få en tilladelse. Når ansøgningen er sendt, foregår al korrespondance via Byg og Miljø.", ["gri_sol", "gri_byg"]),
+    ]),
+    ("Hvis byggeriet er undtaget", [
+      ("p", "Kommunen skriver, at du stadig skal sikre dig, at projektet overholder bygningsreglementet, og at det ikke er omfattet af anden lovgivning, selv om det er undtaget fra tilladelse. Er du i tvivl om dit tag eller din lokalplan, så spørg kommunen på 79 72 72 00.", ["gri_byg"]),
+    ]),
+  ],
+  "faq": [
+    ("Må jeg sætte solceller op uden tilladelse i Grindsted?", "Ja, hvis de ligger i plan med taget på dit enfamiliehus eller stuehus, og placeringen ikke strider mod en servitut eller lokalplan. Ellers kræver anlægget som udgangspunkt tilladelse eller dispensation.", ["gri_sol"]),
+    ("Hvad koster en byggetilladelse i Billund Kommune?", "Billund Kommune skriver, at det er gratis at få en tilladelse. Du søger via bygogmiljoe.dk.", ["gri_byg"]),
+    ("Skal solceller registreres i BBR?", "Ja. Billund Kommune minder om, at du skal indberette det færdige anlæg til Bygnings- og boligregistret, også når det er sat op uden tilladelse.", ["gri_sol"]),
+  ],
+}
+FV_PAGE["grindsted"] = {
+  "kw": "fjernvarme grindsted / gev fjernvarme pris / fjernvarme eller varmepumpe grindsted",
+  "evidence": "Billund Kommunes Varmeplan 2022, GEV's sider om fjernvarme og priser, GEV's takstblade fra 1. november 2026 og 1. marts 2027, Billund Kommunes side om jordvarme og Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 14/12 2026).",
+  "intro": "Grindsted har fjernvarme fra GEV Varme, som også forsyner Stenderup-Krogager og Vorbasse, og fjernvarmen bygger i høj grad på overskudsvarme fra IFF. I Billund Kommune har 72,2 % af de beboede parcel- og rækkehuse fjernvarme. Her er status, priserne og regnestykket mod en varmepumpe.",
+  "status": [
+    ("<strong>Forsyningen:</strong> GEV leverer fjernvarme til Grindsted, Stenderup-Krogager og Vorbasse og leverede i 2025 varme til ca. 4.000 målere. Fjernvarmen baserer sig primært på varme fra IFF, hvoraf en stor andel er overskudsvarme fra produktionen.", ["gri_gev"]),
+    ("<strong>Varmekilder:</strong> GEV har restvarmen fra IFF, et flisværk, gaskedler, biogas, gasolie og elpatron, og i Stenderup-Krogager supplerer en varmepumpe. 81 % af fjernvarmen blev i 2025 leveret fra vedvarende energi.", ["gri_gev"]),
+    ("<strong>Varmeplan 2022:</strong> i Grindsted er der både fjernvarme og individuel gas. Alle ejendomme med olie- eller gasfyr i fjernvarmeområdet kan blive tilsluttet, også i Morsbøl. Af de to gasområder er det ene IFF's arealer uden individuelt gasopvarmede boliger, og det andet et industriområde med et godkendt projektforslag.", ["gri_vp22"]),
+    ("<strong>Pris 2026 og 2027:</strong> takstbladet fra 1. november 2026 har en energipris på 316,18 kr. pr. MWh inkl. moms. Fra 1. marts 2027 stiger den til 480,29 kr., og GEV skriver, at prisen for et standardhus stiger 24,6 % på grund af højere el- og gaspriser.", ["gri_nov26", "gri_mar27", "gri_stiger"]),
+    ("<strong>Jordvarme:</strong> kan du ikke få fjernvarme, kan jordvarme være en mulighed. Vandrette anlæg til en privat bolig skal anmeldes, mens boringer og anlæg i områder med natur eller særlige drikkevandsinteresser kræver tilladelse.", ["gri_jord"]),
+  ],
+  "local_take": "Første række i tabellen er GEV Varme, som forsyner Grindsted. De andre rækker er andre værker i Billund Kommune. Selv efter prisstigningen 1. november 2026 er GEV's energipris på 316,18 kr. pr. MWh lav, og Forsyningstilsynet opgjorde i august 2026 standardhuset til 9.709 kr. om året. Har dit hus adgang til fjernvarme, er den derfor svær at slå på pris. En varmepumpe er mest relevant uden for nettet, fx i det åbne land.",
+  "contact": ("GEV Varme A/S", "75 32 11 66 · kundeservice@gev.dk", "gri_gev"),
+  "faq": [
+    ("Hvad koster fjernvarme fra GEV i Grindsted?", "Takstbladet fra 1. november 2026 har en energipris på 316,18 kr. pr. MWh inkl. moms, en flowpris på 2,86 kr. pr. m³, et abonnement på 1.691,42 kr. om året og et belastningsbidrag på 25,36 kr. pr. opvarmet m². Fra 1. marts 2027 er energiprisen 480,29 kr. pr. MWh og abonnementet 1.641,58 kr.", ["gri_nov26", "gri_mar27"]),
+    ("Hvad koster det at blive tilsluttet GEV?", "Takstbladet fra 1. november 2026 har et tilslutningsbidrag inkl. stikledning til og med hovedhaner på 58.125,00 kr. inkl. moms for et eksisterende hus og 51.662,50 kr. for et nyt hus over 100 m².", ["gri_nov26"]),
+    ("Hvor kommer varmen i Grindsted fra?", "Primært fra IFF, hvoraf en stor andel er overskudsvarme fra produktionen, suppleret af et flisværk, elpatron og kedler til spidslast. GEV oplyser, at 81 % af fjernvarmen i 2025 blev leveret fra vedvarende energi.", ["gri_gev"]),
+  ],
+}

@@ -3638,3 +3638,90 @@ CONTACTS["stoevring"] = {
   "sol": [("Rebild Kommune, Center Plan, Byg og Vej", "99 88 99 88 · rebild.dk", "stv_byg")],
   "vp": [("Støvring Kraftvarmeværk a.m.b.a.", "98 37 21 71 · stoevring-varme.dk", "stv_kont")],
 }
+
+# ---------- daglig by-rutine 14. dec. 2026: Humlebæk (Fredensborg Kommune, kommunekode 210 delt med Fredensborg, vp_page True) og Grindsted (Billund Kommune, vp_page True) ----------
+S.update({
+ "hum_sol": ("Fredensborg Kommune: solceller (læst 14/12 2026)", "https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller"),
+ "hum_geb": ("Fredensborg Kommune: Gebyrinstruks for byggesager (byrådets beslutning 22/6 2026, læst 14/12 2026)", "https://fredensborg.dk/borger/bolig-og-byggeri/gebyrinstruks-for-byggesager"),
+ "hum_byg": ("Fredensborg Kommune: Byggetilladelse og godkendelse (læst 14/12 2026)", "https://fredensborg.dk/borger/bolig-og-byggeri/byggetilladelse-og-godkendelse"),
+ "hum_fv": ("Fredensborg Kommune: fjernvarme (læst 14/12 2026)", "https://fredensborg.dk/borger/klima-og-energi/varme/fjernvarme"),
+ "hum_vp": ("Fredensborg Kommune: varmepumpe – regler, støj og placering (læst 14/12 2026)", "https://fredensborg.dk/borger/klima-og-energi/varme/varmepumpe"),
+ "hum_nf": ("Norfors: fjernvarme i Fredensborg Kommune (læst 14/12 2026)", "https://norfors.dk/borger/fjernvarme/fredensborg-kommune"),
+ "hum_proj": ("Fredensborg Kommune: Godkendelse af projektforslag for fjernvarme i Humlebæk (fem nye områder, læst 14/12 2026)", "https://fredensborg.dk/HearingMedia/godkendelse_af_projektforslag_for_fjernvarme_i_humleb%C3%A6k_0lfE.pdf"),
+ "hum_monrad": ("Fredensborg Kommune, Udvalget for Natur, Miljø og Bæredygtig udvikling 11/11 2025: orientering om status på fjernvarmeudbygning (via Monrad, læst 14/12 2026)", "https://www.monrad.app/agenda_items/5991"),
+ "hum_tjek": ("TjekFredensborg 1/6 2026: Status på fjernvarme: 1380 boliger venter uden tidsplan (læst 14/12 2026)", "https://tjekfredensborg.dk/2026/06/status-paa-fjernvarme-1380-boliger-venter-uden-tidsplan"),
+ "hum_fd": ("Fredensborg Dagblad 10/12 2026: Analyse skal finde ny fjernvarme til 60.000 borgere i stedet for affald (læst 14/12 2026)", "https://fredensborgdagblad.dk/article/analyse-skal-finde-ny-fjernvarme-til-60000-borgere-i-stedet-for-affald-73392"),
+ "hum_takst26": ("Norfors: Takstblad 1. januar 2026 (PDF, læst 14/12 2026)", "https://backend.norfors.dk/sites/default/files/2025-12/Norfors%20Takstblad%202026_0.pdf"),
+ "hum_takst27": ("Norfors: Takstblad 1. januar 2027 (PDF, læst 14/12 2026)", "https://backend.norfors.dk/sites/default/files/2026-10/norfors-fjernvarme-takstblad-2027.pdf"),
+ "hum_tils27": ("Norfors: Tilslutningstakstblad 1. januar 2027 (PDF, læst 14/12 2026)", "https://backend.norfors.dk/sites/default/files/2026-10/norfors-fjernvarme-tilslutningsblad-2027.pdf"),
+ "gri_sol": ("Billund Kommune: Sol og vind (læst 14/12 2026)", "https://www.billund.dk/borger/bolig-og-byggeri/energi/sol-og-vind/"),
+ "gri_byg": ("Billund Kommune: Skal du bygge eller rive ned? (læst 14/12 2026)", "https://www.billund.dk/borger/bolig-og-byggeri/byg-og-riv-ned/skal-du-bygge-eller-rive-ned/"),
+ "gri_jord": ("Billund Kommune: Sådan får du jordvarme (læst 14/12 2026)", "https://www.billund.dk/borger/bolig-og-byggeri/energi/jordvarme/"),
+ "gri_vp22": ("Billund Kommune: Varmeplan 2022, godkendt 13/12 2022 (PDF, læst 14/12 2026)", "https://www.billundkommune.dk/media/1sbjj5yq/varmeplan-2022-billund-kommune-godkendt-13122022.pdf"),
+ "gri_gev": ("GEV: GEV Varme A/S – fjernvarme i Grindsted, Stenderup-Krogager og Vorbasse (læst 14/12 2026)", "https://www.gev.dk/fjernvarme/"),
+ "gri_pris": ("GEV: Priser på fjernvarmen (læst 14/12 2026)", "https://www.gev.dk/gev-fjernvarme/priser-paa-fjernvarmen/"),
+ "gri_nov26": ("GEV Varme A/S: Takstblad gældende fra 1. november 2026 (PDF, læst 14/12 2026)", "https://www.gev.dk/wp-content/uploads/2026/09/2026-11-01-Takstblad-GEV-Varme.pdf"),
+ "gri_mar27": ("GEV Varme A/S: Takstblad gældende fra 1. marts 2027 (PDF, læst 14/12 2026)", "https://www.gev.dk/wp-content/uploads/2026/11/2027-03-01-Takstblad-GEV-Varme.pdf"),
+ "gri_stiger": ("GEV: Fjernvarmeprisen stiger (læst 14/12 2026)", "https://www.gev.dk/fjernvarme/fjernvarmeprisen-stiger/"),
+})
+CITIES["humlebaek"] = {
+  "name": "Humlebæk", "kommune": "Fredensborg Kommune", "updated": ("14. december 2026", "2026-12-14"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Fredensborg",
+  "reg_title": "Solceller Humlebæk: regler og byggetilladelse | Energitjekket",  # unik titel: Humlebæk deler kommune med Fredensborg
+  "sol_intro": "Solceller i Humlebæk: Fredensborg Kommune skriver, at et solcelleanlæg på dit private tag som udgangspunkt ikke kræver byggetilladelse, men lokalplaner, beskyttelseslinjer og bevaringsværdi kan kræve dispensation. Humlebæk deler kommune med Fredensborg, så bolig- og tagtallene på siden er kommunetal. Her er reglerne, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Udgangspunktet:</strong> kommunen skriver, at det på mange ejendomme er relativt enkelt at etablere solceller, og at et anlæg på dit private tag som udgangspunkt ikke kræver byggetilladelse. Anlægget skal dog altid overholde bygningsreglementets krav om afstand til skel (BR18 § 179).", ["hum_sol"]),
+    ("<strong>Dispensation:</strong> er ejendommen omfattet af en bevarende lokalplan, af bestemmelser om tagmaterialer eller vedvarende energi eller af naturbeskyttelseslovens beskyttelseslinjer, kan du skulle søge dispensation. Kommunen anbefaler matte, antirefleksbehandlede paneler i sort eller tagets farve, der følger tagfladens hældning.", ["hum_sol"]),
+    ("<strong>Bevaring og fredning:</strong> på bevaringsværdige bygninger (SAVE 1-4) giver kommunen som udgangspunkt ikke tilladelse til solceller på taget. Er ejendommen fredet, kan kommunen ikke dispensere; det kræver tilladelse fra Slots- og Kulturstyrelsen.", ["hum_sol"]),
+    ("<strong>Gebyr og kommunetal:</strong> fra 23. juni 2026 opkræver kommunen byggesagsgebyr efter faktisk tid, 768,00 kr. i timen i 2026. Bolig- og tagtallene på siden gælder hele Fredensborg Kommune, mens indbyggertallet og solindstrålingen er for selve Humlebæk.", ["hum_geb", "dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge tilladelse til solceller på mit tag i Humlebæk?", "Som udgangspunkt ikke, hvis anlægget sidder på dit private tag og overholder afstandskravene til skel. Lokalplaner, byplanvedtægter og tinglyste deklarationer kan dog kræve dispensation, og på bevaringsværdige bygninger (SAVE 1-4) giver kommunen som udgangspunkt ikke tilladelse.", ["hum_sol"]),
+    ("Hvem kontakter jeg om solceller i Humlebæk?", "Fredensborg Kommunes afdeling Byg på byggesager@fredensborg.dk om byggesagen. Har du spørgsmål om solceller, kan du også skrive til Team Klima og Varme på klima@fredensborg.dk.", ["hum_sol"]),
+  ],
+  "vp_intro": "Varmepumpe i Humlebæk: i Fredensborg Kommune fyrer 38,6 % af de beboede parcel- og rækkehuse med naturgas, og de fem nye fjernvarmeområder i Humlebæk, der blev godkendt i 2024, venter stadig på kapacitet hos Norfors. Opvarmningstallene er kommunetal. Her er status, priser og kommunens regler for varmepumper.",
+  "vp_facts": [
+    ("<strong>Fem nye områder:</strong> Fredensborg Kommune godkendte et projektforslag fra Norfors om at konvertere fem nye områder i Humlebæk fra naturgas til fjernvarme. Ved 75 % tilslutning svarer det til 990 kunder.", ["hum_proj"]),
+    ("<strong>Ingen tidsplan:</strong> TjekFredensborg skrev 1. juni 2026, at projekterne til op mod 1.000 boliger i Humlebæk og knap 400 i Kokkedal afventer, at Norfors får yderligere produktionskapacitet, og at det er uvist, hvornår nettet kan udbygges.", ["hum_tjek"]),
+    ("<strong>Regler for varmepumper:</strong> der skal som udgangspunkt ikke søges byggetilladelse til en varmepumpe i enfamiliehuse, dobbelthuse, rækkehuse og sommerhuse. Udedelen skal stå mindst 2,5 m fra skel og overholde 35 dB om natten i skel til naboen i villa- og rækkehusområder.", ["hum_vp"]),
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 38,6 % af de beboede parcel- og rækkehuse i Fredensborg Kommune naturgas, 35,7 % fjernvarme og 14,4 % varmepumpe. Tallene gælder hele kommunen, ikke Humlebæk alene.", ["dst_bol102"]),
+  ],
+  "vp_faq": [
+    ("Kommer der fjernvarme til flere huse i Humlebæk?", "Det er uvist hvornår. De fem nye områder blev godkendt i 2024 og skal ifølge kommunens orientering i november 2025 forsynes med varme fra Helsingør, men i juni 2026 oplyste Norfors, at projekterne afventer yderligere produktionskapacitet. Spørg Norfors om din adresse.", ["hum_monrad", "hum_tjek", "hum_nf"]),
+    ("Hvad koster fjernvarme i Humlebæk?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Norfors til 25.084 kr. om året inkl. moms og 937 kr. pr. MWh. Norfors' takstblad for 2027 har en variabel energiafgift på 993,84 kr. pr. MWh inkl. moms.", ["ft_aug26", "hum_takst27"]),
+  ],
+}
+CONTACTS["humlebaek"] = {
+  "sol": [("Fredensborg Kommune, Byg", "72 56 50 00 · byggesager@fredensborg.dk", "hum_sol")],
+  "vp": [("Norfors", "45 16 05 00 · norfors@norfors.dk", "hum_nf")],
+}
+CITIES["grindsted"] = {
+  "name": "Grindsted", "kommune": "Billund Kommune", "updated": ("14. december 2026", "2026-12-14"),
+  "vp_page": True, "price_area": "DK1",
+  "sol_intro": "Solceller i Grindsted: Billund Kommune skriver, at solceller og solfangere som udgangspunkt kræver tilladelse, men at anlæg i plan med taget på et enfamiliehus eller stuehus kan sættes op uden byggetilladelse, hvis placeringen ikke strider mod en servitut eller lokalplan. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Udgangspunktet:</strong> når du vil sætte solceller, solfangere eller vindmøller op, kræver det ifølge kommunen som udgangspunkt en tilladelse.", ["gri_sol"]),
+    ("<strong>Undtagelsen:</strong> placerer du solcellerne eller solfangeranlægget i plan med taget på dit enfamiliehus eller stuehus, og er placeringen ikke i strid med en servitut eller lokalplan, kan anlægget sættes op uden byggetilladelse eller dispensation.", ["gri_sol"]),
+    ("<strong>BBR:</strong> kommunen minder om, at det færdige anlæg skal indberettes til BBR, også når det ikke kræver tilladelse.", ["gri_sol"]),
+    ("<strong>Gebyr:</strong> Billund Kommune skriver, at det er gratis at få en tilladelse. Ansøgninger sendes via Byg og Miljø.", ["gri_byg"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge tilladelse til solceller på mit tag i Grindsted?", "Ikke hvis solcellerne ligger i plan med taget på dit enfamiliehus eller stuehus, og placeringen ikke strider mod en servitut eller lokalplan. Ellers kræver anlægget som udgangspunkt tilladelse eller dispensation. Husk at indberette anlægget til BBR.", ["gri_sol"]),
+    ("Hvad koster en byggetilladelse i Billund Kommune?", "Billund Kommune skriver, at det er gratis at få en tilladelse. Du søger via bygogmiljoe.dk, og al korrespondance om sagen foregår dér.", ["gri_byg"]),
+  ],
+  "vp_intro": "Varmepumpe i Grindsted: GEV Varme leverer fjernvarme til Grindsted, Stenderup-Krogager og Vorbasse, og i Billund Kommune har 72,2 % af de beboede parcel- og rækkehuse fjernvarme. En varmepumpe er især relevant, hvis dit hus ligger uden for fjernvarmenettet. Her er reglerne, priserne og de lokale varmeforhold.",
+  "vp_facts": [
+    ("<strong>Fjernvarme i Grindsted:</strong> kommunens Varmeplan 2022 skriver, at fjernvarmen i Grindsted leveres af GEV Varme, og at alle ejendomme med olie- eller gasfyr i fjernvarmeområdet kan blive tilsluttet, også i Morsbøl.", ["gri_vp22"]),
+    ("<strong>Gasområder:</strong> varmeplanen nævner to gasforsynede områder i Grindsted: IFF's arealer i det nordlige Grindsted, hvor der ikke er individuelt gasopvarmede boliger, og et industriområde med et godkendt projektforslag for fjernvarme.", ["gri_vp22"]),
+    ("<strong>Jordvarme:</strong> et vandret jordvarmeanlæg til en privat bolig kan nøjes med at blive anmeldt, hvis det ligger uden for områder med natur eller særlige drikkevandsinteresser og bruger IPA-sprit eller ethylenglykol. Boringer kræver tilladelse.", ["gri_jord"]),
+    ("<strong>Opvarmning i kommunen:</strong> ifølge Danmarks Statistik har 7.558 af de 10.470 beboede parcel- og rækkehuse i Billund Kommune fjernvarme (72,2 %), 1.061 har varmepumpe (10,1 %), 627 centralvarme fra anden kilde og 462 naturgas.", ["dst_bol102"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Grindsted?", "Hvis dit hus ligger i GEV's fjernvarmeområde, kan det tilsluttes. Kommunens Varmeplan 2022 skriver, at alle ejendomme med olie- eller gasfyr i fjernvarmeområdet kan blive tilsluttet, og at du skal kontakte GEV om mulighed, pris og tidsperspektiv.", ["gri_vp22"]),
+    ("Hvad koster fjernvarme i Grindsted?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos GEV Varme A/S til 9.709 kr. om året inkl. moms og 290 kr. pr. MWh. Fra 1. november 2026 er energiprisen 316,18 kr. pr. MWh inkl. moms, og fra 1. marts 2027 stiger den til 480,29 kr.", ["ft_aug26", "gri_nov26", "gri_mar27"]),
+  ],
+}
+CONTACTS["grindsted"] = {
+  "sol": [("Billund Kommune", "79 72 72 00 · billund.dk", "gri_sol")],
+  "vp": [("GEV Varme A/S", "75 32 11 66 · kundeservice@gev.dk", "gri_gev")],
+}

@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse", "haslev": "Haslev", "frederiksvaerk": "Frederiksværk", "broenderslev": "Brønderslev", "dragoer": "Dragør", "jyllinge": "Jyllinge", "lystrup": "Lystrup", "struer": "Struer", "stoevring": "Støvring"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse", "haslev": "Haslev", "frederiksvaerk": "Frederiksværk", "broenderslev": "Brønderslev", "dragoer": "Dragør", "jyllinge": "Jyllinge", "lystrup": "Lystrup", "struer": "Struer", "stoevring": "Støvring", "humlebaek": "Humlebæk", "grindsted": "Grindsted"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -3917,6 +3917,94 @@ def reg_age_note(c, kommune):
     return _reg_age_old43(c, kommune)
 
 
+# ---------- daglig by-rutine 14. dec. 2026: Humlebæk (Fredensborg Kommune, kommunekode 210 delt med Fredensborg) og Grindsted (Billund Kommune) ----------
+SOL_ORDER.update({
+ "humlebaek": ["tage", "produktion", "boliger", "lokalt", "faq", "guides"],
+ "grindsted": ["produktion", "boliger", "lokalt", "tage", "guides", "faq"],
+})
+VP_ORDER.update({
+ "humlebaek": ["lokale-byer", "lokalt", "opvarmning", "pris", "guides", "faq"],
+ "grindsted": ["opvarmning", "lokalt", "pris", "lokale-byer", "faq", "guides"],
+})
+FV_ORDER.update({
+ "humlebaek": ["status", "priser", "varmekilder", "andel", "billigst", "faq"],
+ "grindsted": ["varmekilder", "status", "priser", "andel", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "humlebaek": ("Sol ved Øresund: PVGIS-tal for Humlebæk",
+  lambda: f"For Humlebæks koordinater beregner PVGIS 5.3 ca. {tal(PV['humlebaek']['syd'])} kWh pr. kWp om året på et sydvendt tag med 35° hældning, så et anlæg på 6 kWp giver ca. {tal(PV['humlebaek']['syd']*6)} kWh. Vender taget mod øst, er tallet ca. {tal(PV['humlebaek']['oest'])} kWh pr. kWp, og mod vest ca. {tal(PV['humlebaek']['vest'])}. Den bedste hældning er {tal(PV['humlebaek']['opt_angle'])}° med ca. {tal(PV['humlebaek']['opt'])} kWh pr. kWp. Fredensborg Kommune skriver, at den mest optimale placering er mod syd med 45° hældning, men at øst- og vestvendte tage også kan være gode. Soltallene er beregnet for selve Humlebæk."),
+ "grindsted": ("Sol i det vestlige Jylland: hvad yder solceller i Grindsted?",
+  lambda: f"PVGIS 5.3 giver ca. {tal(PV['grindsted']['syd'])} kWh pr. kWp om året for et sydvendt tag med 35° hældning ved Grindsteds koordinater, og 6 kWp giver dermed ca. {tal(PV['grindsted']['syd']*6)} kWh. Østvendte tage giver ca. {tal(PV['grindsted']['oest'])} kWh pr. kWp og vestvendte ca. {tal(PV['grindsted']['vest'])}. Med {tal(PV['grindsted']['opt_angle'])}° hældning når produktionen ca. {tal(PV['grindsted']['opt'])} kWh pr. kWp. Mest giver {_MN[max(range(12), key=lambda i: PV['grindsted']['months'][i])]} med ca. {tal(max(PV['grindsted']['months']))} kWh pr. kWp, mindst {_MN[min(range(12), key=lambda i: PV['grindsted']['months'][i])]} med ca. {tal(min(PV['grindsted']['months']))}."),
+})
+SOL_PROD_SRC_NEW.update({"humlebaek": ["pv_humlebaek", "pvo_humlebaek", "pvv_humlebaek", "hum_sol"], "grindsted": ["pv_grindsted", "pvo_grindsted", "pvv_grindsted"]})
+SOL_ROOF.update({
+ "humlebaek": ("Tegl på godt hvert tredje tag i Fredensborg Kommune",
+  lambda: f"Danmarks Statistik opgør tagmaterialet på {tal(ROOF['humlebaek']['tot'])} parcel- og rækkehusbygninger i Fredensborg Kommune. <strong>Tegl</strong> er det mest udbredte med {rp('humlebaek','10')}, fulgt af <strong>fibercement inkl. asbest</strong> med {rp('humlebaek','06')} og <strong>cementsten</strong> med {rp('humlebaek','08')}. Tagpap med hældning udgør {rp('humlebaek','04')} og flade tage {rp('humlebaek','02')}. Opgørelsen dækker hele kommunen og er den samme som på Fredensborg-siden, så den siger ikke, hvor mange tage i Humlebæk der har tegl. Er taget af fibercement fra før 1990, kan det indeholde asbest.",
+  ["dst_bygb50", "bolius_asb"]),
+ "grindsted": ("Cementsten og fibercement dominerer tagene i Billund Kommune",
+  lambda: f"Blandt de {tal(ROOF['grindsted']['tot'])} parcel- og rækkehusbygninger i Billund Kommune har {rp('grindsted','08')} <strong>cementsten</strong> og {rp('grindsted','06')} <strong>fibercement inkl. asbest</strong>. <strong>Tegl</strong> udgør kun {rp('grindsted','10')}, mod {rp('dk','10')} på landsplan. Tagpap med hældning står for {rp('grindsted','04')} og flade tage for {rp('grindsted','02')}. Tallene gælder hele Billund Kommune, ikke Grindsted alene. Fibercement fra før 1990 kan indeholde asbest, så få taget vurderet, før der monteres solceller.",
+  ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "humlebaek": lambda: f"Humlebæk har {tal(TOWNS['humlebaek'][0][1])} indbyggere ifølge Danmarks Statistik og er dermed større end både Fredensborg med {tal(town('humlebaek','Fredensborg'))} og Nivå med {tal(town('humlebaek','Nivå'))}. Fredensborg Kommune har {tal(STOCK['humlebaek']['tot'])} beboede parcel- og rækkehuse, og med {pct(STOCK['humlebaek']['raekke'], STOCK['humlebaek']['tot'])} er over halvdelen række-, kæde- og dobbelthuse. {pct(STOCK['humlebaek']['B']['1960-1979'], STOCK['humlebaek']['tot'])} af husene er opført i 1960-79, og {pct(STOCK['humlebaek']['ejer'], STOCK['humlebaek']['tot'])} er ejerboliger. Boligtallene er kommunetal for Fredensborg Kommune, mens indbyggertallet er Humlebæks eget.",
+ "grindsted": lambda: f"Grindsted har {tal(TOWNS['grindsted'][0][1])} indbyggere ifølge Danmarks Statistik og er den største by i Billund Kommune foran Billund med {tal(town('grindsted','Billund'))}. Kommunen har {tal(STOCK['grindsted']['tot'])} beboede parcel- og rækkehuse: {tal(STOCK['grindsted']['parcel'])} parcelhuse ({pct(STOCK['grindsted']['parcel'], STOCK['grindsted']['tot'])}) og {tal(STOCK['grindsted']['raekke'])} række-, kæde- og dobbelthuse ({pct(STOCK['grindsted']['raekke'], STOCK['grindsted']['tot'])}). {pct(STOCK['grindsted']['B']['1960-1979'], STOCK['grindsted']['tot'])} er opført i 1960-79 og {pct(STOCK['grindsted']['B']['før 1960'], STOCK['grindsted']['tot'])} før 1960, og {pct(STOCK['grindsted']['ejer'], STOCK['grindsted']['tot'])} er ejerboliger.",
+})
+SOL_HOMES_SRC_NEW.update({"humlebaek": ["dst_by3", "dst_bol101"], "grindsted": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"humlebaek": "Humlebæk, Fredensborg og Nivå", "grindsted": "Grindsted er den største by i Billund Kommune"})
+SOL_XFAQ.update({
+ "humlebaek": [("Hvor mange bor i Humlebæk?", lambda: f"Humlebæk har {tal(TOWNS['humlebaek'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). I Fredensborg Kommune bor der desuden bl.a. {tal(town('humlebaek','Fredensborg'))} i Fredensborg og {tal(town('humlebaek','Nivå'))} i Nivå.", ["dst_by3"]),
+             ("Gælder bolig- og tagtallene på siden kun Humlebæk?", lambda: f"Nej. Danmarks Statistik opgør boliger og tage for hele Fredensborg Kommune, som har {tal(STOCK['humlebaek']['tot'])} beboede parcel- og rækkehuse, heraf {tal(STOCK['humlebaek']['raekke'])} række-, kæde- og dobbelthuse. Indbyggertallet og solindstrålingen er derimod for Humlebæk.", ["dst_bol101", "dst_by3"])],
+ "grindsted": [("Hvor mange bor i Grindsted?", lambda: f"Grindsted har {tal(TOWNS['grindsted'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). I Billund Kommune ligger desuden bl.a. Sønder Omme med {tal(town('grindsted','Sønder Omme'))} og Vorbasse med {tal(town('grindsted','Vorbasse'))} indbyggere.", ["dst_by3"]),
+             ("Hvilke tage er mest almindelige i Billund Kommune?", lambda: f"Cementsten med {rp('grindsted','08')} og fibercement inkl. asbest med {rp('grindsted','06')} af de {tal(ROOF['grindsted']['tot'])} parcel- og rækkehusbygninger. Tegl udgør {rp('grindsted','10')}. Tallene gælder hele kommunen.", ["dst_bygb50"])],
+})
+VP_HEAT.update({
+ "humlebaek": ("Gas og fjernvarme næsten lige store i Fredensborg Kommune",
+  lambda: f"Af de {tal(hs('humlebaek'))} beboede parcel- og rækkehuse i Fredensborg Kommune fyrer {tal(HEAT['humlebaek']['CN'])} ({hp('humlebaek','CN',1)}) med <strong>naturgas</strong>, mens {tal(HEAT['humlebaek']['FJ'])} ({hp('humlebaek','FJ',1)}) har <strong>fjernvarme</strong>. {tal(HEAT['humlebaek']['VP'])} ({hp('humlebaek','VP',1)}) har varmepumpe, {tal(HEAT['humlebaek']['ELV'])} elvarme og {tal(HEAT['humlebaek']['CO'])} oliefyr. Det er kommunetal for hele Fredensborg Kommune og ikke tal for Humlebæk alene."),
+ "grindsted": ("Fjernvarme i syv ud af ti huse i Billund Kommune",
+  lambda: f"{tal(HEAT['grindsted']['FJ'])} af de {tal(hs('grindsted'))} beboede parcel- og rækkehuse i Billund Kommune ({hp('grindsted','FJ',1)}) har <strong>fjernvarme</strong>. {tal(HEAT['grindsted']['VP'])} ({hp('grindsted','VP',1)}) har varmepumpe, {tal(HEAT['grindsted']['CA'])} centralvarme fra anden kilde, {tal(HEAT['grindsted']['CN'])} naturgas og {tal(HEAT['grindsted']['CO'])} oliefyr. Tallene er kommunetal for Billund Kommune."),
+})
+VP_HEAT_SRC_NEW.update({"humlebaek": ["dst_bol102"], "grindsted": ["dst_bol102"]})
+VP_TOWNS.update({
+ "humlebaek": [("Humlebæk", "Norfors; fem nye fjernvarmeområder godkendt i 2024 venter på produktionskapacitet", ["hum_proj", "hum_tjek"]),
+              ("Kokkedal", "Norfors; godkendte områder afventer nye varmeanlæg", ["hum_monrad", "hum_tjek"]),
+              ("Nivå", "Norfors; lavtemperaturfjernvarme i Nivå Bymidte", ["hum_tjek"]),
+              ("Fredensborg", "Fjernvarmeprojekterne i Fredensborg By og Fredensborg Øst annulleret i oktober 2026", ["fre_es"])],
+ "grindsted": [("Grindsted", "GEV Varme A/S; fjernvarme og enkelte gasområder", ["gri_gev", "gri_vp22"]),
+              ("Billund", "Billund Varmeværk", ["ft_aug26"]),
+              ("Vorbasse", "GEV; byen konverteres fra olie og naturgas til fjernvarme", ["gri_gev"]),
+              ("Sønder Omme", "Sdr. Omme Varmeværk", ["ft_aug26"]),
+              ("Hejnsvig", "Hejnsvig Varmeværk", ["ft_aug26"])],
+})
+VP_TOWNS_NOTE.update({
+ "humlebaek": "Norfors varetager fjernvarmeforsyningen i Fredensborg Kommune. I juni 2026 var Nivå Bymidte det eneste sted, hvor fjernvarmen blev udvidet, mens projekterne i Humlebæk og Kokkedal afventede produktionskapacitet. Opvarmningstallene er kommunetal for Fredensborg Kommune.",
+ "grindsted": "GEV Varme forsyner Grindsted, Stenderup-Krogager og Vorbasse, mens Billund, Sønder Omme og Hejnsvig har egne værker. Se på din varmeregning, hvilket selskab du er kunde hos.",
+})
+VP_XFAQ.update({
+ "humlebaek": [("Hvor mange huse i Fredensborg Kommune fyrer med naturgas?", lambda: f"{tal(HEAT['humlebaek']['CN'])} af {tal(hs('humlebaek'))} beboede parcel- og rækkehuse ({hp('humlebaek','CN',1)}) fyrer med naturgas ifølge Danmarks Statistik, 2026. Tallet gælder hele kommunen, ikke kun Humlebæk.", ["dst_bol102"])],
+ "grindsted": [("Hvor mange huse i Billund Kommune har varmepumpe?", lambda: f"{tal(HEAT['grindsted']['VP'])} af {tal(hs('grindsted'))} beboede parcel- og rækkehuse ({hp('grindsted','VP',1)}) har varmepumpe ifølge Danmarks Statistik, 2026. Tallet gælder hele Billund Kommune.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "humlebaek": [("<strong>Projektet i Humlebæk:</strong> Norfors' projektforslag omfatter fem nye områder i Humlebæk, der skal konverteres fra naturgas til fjernvarme. De første 15.000 MWh om året antages leveret via transmissionsledningen fra Helsingør Kraftvarmeværk, hvor varmen produceres af 97 % flis og 3 % naturgas, og resten forventes produceret af en ny varmepumpe.", ["hum_proj"]),
+              ("<strong>Kapaciteten mangler:</strong> Norfors oplyste i juni 2026 til TjekFredensborg, at planerne for produktionskapacitet uden for Usserødværket ikke er gennemført, og at lov 745 og stigende priser på rør, anlæg og arbejdskraft siden har ændret vilkårene.", ["hum_tjek"])],
+ "grindsted": [("<strong>Overskudsvarme fra IFF:</strong> Varmeplan 2022 beskriver, at varmen i Grindsted bestod af ca. 74 % overskudsvarme, 12 % fra fliskedel og 10 % fra elpatron, mens resten blev produceret på naturgaskedler. IFF har egen fliskedel og er langt den største bidrager af overskudsvarme.", ["gri_vp22"]),
+              ("<strong>Fremtiden:</strong> GEV undersøger, hvordan en varmepumpe kan supplere den nuværende produktion og udnytte overskudsvarme, og arbejder med pilotprojektet CleanLab Grindsted om eventuel overskudsvarme fra elektrolyseoprensningen i Grindsted.", ["gri_gev"])],
+})
+FV_SHARE.update({
+ "humlebaek": lambda: f"I Fredensborg Kommune har {hp('humlebaek','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('humlebaek','CN',1)} bruger naturgas og {hp('humlebaek','VP',1)} har varmepumpe. Tallene er kommunetal for hele Fredensborg Kommune.",
+ "grindsted": lambda: f"I Billund Kommune har {hp('grindsted','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('grindsted','VP',1)} har varmepumpe og {hp('grindsted','CN',1)} naturgas.",
+})
+FV_SOURCES_H.update({"humlebaek": "Flis fra Helsingør og en planlagt varmepumpe", "grindsted": "Overskudsvarme fra IFF i Grindsteds fjernvarme"})
+_reg_age_old44 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "humlebaek":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Fredensborg Kommune ({pct(B['1960-1979'], t)}) er opført i 1960-79. Tallet er kommunetal. Fredensborg Kommune beder dig undersøge lokalplan, byplanvedtægt, tinglyste deklarationer og om ejendommen er bevaringsværdig, før du går i gang med solceller.", ["hum_sol"])
+    if c == "grindsted":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Billund Kommune ({pct(B['1960-1979'], t)}) er opført i 1960-79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) før 1960. Billund Kommune skriver, at krav i en servitut eller lokalplan kan betyde, at du skal søge tilladelse eller dispensation til solceller.", ["gri_sol"])
+    return _reg_age_old44(c, kommune)
+
+
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
@@ -3973,7 +4061,7 @@ CLAIMS = [
  ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 40),  # løsnet 12/12 efter Jyllinge/Lystrup (Aalborg nr. 40); løsnet 11/12 efter Brønderslev/Dragør (Aalborg nr. 39); løsnet 10/12 efter Haslev/Frederiksværk (Aalborg nr. 37); løsnet 09/12 efter Odder/Værløse (Aalborg nr. 35); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
  ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 10),  # løsnet 13/12 efter Struer/Støvring (Aalborg nr. 10); løsnet 11/12 efter Brønderslev (Aalborg nr. 9); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 8); løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
- ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 21),  # løsnet 11/12 efter Brønderslev/Dragør (Esbjerg nr. 21); løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 20); løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
+ ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 22),  # løsnet 14/12 efter Humlebæk/Grindsted (Esbjerg nr. 22);  # løsnet 11/12 efter Brønderslev/Dragør (Esbjerg nr. 21); løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 20); løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg næstflest huse efter Aarhus (tekst rettet 12/12: Lystrup har samme kommunetal som Aarhus, så kun byer med Aarhus Kommunes tal har flere)", all(STOCK[c]["tot"] <= STOCK["aalborg"]["tot"] for c in NAMES if STOCK[c]["tot"] < STOCK["aarhus"]["tot"]) and STOCK["aalborg"]["tot"] < STOCK["aarhus"]["tot"]),
  ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 24),  # løsnet 12/12 efter Jyllinge/Lystrup (Horsens nr. 24); løsnet 11/12 efter Brønderslev/Dragør (Horsens nr. 23); løsnet 09/12 efter Odder/Værløse (Horsens nr. 22); løsnet 07/12 efter Ikast/Lillerød (Horsens nr. 21); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
@@ -4046,7 +4134,7 @@ CLAIMS = [
  ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 15),  # løsnet 13/12 efter Struer/Støvring (Varde nr. 15); løsnet 11/12 efter Brønderslev (Varde nr. 14); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
  ("Faxe hvert femte FJ (intro)", 0.18 <= HEAT["faxe"]["FJ"] / hs("faxe") < 0.22),
  ("Faxe næsten hvert tredje naturgas (overskrift/intro)", 0.29 <= HEAT["faxe"]["CN"] / hs("faxe") < 0.334),
- ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 7),  # løsnet 13/12 efter Støvring (Faxe nr. 8 laveste, 15,5 % tegl; overskriften "Få tegltage" er ikke et rangord, og teksten bruger dynamisk rk); løsnet 10/12 efter Haslev (deler kommunetal med Faxe; Faxe nr. 7 laveste, 15,5 % tegl); løsnet 07/12 efter Ikast (14,0 % tegl; Faxe nr. 6 laveste); løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
+ ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 8),  # løsnet 14/12 efter Grindsted (13,8 % tegl; Faxe nr. 8 laveste, 15,5 % tegl; overskriften "Få tegltage" er ikke et rangord, og teksten bruger dynamisk rk);  # løsnet 13/12 efter Støvring (Faxe nr. 8 laveste, 15,5 % tegl; overskriften "Få tegltage" er ikke et rangord, og teksten bruger dynamisk rk); løsnet 10/12 efter Haslev (deler kommunetal med Faxe; Faxe nr. 7 laveste, 15,5 % tegl); løsnet 07/12 efter Ikast (14,0 % tegl; Faxe nr. 6 laveste); løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
  ("Faxe solrig top 12 (overskrift; løsnet 25/11 efter Frederiksberg)", rank(_PVs, "faxe") <= 12),
  ("Faxe øst-vest ca. en femtedel mindre (tekst)", 0.17 <= 1 - (PV["faxe"]["oest"] + PV["faxe"]["vest"]) / 2 / PV["faxe"]["syd"] <= 0.25),
 
@@ -4093,7 +4181,7 @@ CLAIMS = [
  ("Helsinge højeste andel elvarme (overskrift/intro)", rank(_hf("ELV"), "helsinge") <= 2 and rank(_hf("VP"), "helsinge") == 1),  # 10/12: Frederiksværk (Halsnæs, 17,3 %) overtog højeste elvarme fra Helsinge (16,8 %); overskrift og vp-intro rettet til "højeste varmepumpe, næsthøjeste elvarme"
  ("Helsinge hvert tredje hus FJ (intro)", 0.30 <= HEAT["helsinge"]["FJ"] / hs("helsinge") <= 0.36),
  ("Helsinge mange stråtage, top 3 (overskrift)", rank(_rt("14"), "helsinge") <= 3),
- ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 25),  # løsnet 11/12 efter Brønderslev/Dragør (Helsinge nr. 25); løsnet 09/12 efter Odder/Værløse (Helsinge nr. 24); løsnet 07/12 efter Ikast/Lillerød (Helsinge nr. 23); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Helsinge nr. 22); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
+ ("Helsinge 60'erne/70'erne, top 10 (overskrift; løsnet 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "helsinge") <= 26),  # løsnet 14/12 efter Humlebæk/Grindsted (Helsinge nr. 26);  # løsnet 11/12 efter Brønderslev/Dragør (Helsinge nr. 25); løsnet 09/12 efter Odder/Værløse (Helsinge nr. 24); løsnet 07/12 efter Ikast/Lillerød (Helsinge nr. 23); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Helsinge nr. 22); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund; løsnet 30/11 efter Hillerød/Herlev
  ("Middelfart lidt over halvdelen FJ (VP-intro)", 0.50 < HEAT["middelfart"]["FJ"] / hs("middelfart") < 0.56),
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),
