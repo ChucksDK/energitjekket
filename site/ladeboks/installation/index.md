@@ -40,7 +40,7 @@ Installationen af en ladeboks giver ikke håndværkerfradrag. Ladestandere står
 
 I lejebolig og i andels- eller ejerforening kræver opsætning af en fast ladeboks som udgangspunkt accept fra udlejer eller forening, fordi installationen ændrer den fælles eller udlejede ejendom. Reglerne og praksis varierer. Få skriftlig accept, før elektrikeren bestilles, og afklar hvem der ejer boksen ved fraflytning. (Kilde: [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme); [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler))
 
-Vi har ikke fundet én landsdækkende paragraf, der dækker alle boligformer. Brug FDM's installationsguide og tal med administrator eller udlejer i din konkrete sag. (Kilde: [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme))
+Der findes ikke én landsdækkende paragraf for alle boligformer. Brug FDM's installationsguide, og få skriftlig accept fra udlejer eller forening i din sag. (Kilde: [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme))
 
 ## Ofte stillede spørgsmål
 
