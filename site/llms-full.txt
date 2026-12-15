@@ -59,6 +59,12 @@ Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side vise
 
 [Fjernvarme eller varmepumpe i din by](https://energitjekket.dk/varmepumpe/)[Pris](https://energitjekket.dk/varmepumpe/pris/)[Tilskud](https://energitjekket.dk/varmepumpe/tilskud/)
 
+## Opladning af elbil
+
+Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregnerne til behov og pris pr. km mod benzin og diesel.
+
+[Hele sektionen](https://energitjekket.dk/opladning-af-elbil/)[Ladeboks pris](https://energitjekket.dk/ladeboks/pris/)[Elbil vs. benzin](https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/)
+
 ## Find din by
 
 95 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
@@ -1701,121 +1707,6 @@ Faktatjekket 9. december 2026. Priser er vejledende spænd fra de angivne kilder
 
 ---
 
-# Ladeboks – sammenlign priser og få den installeret
-
-URL: https://energitjekket.dk/ladeboks/ · Opdateret: 2026-10-31 · Sprog: dansk (da-DK)
-
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 31. oktober 2026.
-
-En ladeboks er en fast installeret lader til elbilen på husmuren eller i carporten. Den skal sættes op af en autoriseret elinstallatør, og den store beslutning er, om du vil eje boksen uden abonnement eller betale månedligt til en ladeoperatør. Her er priserne, forskellen på løsningerne, og hvorfor ladetidspunktet betyder mere end refusionen i 2026.
-
-## Hvad koster en ladeboks inkl. installation?
-
-| Kilde | Pris |
-|---|---|
-| FDM (købt boks, standardinstallation) | typisk 7.000-10.000 kr. |
-| Energisparer.dk (boks + standardinstallation) | ca. 5.000-12.000 kr. |
-| FDM Ladeløsning (fast pakkepris, kræver FDM-medlemskab) | 10.999 kr., eller 8.999 kr. med FDM's elaftale |
-
-(Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning))
-
-Selve boksen koster ifølge Energisparer.dk ca. 3.000-8.000 kr., og installationen typisk 2.000-5.000 kr. Det er kabellængden og eltavlen, der får prisen til at svinge: lang føringsvej eller gravearbejde kan koste 1.000-4.000 kr. ekstra, og en opgradering af tavlen 1.500-5.000 kr. (Kilde: [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))
-
-FDM's standardinstallation omfatter fx op til 15 meter kabel fra eltavlen, et 6 mm² installationskabel og en kombineret relæ og fejlstrømsafbryder. Gruppetavlen skal sidde i stueplan, og boksen skal have 4G eller stærkt wifi. (Kilde: [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning))
-
-Installationen af en ladeboks giver **ikke** håndværkerfradrag. Ladestandere står ikke på Skattestyrelsens liste over grøn istandsættelse. Sætter elektrikeren samtidig solceller op, kan den del af lønnen give fradrag, hvis den står for sig på fakturaen. (Kilde: [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag); [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere); [Skattestyrelsen: betingelser for håndværkerfradrag](https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser))
-
-## Ladeboks med eller uden abonnement
-
-| Løsning | Opstart | Løbende |
-|---|---|---|
-| Købt boks uden serviceaftale | typisk 7.000-10.000 kr. | kun strømmen via dit eget elselskab |
-| Købt eller lejet boks med serviceaftale | fra ca. 1.000 kr. ved leje | FDM: typisk 70-200 kr. om måneden |
-| Abonnement hos ladeoperatør | 0-7.500 kr. | fx 799 kr. om måneden, ofte inkl. offentlig opladning |
-
-(Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
-
-FDM's priser er fra juni 2025. Lejer du boksen, er du bundet til ladeoperatøren og skal betale et nedtagningsgebyr, hvis du skifter. Ejer du en boks, der er godkendt til refusion, kan du frit skifte operatør. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
-
-Abonnementet var tidligere ofte billigt, fordi operatøren kunne søge elafgiften tilbage. I 2026 og 2027 er elafgiften kun 0,8 øre pr. kWh uden moms, og Energisparer.dk regner refusionen til højst ca. 14 kr. om året for en bil, der kører 15.000 km. En **ladeboks uden abonnement** er derfor den billigste løsning for de fleste, så længe den lave afgift gælder. (Kilde: [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-
-Efter gældende lov stiger elafgiften igen fra 2028. Så får refusionen betydning igen, og Energisparer.dk anbefaler derfor en boks, der kan måle ladestrømmen separat. (Kilde: [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-
-## Hvilke ladebokse findes (Zaptec, Easee, Clever …)?
-
-Ladeboksene fra fx Zaptec, Easee, Wallbox og Webasto bruger alle Type 2-stik, som passer til stort set alle elbiler solgt i EU. Clever og OK er derimod ladeoperatører, der tilbyder abonnement, leje eller køb af boks. FDM Ladeløsning installeres via Spirii. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning))
-
-- **11 kW** er standard i et 3-faset hus og lader en typisk elbil på en nat. 22 kW kræver en særlig installation, og mange biler kan kun tage 11 kW. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-- **Lastbalancering** skruer ned for ladningen, når resten af huset bruger meget strøm, så hovedsikringen ikke springer. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/))
-- **Fast kabel eller udtag:** fast kabel er nemmest i hverdagen, et udtag er mere fleksibelt, hvis du skifter bil. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-
-Sikkerhedsstyrelsen fraråder daglig opladning fra en almindelig stikkontakt og anbefaler en vægmonteret ladeboks sluttet direkte til den faste installation. Ladeboksen skal have sin egen strømkreds med en særskilt fejlstrømsafbryder, medmindre der er en godkendt indbygget. Arbejdet skal udføres af en autoriseret elinstallatør, som du kan slå op i Sikkerhedsstyrelsens autorisationsregister. (Kilde: [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler); [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret))
-
-## Kan ladeboksen styres efter elprisen?
-
-Ja, de fleste ladebokse med app kan lægge opladningen i døgnets billigste timer. Det kræver en elaftale med timepris. Har du en fast pris pr. kWh, betaler du det samme uanset klokken. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-
-| Ladevane, 2.700 kWh om året (DK1) | Pris pr. kWh | Pr. år |
-|---|---|---|
-| Kl. 17-21, når du kommer hjem | ca. 2,18 kr. | ca. 5.900 kr. |
-| Kl. 0-6, om natten | ca. 1,25 kr. | ca. 3.400 kr. |
-| Dagens 6 billigste timer (smart styring) | ca. 0,88 kr. | ca. 2.400 kr. |
-
-(Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-
-Tallene er Energisparer.dk's beregning med spotpriser fra oktober 2025 til september 2026 for en bil, der kører 15.000 km om året. Se timepriserne for i dag og i morgen på vores side om [elprisen](https://energitjekket.dk/elpris/). (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-
-## Ladeboks og solceller
-
-En elbil, der lader i dagtimerne, øger den andel af solstrømmen, du selv bruger, og det er netop egetforbruget, der gør solceller mest rentable. Nogle ladebokse kan prioritere din egen solstrøm. (Kilde: [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller); [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-
-Se, hvad strømmen fra solceller er værd brugt selv og solgt, i guiden [kan solceller betale sig?](https://energitjekket.dk/solceller/kan-det-betale-sig/)
-
-## Kan Energitjekket formidle et tilbud på en ladeboks?
-
-Ikke endnu. Vi formidler i dag kun forespørgsler på solceller og luft til vand-varmepumper. Til en ladeboks skal du selv kontakte en autoriseret elinstallatør eller en ladeoperatør. (Kilde: [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret))
-
-Overvejer du solceller sammen med ladeboksen, kan du sende en forespørgsel på [tilbud på solceller](https://energitjekket.dk/solceller/tilbud/) og sætte kryds ved, at du har eller får elbil. Så kan installatøren tage højde for det, når anlægget dimensioneres.
-
-## Ofte stillede spørgsmål
-
-### Hvad koster en ladeboks inkl. installation?
-
-FDM angiver typisk 7.000-10.000 kr. for en købt boks med standardinstallation, og Energisparer.dk ca. 5.000-12.000 kr. Lang kabelføring og en ny eltavle trækker prisen op. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))
-
-### Kan man få en ladeboks uden abonnement?
-
-Ja. Du kan købe en ladeboks og betale for strømmen via dit eget elselskab. I 2026 og 2027 er refusionen af elafgift kun få kroner om året værd, så et abonnement skal kunne betale sig på service og app alene. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
-
-### Er der håndværkerfradrag for en ladeboks?
-
-Nej. Ladestandere står ikke på Skattestyrelsens liste over arbejde, der giver håndværkerfradrag. (Kilde: [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag); [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere))
-
-### Må jeg selv sætte en ladeboks op?
-
-Nej. En fast ladeboks skal installeres af en autoriseret elinstallatør, og installationen skal verificeres, før den tages i brug. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler))
-
-Faktatjekket 31. oktober 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
-
-## Kilder på siden
-
-- [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger)
-- [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/)
-- [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning)
-- [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
-- [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere)
-- [Skattestyrelsen: betingelser for håndværkerfradrag](https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser)
-- [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
-- [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
-- [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf)
-- [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/)
-- [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler)
-- [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret)
-- [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
-- [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
-
----
-
 # Omregning af træpiller til kWh
 
 URL: https://energitjekket.dk/varmepumpe/traepiller-til-kwh/ · Opdateret: 2026-12-09 · Sprog: dansk (da-DK)
@@ -1886,6 +1777,591 @@ Faktatjekket 9. december 2026. Priser er vejledende spænd fra de angivne kilder
 - [SparEnergi: søg tilskud til en varmepumpe (5 krav)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe)
 - [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
+
+---
+
+# Opladning af elbil: find den rigtige ladeløsning
+
+URL: https://energitjekket.dk/opladning-af-elbil/ · Opdateret: 2026-12-15 · Sprog: dansk (da-DK)
+
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
+
+De fleste elbiler lader billigst hjemme. Her samler vi priser på ladebokse og abonnementer, forskellen på leje og køb, det du skal være opmærksom på ved installation, og to beregnere: én til at afdække dit behov, og én til pris pr. kørt kilometer med el, benzin og diesel.
+
+## Hvad dækker sektionen?
+
+- **[Ladeboks](https://energitjekket.dk/ladeboks/):** overblik over boks, abonnement og uden abonnement.
+- **[Ladeboks pris](https://energitjekket.dk/ladeboks/pris/):** prissammenligning af spillere på det danske marked med kilder og dato.
+- **[Leje eller køb](https://energitjekket.dk/ladeboks/leje-eller-koeb/):** hvornår leje er billigst, og hvornår køb vinder.
+- **[Installation](https://energitjekket.dk/ladeboks/installation/):** autoriseret elinstallatør, lastbalancering, elafgift og refusion.
+- **[Behovsberegner](https://energitjekket.dk/opladning-af-elbil/beregner/):** afdæk behov og pejling mod løsningstype.
+- **[Elbil vs. benzin/diesel](https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/):** pris pr. km med dine egne tal.
+
+## Hjemme eller på farten?
+
+FDM skriver, at det som udgangspunkt er dyrere at lade på offentlige ladestandere end hjemme med ladeboks. Offentlige lynladepriser uden abonnement lå ifølge FDM den 7. december 2026 bl.a. på op til 5,99 kr. pr. kWh hos Norlys og 5,29 kr. pr. kWh hos OK, mens Tesla lå på 3,60 kr. pr. kWh for andre mærker end Tesla. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)](https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander))
+
+En typisk elbil bruger ifølge FDM omkring 20 kWh pr. 100 km (ca. 5 km pr. kWh) som tommelfingerregel. OK bruger samme 5 km pr. kWh i sin ladeberegner. (Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+## Pris på ladeboks i korte træk
+
+FDM angiver typisk 7.000-10.000 kr. for en købt boks med standardinstallation. Energisparer.dk angiver ca. 5.000-12.000 kr. for boks plus standardinstallation. OK sælger Domo-boks med standardinstallation fra 4.995 kr. med OK-elaftale (eller 6.995 kr. uden) og leje fra 0 kr. i oprettelse med OK-elaftale; priserne gælder t.o.m. 2. februar 2027. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+
+Se den fulde sammenligning på [ladeboks pris](https://energitjekket.dk/ladeboks/pris/), eller [få et uforpligtende tilbud](https://energitjekket.dk/ladeboks/tilbud/) formidlet til én installatør.
+
+## Elafgift og refusion i 2026 og 2027
+
+Elafgiften er midlertidigt 0,8 øre pr. kWh ekskl. moms i 2026 og 2027 for almindeligt forbrug. Uden lempelsen ville den være 72,7 øre pr. kWh (2026-priser). Derfor er afgiftsrefusion på hjemmeopladning næsten uden værdi i de to år. Efter gældende lov stiger afgiften igen fra 2028. (Kilde: [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven); [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+## Ofte stillede spørgsmål
+
+### Hvad koster det at oplade en elbil hjemme?
+
+Det afhænger af din elpris og bilens forbrug. FDM bruger ca. 20 kWh pr. 100 km som tommelfingerregel. Regn selv i [km-beregneren](https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/), og se timepriser på [elprissiden](https://energitjekket.dk/elpris/). (Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme))
+
+### Skal jeg have en ladeboks?
+
+Sikkerhedsstyrelsen fraråder daglig opladning fra en almindelig stikkontakt og anbefaler en vægmonteret ladeboks på den faste installation, sat op af en autoriseret elinstallatør. (Kilde: [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler))
+
+### Kan Energitjekket formidle et tilbud på ladeboks?
+
+Ja. Du kan sende en forespørgsel via [tilbud på ladeboks](https://energitjekket.dk/ladeboks/tilbud/). Vi er en formidlingstjeneste og ikke selv installatør.
+
+Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
+## Kilder på siden
+
+- [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger)
+- [FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)](https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander)
+- [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme)
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/)
+- [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
+- [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf)
+- [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
+- [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler)
+
+---
+
+# Ladeboks – sammenlign priser og få den installeret
+
+URL: https://energitjekket.dk/ladeboks/ · Opdateret: 2026-12-15 · Sprog: dansk (da-DK)
+
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
+
+En ladeboks er en fast installeret lader til elbilen på husmuren eller i carporten. Den skal sættes op af en autoriseret elinstallatør, og den store beslutning er, om du vil eje boksen uden abonnement, eje med serviceaftale eller leje hos en ladeoperatør. Her er priserne, forskellen på løsningerne, og hvorfor ladetidspunktet betyder mere end refusionen i 2026.
+
+## Hvad koster en ladeboks inkl. installation?
+
+| Kilde | Pris |
+|---|---|
+| FDM (købt boks, standardinstallation, juni 2025) | typisk 7.000-10.000 kr. |
+| Energisparer.dk (boks + standardinstallation) | ca. 5.000-12.000 kr. |
+| OK Domo, eje med OK-elaftale (t.o.m. 2/2 2027) | 4.995 kr. + 49 kr./md. service |
+| FDM Ladeløsning med elaftale (kræver FDM-medlemskab) | 8.999 kr. + 49 kr./md. service |
+| FDM Ladeløsning uden elaftale | 10.999 kr. + 49 kr./md. service |
+
+(Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning))
+
+Selve boksen koster ifølge Energisparer.dk ca. 3.000-8.000 kr., og installationen typisk 2.000-5.000 kr. Lang føringsvej, gravearbejde eller ny eltavle trækker prisen op. (Kilde: [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))
+
+Se den fulde markedssammenligning på [ladeboks pris](https://energitjekket.dk/ladeboks/pris/) og beslutningen mellem leje og køb på [leje eller køb](https://energitjekket.dk/ladeboks/leje-eller-koeb/).
+
+## Ladeboks med eller uden abonnement
+
+| Løsning | Opstart | Løbende |
+|---|---|---|
+| Købt boks uden serviceaftale | typisk 7.000-10.000 kr. | kun strømmen via dit eget elselskab |
+| Købt eller lejet boks med serviceaftale | fra ca. 1.000 kr. ved leje (FDM) | FDM: typisk 70-200 kr. om måneden |
+| Abonnement hos ladeoperatør | 0-7.500 kr. | fx 799 kr. om måneden, ofte inkl. offentlig opladning |
+
+(Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+Lejer du boksen, er du bundet til ladeoperatøren og skal typisk betale for nedtagning, hvis du skifter. Ejer du en boks, der er godkendt til refusion, kan du frit skifte operatør. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+I 2026 og 2027 er elafgiften kun 0,8 øre pr. kWh uden moms, og Energisparer.dk regner refusionen til højst ca. 14 kr. om året for en bil, der kører 15.000 km. En **ladeboks uden abonnement** er derfor ofte den billigste løsning, så længe den lave afgift gælder – medmindre du har brug for service, app eller meget offentlig opladning. (Kilde: [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+## Hvilke ladebokse og operatører findes?
+
+Ladebokse fra fx Zaptec, Easee, Wallbox og Webasto bruger Type 2-stik, som passer til stort set alle elbiler solgt i EU. Clever, OK, Norlys og NRGi er ladeoperatører eller energiselskaber, der tilbyder abonnement, leje eller køb. FDM Ladeløsning leveres via Spirii med en Zaptec Go. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning); [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/))
+
+- **11 kW** er standard i et 3-faset hus. 22 kW kræver særlig installation, og mange biler kan kun tage 11 kW. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+- **Lastbalancering** skruer ned for ladningen, når huset bruger meget strøm. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/))
+- **Fast kabel eller udtag:** fast kabel er nemmest i hverdagen; et udtag er mere fleksibelt, hvis du skifter bil. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+Sikkerhedsstyrelsen fraråder daglig opladning fra en almindelig stikkontakt. Boksen skal have egen strømkreds med særskilt fejlstrømsafbryder, medmindre der er en godkendt indbygget. Arbejdet skal udføres af en autoriseret elinstallatør. (Kilde: [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler); [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/); [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret))
+
+## Kan ladeboksen styres efter elprisen?
+
+Ja, de fleste ladebokse med app kan lægge opladningen i døgnets billigste timer. Det kræver en elaftale med timepris. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+| Ladevane, 2.700 kWh om året (DK1) | Pris pr. kWh | Pr. år |
+|---|---|---|
+| Kl. 17-21, når du kommer hjem | ca. 2,18 kr. | ca. 5.900 kr. |
+| Kl. 0-6, om natten | ca. 1,25 kr. | ca. 3.400 kr. |
+| Dagens 6 billigste timer (smart styring) | ca. 0,88 kr. | ca. 2.400 kr. |
+
+(Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+Tallene er Energisparer.dk's beregning med spotpriser fra oktober 2025 til september 2026 for en bil, der kører 15.000 km om året. Se timepriserne for i dag på [elprisen](https://energitjekket.dk/elpris/). (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+## Ladeboks og solceller
+
+En elbil, der lader i dagtimerne, øger den andel af solstrømmen, du selv bruger. Nogle ladebokse kan prioritere egen solstrøm. (Kilde: [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller); [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+Se guiden [kan solceller betale sig?](https://energitjekket.dk/solceller/kan-det-betale-sig/) eller [få tilbud på solceller](https://energitjekket.dk/solceller/tilbud/) og sæt kryds ved, at du har eller får elbil.
+
+## Få et tilbud på ladeboks
+
+Energitjekket er en formidlingstjeneste og ikke selv installatør. Når du udfylder formularen på [tilbud på ladeboks](https://energitjekket.dk/ladeboks/tilbud/), sender vi din forespørgsel til én udvalgt installatør i dit område. Du får installatørens navn og CVR på e-mail. (Kilde: [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret))
+
+## Ofte stillede spørgsmål
+
+### Hvad koster en ladeboks inkl. installation?
+
+FDM angiver typisk 7.000-10.000 kr. Energisparer.dk ca. 5.000-12.000 kr. OK har pakkepriser fra 4.995 kr. med elaftale (t.o.m. 2/2 2027). (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+
+### Kan man få en ladeboks uden abonnement?
+
+Ja. Du kan købe en boks og betale strømmen via dit elselskab. I 2026-2027 er afgiftsrefusionen kun få kroner værd om året. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+### Er der håndværkerfradrag for en ladeboks?
+
+Nej. Ladestandere står ikke på Skattestyrelsens liste over arbejde, der giver håndværkerfradrag. (Kilde: [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag); [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere))
+
+### Må jeg selv sætte en ladeboks op?
+
+Nej. En fast ladeboks skal installeres af en autoriseret elinstallatør. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler))
+
+Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
+## Kilder på siden
+
+- [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger)
+- [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/)
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning)
+- [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
+- [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
+- [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/)
+- [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/)
+- [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler)
+- [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret)
+- [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)
+- [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/)
+- [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
+- [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere)
+
+---
+
+# Ladeboks pris 2026: sammenlign spillere på markedet
+
+URL: https://energitjekket.dk/ladeboks/pris/ · Opdateret: 2026-12-15 · Sprog: dansk (da-DK)
+
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
+
+Prisen på en ladeboks er tre beløb: boksen, installationen og den løbende service eller leje – plus strømmen. Her er listepriser fra udbydere og uafhængige guides, alle med kilde og dato. Tallene er ikke tilbud, og en udvidet installation kan koste ekstra.
+
+## Køb af ladeboks med standardinstallation
+
+| Udbyder / kilde | Opstart (inkl. std. installation) | Pr. md. | Bemærkning |
+|---|---|---|---|
+| OK Domo, eje med OK-elaftale | 4.995 kr. | 49 kr. service | Priser t.o.m. 2/2 2027 |
+| OK Domo, eje uden OK-elaftale | 6.995 kr. | 69 kr. service | Priser t.o.m. 2/2 2027 |
+| FDM Ladeløsning med elaftale | 8.999 kr. | 49 kr. service | Kræver FDM-medlemskab; Spirii/Zaptec Go |
+| FDM Ladeløsning uden elaftale | 10.999 kr. | 49 kr. service | Kræver FDM-medlemskab |
+| NRGi (Zaptec Go), køb | fra 3.995 kr. | Flex fra 29 kr./md. | Ifølge NRGis egen side, læst 15/12 2026 |
+| Clever Box med Clever Power (via Selectra) | 8.999 kr. | 49 kr. | Selectra 27/11 2026; uden Power: 9.999 kr. |
+| FDM guide, typisk købt boks | 7.000-10.000 kr. | 70-200 kr. hvis service | FDM 15/6 2025 |
+| Energisparer.dk, boks + installation | ca. 5.000-12.000 kr. | – | Kommerciel kilde |
+
+(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning); [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris); [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))Energitjekket har ikke partnerskab med nogen af udbyderne. Clever-priserne er gengivet fra Selectra (kommerciel kilde, 27/11 2026), fordi Clevers egne produktsider kan ændre sig. Tjek altid den aktuelle pris hos udbyderen, før du bestiller. (Kilde: [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+
+## Leje af ladeboks
+
+| Udbyder / kilde | Opstart | Pr. md. | Bemærkning |
+|---|---|---|---|
+| OK Domo, leje med OK-elaftale | 0 kr. | 169 kr. | T.o.m. 2/2 2027; 6 mdr. binding |
+| OK Domo, leje uden OK-elaftale | 2.000 kr. | 219 kr. | T.o.m. 2/2 2027 |
+| NRGi, leje | fra 1 kr. | indgår i Flex-abonnement | NRGi, læst 15/12 2026 |
+| Clever You med Clever Power (via Forbrugerfavorit) | 2.999 kr. | 240 kr. | Uden Power: 7.499 kr. + 349 kr./md.; okt. 2026 |
+| FDM guide, leje generelt | fra ca. 1.000 kr. | højere end ved køb | Du er bundet til operatøren |
+
+(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/); [Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)](https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/); [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+Selectra regner, at OK-køb bliver billigere end OK-leje efter ca. 42 måneder, når man ser på faste udgifter uden strøm (4.995 kr. + 49 kr./md. mod 0 kr. + 169 kr./md. med OK-elaftale). (Kilde: [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+
+## Hvad koster strømmen – hjemme og ude?
+
+Strømmen betales via din elaftale, uanset om du lejer eller køber boksen hos OK. Offentlig lynladning uden abonnement kostede ifølge FDM den 7. december 2026 bl.a. op til 5,99 kr./kWh hos Norlys, 5,29 kr./kWh hos OK og 3,60 kr./kWh hos Tesla (ikke-Tesla-biler). (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)](https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander))
+
+Energisparer.dk's eksempel for DK1 med 2.700 kWh om året: ca. 2,18 kr./kWh i spidstimen kl. 17-21, ca. 1,25 kr. om natten og ca. 0,88 kr. i dagens seks billigste timer (oktober 2025–september 2026). (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+Se aktuelle timepriser på [elprisen i dag](https://energitjekket.dk/elpris/), eller regn pris pr. km i [elbil vs. benzin-beregneren](https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/).
+
+## Hvad er ikke med i pakkeprisen?
+
+- Udvidet installation: ekstra kabel, gravning eller ny tavle – pris efter tilbud hos den enkelte udbyder. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))
+- Elaftalens eget abonnement, hvis du flytter elaftalen for at få den lave pakkepris. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+- Offentlig opladning, medmindre den indgår i et all-inclusive-abonnement. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+- Nedtagning ved skift, hvis du lejer boksen. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+## Ofte stillede spørgsmål
+
+### Hvad er den billigste ladeboks lige nu?
+
+Det afhænger af binding, elaftale og om du lejer eller køber. OK's købspakke med elaftale starter på 4.995 kr. + 49 kr./md. (t.o.m. 2/2 2027). NRGi oplyser køb fra 3.995 kr. Sammenlign totalen over flere år, ikke kun opstarten. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/))
+
+### Hvad koster offentlig opladning?
+
+FDM's oversigt uden abonnement den 7. december 2026 viser bl.a. op til 5,99 kr./kWh hos Norlys og 3,60 kr./kWh hos Tesla for andre mærker. Priserne ændrer sig. (Kilde: [FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)](https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander))
+
+### Er Energitjekket partner med OK eller Clever?
+
+Nej. Vi gengiver offentlige listepriser med kilde og dato og formidler forespørgsler til én installatør, når du beder om tilbud.
+
+Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
+## Kilder på siden
+
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning)
+- [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/)
+- [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris)
+- [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger)
+- [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/)
+- [Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)](https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/)
+- [FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)](https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander)
+- [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
+
+---
+
+# Ladeboks: leje eller køb?
+
+URL: https://energitjekket.dk/ladeboks/leje-eller-koeb/ · Opdateret: 2026-12-15 · Sprog: dansk (da-DK)
+
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
+
+Leje giver lav opstart og højere månedspris. Køb er det omvendte. Her er forskellen, hvad du bliver bundet til, og et regneeksempel med OK's egne listepriser.
+
+## Forskellen på leje og køb
+
+|  | Leje | Køb |
+|---|---|---|
+| Opstart | Lav (ofte 0-3.000 kr.) | Højere (typisk 5.000-11.000 kr. inkl. installation) |
+| Pr. måned | Højere | Lavere service eller ingen |
+| Ejerskab | Operatøren ejer boksen | Du ejer boksen |
+| Skift af operatør | Kræver typisk nedtagning | Muligt, hvis boksen er godkendt til ny operatør |
+
+(Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+
+FDM skriver, at leje kan starte fra ca. 1.000 kr., mens køb med standardinstallation typisk koster 7.000-10.000 kr. Ved leje er du låst til ladeoperatøren og skal betale nedtagningsgebyr, hvis du skifter. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+## Regneeksempel: OK leje vs. køb
+
+| OK Domo med OK-elaftale | Opstart | Pr. md. | Efter 42 mdr. (faste udgifter) | Efter 60 mdr. |
+|---|---|---|---|---|
+| Leje | 0 kr. | 169 kr. | 7.098 kr. | 10.140 kr. |
+| Køb | 4.995 kr. | 49 kr. | 7.053 kr. | 7.935 kr. |
+
+(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))42- og 60-måneders summerne er vores egen udregning af OK's listepriser (opstart + månedspris × antal måneder), uden strøm og uden elaftalens eget abonnement. Selectra angiver samme crossover på ca. 42 måneder. Priserne gælder t.o.m. 2. februar 2027 ifølge OK. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+
+## Hvornår giver leje mening?
+
+- Du forventer at flytte inden for få år. (Kilde: [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+- Du vil holde opstarten tæt på 0 kr. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+- Du vil have service og support inkluderet i månedsprisen. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+Lejer du, skal du regne nedtagning og eventuel ny oprettelse med, hvis du senere vil skifte. FDM understreger, at du ikke frit kan skifte operatør, så længe du lejer boksen. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+## Hvornår giver køb mening?
+
+- Du bliver boende flere år – hos OK vinder køb typisk efter ca. 3,5 år på de faste udgifter. (Kilde: [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+- Du vil kunne skifte ladeoperatør eller køre uden serviceaftale, mens elafgiften er lav i 2026-2027. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven))
+- Du vil kombinere boksen med egen timeprisaftale uden at være bundet til operatørens elaftale. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+## Ofte stillede spørgsmål
+
+### Er det billigere at leje en ladeboks?
+
+De første år ofte ja, over længere tid ofte nej. Med OK's priser med elaftale indhenter køb leje efter ca. 42 måneder på de faste udgifter. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+
+### Kan jeg skifte selskab, hvis jeg lejer?
+
+Som regel nej uden at få boksen taget ned. FDM skriver, at du er låst til den operatør, du lejer af. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+### Hvad med Clever You vs. Clever Box?
+
+Ifølge Forbrugerfavorit (oktober 2026) koster Clever You-leje 2.999 kr. + 240 kr./md. med Clever Power, mens Clever Box-køb koster 8.999 kr. + 49 kr./md. Tjek Clevers egne sider for aktuelle tal. (Kilde: [Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)](https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/))
+
+Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
+## Kilder på siden
+
+- [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger)
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris)
+- [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
+- [Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)](https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/)
+
+---
+
+# Installation af ladeboks: det skal du være opmærksom på
+
+URL: https://energitjekket.dk/ladeboks/installation/ · Opdateret: 2026-12-15 · Sprog: dansk (da-DK)
+
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
+
+En ladeboks er en del af husets faste elinstallation. Det betyder regler for, hvem der må sætte den op, hvordan tavlen skal se ud, og hvad du kan få i afgiftsrefusion. Her er punkterne, før du skriver under på et tilbud.
+
+## Autoriseret elinstallatør – ikke gør-det-selv
+
+Sikkerhedsstyrelsen fraråder daglig opladning fra en almindelig stikkontakt og anbefaler en vægmonteret ladeboks sluttet direkte til den faste installation. Arbejdet skal udføres af en autoriseret elinstallatør. Du kan slå virksomheden op i Sikkerhedsstyrelsens autorisationsregister. (Kilde: [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler); [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret))
+
+Ladeboksen skal have sin egen strømkreds med særskilt fejlstrømsafbryder, medmindre boksen har en godkendt indbygget beskyttelse. (Kilde: [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/); [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler))
+
+## Standardinstallation vs. udvidet installation
+
+FDM Ladeløsnings standardinstallation omfatter bl.a. op til 15 meter kabel fra eltavlen, 6 mm² installationskabel og kombirelæ med fejlstrømsafbryder. Gruppetavlen skal sidde i stueplan, og boksen skal have 4G eller stærkt wifi. (Kilde: [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning))
+
+OK skriver, at der kan komme ekstraomkostninger ved udvidet installation, når kravene til standardinstallationen ikke er opfyldt – fx længere kabelvej eller forhold i tavlen. Prisen aftales i tilbuddet. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+
+Energisparer.dk angiver typisk 2.000-5.000 kr. for installation, 1.000-4.000 kr. ekstra ved lang føringsvej eller gravearbejde, og 1.500-5.000 kr. for opgradering af tavlen. (Kilde: [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))
+
+## Lastbalancering og sikringer
+
+Lastbalancering skruer ned for ladningen, når resten af huset bruger meget strøm, så hovedsikringen ikke springer. Det er særligt relevant i ældre installationer eller, hvis du samtidig har varmepumpe og elbil. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/))
+
+## Elafgift og refusion af elafgift
+
+I 2026 og 2027 er elafgiften 0,8 øre pr. kWh ekskl. moms. Uden den midlertidige lempelse ville den være 72,7 øre pr. kWh (2026-priser). Energisparer.dk regner refusionen til højst ca. 14 kr. om året for 15.000 km. FDM Ladeløsning skriver også, at afgiftsrefusionen midlertidigt er sat i bero i 2026 og 2027. (Kilde: [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning))
+
+Efter gældende lov stiger elafgiften igen fra 2028. En boks, der kan måle ladestrømmen separat, gør det lettere at søge refusion igen, når afgiften stiger. (Kilde: [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+
+Har du solceller, elvarme eller anden afgiftsnedsættelse, kan du ifølge FDM typisk ikke få afgiftsrefusion på ladeboksen – så giver en boks uden serviceaftale ofte mere mening. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+## Intet håndværkerfradrag for ladestanderen
+
+Installationen af en ladeboks giver ikke håndværkerfradrag. Ladestandere står ikke på Skattestyrelsens liste over grøn istandsættelse. Sætter elektrikeren samtidig solceller op, kan den del af lønnen give fradrag, hvis den står for sig på fakturaen. (Kilde: [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag); [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere); [Skattestyrelsen: betingelser for håndværkerfradrag](https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser))
+
+## Lejebolig, andels- og ejerforening
+
+I lejebolig og i andels- eller ejerforening kræver opsætning af en fast ladeboks som udgangspunkt accept fra udlejer eller forening, fordi installationen ændrer den fælles eller udlejede ejendom. Reglerne og praksis varierer. Få skriftlig accept, før elektrikeren bestilles, og afklar hvem der ejer boksen ved fraflytning. (Kilde: [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme); [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler))
+
+Vi har ikke fundet én landsdækkende paragraf, der dækker alle boligformer. Brug FDM's installationsguide og tal med administrator eller udlejer i din konkrete sag. (Kilde: [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme))
+
+## Ofte stillede spørgsmål
+
+### Må jeg selv montere ladeboksen?
+
+Nej. Det skal være en autoriseret elinstallatør. (Kilde: [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler); [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret))
+
+### Kan jeg få refusion af elafgift i 2026?
+
+Elafgiften er kun 0,8 øre pr. kWh i 2026-2027, så refusionen er næsten uden værdi. FDM Ladeløsning skriver, at refusionen midlertidigt er sat i bero. (Kilde: [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning))
+
+### Giver installationen håndværkerfradrag?
+
+Nej for selve ladestanderen. (Kilde: [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag); [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere))
+
+Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
+## Kilder på siden
+
+- [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler)
+- [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret)
+- [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/)
+- [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning)
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/)
+- [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
+- [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
+- [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf)
+- [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger)
+- [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
+- [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere)
+- [Skattestyrelsen: betingelser for håndværkerfradrag](https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser)
+- [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme)
+
+---
+
+# Beregner: hvilken ladeløsning passer til dig?
+
+URL: https://energitjekket.dk/opladning-af-elbil/beregner/ · Opdateret: 2026-12-15 · Sprog: dansk (da-DK)
+
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
+
+Svar på kørsel, hvor ofte du lader hjemme, og om du bliver boende. Beregneren pejler dig mod køb uden abonnement, køb/leje med service eller et abonnement med offentlig opladning. Det er vejledning ud fra offentlige kilder – ikke et tilbud.
+
+## Beregner: hvilken ladeløsning passer dig?
+
+Svar på felterne. Beregneren pejler dig mod en type løsning (køb, leje eller abonnement med offentlig opladning). Den anbefaler ikke en bestemt leverandør. Intet gemmes.
+
+## Sådan regner beregneren
+
+- **Årligt forbrug i kWh** = (km pr. år × kWh pr. 100 km) ÷ 100. Standard: 20 kWh/100 km (FDM/OK-tommelfingerregel). (Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+- **Hjemmeandel** afgør, om offentlig opladning fylder meget i budgettet. FDM: offentlig ladning er typisk dyrere end hjemme. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)](https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander))
+- **Elafgift 2026-2027:** 0,8 øre/kWh, så serviceaftale skal kunne betale sig på service og app – ikke på refusion. (Kilde: [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+- **Leje vs. køb:** pejling ud fra OK's crossover ca. 42 måneder på faste udgifter. (Kilde: [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+
+Du kan også bruge [FDM's egen ladeløsningsberegner](https://fdm.dk/beregnere/ladeloesning) som uafhængigt tjek. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+## Hvad pejlingen betyder
+
+- **Køb uden abonnement:** mest relevant ved høj hjemmeandel, lavt behov for offentlig ladning og den lave elafgift i 2026-2027. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+- **Køb eller leje med service:** hvis du vil have support, app og mulighed for refusion igen fra 2028. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf))
+- **Abonnement med offentlig opladning:** hvis du ofte lader på farten. FDM nævner eksempler omkring 799 kr./md. med opstart 0-7.500 kr. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+
+## Ofte stillede spørgsmål
+
+### Gemmer I mine tal?
+
+Nej. Beregneren kører i din browser. Intet sendes, før du selv udfylder en tilbudsformular.
+
+### Er pejlingen et tilbud?
+
+Nej. Den er vejledende. Få et konkret tilbud via [tilbud på ladeboks](https://energitjekket.dk/ladeboks/tilbud/).
+
+Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
+## Kilder på siden
+
+- [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme)
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger)
+- [FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)](https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander)
+- [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
+- [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
+- [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris)
+- [Retsinformation: lov nr. 1775 af 29/12 2025](https://www.retsinformation.dk/eli/lta/2025/1775/pdf)
+
+---
+
+# Elbil vs. benzin og diesel: pris pr. km
+
+URL: https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/ · Opdateret: 2026-12-15 · Sprog: dansk (da-DK)
+
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
+
+Driftsprisen pr. kilometer afhænger af bilens forbrug og energiprisen. Her kan du regne med din elpris hjemme og dine egne benzin- og dieselpriser. Standardværdierne har kilder; ret dem, så de matcher din bil og din aftale.
+
+## Beregner: pris pr. km – elbil vs. diesel og benzin
+
+Sammenlign energiudgift pr. kørt kilometer. El bruger din hjemmeelpris. Benzin- og dieselpriser udfylder du selv. Kun energi – ikke forsikring, værditab eller service.
+
+## Sådan regner beregneren
+
+- **El:** kr. pr. km = (kWh pr. 100 km ÷ 100) × kr. pr. kWh. Standardforbrug 20 kWh/100 km. (Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+- **Benzin/diesel:** kr. pr. km = literpris ÷ km pr. liter.
+- **Årlig energiudgift** = kr. pr. km × km pr. år.
+
+FDM viste den 7. december 2026, at rækkevidden for 100 kr. afhænger kraftigt af, om elbilen lader hjemme i billige timer eller kun lynlader. Samlet bilbudget er stadig ofte billigere på el ifølge FDM's 2026-driftsøkonomi – men energiprisen alene kan svinge. (Kilde: [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr); [FDM: hvad koster det at holde bil i 2026 (27/1 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/hvad-koster-det-at-holde-bil-i-2026-faa-svaret-her))
+
+Beregneren medregner kun energi til kørsel. Forsikring, værditab, ejerafgift og service er ikke med. FDM's fulde km-pris for bilhold er højere, fordi de poster er med. (Kilde: [FDM: hvad koster det at holde bil i 2026 (27/1 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/hvad-koster-det-at-holde-bil-i-2026-faa-svaret-her))
+
+## Standardværdier og kilder
+
+| Felt | Standard | Kilde |
+|---|---|---|
+| Elbil forbrug | 20 kWh / 100 km | FDM-tommelfingerregel; OK bruger 5 km/kWh |
+| Elpris hjemme | 1,25 kr./kWh | Eksempel: Energisparer.dk natpris i DK1-eksempel (ikke dagens spot) |
+| Km pr. år | 15.000 | Samme niveau som Energisparer.dk's ladeeksempel |
+| Benzin km/l og diesel km/l | udfyld selv | Afhænger af bilen – intet landsgennemsnit påtvunget |
+| Benzin- og dieselpris | udfyld selv | Ret til din tankstationspris; FDM opdaterer løbende |
+
+(Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr))
+
+Se dagens elpris på [elprissiden](https://energitjekket.dk/elpris/), og find ladeboks på [prissiden](https://energitjekket.dk/ladeboks/pris/).
+
+## Ofte stillede spørgsmål
+
+### Hvor meget strøm bruger en elbil?
+
+FDM bruger ca. 20 kWh pr. 100 km som tommelfingerregel. Det faktiske forbrug afhænger af bil, fart og temperatur. (Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme))
+
+### Er el altid billigst pr. km?
+
+Ikke nødvendigvis i de dyreste lynlade-timer. FDM viste 7. december 2026, at brændstof kunne matche eller slå dyr lynladning målt på km for 100 kr., mens billig hjemmeladning stadig gav flere km. (Kilde: [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr))
+
+Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
+## Kilder på siden
+
+- [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme)
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr)
+- [FDM: hvad koster det at holde bil i 2026 (27/1 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/hvad-koster-det-at-holde-bil-i-2026-faa-svaret-her)
+- [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
+
+---
+
+# Få tilbud på ladeboks til elbilen
+
+URL: https://energitjekket.dk/ladeboks/tilbud/ · Opdateret: 2026-12-15 · Sprog: dansk (da-DK)
+
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
+
+Fortæl kort om din bolig og dit behov. Vi sender din forespørgsel til én udvalgt installatør, der dækker dit område. Du får installatørens navn og CVR på e-mail, så snart forespørgslen er sendt. Det er gratis og uforpligtende.
+
+## Det skal et godt tilbud på ladeboks indeholde
+
+- Type boks (effekt, fast kabel eller udtag) og om lastbalancering indgår. (Kilde: [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/))
+- Hvad standardinstallationen dækker: kabellængde, tavlearbejde og fejlstrømsafbryder. (Kilde: [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+- Pris på udvidet installation, hvis tavlen eller kabelvejen kræver mere. (Kilde: [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+- Om du køber eller lejer, bindingsperiode og pris for nedtagning. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger))
+- Om serviceaftale og eventuel elaftale er valgfri. (Kilde: [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser))
+
+## Vigtigt at vide
+
+Energitjekket er en formidlingstjeneste og installerer ikke selv. Installationen skal udføres af en autoriseret elinstallatør. Der er ikke håndværkerfradrag for ladestanderen. (Kilde: [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret); [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag); [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere))
+
+## Tjekliste: det skal et godt tilbud indeholde
+
+Sæt flueben, når du har tjekket punktet i dit tilbud. Intet bliver gemt.
+
+- kW-effekt (typisk 11 kW) og om boksen er 1- eller 3-faset
+- Samlet pris for boks, installation, jordkabel og eventuel elmåler
+- Om load balancing eller midlertidig begrænsning indgår, hvis din hovedsikring er lav
+- Om du må søge refusion af elafgift, og hvordan måling og ansøgning håndteres
+- Garanti, serviceaftale og app-adgang
+- Hvem der står for godkendelse i andels-/ejerforening, hvis det er relevant
+
+Sammenlign både købspris og eventuel månedlig leje. Bed om CVR og skriftligt tilbud, før du skriver under. (Kilde: [Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)](https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/); [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven))
+
+## Sådan virker det
+
+1. **Fortæl kort om dit hus**Udfyld formularen. Det tager omkring et minut, og det er gratis og uforpligtende.
+2. **Vi formidler din forespørgsel**Vi vælger én installatør, der dækker dit område, og sender din forespørgsel dertil. Du får en e-mail med firmaets navn og CVR-nummer, så snart det er sket.
+3. **Få et tilbud og vælg selv**Installatøren kontakter dig og giver et uforpligtende tilbud på en ladeboks. Du bestemmer selv, om du vil sige ja.
+
+**Vigtigt:** Energitjekket er en formidlingstjeneste og ikke en installatør. Vi kender markedet for solceller og varmepumper, og vi arbejder kun sammen med installatører, der lever op til en række krav og har positiv feedback fra tidligere kunder.
+
+## Ofte stillede spørgsmål
+
+### Hvad koster det at få et tilbud?
+
+Ingenting. Formularen er gratis og uforpligtende.
+
+### Hvor mange firmaer kontakter mig?
+
+Én installatør, som vi vælger ud fra din forespørgsel. Du får navn og CVR på e-mail.
+
+Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+
+## Kilder på siden
+
+- [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
+- [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning)
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/)
+- [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger)
+- [Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret](https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret)
+- [Skattestyrelsen: håndværkerfradrag 2026](https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag)
+- [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere)
+- [Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)](https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/)
+- [Skatteministeriet: satser i elafgiftsloven 2026-2027](https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven)
+
+Siden har en tilbudsformular til mennesker: https://energitjekket.dk/ladeboks/tilbud/#lead-form
 
 ---
 
@@ -2169,6 +2645,10 @@ Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gen
 Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag kl. 00-03 (gns. 1,49 kr.) i DK1 og kl. 00-03 (gns. 1,54 kr.) i DK2, målt på samlet pris. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 Se [skift fra gasfyr](https://energitjekket.dk/varmepumpe/skift-gasfyr/), [skift fra oliefyr](https://energitjekket.dk/varmepumpe/skift-oliefyr/), regn på driften i [beregneren](https://energitjekket.dk/beregner/#varmepumpe), eller [få tilbud på en varmepumpe](https://energitjekket.dk/varmepumpe/tilbud/).
+
+## Elbil og hjemmeopladning
+
+En ladeboks med app kan lægge opladningen i døgnets billigste timer, hvis du har timepris. Se [opladning af elbil](https://energitjekket.dk/opladning-af-elbil/), sammenlign [ladeboks priser](https://energitjekket.dk/ladeboks/pris/), eller regn [pris pr. km for elbil vs. benzin og diesel](https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/).
 
 ## Sådan regner vi
 
@@ -3414,6 +3894,16 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [Elsikkerhed.dk: installation af ladestander til elbil i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/)
 - [Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere](https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere)
 - [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download)
+- [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser)
+- [FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)](https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander)
+- [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme)
+- [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr)
+- [FDM: hvad koster det at holde bil i 2026 (27/1 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/hvad-koster-det-at-holde-bil-i-2026-faa-svaret-her)
+- [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme)
+- [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris)
+- [Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)](https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/)
+- [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/)
+- [Bolig og Byggeri / Sikkerhedsstyrelsen via Elsikkerhed.dk: ladestandere i boliger](https://elsikkerhed.dk/ladestandere-i-boliger/)
 - [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices)
 - [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist)
 - [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027)

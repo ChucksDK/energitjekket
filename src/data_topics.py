@@ -443,64 +443,13 @@ T["/varmepumpe/luft-til-vand/"] = {
   ],
 }
 
-T["/ladeboks/"] = {
-  "svc": "solceller", "crumb": "Ladeboks", "updated": UPD2, "noform": True, "eyebrow": "Guide · Ladeboks til elbil", "og_sub": "Guide · Ladeboks til elbil",
-  "kw": "ladeboks (6.600/md.) + ladeboks uden abonnement (2.900/md.), DataForSEO 31/10 2026",
-  "title": "Ladeboks til elbil: pris, installation og uden abonnement",
-  "desc": "Hvad koster en ladeboks inkl. installation? Se priser, med eller uden abonnement, hvad refusionen af elafgift er værd i 2026, smart opladning og solceller.",
-  "h1": "Ladeboks – sammenlign priser og få den installeret",
-  "intro": "En ladeboks er en fast installeret lader til elbilen på husmuren eller i carporten. Den skal sættes op af en autoriseret elinstallatør, og den store beslutning er, om du vil eje boksen uden abonnement eller betale månedligt til en ladeoperatør. Her er priserne, forskellen på løsningerne, og hvorfor ladetidspunktet betyder mere end refusionen i 2026.",
-  "sections": [
-   ("Hvad koster en ladeboks inkl. installation?", [
-     ("table", ["Kilde", "Pris"],
-      [["FDM (købt boks, standardinstallation)", "typisk 7.000-10.000 kr."], ["Energisparer.dk (boks + standardinstallation)", "ca. 5.000-12.000 kr."], ["FDM Ladeløsning (fast pakkepris, kræver FDM-medlemskab)", "10.999 kr., eller 8.999 kr. med FDM's elaftale"]], ["fdm_guide", "es_lbp", "fdm_ll"]),
-     ("p", "Selve boksen koster ifølge Energisparer.dk ca. 3.000-8.000 kr., og installationen typisk 2.000-5.000 kr. Det er kabellængden og eltavlen, der får prisen til at svinge: lang føringsvej eller gravearbejde kan koste 1.000-4.000 kr. ekstra, og en opgradering af tavlen 1.500-5.000 kr.", ["es_lbp"]),
-     ("p", "FDM's standardinstallation omfatter fx op til 15 meter kabel fra eltavlen, et 6 mm² installationskabel og en kombineret relæ og fejlstrømsafbryder. Gruppetavlen skal sidde i stueplan, og boksen skal have 4G eller stærkt wifi.", ["fdm_ll"]),
-     ("note", "Installationen af en ladeboks giver <strong>ikke</strong> håndværkerfradrag. Ladestandere står ikke på Skattestyrelsens liste over grøn istandsættelse. Sætter elektrikeren samtidig solceller op, kan den del af lønnen give fradrag, hvis den står for sig på fakturaen.", ["hvfradrag", "mm_lade", "hvbeting"]),
-   ]),
-   ("Ladeboks med eller uden abonnement", [
-     ("table", ["Løsning", "Opstart", "Løbende"],
-      [["Købt boks uden serviceaftale", "typisk 7.000-10.000 kr.", "kun strømmen via dit eget elselskab"], ["Købt eller lejet boks med serviceaftale", "fra ca. 1.000 kr. ved leje", "FDM: typisk 70-200 kr. om måneden"], ["Abonnement hos ladeoperatør", "0-7.500 kr.", "fx 799 kr. om måneden, ofte inkl. offentlig opladning"]], ["fdm_guide"]),
-     ("p", "FDM's priser er fra juni 2025. Lejer du boksen, er du bundet til ladeoperatøren og skal betale et nedtagningsgebyr, hvis du skifter. Ejer du en boks, der er godkendt til refusion, kan du frit skifte operatør.", ["fdm_guide"]),
-     ("p", "Abonnementet var tidligere ofte billigt, fordi operatøren kunne søge elafgiften tilbage. I 2026 og 2027 er elafgiften kun 0,8 øre pr. kWh uden moms, og Energisparer.dk regner refusionen til højst ca. 14 kr. om året for en bil, der kører 15.000 km. En <strong>ladeboks uden abonnement</strong> er derfor den billigste løsning for de fleste, så længe den lave afgift gælder.", ["elafgift", "es_lb"]),
-     ("note", "Efter gældende lov stiger elafgiften igen fra 2028. Så får refusionen betydning igen, og Energisparer.dk anbefaler derfor en boks, der kan måle ladestrømmen separat.", ["elafgift_lov", "es_lb"]),
-   ]),
-   ("Hvilke ladebokse findes (Zaptec, Easee, Clever …)?", [
-     ("p", "Ladeboksene fra fx Zaptec, Easee, Wallbox og Webasto bruger alle Type 2-stik, som passer til stort set alle elbiler solgt i EU. Clever og OK er derimod ladeoperatører, der tilbyder abonnement, leje eller køb af boks. FDM Ladeløsning installeres via Spirii.", ["es_lb", "fdm_ll"]),
-     ("ul", [("<strong>11 kW</strong> er standard i et 3-faset hus og lader en typisk elbil på en nat. 22 kW kræver en særlig installation, og mange biler kan kun tage 11 kW.", ["es_lb"]),
-             ("<strong>Lastbalancering</strong> skruer ned for ladningen, når resten af huset bruger meget strøm, så hovedsikringen ikke springer.", ["es_lb", "elsik_lade"]),
-             ("<strong>Fast kabel eller udtag:</strong> fast kabel er nemmest i hverdagen, et udtag er mere fleksibelt, hvis du skifter bil.", ["es_lb"])]),
-     ("p", "Sikkerhedsstyrelsen fraråder daglig opladning fra en almindelig stikkontakt og anbefaler en vægmonteret ladeboks sluttet direkte til den faste installation. Ladeboksen skal have sin egen strømkreds med en særskilt fejlstrømsafbryder, medmindre der er en godkendt indbygget. Arbejdet skal udføres af en autoriseret elinstallatør, som du kan slå op i Sikkerhedsstyrelsens autorisationsregister.", ["sik_ev", "elsik_lade", "es_lb", "sik_aut"]),
-   ]),
-   ("Kan ladeboksen styres efter elprisen?", [
-     ("p", "Ja, de fleste ladebokse med app kan lægge opladningen i døgnets billigste timer. Det kræver en elaftale med timepris. Har du en fast pris pr. kWh, betaler du det samme uanset klokken.", ["es_lb"]),
-     ("table", ["Ladevane, 2.700 kWh om året (DK1)", "Pris pr. kWh", "Pr. år"],
-      [["Kl. 17-21, når du kommer hjem", "ca. 2,18 kr.", "ca. 5.900 kr."], ["Kl. 0-6, om natten", "ca. 1,25 kr.", "ca. 3.400 kr."], ["Dagens 6 billigste timer (smart styring)", "ca. 0,88 kr.", "ca. 2.400 kr."]], ["es_lb"]),
-     ("p", "Tallene er Energisparer.dk's beregning med spotpriser fra oktober 2025 til september 2026 for en bil, der kører 15.000 km om året. Se timepriserne for i dag og i morgen på vores side om <a href=\"/elpris/\">elprisen</a>.", ["es_lb"]),
-   ]),
-   ("Ladeboks og solceller", [
-     ("p", "En elbil, der lader i dagtimerne, øger den andel af solstrømmen, du selv bruger, og det er netop egetforbruget, der gør solceller mest rentable. Nogle ladebokse kan prioritere din egen solstrøm.", ["se_sol", "es_sol", "es_lb"]),
-     ("p", "Se, hvad strømmen fra solceller er værd brugt selv og solgt, i guiden <a href=\"/solceller/kan-det-betale-sig/\">kan solceller betale sig?</a>", []),
-   ]),
-   ("Kan Energitjekket formidle et tilbud på en ladeboks?", [
-     ("p", "Ikke endnu. Vi formidler i dag kun forespørgsler på solceller og luft til vand-varmepumper. Til en ladeboks skal du selv kontakte en autoriseret elinstallatør eller en ladeoperatør.", ["sik_aut"]),
-     ("p", "Overvejer du solceller sammen med ladeboksen, kan du sende en forespørgsel på <a href=\"/solceller/tilbud/\">tilbud på solceller</a> og sætte kryds ved, at du har eller får elbil. Så kan installatøren tage højde for det, når anlægget dimensioneres.", []),
-   ]),
-  ],
-  "faq": [
-   ("Hvad koster en ladeboks inkl. installation?", "FDM angiver typisk 7.000-10.000 kr. for en købt boks med standardinstallation, og Energisparer.dk ca. 5.000-12.000 kr. Lang kabelføring og en ny eltavle trækker prisen op.", ["fdm_guide", "es_lbp"]),
-   ("Kan man få en ladeboks uden abonnement?", "Ja. Du kan købe en ladeboks og betale for strømmen via dit eget elselskab. I 2026 og 2027 er refusionen af elafgift kun få kroner om året værd, så et abonnement skal kunne betale sig på service og app alene.", ["fdm_guide", "es_lb"]),
-   ("Er der håndværkerfradrag for en ladeboks?", "Nej. Ladestandere står ikke på Skattestyrelsens liste over arbejde, der giver håndværkerfradrag.", ["hvfradrag", "mm_lade"]),
-   ("Må jeg selv sætte en ladeboks op?", "Nej. En fast ladeboks skal installeres af en autoriseret elinstallatør, og installationen skal verificeres, før den tages i brug.", ["es_lb", "sik_ev"]),
-  ],
-}
+# /ladeboks/ og elbil-sektionen ligger i data_elbil.py (15/12 2026) og merges i build.py.
 
 # Navigation: (sti, kort titel, teaser, ikon)
 NAV = {
  "solceller": [("/solceller/kan-det-betale-sig/", "Kan solceller betale sig?", "Tilbagebetaling, værdi pr. kWh og elafgiften.", "scale"),
                ("/solceller/fladt-tag-og-carport/", "Solceller på fladt tag og carport", "Byggetilladelse, skel og montering.", "building"),
-               ("/solceller/tilbud/", "Tilbud på solceller", "Få et uforpligtende tilbud, og se hvad det skal indeholde.", "doc"),
-               ("/ladeboks/", "Ladeboks til elbil", "Pris, installation og uden abonnement.", "bolt")],
+               ("/solceller/tilbud/", "Tilbud på solceller", "Få et uforpligtende tilbud, og se hvad det skal indeholde.", "doc")],
  "varmepumpe": [("/varmepumpe/skift-oliefyr/", "Skift oliefyr til varmepumpe", "Besparelse, tilskud og olietanken.", "flame"),
                 ("/varmepumpe/skift-gasfyr/", "Skift gasfyr til varmepumpe", "Varmeplan, tilskud og afkobling.", "flame"),
                 ("/varmepumpe/jordvarme-pris/", "Jordvarme pris", "Pris, drift, grund og tilladelse.", "pump"),

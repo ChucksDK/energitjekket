@@ -75,6 +75,11 @@ SERVICES = {
    "hub_title": "Solceller i din by: lokale regler, priser og tilbud",
    "service_type": "Formidling af tilbud på solcelleanlæg til private boliger",
  },
+ "ladeboks": {
+   "slug": "ladeboks", "name": "Ladeboks", "name_lc": "ladeboks",
+   "hub_title": "Opladning af elbil: ladeboks, priser og beregnere",
+   "service_type": "Formidling af tilbud på ladeboks og installation til private boliger",
+ },
  "varmepumpe": {
    "slug": "varmepumpe", "name": "Luft til vand-varmepumpe", "name_lc": "luft til vand-varmepumpe",
    "hub_title": "Luft til vand-varmepumpe: fjernvarme, tilskud og tilbud i din by",

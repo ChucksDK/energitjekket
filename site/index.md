@@ -53,6 +53,12 @@ Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side vise
 
 [Fjernvarme eller varmepumpe i din by](https://energitjekket.dk/varmepumpe/)[Pris](https://energitjekket.dk/varmepumpe/pris/)[Tilskud](https://energitjekket.dk/varmepumpe/tilskud/)
 
+## Opladning af elbil
+
+Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregnerne til behov og pris pr. km mod benzin og diesel.
+
+[Hele sektionen](https://energitjekket.dk/opladning-af-elbil/)[Ladeboks pris](https://energitjekket.dk/ladeboks/pris/)[Elbil vs. benzin](https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/)
+
 ## Find din by
 
 95 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.

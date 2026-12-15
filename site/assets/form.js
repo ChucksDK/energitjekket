@@ -40,6 +40,7 @@
   function sv(n){ var e=f.elements[n]; return e&&e.value?(e.options?e.options[e.selectedIndex].text:e.value):''; }
   function recap(){ if(!rc) return; var svc=f.getAttribute('data-service'), p;
     if(svc==='varmepumpe'){ var fv=lbl('fjernvarme'); p=[lbl('varmekilde'), fv==='Nej'?'ikke i fjernvarmeområde':(fv?'fjernvarme: '+fv.toLowerCase():''), (f.elements.areal.value?f.elements.areal.value+' m²':''), sv('varmesystem').toLowerCase()]; }
+    else if(svc==='ladeboks'){ var ch=[].slice.call(f.querySelectorAll('input[name=loesning]:checked')).map(function(x){return (x.closest('label').textContent||'').trim().toLowerCase();}); p=[lbl('boligtype'), lbl('parkering')?('parkering: '+lbl('parkering').toLowerCase()):'', sv('km_aar')].concat(ch); }
     else { var ch=[].slice.call(f.querySelectorAll('input[name=oensker]:checked')).map(function(x){return (x.closest('label').textContent||'').trim().toLowerCase();}); p=[lbl('boligtype'), sv('tagtype').toLowerCase(), sv('elforbrug')].concat(ch); }
     p=p.filter(function(x){return x;}); if(f.getAttribute('data-city')) p.push(f.getAttribute('data-city'));
     rc.hidden=!p.length; var t=p.join(', '); rc.querySelector('strong').textContent=t.charAt(0).toUpperCase()+t.slice(1); }

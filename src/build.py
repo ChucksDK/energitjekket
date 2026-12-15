@@ -10,14 +10,20 @@ S.update(L.LOCAL_S)
 from data_topics import TOPIC_S, T as TOPICS, NAV as TOPIC_NAV
 S.update(TOPIC_S)
 NATIONAL.update(TOPICS)
+import data_elbil as ELB
+S.update(ELB.ELBIL_S)
+TOPIC_S.update(ELB.ELBIL_S)
+NATIONAL.update(ELB.T)
+ELBIL_NAV = ELB.NAV_ELBIL
 import visuals as V
-from calc_js import CALC_JS
+from calc_js import CALC_JS, ELBIL_CALC_JS
 import elpris as EL
 S.update(EL.SOURCES)
 S["cvr_virk"] = TOPIC_S["cvr_virk"]
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site")
 OTHER = {"solceller": "varmepumpe", "varmepumpe": "solceller"}
+CITY_SERVICES = ("solceller", "varmepumpe")  # bysider; ladeboks er national sektion uden bysider
 
 def esc(t): return html.escape(t, quote=True)
 def strip(t): return re.sub(r"<[^>]+>", "", t)
@@ -133,6 +139,7 @@ def ic(name, cls="ic"):
 SVC_IC = {"solceller": "sun", "varmepumpe": "pump"}
 NAT_IC = {"/solceller/pris/": "coins", "/solceller/med-batteri/": "battery", "/varmepumpe/pris/": "coins", "/varmepumpe/tilskud/": "gift", "/beregner/": "calc", "/elpris/": "bolt"}
 NAT_IC.update({u: i for svc in TOPIC_NAV for u, _, _, i in TOPIC_NAV[svc]})
+NAT_IC.update({u: i for u, _, _, i in ELBIL_NAV})
 
 def slug(t):
     t = strip(t).lower()
@@ -160,10 +167,18 @@ def menu(section):
         guides = "".join(f'<li><a href="{u}">{ic(NAT_IC[u])}{esc(t)}</a></li>' for u, t, _ in NAT_LINKS[svc] + [CALC])
         return (f'<div class="pcol"><p class="ph">{esc(s["name"])} i din by</p><ul class="pcities">{cities}</ul></div>'
                 f'<div class="pcol"><p class="ph">Guides</p><ul>{guides}<li><a href="{p_hub(svc)}">{ic("list")}Overblik: alle {len(CITIES)} byer</a></li></ul></div>')
+    def elbil_panel():
+        guides = "".join(f'<li><a href="{u}">{ic(NAT_IC.get(u, "bolt"))}{esc(t)}</a></li>' for u, t, _, _ in ELBIL_NAV)
+        return (f'<div class="pcol"><p class="ph">Opladning af elbil</p><ul>{guides}</ul></div>'
+                f'<div class="pcol"><p class="ph">Kom i gang</p><ul>'
+                f'<li><a href="/ladeboks/tilbud/">{ic("doc")}Få tilbud på ladeboks</a></li>'
+                f'<li><a href="/opladning-af-elbil/beregner/">{ic("calc")}Behovsberegner</a></li>'
+                f'<li><a href="/elpris/">{ic("bolt")}Elpris i dag</a></li></ul></div>')
     byer = "".join(f'<li><a href="{p_city("solceller", c)}">{esc(CITIES[c]["name"])}</a></li>' for c in CITIES)
     return ('<ul class="mnav">'
             + dd("solceller", "/solceller/", "Solceller", svc_panel("solceller"), "dd dd-wide")
             + dd("varmepumpe", "/varmepumpe/", "Varmepumpe", svc_panel("varmepumpe"), "dd dd-wide")
+            + dd("elbil", "/opladning-af-elbil/", "Elbil", elbil_panel(), "dd dd-wide")
             + f'<li class="dd"><div class="dd-row"><a class="top" href="/elpris/"{cur("elpris")}>Elpris i dag</a></div></li>'
             + dd("byer", "/#byer", "Byer", f'<p class="ph">Vælg din by</p><ul class="pcities">{byer}</ul>', "dd dd-byer")
             + '</ul>')
@@ -173,7 +188,9 @@ def og_spec(path, title):
     parts = path.strip("/").split("/")
     if path == "/": return "forside", "Solceller og varmepumpe: lokale regler og tilbud i din by", "Regler, fjernvarme, tilskud og priser med kilder", "both"
     if path in NATIONAL:
-        g = NATIONAL[path]; return "guide-" + "-".join(parts), g["h1"], g.get("og_sub") or (("Tilbud: " if path.endswith("/tilbud/") else "Guide: ") + SERVICES[g["svc"]]["name"]), "sol" if g["svc"] == "solceller" else "vp"
+        g = NATIONAL[path]
+        motif = "sol" if g["svc"] == "solceller" else ("vp" if g["svc"] == "varmepumpe" else "both")
+        return "guide-" + "-".join(parts), g["h1"], g.get("og_sub") or (("Tilbud: " if path.endswith("/tilbud/") else "Guide: ") + SERVICES[g["svc"]]["name"]), motif
     if path == "/elpris/": return "elpris", "Elprisen i dag og i morgen", "Spotpris og anslået samlet pris i DK1 og DK2", "both"
     if path == "/beregner/": return "beregner", "Beregner: kan solceller og varmepumpe betale sig?", "Ret selv tallene. Alle antagelser har en kilde.", "both"
     if len(parts) >= 2 and parts[1] in CITIES:
@@ -237,7 +254,8 @@ def footer(mcta=None):
         return f'<nav aria-label="{esc(h)}"><p class="fh">{hh}</p><ul>' + "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in items) + '</ul></nav>'
     sol = [(u, t) for u, t, _ in NAT_LINKS["solceller"]]
     vp = [(u, t) for u, t, _ in NAT_LINKS["varmepumpe"]]
-    tools = [(EL_URL[0], "Elpris i dag"), (CALC[0], "Beregner"), ("/#byer", f"Alle {len(CITIES)} byer")]
+    elbil = [(u, t) for u, t, _, _ in ELBIL_NAV]
+    tools = [(EL_URL[0], "Elpris i dag"), (CALC[0], "Beregner"), ("/opladning-af-elbil/beregner/", "Ladeboks-beregner"), ("/#byer", f"Alle {len(CITIES)} byer")]
     om = [("/om-os/", "Om os og metode"), ("/privatlivspolitik/", "Privatlivspolitik")]
     grp = lambda h, items: f'<details><summary class="fh">{esc(h)} ({len(items)})</summary><ul>' + "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in items) + '</ul></details>'
     cities = (grp("Solceller i din by", [(p_city("solceller", c), f"Solceller {CITIES[c]['name']}") for c in CITIES])
@@ -252,6 +270,7 @@ def footer(mcta=None):
 <p class="nap">{esc(COMPANY_NAME)}, <a href="{CVR_URL}" target="_blank" rel="noopener nofollow">CVR {esc(CVR)}</a><br>{esc(COMPANY_ADDRESS)}<br><a href="mailto:{esc(CONTACT_EMAIL)}">{esc(CONTACT_EMAIL)}</a>, {esc(CONTACT_PHONE)}</p></div>
 {col("Solceller", sol, "/solceller/")}
 {col("Varmepumpe", vp, "/varmepumpe/")}
+{col("Elbil", elbil, "/opladning-af-elbil/")}
 {col("Værktøjer", tools)}
 {col("Om", om)}
 </div>
@@ -309,11 +328,19 @@ def ctaband(h, p, href, label, extra=""):
 
 def offer_band(svc, c=None):
     n = CITIES[c]["name"] if c else ""
+    if svc == "ladeboks":
+        return ctaband(
+            "Klar til et tilbud på ladeboks?",
+            f"{esc(BRAND)} sender din forespørgsel til én installatør i dit område. Gratis og uforpligtende. Du får installatørens navn og CVR-nummer på e-mail.",
+            p_offer(svc, c),
+            "Få tilbud på ladeboks",
+        )
     if svc == "solceller":
         h = f"Klar til solceller i {n}?" if n else "Klar til solceller?"
+        what = "solceller"
     else:
         h = f"Har du gas eller olie uden for fjernvarmen i {n}?" if n else "Har du gas eller olie uden for fjernvarmen?"
-    what = "solceller" if svc == "solceller" else "en luft til vand-varmepumpe"
+        what = "en luft til vand-varmepumpe"
     p = f"Få et uforpligtende tilbud på {what} fra én installatør i dit område. Du får installatørens navn og CVR-nummer på e-mail, så snart vi har sendt din forespørgsel."
     return ctaband(h, p, p_offer(svc, c), f"Få tilbud i {n}" if n else "Få tilbud")
 
@@ -381,6 +408,20 @@ def form(svc, c=None):
 <label class="fld">Hvornår vil du gerne have anlægget? <span class="opt-l">(valgfrit)</span><select name="tidshorisont"><option value="">Vælg</option><option>Inden for 3 måneder</option><option>3-6 måneder</option><option>Senere / undersøger bare</option></select></label>
 </fieldset>"""
         produkt = "solceller"
+    elif svc == "ladeboks":
+        names = ["Bolig", "Behov", "Kontakt"]
+        step1 = f"""<fieldset class="step" data-step="1"><legend>Hvor skal ladeboksen sidde?</legend>
+<div class="opts">{opt("boligtype","parcelhus","Parcelhus",True)}{opt("boligtype","raekkehus","Række- eller dobbelthus")}{opt("boligtype","landejendom","Landejendom")}{opt("boligtype","andelslejlighed","Andels- eller ejerlejlighed")}{opt("boligtype","lejebolig","Lejebolig")}</div>
+<span class="fld-l">Har du privat parkeringsplads ved boligen?</span>
+<div class="pills">{opt("parkering","Ja","Ja",True)}{opt("parkering","Nej","Nej")}{opt("parkering","Ved ikke","Ved ikke")}</div>
+</fieldset>
+<fieldset class="step" data-step="2"><legend>Dit ladebehov</legend>
+<label class="fld">Ca. km pr. år <span class="opt-l">(valgfrit)</span><select name="km_aar"><option value="">Vælg</option><option>Under 10.000 km</option><option>10.000-15.000 km</option><option>15.000-25.000 km</option><option>Over 25.000 km</option><option>Ved ikke</option></select></label>
+<span class="fld-l">Jeg er mest interesseret i <span class="opt-l">(valgfrit)</span></span>
+<div class="opts opts-1">{opt("loesning","koeb","Køb af ladeboks",kind="checkbox")}{opt("loesning","leje","Leje af ladeboks",kind="checkbox")}{opt("loesning","uden_abo","Uden abonnement",kind="checkbox")}{opt("loesning","ved_ikke","Ved ikke endnu",kind="checkbox")}</div>
+<label class="fld">Hvornår vil du gerne have boksen? <span class="opt-l">(valgfrit)</span><select name="tidshorisont"><option value="">Vælg</option><option>Inden for 3 måneder</option><option>3-6 måneder</option><option>Senere / undersøger bare</option></select></label>
+</fieldset>"""
+        produkt = "ladeboks med installation"
     else:
         names = ["Varme", "Huset", "Kontakt"]
         step1 = f"""<fieldset class="step" data-step="1"><legend>Hvordan varmer du huset op i dag?</legend>
@@ -424,7 +465,7 @@ def steps_html(what):
 </ol>"""
 
 def how_it_works(svc):
-    what = "solceller" if svc == "solceller" else "en luft til vand-varmepumpe"
+    what = "solceller" if svc == "solceller" else ("en ladeboks" if svc == "ladeboks" else "en luft til vand-varmepumpe")
     return sec("trin", "Sådan virker det", steps_html(what) + f'<p class="note"><strong>Vigtigt:</strong> {esc(BRAND)} er en formidlingstjeneste og ikke en installatør. {esc(TRUST_TEXT)}</p>', soft=True)
 
 def short_how(svc, c=None):
@@ -483,13 +524,19 @@ def checklist(svc):
                  "Forsikringsmuligheder", "Økonomiberegning med den elpris, der er brugt, og forventet køb og salg af el"]
         extra = "Vælg gerne en VE-godkendt installatør, og bed om garanti for, at taget kan bære anlægget."
         k = ["se_sol"]
+    elif svc == "ladeboks":
+        items = ["kW-effekt (typisk 11 kW) og om boksen er 1- eller 3-faset", "Samlet pris for boks, installation, jordkabel og eventuel elmåler",
+                 "Om load balancing eller midlertidig begrænsning indgår, hvis din hovedsikring er lav",
+                 "Om du må søge refusion af elafgift, og hvordan måling og ansøgning håndteres",
+                 "Garanti, serviceaftale og app-adgang", "Hvem der står for godkendelse i andels-/ejerforening, hvis det er relevant"]
+        extra = "Sammenlign både købspris og eventuel månedlig leje. Bed om CVR og skriftligt tilbud, før du skriver under."
+        k = ["ff_leje", "elafgift"]
     else:
         items = ["Model og energimærke (A++/A+++), som Varmepumpepuljen stiller krav til", "Dimensionering ud fra husets varmebehov og varmesystem",
                  "Samlet pris med arbejdsløn for sig (håndværkerfradrag kan kun bruges, hvis du ikke får tilskud)", "Placering af udedel og forventet støj over for naboer",
                  "Hvad der sker med det gamle fyr, og om radiatorer eller rør skal ændres", "Service, garanti, og hvem der søger tilskud"]
         extra = "Skriv ikke under, før du har tilsagn om tilskud, hvis du søger Varmepumpepuljen."
-        k = ["se_vp", "vpp_ens"]
-    if svc != "solceller": k = ["se_vp", "vpp_ens", "vpp_faq"]
+        k = ["se_vp", "vpp_ens", "vpp_faq"]
     return sec("tjekliste", "Tjekliste: det skal et godt tilbud indeholde", ticks([esc(i) for i in items]) + f"<p>{esc(extra)} {src_links(k)}</p>", lead="Sæt flueben, når du har tjekket punktet i dit tilbud. Intet bliver gemt.", soft=True)
 
 def blocks_html(blocks):
@@ -770,54 +817,141 @@ def fv_page(c):
 {footer((p_offer("varmepumpe", c), f"Få tilbud i {n}"))}"""
     return path, body
 
+def elbil_behov_calc():
+    """Behovsberegner: pejler køb/leje/abonnement ud fra bolig, km og hjemmeladning. Kører i browseren."""
+    return f"""<section id="beregner-behov" class="sec">
+<h2>Beregner: hvilken ladeløsning passer dig?</h2>
+<p class="lead-p">Svar på felterne. Beregneren pejler dig mod en type løsning (køb, leje eller abonnement med offentlig opladning). Den anbefaler ikke en bestemt leverandør. Intet gemmes.</p>
+<form class="calc" id="elbil-behov" data-k="elbil-behov" novalidate aria-labelledby="beregner-behov">
+<div class="cgrid">
+<label class="cf"><span class="cf-l">Boligtype</span><span class="cf-in"><select name="bolig" required>
+<option value="hus">Ejerbolig / parcelhus</option>
+<option value="raekke">Rækkehus med egen parkering</option>
+<option value="andel">Andels- eller ejerlejlighed</option>
+<option value="leje">Lejebolig</option>
+</select></span><span class="cf-h">I leje- og andelsbolig kræver fast boks typisk accept. {src_links(["fdm_install"])}</span></label>
+<label class="cf"><span class="cf-l">Km pr. år</span><span class="cf-in"><input type="number" name="km" min="1000" max="80000" step="500" value="15000" required inputmode="numeric"><span class="cf-u">km</span></span><span class="cf-h">Samme niveau som Energisparer.dk's ladeeksempel. {src_links(["es_lb"])}</span></label>
+<label class="cf"><span class="cf-l">Andel opladning hjemme</span><span class="cf-in"><input type="number" name="hjem" min="0" max="100" step="5" value="80" required inputmode="numeric"><span class="cf-u">%</span></span><span class="cf-h">Offentlig ladning er typisk dyrere end hjemme. {src_links(["fdm_guide", "fdm_pubpris"])}</span></label>
+<label class="cf"><span class="cf-l">Bliver boende (år)</span><span class="cf-in"><input type="number" name="aar" min="1" max="30" step="1" value="5" required inputmode="numeric"><span class="cf-u">år</span></span><span class="cf-h">OK-køb indhenter typisk leje efter ca. 42 mdr. på faste udgifter. {src_links(["selectra_lb", "ok_lbpris"])}</span></label>
+<label class="cf"><span class="cf-l">Privat parkering ved boligen</span><span class="cf-in"><select name="parkering" required>
+<option value="ja">Ja</option>
+<option value="nej">Nej</option>
+</select></span></label>
+<label class="cf"><span class="cf-l">Foretrækker du</span><span class="cf-in"><select name="model" required>
+<option value="aaben">Åben for begge</option>
+<option value="koeb">At købe</option>
+<option value="leje">At leje / abonnere</option>
+</select></span></label>
+</div>
+<div class="cres" aria-live="polite"><p class="cres-h">Pejling</p><dl>
+<div class="big"><dt>Anbefalet type</dt><dd data-o="type">–</dd></div>
+<div><dt>Årligt forbrug (ca.)</dt><dd data-o="kwh">–</dd></div>
+<div><dt>Begrundelse</dt><dd data-o="why">–</dd></div>
+</dl>
+<p class="small muted">Tommelfingerregel 20 kWh/100 km. Elafgift 2026-2027 er 0,8 øre/kWh, så refusion næsten uden værdi. {src_links(["fdm_hjem", "elafgift", "es_lb"])}</p>
+<p class="links-row"><a class="btn" href="/ladeboks/tilbud/">Få tilbud på ladeboks</a><a class="tlink" href="/ladeboks/pris/">Se prissammenligning</a></p>
+<button class="btn ghost" type="reset">Nulstil</button></div>
+</form>
+</section>"""
+
+
+def elbil_km_calc():
+    """Km-pris: hjemmeopladet elbil vs. diesel og benzin. Standardværdier har kilder; brugeren retter selv."""
+    return f"""<section id="beregner-km" class="sec">
+<h2>Beregner: pris pr. km – elbil vs. diesel og benzin</h2>
+<p class="lead-p">Sammenlign energiudgift pr. kørt kilometer. El bruger din hjemmeelpris. Benzin- og dieselpriser udfylder du selv. Kun energi – ikke forsikring, værditab eller service.</p>
+<form class="calc" id="elbil-km" data-k="elbil-km" novalidate aria-labelledby="beregner-km">
+<div class="cgrid">
+<label class="cf"><span class="cf-l">Km pr. år</span><span class="cf-in"><input type="number" name="km" min="1000" max="80000" step="500" value="15000" required inputmode="numeric"><span class="cf-u">km</span></span><span class="cf-h">{src_links(["es_lb"])}</span></label>
+<label class="cf"><span class="cf-l">Elbil forbrug</span><span class="cf-in"><input type="number" name="el_forbrug" min="10" max="40" step="0.1" value="20" required inputmode="decimal"><span class="cf-u">kWh/100 km</span></span><span class="cf-h">FDM-tommelfingerregel ca. 20 kWh/100 km. {src_links(["fdm_hjem", "ok_lbpris"])}</span></label>
+<label class="cf"><span class="cf-l">Elpris hjemme</span><span class="cf-in"><input type="number" name="elpris" min="0.5" max="8" step="0.01" value="1.25" required inputmode="decimal"><span class="cf-u">kr./kWh</span></span><span class="cf-h">Eksempel: Energisparer.dk natpris i DK1-eksempel. Se også <a href="/elpris/">elprisen i dag</a>. {src_links(["es_lb"])}</span></label>
+<label class="cf"><span class="cf-l">Dieselpris</span><span class="cf-in"><input type="number" name="dieselpris" min="5" max="30" step="0.1" value="13.5" required inputmode="decimal"><span class="cf-u">kr./l</span></span><span class="cf-h">Ret til din tankstationspris. {src_links(["fdm_100kr"])}</span></label>
+<label class="cf"><span class="cf-l">Diesel forbrug</span><span class="cf-in"><input type="number" name="diesel_forbrug" min="2" max="15" step="0.1" value="5.5" required inputmode="decimal"><span class="cf-u">l/100 km</span></span></label>
+<label class="cf"><span class="cf-l">Benzinpris</span><span class="cf-in"><input type="number" name="benzinpris" min="5" max="30" step="0.1" value="14" required inputmode="decimal"><span class="cf-u">kr./l</span></span></label>
+<label class="cf"><span class="cf-l">Benzin forbrug</span><span class="cf-in"><input type="number" name="benzin_forbrug" min="3" max="15" step="0.1" value="6.5" required inputmode="decimal"><span class="cf-u">l/100 km</span></span></label>
+</div>
+<div class="cres" aria-live="polite"><p class="cres-h">Resultat</p><dl>
+<div class="big"><dt>Elbil pr. km</dt><dd data-o="el_km">–</dd></div>
+<div><dt>Diesel pr. km</dt><dd data-o="di_km">–</dd></div>
+<div><dt>Benzin pr. km</dt><dd data-o="be_km">–</dd></div>
+<div><dt>Elbil pr. år</dt><dd data-o="el_aar">–</dd></div>
+<div><dt>Diesel pr. år</dt><dd data-o="di_aar">–</dd></div>
+<div><dt>Benzin pr. år</dt><dd data-o="be_aar">–</dd></div>
+</dl>
+<p class="small muted">Kun energi til kørsel. FDM's fulde bilbudget er højere. Offentlig lynladning er typisk dyrere end hjemme. {src_links(["fdm_drift26", "fdm_pubpris"])}</p>
+<button class="btn ghost" type="reset">Nulstil</button></div>
+</form>
+</section>"""
+
+
 def national_page(path):
-    g = NATIONAL[path]; svc = g["svc"]; o = OTHER[svc]; noform = g.get("noform", False)
+    g = NATIONAL[path]; svc = g["svc"]; noform = g.get("noform", False)
+    is_elbil = svc == "ladeboks"
     title = f"{g['title']} | {BRAND}"
     if len(title) > 68: title = g["title"]
-    crumbs = [("Forside", "/"), (SERVICES[svc]["name"], p_hub(svc)), (g["crumb"], path)] if path.startswith(p_hub(svc)) else [("Forside", "/"), (g["crumb"], path)]
+    if is_elbil:
+        crumbs = [("Forside", "/"), ("Opladning af elbil", "/opladning-af-elbil/"), (g["crumb"], path)] if path != "/opladning-af-elbil/" else [("Forside", "/"), (g["crumb"], path)]
+        if path == "/opladning-af-elbil/": crumbs = [("Forside", "/"), (g["crumb"], path)]
+    else:
+        crumbs = [("Forside", "/"), (SERVICES[svc]["name"], p_hub(svc)), (g["crumb"], path)] if path.startswith(p_hub(svc)) else [("Forside", "/"), (g["crumb"], path)]
     upd = page_upd(g)
     graph = ld_page(path, title, g["desc"], crumbs, upd=upd) + [ld_faq(path, g["faq"])]
     is_offer = path.endswith("/tilbud/")
     ids = [slug(h) for h, _ in g["sections"]]
     secs = "".join(splitify(f'<section id="{i}"><h2>{esc(h)}</h2>{blocks_html(b)}</section>', soft=False) for i, (h, b) in zip(ids, g["sections"]))
-    city_cards = "".join(f'<li><span class="cn">{ic("pin")}{esc(CITIES[c]["name"])}</span><a href="{p_city(svc, c)}">{esc(city_label(svc, c))}</a>{"" if p_city(svc, c) == p_sub(svc, c) else f'<a class="small" href="{p_sub(svc, c)}">{"Regler og byggetilladelse" if svc == "solceller" else "Fjernvarme eller varmepumpe"}</a>'}</li>' for c in CITIES)
-    others = "".join(rcard(NAT_IC[u], t, d, u) for u, t, d in NAT_LINKS[svc] + [CALC] if u != path)
     checked = upd[0] if g.get("updated") else LAST_CHECKED
     extra = (checklist(svc) + how_it_works(svc)) if g.get("checklist") else ""
+    calc_html = ""
+    if g.get("calc") == "behov":
+        calc_html = elbil_behov_calc()
+    elif g.get("calc") == "km":
+        calc_html = elbil_km_calc()
     faq = sec("faq", "Ofte stillede spørgsmål", faq_html(g['faq']) + f'<p class="small muted" style="margin-top:22px">Faktatjekket {esc(checked)}. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.</p>')
     if is_offer:
         band = ctaband("Klar til at få et tilbud?", "Formularen tager omkring et minut. Det er gratis og uforpligtende.", "#lead-form", "Udfyld formularen")
     elif noform:
-        band = ctaband("Skal du også have solceller?", f"{esc(BRAND)} formidler ikke ladebokse, men vi kan sende din forespørgsel på solceller til én installatør i dit område.", "/solceller/tilbud/", "Tilbud på solceller")
+        band = ctaband("Skal du også have solceller?", f"{esc(BRAND)} kan sende din forespørgsel på solceller til én installatør i dit område.", "/solceller/tilbud/", "Tilbud på solceller")
+    elif is_elbil:
+        band = offer_band("ladeboks")
     else:
         band = offer_band(svc)
-    links = f"""<section class="links" id="mere" aria-labelledby="mere-h"><h2 id="mere-h">Lokale regler og tilbud i din by</h2>
+    if is_elbil:
+        others = "".join(rcard(NAT_IC.get(u, "bolt"), t, d, u) for u, t, d, _ in ELBIL_NAV if u != path)
+        links = f"""<section class="links" id="mere" aria-labelledby="mere-h"><h2 id="mere-h">Mere om opladning af elbil</h2>
+<div class="rgrid">{others}</div>
+<p class="links-row"><a class="more" href="/opladning-af-elbil/">Overblik: opladning af elbil</a> <a class="more" href="/solceller/">Solceller i din by</a> <a class="more" href="/elpris/">Elpris i dag</a></p></section>"""
+    else:
+        o = OTHER[svc]
+        city_cards = "".join(f'<li><span class="cn">{ic("pin")}{esc(CITIES[c]["name"])}</span><a href="{p_city(svc, c)}">{esc(city_label(svc, c))}</a>{"" if p_city(svc, c) == p_sub(svc, c) else f'<a class="small" href="{p_sub(svc, c)}">{"Regler og byggetilladelse" if svc == "solceller" else "Fjernvarme eller varmepumpe"}</a>'}</li>' for c in CITIES)
+        others = "".join(rcard(NAT_IC[u], t, d, u) for u, t, d in NAT_LINKS[svc] + [CALC] if u != path)
+        links = f"""<section class="links" id="mere" aria-labelledby="mere-h"><h2 id="mere-h">Lokale regler og tilbud i din by</h2>
 <h3>{esc(SERVICES[svc]['name'])} i din by</h3><details class="morec"><summary>Vis alle {len(CITIES)} byer</summary><ul class="citylist">{city_cards}</ul></details>
 <h3>Flere guides</h3><div class="rgrid">{others}</div>
-<p class="links-row"><a class="more" href="{p_hub(o)}">{esc(SERVICES[o]['name'])} i de samme byer</a> <a class="more" href="{p_hub(svc)}">Overblik: {esc(SERVICES[svc]['name_lc'])} i alle byer</a></p></section>"""
-    inner = f"{secs}{extra}\n{faq}\n{band}\n{splitify(links)}"
+<p class="links-row"><a class="more" href="{p_hub(o)}">{esc(SERVICES[o]['name'])} i de samme byer</a> <a class="more" href="{p_hub(svc)}">Overblik: {esc(SERVICES[svc]['name_lc'])} i alle byer</a> <a class="more" href="/opladning-af-elbil/">Opladning af elbil</a></p></section>"""
+    inner = f"{calc_html}{secs}{extra}\n{faq}\n{band}\n{splitify(links)}"
     if is_offer:
         hero_html = f"""<section class="tilbud-hero"><div class="wrap">{breadcrumbs(crumbs)}<h1>{esc(g['h1'])}</h1><p class="lead-p">{esc(g['intro'])}</p>
 {form(svc)}
 {trust_line(upd, how=False)}</div></section>"""
         hd = head(title, g['desc'], path, graph, focus="Krypteret")
         ft = footer()
-    elif noform:
-        box = (f'<div class="hero-card"><h2>Vi formidler ikke ladebokse</h2><p class="sub">{esc(BRAND)} sender i dag kun forespørgsler på solceller og luft til vand-varmepumper videre. Til en ladeboks skal du selv kontakte en autoriseret elinstallatør.</p>'
-               f'<a class="btn" href="/solceller/tilbud/">Tilbud på solceller</a></div>')
-        hero_html = hero2(crumbs, g['h1'], esc(g['intro']), side=box, actions=f'<a class="tlink" href="#{ids[0]}">Læs guiden</a>', below=trust_line(upd, how=False))
-        hd = head(title, g['desc'], path, graph, section="guides", cta=("/solceller/tilbud/", "Tilbud på solceller"))
-        ft = footer()
+    elif is_elbil:
+        cta_offer = "/ladeboks/tilbud/"
+        hero_html = hero2(crumbs, g['h1'], esc(g['intro']), actions=f'<a class="btn btn-lg" href="{cta_offer}">Få tilbud på ladeboks</a><a class="tlink" href="#{ids[0]}">Læs guiden</a>', below=trust_line(upd, how=False))
+        hd = head(title, g['desc'], path, graph, section="elbil", cta=(cta_offer, "Få tilbud"))
+        ft = footer((cta_offer, "Få tilbud på ladeboks"))
     else:
         hero_html = hero2(crumbs, g['h1'], esc(g['intro']), actions=f'<a class="btn btn-lg" href="{p_offer(svc)}">Få tilbud på {"solceller" if svc == "solceller" else "varmepumpe"}</a><a class="tlink" href="#{ids[0]}">Læs guiden</a>', below=trust_line(upd, how=False))
         hd = head(title, g['desc'], path, graph, section=svc, cta=(p_offer(svc), "Få tilbud"))
         ft = footer((p_offer(svc), "Få tilbud"))
+    calc_js = '<script src="/assets/calc.js" defer></script>' if g.get("calc") else ""
     body = f"""{hd}
 <main id="main">
 {hero_html}
 {inner}
 </main>
-{ft}"""
+{ft}
+{calc_js}"""
     return path, body
 
 def hub_page(svc):
@@ -904,6 +1038,12 @@ def home():
 <div><h2>Luft til vand-varmepumpe</h2><p>Det første spørgsmål er, om fjernvarmen kommer til din vej. Din bys side viser værkets planer og pris, og hvad en varmepumpe sparer i forhold til den.</p>
 <div class="ptable" style="padding:16px 22px"><p class="small muted" style="margin:0 0 8px">Årlig varmeudgift, hus på 130 m², kr.</p>{hbars(vprows)}</div>{src_links(["bolius_varme", "ft_pris"])}
 <p class="links-row"><a class="tlink" href="/varmepumpe/">Fjernvarme eller varmepumpe i din by</a><a class="tlink" href="/varmepumpe/pris/">Pris</a><a class="tlink" href="/varmepumpe/tilskud/">Tilskud</a></p></div>
+</div></section>
+<section class="sec sec-soft" id="elbil"><div class="wrap">
+<h2>Opladning af elbil</h2>
+<p>Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregnerne til behov og pris pr. km mod benzin og diesel.</p>
+<div class="rgrid">{"".join(rcard(NAT_IC.get(u, "bolt"), t, d, u) for u, t, d, _ in ELBIL_NAV[:4])}{rcard("calc", "Behovsberegner", "Find typen af ladeløsning.", "/opladning-af-elbil/beregner/")}{rcard("doc", "Tilbud på ladeboks", "Uforpligtende forespørgsel.", "/ladeboks/tilbud/")}</div>
+<p class="links-row"><a class="tlink" href="/opladning-af-elbil/">Hele sektionen</a><a class="tlink" href="/ladeboks/pris/">Ladeboks pris</a><a class="tlink" href="/opladning-af-elbil/elbil-vs-benzin/">Elbil vs. benzin</a></p>
 </div></section>
 <section class="findby" id="byer"><div class="wrap">
 <div><h2>Find din by</h2><p>{len(CITIES)} byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.</p></div>
@@ -1207,6 +1347,7 @@ def elpris_page():
 <p>Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gennem en produktionselleverandør, afregnes typisk til spotprisen minus et gebyr. {src_links(["es_sol", "se_sol"])} I dag mellem kl. 10 og 16 er den anslåede samlede pris i gennemsnit <strong>{kr2(sd['DK1'][0])} kr.</strong> i DK1 og <strong>{kr2(sd['DK2'][0])} kr.</strong> i DK2, mens spotprisen er {kr2(sd['DK1'][1])} og {kr2(sd['DK2'][1])} kr. pr. kWh. {src_links(["eds_dap", "eds_tarif"])} Derfor betyder egetforbruget mest for, om solceller kan betale sig. Læs <a href="/solceller/kan-det-betale-sig/">kan solceller betale sig</a>.</p></div>
 <div class="cta-links"><a class="btn btn-lg" href="/solceller/tilbud/">Få tilbud på solceller</a><a class="tlink" href="/beregner/#solceller">Regn på dit eget hus</a></div></div></div></div>
 {sec("varmepumpe", "Hvornår er strømmen billigst til varmepumpen?", f'<p>Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag {b3t("DK1")} i DK1 og {b3t("DK2")} i DK2, målt på samlet pris. {src_links(["eds_dap", "eds_tarif"])}</p><p>Se <a href="/varmepumpe/skift-gasfyr/">skift fra gasfyr</a>, <a href="/varmepumpe/skift-oliefyr/">skift fra oliefyr</a>, regn på driften i <a href="/beregner/#varmepumpe">beregneren</a>, eller <a href="/varmepumpe/tilbud/">få tilbud på en varmepumpe</a>.</p>')}
+{sec("elbil", "Elbil og hjemmeopladning", '<p>En ladeboks med app kan lægge opladningen i døgnets billigste timer, hvis du har timepris. Se <a href="/opladning-af-elbil/">opladning af elbil</a>, sammenlign <a href="/ladeboks/pris/">ladeboks priser</a>, eller regn <a href="/opladning-af-elbil/elbil-vs-benzin/">pris pr. km for elbil vs. benzin og diesel</a>.</p>')}
 {sec("metode", "Sådan regner vi", f"""<ul class="facts">
 <li><strong>Spotpris:</strong> day-ahead-prisen fra datasættet Day-Ahead Prices hos Energi Data Service (Energinet), omregnet fra kr. pr. MWh til kr. pr. kWh. Energinet omregner fra euro med Nationalbankens kurs, så prisen kan afvige lidt fra andre danske kilder. {src_links(["eds_dap"])}</li>
 <li><strong>Nettarif C:</strong> netselskabets timetarif for husstande, hentet fra DatahubPricelist. Standard er {esc(EL.default_net(ELD, d0, "DK1"))} i DK1 og {esc(EL.default_net(ELD, d0, "DK2"))} i DK2. Rabatter, som netselskabet selv har lagt ind, er trukket fra. {src_links(["eds_tarif"])}</li>
@@ -1332,6 +1473,7 @@ JS = r"""(function(){
   function sv(n){ var e=f.elements[n]; return e&&e.value?(e.options?e.options[e.selectedIndex].text:e.value):''; }
   function recap(){ if(!rc) return; var svc=f.getAttribute('data-service'), p;
     if(svc==='varmepumpe'){ var fv=lbl('fjernvarme'); p=[lbl('varmekilde'), fv==='Nej'?'ikke i fjernvarmeområde':(fv?'fjernvarme: '+fv.toLowerCase():''), (f.elements.areal.value?f.elements.areal.value+' m²':''), sv('varmesystem').toLowerCase()]; }
+    else if(svc==='ladeboks'){ var ch=[].slice.call(f.querySelectorAll('input[name=loesning]:checked')).map(function(x){return (x.closest('label').textContent||'').trim().toLowerCase();}); p=[lbl('boligtype'), lbl('parkering')?('parkering: '+lbl('parkering').toLowerCase()):'', sv('km_aar')].concat(ch); }
     else { var ch=[].slice.call(f.querySelectorAll('input[name=oensker]:checked')).map(function(x){return (x.closest('label').textContent||'').trim().toLowerCase();}); p=[lbl('boligtype'), sv('tagtype').toLowerCase(), sv('elforbrug')].concat(ch); }
     p=p.filter(function(x){return x;}); if(f.getAttribute('data-city')) p.push(f.getAttribute('data-city'));
     rc.hidden=!p.length; var t=p.join(', '); rc.querySelector('strong').textContent=t.charAt(0).toUpperCase()+t.slice(1); }
@@ -1449,8 +1591,8 @@ def agent_llms(A):
     def line(r, label=None, desc=True):
         d = (": " + r["description"]) if desc and r["description"] else ""
         return f"- [{label or r['h1']}]({r['md_url']}){d}"
-    L += ["## Hovedsider", ""] + [line(R[p]) for p in ("/", "/solceller/", "/varmepumpe/", "/beregner/", "/elpris/", "/om-os/") if p in R] + [""]
-    for svc in SERVICES:
+    L += ["## Hovedsider", ""] + [line(R[p]) for p in ("/", "/solceller/", "/varmepumpe/", "/opladning-af-elbil/", "/beregner/", "/elpris/", "/om-os/") if p in R] + [""]
+    for svc in ("solceller", "varmepumpe", "ladeboks"):
         L += [f"## Guides: {SERVICES[svc]['name']}", ""] + [line(r) for r in R.values() if r["type"] == "guide" and r.get("ydelse") == SERVICES[svc]["name"]] + [""]
     L += [f"## Byer ({len(CITIES)})", "", "Pr. by: solceller, regler og byggetilladelse, varmepumpe og fjernvarme-eller-varmepumpe (byer med over 90 % fjernvarme har kun fjernvarmesiden).", ""]
     for c, d in CITIES.items():
@@ -1483,7 +1625,7 @@ AGENT = AA.AgentAccess({"site_url": SITE_URL, "brand": BRAND, "tagline": BRAND_T
 def main():
     if os.path.exists(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
-    pages = ([home()] + [hub_page(s) for s in SERVICES] + [city_page(s, c) for s in SERVICES for c in CITIES if s == "solceller" or has_vp(c)]
+    pages = ([home()] + [hub_page(s) for s in CITY_SERVICES] + [city_page(s, c) for s in CITY_SERVICES for c in CITIES if s == "solceller" or has_vp(c)]
              + [reg_page(c) for c in CITIES] + [fv_page(c) for c in CITIES] + [national_page(p) for p in NATIONAL] + [calc_page(), elpris_page()] + pages_static())
     pages = AGENT.prepare(pages)
     for p, b in pages: write(p, b)
@@ -1495,13 +1637,13 @@ def main():
         shutil.copy(os.path.join(HERE, "webfonts", fn), os.path.join(OUT, "assets", "fonts", fn))
     write("/assets/form.js", JS.replace("__SB_URL__", SUPABASE_URL).replace("__SB_KEY__", SUPABASE_PUBLISHABLE_KEY).replace("__CV__", CONSENT_VERSION).replace("__MAIL__", CONTACT_EMAIL).replace("__HOSTS__", json.dumps(["energitjekket.dk", "www.energitjekket.dk"])))
     write("/favicon.svg", FAVICON)
-    write("/assets/calc.js", CALC_JS)
+    write("/assets/calc.js", CALC_JS + "\n" + ELBIL_CALC_JS)
     write("/assets/elpris.js", EL_JS)
     # v7: diagrammer pr. by (genereres automatisk for nye byer)
     for c in CITIES:
         write(f"/assets/charts/opvarmning-{c}.svg", V.heat_svg(CITIES[c]["kommune"], chart_data("heat", c)))
         write(f"/assets/charts/solproduktion-{c}.svg", V.sun_svg(L.NAMES[c], chart_data("sun", c)))
-    _, nf = simple_page("/404.html", f"Siden findes ikke | {BRAND}", "Siden findes ikke.", "Siden findes ikke", '<p>Siden findes ikke (længere). Prøv en af disse:</p><div class="rgrid">' + rcard("sun", "Solceller", f"Regler og tilbud i {n_byer()}.", "/solceller/") + rcard("pump", "Luft til vand-varmepumpe", f"Fjernvarmestatus og tilskud i {n_byer()}.", "/varmepumpe/") + rcard("pin", "Find din by", city_list() + ".", "/#byer") + '</div>', noindex=True)
+    _, nf = simple_page("/404.html", f"Siden findes ikke | {BRAND}", "Siden findes ikke.", "Siden findes ikke", '<p>Siden findes ikke (længere). Prøv en af disse:</p><div class="rgrid">' + rcard("sun", "Solceller", f"Regler og tilbud i {n_byer()}.", "/solceller/") + rcard("pump", "Luft til vand-varmepumpe", f"Fjernvarmestatus og tilskud i {n_byer()}.", "/varmepumpe/") + rcard("bolt", "Opladning af elbil", "Ladeboks, priser og beregnere.", "/opladning-af-elbil/") + rcard("pin", "Find din by", city_list() + ".", "/#byer") + '</div>', noindex=True)
     write("/404.html", nf)
     # v7: delebilleder (1200x630) for alle sider + firkantet logo
     for k, (t, sub, motif) in OG_USED.items():
