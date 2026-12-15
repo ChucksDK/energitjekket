@@ -26,7 +26,9 @@ FDM skriver, at leje kan starte fra ca. 1.000 kr., mens køb med standardinstall
 | Leje | 0 kr. | 169 kr. | 7.098 kr. | 10.140 kr. |
 | Køb | 4.995 kr. | 49 kr. | 7.053 kr. | 7.935 kr. |
 
-(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))42- og 60-måneders summerne er vores egen udregning af OK's listepriser (opstart + månedspris × antal måneder), uden strøm og uden elaftalens eget abonnement. Selectra angiver samme crossover på ca. 42 måneder. Priserne gælder t.o.m. 2. februar 2027 ifølge OK. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+
+42- og 60-måneders summerne er vores egen udregning af OK's listepriser (opstart + månedspris × antal måneder), uden strøm og uden elaftalens eget abonnement. Selectra angiver samme crossover på ca. 42 måneder. Priserne gælder t.o.m. 2. februar 2027 ifølge OK. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
 
 ## Hvornår giver leje mening?
 

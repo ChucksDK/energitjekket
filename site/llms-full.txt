@@ -885,7 +885,9 @@ Et regneeksempel med tallene ovenfor: Energisparer.dk's eksempel på et jordvarm
 | Oliefyr | 32.388 kr. | 8.725 kr. | 23.663 kr. | ca. 5 år |
 | Gasfyr | 18.433 kr. | 8.725 kr. | 9.708 kr. | ca. 13 år |
 
-(Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))Vores egen udregning ud fra Energisparer.dk's anlægspris og Bolius' driftstal. Den simple tilbagebetaling medregner ikke rente, service og afskrivning, som Bolius samlet regner til 19.530-20.750 kr. om året for jordvarme. Puljen for 2026 er lukket, så regn også uden tilskud, indtil tilskuddet i 2027 er fastsat. Få et konkret tilbud på dit hus, før du regner videre. (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
+(Kilde: [Energisparer.dk: varmepumpe pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/varmepumpe/pris/); [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887))
+
+Vores egen udregning ud fra Energisparer.dk's anlægspris og Bolius' driftstal. Den simple tilbagebetaling medregner ikke rente, service og afskrivning, som Bolius samlet regner til 19.530-20.750 kr. om året for jordvarme. Puljen for 2026 er lukket, så regn også uden tilskud, indtil tilskuddet i 2027 er fastsat. Få et konkret tilbud på dit hus, før du regner videre. (Kilde: [Bolius: pris på opvarmningsformer](https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887); [SparEnergi: Varmepumpepuljen er lukket for ansøgninger (sidst opdateret 30/11 2026, læst 9/12 2026)](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe); [Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027](https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da))
 
 ## Kan din grund bruges til jordvarme?
 
@@ -1727,7 +1729,9 @@ Energistyrelsens standardfaktor for træpiller er en nedre brændværdi på **17
 | 1 ton | ca. 4.861 kWh |
 | 4 ton | ca. 19.444 kWh |
 
-(Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))Vores egen omregning af Energistyrelsens brændværdi (17,50 GJ/ton × 277,8 kWh/GJ). Tallet er energien i brændslet – den varme, du får ud i huset, er lavere, fordi kedlen har et tab. Fugtige piller giver mindre energi. (Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))
+(Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))
+
+Vores egen omregning af Energistyrelsens brændværdi (17,50 GJ/ton × 277,8 kWh/GJ). Tallet er energien i brændslet – den varme, du får ud i huset, er lavere, fordi kedlen har et tab. Fugtige piller giver mindre energi. (Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))
 
 ## Træpiller sammenlignet med olie, gas, halm og flis
 
@@ -1975,7 +1979,9 @@ Prisen på en ladeboks er tre beløb: boksen, installationen og den løbende ser
 | FDM guide, typisk købt boks | 7.000-10.000 kr. | 70-200 kr. hvis service | FDM 15/6 2025 |
 | Energisparer.dk, boks + installation | ca. 5.000-12.000 kr. | – | Kommerciel kilde |
 
-(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning); [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris); [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))Energitjekket har ikke partnerskab med nogen af udbyderne. Clever-priserne er gengivet fra Selectra (kommerciel kilde, 27/11 2026), fordi Clevers egne produktsider kan ændre sig. Tjek altid den aktuelle pris hos udbyderen, før du bestiller. (Kilde: [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning); [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris); [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))
+
+Energitjekket har ikke partnerskab med nogen af udbyderne. Clever-priserne er gengivet fra Selectra (kommerciel kilde, 27/11 2026), fordi Clevers egne produktsider kan ændre sig. Tjek altid den aktuelle pris hos udbyderen, før du bestiller. (Kilde: [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
 
 ## Leje af ladeboks
 
@@ -2064,7 +2070,9 @@ FDM skriver, at leje kan starte fra ca. 1.000 kr., mens køb med standardinstall
 | Leje | 0 kr. | 169 kr. | 7.098 kr. | 10.140 kr. |
 | Køb | 4.995 kr. | 49 kr. | 7.053 kr. | 7.935 kr. |
 
-(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))42- og 60-måneders summerne er vores egen udregning af OK's listepriser (opstart + månedspris × antal måneder), uden strøm og uden elaftalens eget abonnement. Selectra angiver samme crossover på ca. 42 måneder. Priserne gælder t.o.m. 2. februar 2027 ifølge OK. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+(Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
+
+42- og 60-måneders summerne er vores egen udregning af OK's listepriser (opstart + månedspris × antal måneder), uden strøm og uden elaftalens eget abonnement. Selectra angiver samme crossover på ca. 42 måneder. Priserne gælder t.o.m. 2. februar 2027 ifølge OK. (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris))
 
 ## Hvornår giver leje mening?
 
@@ -2243,11 +2251,11 @@ URL: https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/ · Opdateret: 
 
 > Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 15. december 2026.
 
-Driftsprisen pr. kilometer afhænger af bilens forbrug og energiprisen. Her kan du regne med din elpris hjemme og dine egne benzin- og dieselpriser. Standardværdierne har kilder; ret dem, så de matcher din bil og din aftale.
+Driftsprisen pr. kilometer afhænger af bilens forbrug og energiprisen. Elpris-standarden er dagsgennemsnittet af den anslåede samlede elpris (inkl. nettarif, afgift og moms) fra vores <a href="/elpris/">elprisside</a>, skrevet ind ved hvert build. Ret tallene, så de matcher din bil og din aftale.
 
 ## Beregner: pris pr. km – elbil vs. diesel og benzin
 
-Sammenlign energiudgift pr. kørt kilometer. El bruger din hjemmeelpris. Benzin- og dieselpriser udfylder du selv. Kun energi – ikke forsikring, værditab eller service.
+Sammenlign energiudgift pr. kørt kilometer. Elpris-standarden er dagsgennemsnittet af den anslåede samlede pris i dag (DK1 2,08 kr./kWh) fra [elprissiden](https://energitjekket.dk/elpris/). Benzin- og dieselpriser udfylder du selv. Kun energi – ikke forsikring, værditab eller service.
 
 ## Sådan regner beregneren
 
@@ -2264,14 +2272,14 @@ Beregneren medregner kun energi til kørsel. Forsikring, værditab, ejerafgift o
 | Felt | Standard | Kilde |
 |---|---|---|
 | Elbil forbrug | 20 kWh / 100 km | FDM-tommelfingerregel; OK bruger 5 km/kWh |
-| Elpris hjemme | 1,25 kr./kWh | Eksempel: Energisparer.dk natpris i DK1-eksempel (ikke dagens spot) |
+| Elpris hjemme | dagsgennemsnit DK1 fra /elpris/ | Anslået samlet pris (spot + nettarif + Energinet + elafgift + moms), skrevet ind ved build fra elpris_data.json |
 | Km pr. år | 15.000 | Samme niveau som Energisparer.dk's ladeeksempel |
 | Benzin km/l og diesel km/l | udfyld selv | Afhænger af bilen – intet landsgennemsnit påtvunget |
 | Benzin- og dieselpris | udfyld selv | Ret til din tankstationspris; FDM opdaterer løbende |
 
-(Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr))
+(Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr); [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 
-Se dagens elpris på [elprissiden](https://energitjekket.dk/elpris/), og find ladeboks på [prissiden](https://energitjekket.dk/ladeboks/pris/).
+Elpris-standarden opdateres, når siden bygges om med nye data (den daglige elpris-rutine kører build.py). Du kan skifte mellem Vestdanmark (DK1) og Østdanmark (DK2) og vælge natgennemsnit kl. 0–6. Se timepriserne på [elprissiden](https://energitjekket.dk/elpris/), og find ladeboks på [prissiden](https://energitjekket.dk/ladeboks/pris/). (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices))
 
 ## Ofte stillede spørgsmål
 
@@ -2292,6 +2300,9 @@ Faktatjekket 15. december 2026. Priser er vejledende spænd fra de angivne kilde
 - [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr)
 - [FDM: hvad koster det at holde bil i 2026 (27/1 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/hvad-koster-det-at-holde-bil-i-2026-faa-svaret-her)
 - [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/)
+- [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices)
+- [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist)
+- [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027)
 
 ---
 

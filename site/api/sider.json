@@ -18436,6 +18436,18 @@
     {
      "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
      "url": "https://energisparer.dk/ladeboks/"
+    },
+    {
+     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
+     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
+    },
+    {
+     "titel": "Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift",
+     "url": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist"
+    },
+    {
+     "titel": "Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027",
+     "url": "https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027"
     }
    ]
   },

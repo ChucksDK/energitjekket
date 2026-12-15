@@ -216,6 +216,21 @@ for u in ('/opladning-af-elbil/beregner/','/opladning-af-elbil/elbil-vs-benzin/'
         h=open(ROOT+u+'index.html',encoding='utf-8').read()
         if 'form class="calc"' not in h: elb.append(u+' mangler beregner')
         if '/assets/calc.js' not in h: elb.append(u+' mangler calc.js')
+if '/opladning-af-elbil/elbil-vs-benzin/' in pages:
+    h=open(ROOT+'/opladning-af-elbil/elbil-vs-benzin/index.html',encoding='utf-8').read()
+    if 'value="1.25"' in h or '1,25 kr' in h: elb.append('km-beregner bruger stadig fast 1,25 kr-eksempel')
+    if 'name="elpris"' not in h: elb.append('km-beregner mangler elpris-felt')
+    if 'name="omraade"' not in h and 'Ingen build-time elprisdata' not in h:
+        elb.append('km-beregner mangler DK1/DK2-valg (eller manglende-data-fallback)')
+    if '/elpris/' not in h: elb.append('km-beregner mangler link til /elpris/')
+    # limede kilder efter tabel (markdown-fejl)
+    md=ROOT+'/opladning-af-elbil/elbil-vs-benzin/index.md'
+    if os.path.exists(md) and re.search(r'\)\)[A-Za-zÆØÅæøå]', open(md,encoding='utf-8').read()):
+        elb.append('km-side markdown har limet kilde+tekst')
+for rel in ('/ladeboks/pris/','/ladeboks/leje-eller-koeb/'):
+    md=ROOT+rel+'index.md'
+    if os.path.exists(md) and re.search(r'\)\)[A-Za-zÆØÅæøå]', open(md,encoding='utf-8').read()):
+        elb.append(rel+' markdown har limet kilde+tekst')
 if not os.path.exists(ROOT+'/assets/calc.js') or 'elbil-behov' not in open(ROOT+'/assets/calc.js',encoding='utf-8').read():
     elb.append('calc.js mangler elbil-beregnere')
 print('Elbil-sektion:', 'ok' if not elb else elb)

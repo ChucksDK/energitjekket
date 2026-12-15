@@ -59,14 +59,26 @@ function kmpris(f){
  var elKm=(ef/100)*ep, diKm=(df/100)*dp, beKm=(bf/100)*bp;
  out(f,'el_km',kr(elKm)+'/km');out(f,'di_km',kr(diKm)+'/km');out(f,'be_km',kr(beKm)+'/km');
  out(f,'el_aar',kra(elKm*km));out(f,'di_aar',kra(diKm*km));out(f,'be_aar',kra(beKm*km));
- console.log('[elbil-km]',{km:km,elKm:elKm,diKm:diKm,beKm:beKm});
+ console.log('[elbil-km]',{km:km,elKm:elKm,diKm:diKm,beKm:beKm,omraade:f.elements.omraade?f.elements.omraade.value:''});
+}
+function setElFromArea(f){
+ var el=f.elements.elpris, area=f.elements.omraade; if(!el||!area) return;
+ var v=el.getAttribute('data-day-'+area.value); if(v){ el.value=v; console.log('[elbil-km] sat dagspris',area.value,v); }
 }
 document.querySelectorAll('form.calc').forEach(function(f){
  if(f.dataset.k!=='elbil-behov'&&f.dataset.k!=='elbil-km') return;
  var run=function(){f.dataset.k==='elbil-behov'?behov(f):kmpris(f)};
- f.addEventListener('input',run);f.addEventListener('change',run);
+ f.addEventListener('input',run);
+ f.addEventListener('change',function(e){ if(f.dataset.k==='elbil-km'&&e.target&&e.target.name==='omraade') setElFromArea(f); run(); });
  f.addEventListener('submit',function(e){e.preventDefault();run()});
- f.addEventListener('reset',function(){setTimeout(run,0)});
+ f.addEventListener('reset',function(){setTimeout(function(){ if(f.dataset.k==='elbil-km'){ if(f.elements.omraade) f.elements.omraade.value='DK1'; setElFromArea(f);} run(); },0)});
+ [].slice.call(f.querySelectorAll('[data-set]')).forEach(function(b){b.addEventListener('click',function(){
+  var el=f.elements[b.getAttribute('data-set')]; if(!el) return;
+  el.value=b.getAttribute('data-v');
+  var a=b.getAttribute('data-area'); if(a&&f.elements.omraade) f.elements.omraade.value=a;
+  console.log('[elbil-km] chip',b.getAttribute('data-set'),el.value,a||'');
+  run();
+ })});
  run();
 });
 })();"""

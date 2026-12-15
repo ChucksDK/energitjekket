@@ -18,7 +18,9 @@ Energistyrelsens standardfaktor for træpiller er en nedre brændværdi på **17
 | 1 ton | ca. 4.861 kWh |
 | 4 ton | ca. 19.444 kWh |
 
-(Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))Vores egen omregning af Energistyrelsens brændværdi (17,50 GJ/ton × 277,8 kWh/GJ). Tallet er energien i brændslet – den varme, du får ud i huset, er lavere, fordi kedlen har et tab. Fugtige piller giver mindre energi. (Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))
+(Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))
+
+Vores egen omregning af Energistyrelsens brændværdi (17,50 GJ/ton × 277,8 kWh/GJ). Tallet er energien i brændslet – den varme, du får ud i huset, er lavere, fordi kedlen har et tab. Fugtige piller giver mindre energi. (Kilde: [Energistyrelsen: Standardfaktorer for brændværdier og CO2-emissionsfaktorer, rapporteringsåret 2025 (PDF)](https://ens.dk/media/7714/download))
 
 ## Træpiller sammenlignet med olie, gas, halm og flis
 

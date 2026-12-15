@@ -154,7 +154,7 @@ Hver påstand på siderne har et kildelink og en læst-dato. Kilder brugt på si
 - PVGIS (EU-Kommissionen): sol- og produktionsberegninger (re.jrc.ec.europa.eu, 96 sider)
 - Dansk Fjernvarme: oplysninger om fjernvarme (danskfjernvarme.dk, 21 sider)
 - Plandata.dk: lokalplaner og kommuneplaner (kort.plandata.dk, 16 sider)
-- Skatteforvaltningen: skat og håndværkerfradrag (skat.dk, 11 sider)
+- Skatteforvaltningen: skat og håndværkerfradrag (skat.dk, 12 sider)
 - Energistyrelsen: tilskud, regler og energidata (ens.dk, 10 sider)
 - Retsinformation: love og bekendtgørelser (retsinformation.dk, 6 sider)
 - CVR (Erhvervsstyrelsen): virksomhedsoplysninger (datacvr.virk.dk, 1 side)
