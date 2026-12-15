@@ -54,7 +54,7 @@ Faktatjekket 29. november 2026. Regler og puljer kan ændre sig, så tjek altid 
 
 Hos Høje Taastrup Fjernvarme A.m.b.a (august 2026) koster fjernvarme til et standardhus på 130 m² **18.850 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Taastrup](https://energitjekket.dk/varmepumpe/taastrup/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Taastrup](https://energitjekket.dk/varmepumpe/taastrup/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Ofte stillede spørgsmål om luft til vand-varmepumpe i Taastrup
 

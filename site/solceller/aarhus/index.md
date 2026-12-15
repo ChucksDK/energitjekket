@@ -1,10 +1,10 @@
-# Solceller i Aarhus
+# Solceller i Aarhus: pris og tilbud
 
 URL: https://energitjekket.dk/solceller/aarhus/ · Opdateret: 2026-10-26 · Sprog: dansk (da-DK)
 
 > Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 26. oktober 2026.
 
-Solceller på dit hus i Aarhus: Aarhus Kommunes vejledning har konkrete grænser, fx 1 meter over flade tage og 1,8 meter for anlæg på jorden i byzone. Her er reglerne, priserne og vejen til et uforpligtende tilbud.
+Solceller i Aarhus: her kan du få pris og tilbud fra lokale installatører. Aarhus Kommunes vejledning har konkrete grænser: solcelleanlæg må ikke sidde på bygninger tættere end 2,5 meter på skel, og anlæg på flade tage mere end 1 meter over tagfladen kræver byggetilladelse. På jorden i byzone er grænsen 1,8 meter. Se alle [regler og byggetilladelse for solceller i Aarhus Kommune](https://energitjekket.dk/solceller/aarhus/regler-og-byggetilladelse/).
 
 ## Rækkehuse og parcelhuse i Aarhus Kommune
 
@@ -16,10 +16,7 @@ Bor du i en ejer- eller andelsboligforening i Aarhus, og skal solceller på fore
 
 ## Det skal du vide om solceller i Aarhus
 
-- Solcelleanlæg må ikke sidde på bygninger, der står **tættere end 2,5 meter på skel** (5 meter i sommerhusområder ved nabo- og stiskel). Vil du tættere på, skal du søge byggetilladelse. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
-- På flade tage vurderer Aarhus Kommune anlæg, der står **mere end 1 meter over tagfladen**, som en bygningslignende konstruktion, der kræver byggetilladelse. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
-- Kommunen betragter ikke solceller som reflekterende materialer. Står der i lokalplanen, at solenergianlæg skal indgå i tagfladen, må panelerne på eksisterende huse sidde parallelt med taget og højst 15 cm over det. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
-- Er huset optaget i kommuneplanen med **bevaringsværdi 1-4**, kan du ikke forvente tilladelse. Anlægget skal altid anmeldes til BBR med areal og samlet effekt i kW. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
+- Kommunen betragter ikke solceller som reflekterende materialer, og anlægget skal altid anmeldes til BBR med areal og samlet effekt i kW. (Kilde: [Aarhus Kommune: solceller på grunde med énfamiliehus, rækkehuse mv.](https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv/))
 
 **Hvem kan svare på spørgsmål om din adresse i Aarhus?**
 

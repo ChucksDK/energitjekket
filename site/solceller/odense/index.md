@@ -1,15 +1,13 @@
-# Solceller i Odense
+# Solceller i Odense: pris og tilbud
 
 URL: https://energitjekket.dk/solceller/odense/ · Opdateret: 2026-10-25 · Sprog: dansk (da-DK)
 
 > Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 25. oktober 2026.
 
-Solceller i Odense: Odense Kommune har en enkel tommelfingerregel for parcel- og rækkehuse. Her får du reglerne, priserne for 2026, og hvordan du sammenligner tilbud.
+Solceller i Odense: her kan du få pris og tilbud fra lokale installatører. Odense Kommune har en enkel tommelfingerregel for enfamiliehuse og rækkehuse: ligger panelerne plant på taget uden stativ, kræver det som udgangspunkt ikke byggetilladelse. Dog skal du søge tilladelse eller dispensation, hvis en lokalplan, byplanvedtægt eller servitut regulerer solceller eller tagets udseende. Se alle [regler og byggetilladelse for solceller i Odense Kommune](https://energitjekket.dk/solceller/odense/regler-og-byggetilladelse/).
 
 ## Det skal du vide om solceller i Odense
 
-- Bor du i et enfamiliehus eller rækkehus, skal du **ikke søge byggetilladelse**, hvis solcellerne ligger plant på taget uden stativ. (Kilde: [Odense Kommune: solceller](https://www.odense.dk/borger/byggeri/byggetilladelse-og-godkendelse-af-byggeri/skilte-facader-solceller-antenner-og-skorstene/solceller))
-- Du skal dog søge tilladelse eller dispensation, hvis en lokalplan, byplanvedtægt eller tinglyst servitut siger noget om solceller eller tagets udseende, eller hvis huset er udpeget som bevaringsværdigt i kategori 4 eller lavere. (Kilde: [Odense Kommune: solceller](https://www.odense.dk/borger/byggeri/byggetilladelse-og-godkendelse-af-byggeri/skilte-facader-solceller-antenner-og-skorstene/solceller))
 - Kommunen anbefaler, at du orienterer de naboer, der kan blive generet af genskin. Anlægget skal registreres i BBR. (Kilde: [Odense Kommune: solceller](https://www.odense.dk/borger/byggeri/byggetilladelse-og-godkendelse-af-byggeri/skilte-facader-solceller-antenner-og-skorstene/solceller))
 
 **Hvem kan svare på spørgsmål om din adresse i Odense?**
@@ -20,7 +18,7 @@ Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid O
 
 ## Rækkehuse og parcelhuse i Odense
 
-Odense skiller sig ud ved de mange rækkehuse: 23.410 af kommunens 54.731 beboede parcel- og rækkehuse er række-, kæde- eller dobbelthuse (43 %). Odense Kommune kræver tilladelse eller dispensation, hvis en lokalplan, byplanvedtægt eller servitut regulerer solceller eller tagets udseende. Siden gælder også Bellinge, Sankt Klemens, Fraugde og Over Holluf. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101); [Odense Kommune: solceller](https://www.odense.dk/borger/byggeri/byggetilladelse-og-godkendelse-af-byggeri/skilte-facader-solceller-antenner-og-skorstene/solceller))
+Odense skiller sig ud ved de mange rækkehuse: 23.410 af kommunens 54.731 beboede parcel- og rækkehuse er række-, kæde- eller dobbelthuse (43 %). Siden gælder også Bellinge, Sankt Klemens, Fraugde og Over Holluf. (Kilde: [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101))
 
 **Største byer i Odense Kommune** (indbyggere 1. januar 2026): Odense 187.558, Bellinge 5.881, Sankt Klemens 3.258, Fraugde 2.004, Næsbyhoved-Broby 1.527, Over Holluf 1.502, Ejlstrup 1.280, Lumby 839. (Kilde: [Danmarks Statistik: BY3, folketal i byområder 1. januar 2026](https://www.statistikbanken.dk/BY3))
 

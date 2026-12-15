@@ -10,7 +10,7 @@ Varmepumpe i Horsens: Fjernvarme Horsens er gået fra 8.200 til 22.400 kunder p�
 
 Hos Fjernvarme Horsens koster fjernvarme til et standardhus på 130 m² **13.254 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Horsens](https://energitjekket.dk/varmepumpe/horsens/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Horsens](https://energitjekket.dk/varmepumpe/horsens/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Luft til vand-varmepumpe i Horsens: hvem står uden for fjernvarmen?
 

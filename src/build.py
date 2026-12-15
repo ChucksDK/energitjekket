@@ -27,6 +27,10 @@ CITY_SERVICES = ("solceller", "varmepumpe")  # bysider; ladeboks er national sek
 
 def esc(t): return html.escape(t, quote=True)
 def strip(t): return re.sub(r"<[^>]+>", "", t)
+def lead_html(t):
+    """City lead may contain trusted <a>/<strong> from data.py; escape only when it is plain text."""
+    if "<a " in t or "<strong>" in t: return t
+    return esc(t)
 def url(path): return SITE_URL + path
 def has_vp(c): return CITIES[c].get("vp_page", True)
 def p_city(svc, c):
@@ -78,8 +82,11 @@ def city_label(svc, c):
 
 
 def crumb_name(n, p):
-    """31/10 2026: forsiden hedder brandnavnet i brødkrummen, så ankerteksten til / er "Energitjekket" (brand-SEO)."""
-    return BRAND if p == "/" and n == "Forside" else n
+    """31/10 2026: forsiden hedder brandnavnet i brødkrummen, så ankerteksten til / er "Energitjekket" (brand-SEO).
+    30/11 2026: /varmepumpe/ hedder "Varmepumpe" i brødkrummen (brief 1d), men "Luft til vand-varmepumpe" ellers."""
+    if p == "/" and n == "Forside": return BRAND
+    if p == "/varmepumpe/" and n == "Luft til vand-varmepumpe": return "Varmepumpe"
+    return n
 def ld_breadcrumbs(items):
     return {"@type": "BreadcrumbList", "@id": url(items[-1][1]) + "#breadcrumbs",
             "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": crumb_name(n, p), "item": url(p)} for i, (n, p) in enumerate(items)]}
@@ -286,8 +293,9 @@ def footer(mcta=None):
 def breadcrumbs(items):
     lis = []
     for i, (name, path) in enumerate(items):
-        if i == len(items) - 1: lis.append(f'<li aria-current="page">{esc(name)}</li>')
-        else: lis.append(f'<li><a href="{path}">{esc(crumb_name(name, path))}</a></li>')
+        label = crumb_name(name, path)
+        if i == len(items) - 1: lis.append(f'<li aria-current="page">{esc(label)}</li>')
+        else: lis.append(f'<li><a href="{path}">{esc(label)}</a></li>')
     return f'<nav class="crumbs" aria-label="Brødkrumme"><ol>{"".join(lis)}</ol></nav>'
 
 # ---------- komponenter ----------
@@ -584,14 +592,14 @@ def local_snapshot(svc, c):
     v, pn, pris, mwh = FV_PRICES[c][0]
     return f"""<section id="pris"><h2>Fjernvarmeprisen i {esc(n)} og prisen på en varmepumpe</h2>
 <p>Hos {esc(v)} koster fjernvarme til et standardhus på 130 m² <strong>{pris} kr. om året</strong> inkl. moms. Landsgennemsnittet er {FV_AVG} kr. {src_links([ft_key(c), "wg_pris"])}</p>
-<p>Sammenlign med <a href="{p_fv(c)}">de andre værker omkring {esc(n)}</a>, <a href="/varmepumpe/pris/">prisen på en varmepumpe</a> og <a href="/varmepumpe/tilskud/">Varmepumpepuljen</a>.</p></section>"""
+<p>Sammenlign med <a href="{p_fv(c)}">de andre værker omkring {esc(n)}</a>, <a href="/varmepumpe/pris/">luft til vand-varmepumpe pris</a> og <a href="/varmepumpe/tilskud/">Varmepumpepuljen</a>.</p></section>"""
 
 
 
 # ---------- v4: lokale datablokke (PVGIS + Danmarks Statistik) ----------
 MONTHS = ["jan", "feb", "mar", "apr", "maj", "jun", "jul", "aug", "sep", "okt", "nov", "dec"]
 SOL_PROD_SRC = {"vejle": ["pv_vejle", "pvo_vejle", "pvv_vejle"], "esbjerg": ["pv_esbjerg", "esb_sol"], "horsens": ["pv_horsens", "pvo_horsens", "hor_sol"], "randers": ["pv_randers"]}
-SOL_HOMES_SRC = {"odense": ["ode_sol"], "randers": ["ran_sol"], "esbjerg": ["bolius_mont"]}
+SOL_HOMES_SRC = {"randers": ["ran_sol"], "esbjerg": ["bolius_mont"]}  # odense: kun BOL101-boligtal efter brief 2a (ingen regeltekst)
 VP_HEAT_SRC = {"kolding": ["kol_chr"], "aalborg": ["aal_fv"], "randers": ["verdo_omr"], "horsens": ["hor_fv"]}
 SOL_PROD_SRC.update(L.SOL_PROD_SRC_NEW); SOL_HOMES_SRC.update(L.SOL_HOMES_SRC_NEW); VP_HEAT_SRC.update(L.VP_HEAT_SRC_NEW)
 
@@ -675,7 +683,7 @@ def city_page(svc, c):
     if svc == "solceller":
         title = d.get("sol_title") or f"Solceller {n} 2026: regler, pris og tilbud | {BRAND}"  # sol_title: kun når bynavnet gør titlen > 68 tegn
         desc = f"Solceller i {n}: hvad {d['kommune']} kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører."
-        h1 = f"Solceller i {n}"
+        h1 = d.get("sol_h1") or f"Solceller i {n}"
         intro, facts = d["sol_intro"], d["sol_facts"]
         xf = [(q, a(), k) for q, a, k in L.SOL_XFAQ.get(c, [])]
         lfaq = d["sol_faq"] + xf + [SOL_REG[c]["faq"][SOL_BORROW[c]]]
@@ -684,11 +692,11 @@ def city_page(svc, c):
     else:
         title = d.get("vp_title") or f"Varmepumpe {n}: luft til vand, tilskud og pris | {BRAND}"  # vp_title: kun når bynavnet gør titlen > 68 tegn
         desc = f"Luft til vand-varmepumpe i {n}: fjernvarmestatus i {d['kommune']}, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud."
-        h1 = f"Luft til vand-varmepumpe i {n}"
+        h1 = d.get("vp_h1") or f"Luft til vand-varmepumpe i {n}"
         intro, facts = d["vp_intro"], d["vp_facts"]
         xf = [(q, a(), k) for q, a, k in L.VP_XFAQ.get(c, [])]
         lfaq = d["vp_faq"] + xf + ([FV_PAGE[c]["faq"][VP_BORROW[c]]] if VP_BORROW[c] is not None else [])
-        local_h = f"Fjernvarme eller varmepumpe i {n}?"
+        local_h = d.get("vp_local_h") or f"Fjernvarme eller varmepumpe i {n}?"
         order = L.VP_ORDER[c]
     faqs = lfaq
     crumbs = [("Forside", "/"), (SERVICES[svc]["name"], p_hub(svc)), (n, path)]
@@ -696,9 +704,11 @@ def city_page(svc, c):
     ck = "sol" if svc == "solceller" else "vp"
     contacts_html = f'<div class="note note-ic">{ic("building")}<div><strong>Hvem kan svare på spørgsmål om din adresse i {esc(n)}?</strong><ul class="plain">' + "".join(f'<li>{esc(a)}: {esc(b.replace(" · ", ", "))} {src_links([k])}</li>' for a, b, k in CONTACTS[c][ck]) + '</ul></div></div>'
     facts_html = "".join(f"<li>{t} {src_links(k)}</li>" for t, k in facts)
+    # Brief 3a: Aalborg-lokalsektion slutter med rigtigt link til sammenligningssiden
+    lokalt_tail = d.get("vp_local_tail", "") if svc == "varmepumpe" else ""
     blocks = {
         "lokalt": (f"""<section id="lokalt"><h2>{esc(local_h)}</h2><ul class="facts">{facts_html}</ul>
-{contacts_html}
+{lokalt_tail}{contacts_html}
 <p class="small muted">Faktatjekket {esc(checked_c(c))}. Regler og puljer kan ændre sig, så tjek altid {esc(d['kommune'])}s egne sider, før du skriver under.</p></section>""", "Lokale regler og fakta"),
         "guides": (guides_block(svc, c), "Guides"),
         "faq": (f"""<section id="faq"><h2>Ofte stillede spørgsmål om {esc(SERVICES[svc]['name_lc'])} i {esc(n)}</h2>{faq_html(faqs)}</section>""", "Spørgsmål og svar"),
@@ -719,7 +729,7 @@ def city_page(svc, c):
     inner = "\n".join(splitify(blocks[k][0]) for k in order) + f"\n{el_box(c, svc)}\n{offer_band(svc, c)}\n{splitify(link_block(svc, c))}"
     body = f"""{head(title, desc, path, graph, section=svc, cta=(p_offer(svc, c), "Få tilbud"))}
 <main id="main">
-{hero2(crumbs, h1, esc(intro), side=side, actions=f'<a class="btn btn-lg" href="{p_offer(svc, c)}">Få tilbud i {esc(n)}</a><a class="tlink" href="#lokalt">Se hvad der gælder i {esc(n)}</a>', below=trust_line(page_upd(c=c), how=False))}
+{hero2(crumbs, h1, lead_html(intro), side=side, actions=f'<a class="btn btn-lg" href="{p_offer(svc, c)}">Få tilbud i {esc(n)}</a><a class="tlink" href="#lokalt">Se hvad der gælder i {esc(n)}</a>', below=trust_line(page_upd(c=c), how=False))}
 {inner}
 </main>
 {footer((p_offer(svc, c), f"Få tilbud i {n}"))}"""

@@ -41,7 +41,7 @@ Rødovre Kommune har kun ét byområde i Danmarks Statistiks opgørelse, så ind
 
 Hos Rødovre Kommunale Fjernvarme koster fjernvarme til et standardhus på 130 m² **19.905 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Rødovre](https://energitjekket.dk/varmepumpe/roedovre/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Rødovre](https://energitjekket.dk/varmepumpe/roedovre/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Fjernvarme eller varmepumpe i Rødovre?
 

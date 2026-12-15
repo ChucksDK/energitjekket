@@ -44,7 +44,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (24.066 i 
 
 Hos Hjørring Varmeforsyning koster fjernvarme til et standardhus på 130 m² **12.876 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Hjørring](https://energitjekket.dk/varmepumpe/hjoerring/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Hjørring](https://energitjekket.dk/varmepumpe/hjoerring/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Fjernvarme eller varmepumpe i Hjørring?
 

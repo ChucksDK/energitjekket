@@ -23,7 +23,7 @@ Bor du i Korsør by eller Halsskov, så spørg Envafors, om du kan få fjernvarm
 
 Hos SK Varme, Slagelse (aug. 2026) koster fjernvarme til et standardhus på 130 m² **18.283 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Korsør](https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Korsør](https://energitjekket.dk/varmepumpe/korsoer/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Fjernvarme og naturgas i næsten hvert tredje hus i Slagelse Kommune
 

@@ -257,7 +257,7 @@
   {
    "url": "https://energitjekket.dk/solceller/odense/",
    "md_url": "https://energitjekket.dk/solceller/odense/index.md",
-   "titel": "Solceller Odense 2026: regler, pris og tilbud | Energitjekket",
+   "titel": "Solceller Odense 2026: pris og tilbud fra lokale installatører | Energitjekket",
    "beskrivelse": "Solceller i Odense: hvad Odense Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
    "type": "byside",
    "ydelse": "Solceller",
@@ -461,7 +461,7 @@
   {
    "url": "https://energitjekket.dk/solceller/aarhus/",
    "md_url": "https://energitjekket.dk/solceller/aarhus/index.md",
-   "titel": "Solceller Aarhus 2026: regler, pris og tilbud | Energitjekket",
+   "titel": "Solceller Aarhus 2026: pris og tilbud fra lokale installatører | Energitjekket",
    "beskrivelse": "Solceller i Aarhus: hvad Aarhus Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
    "type": "byside",
    "ydelse": "Solceller",
@@ -5714,6 +5714,10 @@
    "opdateret": "2026-10-25",
    "kilder": [
     {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
      "titel": "Aalborg Kommune: varmeplan (opdateret 17/12 2025)",
      "url": "https://www.aalborg.dk/om-kommunen/politikker-strategier-og-planer/varmeplan/"
     },
@@ -5728,22 +5732,6 @@
     {
      "titel": "Klima-, Energi- og Forsyningsministeriet 14/11 2026: Varmepumpepuljen forlænges i 2027",
      "url": "https://via.ritzau.dk/pressemeddelelse/15287781/ny-aftale-skal-gore-danmark-gronnere-i-stuerne-og-pa-vejene?lang=da"
-    },
-    {
-     "titel": "Forsyningstilsynet: fjernvarmepriser jan. 2026",
-     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
-    },
-    {
-     "titel": "Wattguiden: fjernvarmepris pr. værk",
-     "url": "https://wattguiden.dk/fjernvarme/pris"
-    },
-    {
-     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
-     "url": "https://www.statistikbanken.dk/BOL102"
-    },
-    {
-     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
-     "url": "https://www.statistikbanken.dk/BY3"
     },
     {
      "titel": "SparEnergi: hvilken type varmepumpe skal du vælge?",
@@ -17554,11 +17542,11 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/pris/",
    "md_url": "https://energitjekket.dk/varmepumpe/pris/index.md",
-   "titel": "Luft til vand-varmepumpe pris 2026 inkl. montering | Energitjekket",
-   "beskrivelse": "En luft til vand-varmepumpe koster typisk 90.000-150.000 kr. inkl. montering. Se driftsudgift, tilskud, ekstraposter og hvad tilbuddet skal vise.",
+   "titel": "Luft til vand varmepumpe pris 2026 inkl. montering | Energitjekket",
+   "beskrivelse": "Luft til vand varmepumpe pris er typisk 100.000-130.000 kr. inkl. montering (SparEnergi) eller ca. 90.000-150.000 kr. (Energisparer.dk). Se drift og tilskud.",
    "type": "guide",
    "ydelse": "Luft til vand-varmepumpe",
-   "opdateret": "2026-11-19",
+   "opdateret": "2026-11-23",
    "kilder": [
     {
      "titel": "SparEnergi: hvilken type varmepumpe skal du vælge?",
@@ -17964,8 +17952,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/luft-til-luft/",
    "md_url": "https://energitjekket.dk/varmepumpe/luft-til-luft/index.md",
-   "titel": "Luft til luft varmepumpe: pris, besparelse og tilbud | Energitjekket",
-   "beskrivelse": "Hvad er en luft til luft varmepumpe, hvad koster den med montering, og hvor meget sparer du? Se forskellen til luft til vand, støjkrav og håndværkerfradrag.",
+   "titel": "Luft til luft varmepumpe: hvad den kan og hvad du sparer | Energitjekket",
+   "beskrivelse": "Luft til luft varmepumpe: hvad den kan, og hvad du sparer. Se forskellen til luft til vand, støjkrav og håndværkerfradrag.",
    "type": "guide",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-12-09",

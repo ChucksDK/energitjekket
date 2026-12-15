@@ -42,7 +42,7 @@ Faktatjekket 4. november 2026. Regler og puljer kan ændre sig, så tjek altid H
 
 Hos RMU Forsyning (Rask Mølle, Uldum) koster fjernvarme til et standardhus på 130 m² **18.121 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Hedensted](https://energitjekket.dk/varmepumpe/hedensted/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Hedensted](https://energitjekket.dk/varmepumpe/hedensted/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## By for by: fjernvarme i Hedensted Kommune
 

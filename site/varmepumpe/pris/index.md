@@ -1,10 +1,10 @@
-# Luft til vand-varmepumpe pris inkl. montering 2026
+# Luft til vand varmepumpe pris inkl. montering 2026
 
-URL: https://energitjekket.dk/varmepumpe/pris/ · Opdateret: 2026-11-19 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/varmepumpe/pris/ · Opdateret: 2026-11-23 · Sprog: dansk (da-DK)
 
-> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 19. november 2026.
+> Energitjekket er en formidlingstjeneste, ikke en installatør. Drevet af ANGU ApS, CVR 40086560. Opdateret 23. november 2026.
 
-Prisen på en luft til vand-varmepumpe afhænger af husets varmebehov, dit varmesystem og hvor meget ekstra arbejde der skal til. Vi har ikke fundet kilder, der viser regionale prisforskelle i Nordjylland, resten af Jylland, på Fyn eller på Sjælland. Her er prisspændene fra to kilder, hvad varmen koster om året, og hvordan tilskuddet påvirker regnestykket.
+Luft til vand varmepumpe pris afhænger af husets varmebehov, dit varmesystem og hvor meget ekstra arbejde der skal til. Vi har ikke fundet kilder, der viser regionale prisforskelle i Nordjylland, resten af Jylland, på Fyn eller på Sjælland. Her er prisspændene fra to kilder, hvad varmen koster om året, og hvordan tilskuddet påvirker regnestykket.
 
 ## Luft til vand-varmepumpe: pris inkl. montering før og efter tilskud
 
@@ -80,7 +80,7 @@ Bolius regner med 9.386 kr. om året i varmeudgift for et 130 m² hus med radiat
 
 Nej, ikke for samme varmepumpe. SparEnergi skriver, at du ikke må få støtte fra andre offentlige ordninger, herunder det grønne håndværkerfradrag, når du får tilskud fra Varmepumpepuljen. (Kilde: [SparEnergi: spørgsmål til Varmepumpepuljen](https://sparenergi.dk/privat/soeg-tilskud/varm-op-til-soege-tilskud-til-en-varmepumpe/faq-varmepumpepulje))
 
-Faktatjekket 19. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
+Faktatjekket 23. november 2026. Priser er vejledende spænd fra de angivne kilder, ikke tilbud.
 
 ## Kilder på siden
 
