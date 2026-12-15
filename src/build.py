@@ -995,8 +995,9 @@ def national_page(path):
         hd = head(title, g['desc'], path, graph, focus="Krypteret")
         ft = footer()
     elif is_elbil:
+        # Elbil-introer er betroet forfattertekst og må indeholde <a> (samme mønster som sektionerne)
         cta_offer = "/ladeboks/tilbud/"
-        hero_html = hero2(crumbs, g['h1'], esc(g['intro']), actions=f'<a class="btn btn-lg" href="{cta_offer}">Få tilbud på ladeboks</a><a class="tlink" href="#{ids[0]}">Læs guiden</a>', below=trust_line(upd, how=False))
+        hero_html = hero2(crumbs, g['h1'], g['intro'], actions=f'<a class="btn btn-lg" href="{cta_offer}">Få tilbud på ladeboks</a><a class="tlink" href="#{ids[0]}">Læs guiden</a>', below=trust_line(upd, how=False))
         hd = head(title, g['desc'], path, graph, section="elbil", cta=(cta_offer, "Få tilbud"))
         ft = footer((cta_offer, "Få tilbud på ladeboks"))
     else:

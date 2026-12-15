@@ -280,7 +280,7 @@ T["/opladning-af-elbil/elbil-vs-benzin/"] = {
   "title": "Elbil vs. benzin og diesel: beregn pris pr. km",
   "desc": "Beregn pris pr. kørt km for elbil med hjemmeopladning kontra benzin og diesel. Ret forbrug og priser selv. Kilder ved standardværdierne.",
   "h1": "Elbil vs. benzin og diesel: pris pr. km",
-  "intro": "Driftsprisen pr. kilometer afhænger af bilens forbrug og energiprisen. Elpris-standarden er dagsgennemsnittet af den anslåede samlede elpris (inkl. nettarif, afgift og moms) fra vores <a href=\"/elpris/\">elprisside</a>, skrevet ind ved hvert build. Ret tallene, så de matcher din bil og din aftale.",
+  "intro": "Driftsprisen pr. kilometer afhænger af bilens forbrug og energiprisen. Elpris-standarden er dagsgennemsnittet af den anslåede samlede elpris (inkl. nettarif, afgift og moms) fra vores <a href=\"/elpris/\">elprisside</a>. Ret tallene, så de matcher din bil og din aftale.",
   "sections": [
    ("Sådan regner beregneren", [
      ("ul", [("<strong>El:</strong> kr. pr. km = (kWh pr. 100 km ÷ 100) × kr. pr. kWh. Standardforbrug 20 kWh/100 km.", ["fdm_hjem", "ok_lbpris"]),
@@ -292,12 +292,12 @@ T["/opladning-af-elbil/elbil-vs-benzin/"] = {
    ("Standardværdier og kilder", [
      ("table", ["Felt", "Standard", "Kilde"],
       [["Elbil forbrug", "20 kWh / 100 km", "FDM-tommelfingerregel; OK bruger 5 km/kWh"],
-       ["Elpris hjemme", "dagsgennemsnit DK1 fra /elpris/", "Anslået samlet pris (spot + nettarif + Energinet + elafgift + moms), skrevet ind ved build fra elpris_data.json"],
+       ["Elpris hjemme", "dagsgennemsnit DK1 fra elprissiden", "Anslået samlet pris (spot + nettarif + Energinet + elafgift + moms) fra dagens elprisdata"],
        ["Km pr. år", "15.000", "Samme niveau som Energisparer.dk's ladeeksempel"],
        ["Benzin km/l og diesel km/l", "udfyld selv", "Afhænger af bilen – intet landsgennemsnit påtvunget"],
        ["Benzin- og dieselpris", "udfyld selv", "Ret til din tankstationspris; FDM opdaterer løbende"]],
       ["fdm_hjem", "ok_lbpris", "es_lb", "fdm_100kr", "eds_dap", "eds_tarif", "elafgift_skat"]),
-     ("p", "Elpris-standarden opdateres, når siden bygges om med nye data (den daglige elpris-rutine kører <code>build.py</code>). Du kan skifte mellem Vestdanmark (DK1) og Østdanmark (DK2) og vælge natgennemsnit kl. 0–6. Se timepriserne på <a href=\"/elpris/\">elprissiden</a>, og find ladeboks på <a href=\"/ladeboks/pris/\">prissiden</a>.", ["eds_dap"]),
+     ("p", "Elpris-standarden følger den anslåede samlede dagspris på <a href=\"/elpris/\">elprissiden</a> og opdateres, når elprisdataene gør. Du kan skifte mellem Vestdanmark (DK1) og Østdanmark (DK2) og vælge natgennemsnit kl. 0–6. Find også ladeboks på <a href=\"/ladeboks/pris/\">prissiden</a>.", ["eds_dap"]),
    ]),
   ],
   "faq": [
