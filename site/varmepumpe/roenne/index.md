@@ -74,7 +74,7 @@ Rønne har sit eget fjernvarmeselskab, mens Bornholms Varme forsyner over 6.800 
 
 Hos Rønne Varme A/S koster fjernvarme til et standardhus på 130 m² **17.526 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Rønne](https://energitjekket.dk/varmepumpe/roenne/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Rønne](https://energitjekket.dk/varmepumpe/roenne/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Kilder på siden
 

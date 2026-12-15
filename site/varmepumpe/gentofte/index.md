@@ -41,7 +41,7 @@ Efter kommunalbestyrelsens beslutning den 22. juni 2026 om at stoppe fjernvarme 
 
 Hos Gentofte Fjernvarme (aug. 2026) koster fjernvarme til et standardhus på 130 m² **17.609 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Gentofte](https://energitjekket.dk/varmepumpe/gentofte/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Gentofte](https://energitjekket.dk/varmepumpe/gentofte/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Fjernvarme eller varmepumpe i Gentofte?
 

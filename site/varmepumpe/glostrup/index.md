@@ -52,7 +52,7 @@ Glostrup udgør kun ét byområde i Danmarks Statistiks opgørelse, så opvarmni
 
 Hos Glostrup Varme A/S koster fjernvarme til et standardhus på 130 m² **20.998 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: fjernvarmepriser jan. 2026](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Glostrup](https://energitjekket.dk/varmepumpe/glostrup/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Glostrup](https://energitjekket.dk/varmepumpe/glostrup/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Ofte stillede spørgsmål om luft til vand-varmepumpe i Glostrup
 

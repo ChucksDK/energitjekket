@@ -41,7 +41,7 @@ Beboede parcel- og stuehuse samt række-, kæde- og dobbelthuse, 2026 (8.783 i a
 
 Hos Norfors Fjernvarme, kommende leverandør i Lillerød (aug. 2026) koster fjernvarme til et standardhus på 130 m² **25.084 kr. om året** inkl. moms. Landsgennemsnittet er 16.953 kr. (Kilde: [Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser); [Wattguiden: fjernvarmepris pr. værk](https://wattguiden.dk/fjernvarme/pris))
 
-Sammenlign med [de andre værker omkring Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/), [prisen på en varmepumpe](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
+Sammenlign med [de andre værker omkring Lillerød](https://energitjekket.dk/varmepumpe/lilleroed/fjernvarme-eller-varmepumpe/), [luft til vand-varmepumpe pris](https://energitjekket.dk/varmepumpe/pris/) og [Varmepumpepuljen](https://energitjekket.dk/varmepumpe/tilskud/).
 
 ## Fjernvarme eller varmepumpe i Lillerød?
 
