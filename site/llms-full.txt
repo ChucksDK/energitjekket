@@ -1977,7 +1977,7 @@ Prisen på en ladeboks er tre beløb: boksen, installationen og den løbende ser
 | NRGi (Zaptec Go), køb | fra 3.995 kr. | Flex fra 29 kr./md. | Ifølge NRGis egen side, læst 15/12 2026 |
 | Clever Box med Clever Power (via Selectra) | 8.999 kr. | 49 kr. | Selectra 27/11 2026; uden Power: 9.999 kr. |
 | FDM guide, typisk købt boks | 7.000-10.000 kr. | 70-200 kr. hvis service | FDM 15/6 2025 |
-| Energisparer.dk, boks + installation | ca. 5.000-12.000 kr. | – | Kommerciel kilde |
+| Energisparer.dk, boks + installation | ca. 5.000-12.000 kr. | ingen md.-pris i kilden | Kommerciel kilde |
 
 (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning); [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris); [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))
 
@@ -2156,7 +2156,7 @@ Installationen af en ladeboks giver ikke håndværkerfradrag. Ladestandere står
 
 I lejebolig og i andels- eller ejerforening kræver opsætning af en fast ladeboks som udgangspunkt accept fra udlejer eller forening, fordi installationen ændrer den fælles eller udlejede ejendom. Reglerne og praksis varierer. Få skriftlig accept, før elektrikeren bestilles, og afklar hvem der ejer boksen ved fraflytning. (Kilde: [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme); [Sikkerhedsstyrelsen: opladning af elbiler](https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler))
 
-Vi har ikke fundet én landsdækkende paragraf, der dækker alle boligformer. Brug FDM's installationsguide og tal med administrator eller udlejer i din konkrete sag. (Kilde: [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme))
+Der findes ikke én landsdækkende paragraf for alle boligformer. Brug FDM's installationsguide, og få skriftlig accept fra udlejer eller forening i din sag. (Kilde: [FDM: sådan får du installeret en ladeboks hjemme](https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme))
 
 ## Ofte stillede spørgsmål
 
@@ -2274,8 +2274,8 @@ Beregneren medregner kun energi til kørsel. Forsikring, værditab, ejerafgift o
 | Elbil forbrug | 20 kWh / 100 km | FDM-tommelfingerregel; OK bruger 5 km/kWh |
 | Elpris hjemme | dagsgennemsnit DK1 fra elprissiden | Anslået samlet pris (spot + nettarif + Energinet + elafgift + moms) fra dagens elprisdata |
 | Km pr. år | 15.000 | Samme niveau som Energisparer.dk's ladeeksempel |
-| Benzin km/l og diesel km/l | udfyld selv | Afhænger af bilen – intet landsgennemsnit påtvunget |
-| Benzin- og dieselpris | udfyld selv | Ret til din tankstationspris; FDM opdaterer løbende |
+| Benzin km/l og diesel km/l | ingen landsstandard | Afhænger af bilen; ret felterne i beregneren |
+| Benzin- og dieselpris | din tankstationspris | Ret til den pris, du betaler; FDM opdaterer løbende |
 
 (Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr); [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 

@@ -27,8 +27,8 @@ Beregneren medregner kun energi til kørsel. Forsikring, værditab, ejerafgift o
 | Elbil forbrug | 20 kWh / 100 km | FDM-tommelfingerregel; OK bruger 5 km/kWh |
 | Elpris hjemme | dagsgennemsnit DK1 fra elprissiden | Anslået samlet pris (spot + nettarif + Energinet + elafgift + moms) fra dagens elprisdata |
 | Km pr. år | 15.000 | Samme niveau som Energisparer.dk's ladeeksempel |
-| Benzin km/l og diesel km/l | udfyld selv | Afhænger af bilen – intet landsgennemsnit påtvunget |
-| Benzin- og dieselpris | udfyld selv | Ret til din tankstationspris; FDM opdaterer løbende |
+| Benzin km/l og diesel km/l | ingen landsstandard | Afhænger af bilen; ret felterne i beregneren |
+| Benzin- og dieselpris | din tankstationspris | Ret til den pris, du betaler; FDM opdaterer løbende |
 
 (Kilde: [FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)](https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme); [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)](https://energisparer.dk/ladeboks/); [FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)](https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr); [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 

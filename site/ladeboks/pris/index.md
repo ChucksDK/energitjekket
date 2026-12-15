@@ -17,7 +17,7 @@ Prisen på en ladeboks er tre beløb: boksen, installationen og den løbende ser
 | NRGi (Zaptec Go), køb | fra 3.995 kr. | Flex fra 29 kr./md. | Ifølge NRGis egen side, læst 15/12 2026 |
 | Clever Box med Clever Power (via Selectra) | 8.999 kr. | 49 kr. | Selectra 27/11 2026; uden Power: 9.999 kr. |
 | FDM guide, typisk købt boks | 7.000-10.000 kr. | 70-200 kr. hvis service | FDM 15/6 2025 |
-| Energisparer.dk, boks + installation | ca. 5.000-12.000 kr. | – | Kommerciel kilde |
+| Energisparer.dk, boks + installation | ca. 5.000-12.000 kr. | ingen md.-pris i kilden | Kommerciel kilde |
 
 (Kilde: [OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)](https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser); [FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)](https://fdm.dk/ladeloesning); [NRGi: ladeboks til din elbil (læst 15/12 2026)](https://nrgi.dk/privat/ladeboks/); [Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)](https://selectra.dk/ladeboks/pris); [FDM: hvilke ladeløsninger findes der? (15/6 2025)](https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger); [Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)](https://energisparer.dk/ladeboks/pris/))
 

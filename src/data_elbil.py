@@ -132,7 +132,7 @@ T["/ladeboks/pris/"] = {
        ["NRGi (Zaptec Go), køb", "fra 3.995 kr.", "Flex fra 29 kr./md.", "Ifølge NRGis egen side, læst 15/12 2026"],
        ["Clever Box med Clever Power (via Selectra)", "8.999 kr.", "49 kr.", "Selectra 27/11 2026; uden Power: 9.999 kr."],
        ["FDM guide, typisk købt boks", "7.000-10.000 kr.", "70-200 kr. hvis service", "FDM 15/6 2025"],
-       ["Energisparer.dk, boks + installation", "ca. 5.000-12.000 kr.", "–", "Kommerciel kilde"]],
+       ["Energisparer.dk, boks + installation", "ca. 5.000-12.000 kr.", "ingen md.-pris i kilden", "Kommerciel kilde"]],
       ["ok_lbpris", "fdm_ll", "nrgi_lb", "selectra_lb", "fdm_guide", "es_lbp"]),
      ("note", "Energitjekket har ikke partnerskab med nogen af udbyderne. Clever-priserne er gengivet fra Selectra (kommerciel kilde, 27/11 2026), fordi Clevers egne produktsider kan ændre sig. Tjek altid den aktuelle pris hos udbyderen, før du bestiller.", ["selectra_lb"]),
    ]),
@@ -237,7 +237,7 @@ T["/ladeboks/installation/"] = {
    ]),
    ("Lejebolig, andels- og ejerforening", [
      ("p", "I lejebolig og i andels- eller ejerforening kræver opsætning af en fast ladeboks som udgangspunkt accept fra udlejer eller forening, fordi installationen ændrer den fælles eller udlejede ejendom. Reglerne og praksis varierer. Få skriftlig accept, før elektrikeren bestilles, og afklar hvem der ejer boksen ved fraflytning.", ["fdm_install", "sik_ev"]),
-     ("note", "Vi har ikke fundet én landsdækkende paragraf, der dækker alle boligformer. Brug FDM's installationsguide og tal med administrator eller udlejer i din konkrete sag.", ["fdm_install"]),
+     ("note", "Der findes ikke én landsdækkende paragraf for alle boligformer. Brug FDM's installationsguide, og få skriftlig accept fra udlejer eller forening i din sag.", ["fdm_install"]),
    ]),
   ],
   "faq": [
@@ -294,8 +294,8 @@ T["/opladning-af-elbil/elbil-vs-benzin/"] = {
       [["Elbil forbrug", "20 kWh / 100 km", "FDM-tommelfingerregel; OK bruger 5 km/kWh"],
        ["Elpris hjemme", "dagsgennemsnit DK1 fra elprissiden", "Anslået samlet pris (spot + nettarif + Energinet + elafgift + moms) fra dagens elprisdata"],
        ["Km pr. år", "15.000", "Samme niveau som Energisparer.dk's ladeeksempel"],
-       ["Benzin km/l og diesel km/l", "udfyld selv", "Afhænger af bilen – intet landsgennemsnit påtvunget"],
-       ["Benzin- og dieselpris", "udfyld selv", "Ret til din tankstationspris; FDM opdaterer løbende"]],
+       ["Benzin km/l og diesel km/l", "ingen landsstandard", "Afhænger af bilen; ret felterne i beregneren"],
+       ["Benzin- og dieselpris", "din tankstationspris", "Ret til den pris, du betaler; FDM opdaterer løbende"]],
       ["fdm_hjem", "ok_lbpris", "es_lb", "fdm_100kr", "eds_dap", "eds_tarif", "elafgift_skat"]),
      ("p", "Elpris-standarden følger den anslåede samlede dagspris på <a href=\"/elpris/\">elprissiden</a> og opdateres, når elprisdataene gør. Du kan skifte mellem Vestdanmark (DK1) og Østdanmark (DK2) og vælge natgennemsnit kl. 0–6. Find også ladeboks på <a href=\"/ladeboks/pris/\">prissiden</a>.", ["eds_dap"]),
    ]),
