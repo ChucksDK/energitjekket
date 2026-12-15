@@ -152,6 +152,8 @@ class _MD(HTMLParser):
                 self.a_href = self.absurl(h); self.a_buf = []
         elif tag in ("figure", "figcaption", "details", "tr", "div", "section"):
             if tag in ("figure", "figcaption") and not self.in_li: self.blank()
+            # note-bokse efter tabelkilder: blank så markdown ikke limer "(Kilde…))" fast på næste sætning
+            if tag == "div" and "note" in cls and not self.in_li: self.blank()
         if tag == "figcaption":
             self.prefix = "_"
 

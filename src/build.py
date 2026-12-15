@@ -540,6 +540,7 @@ def checklist(svc):
     return sec("tjekliste", "Tjekliste: det skal et godt tilbud indeholde", ticks([esc(i) for i in items]) + f"<p>{esc(extra)} {src_links(k)}</p>", lead="Sæt flueben, når du har tjekket punktet i dit tilbud. Intet bliver gemt.", soft=True)
 
 def blocks_html(blocks):
+    """HTML for guide-blokke. Tabelkilder ligger i eget <p>, så markdown/tekstudtræk ikke limer kilden fast på næste sætning."""
     out = []
     for b in blocks:
         kind = b[0]
@@ -550,8 +551,9 @@ def blocks_html(blocks):
         elif kind == "table":
             th = "".join(f"<th>{esc(h)}</th>" for h in b[1])
             rows = "".join("<tr>" + "".join(f"<td>{esc(x)}</td>" for x in r) + "</tr>" for r in b[2])
-            out.append(f'<div class="tbl"><table><thead><tr>{th}</tr></thead><tbody>{rows}</tbody></table></div>{src_links(b[3])}')
-    return "".join(out)
+            src = f"<p>{src_links(b[3])}</p>" if b[3] else ""
+            out.append(f'<div class="tbl"><table><thead><tr>{th}</tr></thead><tbody>{rows}</tbody></table></div>{src}')
+    return "\n".join(out)
 
 
 def ld_page(path, title, desc, crumbs, about=None, upd=None, typ="WebPage"):
@@ -855,16 +857,73 @@ def elbil_behov_calc():
 </section>"""
 
 
+def elbil_el_defaults():
+    """Dagsaktuel anslået samlet elpris (inkl. nettarif, Energinet, elafgift, moms) til elbil-beregnere.
+    Bruger samme total() / stats() som /elpris/. Returnerer None, hvis der ingen gyldige data er."""
+    days, stale = el_days()
+    if not days or not ELD: return None
+    d = days[0]
+    areas = {}
+    for a in EL.AREAS:
+        s = EL.stats(ELD, d, a)
+        ht = dict(s["hours_tot"])
+        night = [ht[f"{h:02d}"] for h in range(0, 6) if f"{h:02d}" in ht]
+        areas[a] = {
+            "day": round(s["tot_avg"], 2),
+            "night": round(sum(night) / len(night), 2) if night else None,
+        }
+    print(f"[elbil-elpris] build-default dag={d} stale={stale} DK1={areas['DK1']['day']} DK2={areas['DK2']['day']}")
+    return {"day": d, "stale": stale, "areas": areas, "fetched": ELD.get("fetched")}
+
+
 def elbil_km_calc():
-    """Km-pris: hjemmeopladet elbil vs. diesel og benzin. Standardværdier har kilder; brugeren retter selv."""
+    """Km-pris: hjemmeopladet elbil vs. diesel og benzin. Elpris-standard fra dagens /elpris/-data."""
+    pack = elbil_el_defaults()
+    if pack:
+        d1, d2 = pack["areas"]["DK1"]["day"], pack["areas"]["DK2"]["day"]
+        n1, n2 = pack["areas"]["DK1"]["night"], pack["areas"]["DK2"]["night"]
+        day_lbl = dk_date(pack["day"], False)
+        stale_note = (f'<p class="note">Elprisdata er seneste tilgængelige dag ({esc(day_lbl)}), ikke i dag. Tallene kommer fra den samme fil som <a href="/elpris/">elprissiden</a>.</p>'
+                      if pack["stale"] else "")
+        when = "i dag" if not pack["stale"] else f"den {day_lbl}"
+        el_help = (f'Standard er dagsgennemsnittet af den anslåede samlede pris {esc(when)} i Vestdanmark (DK1): '
+                   f'<strong>{kr2(d1)} kr./kWh</strong> (Østdanmark DK2: {kr2(d2)} kr.). '
+                   f'Inkl. nettarif, Energinets tariffer, elafgift og moms – samme beregning som på <a href="/elpris/">elprisen i dag</a>. '
+                   f'Feltet er redigerbart. {src_links(["eds_dap", "eds_tarif", "elafgift_skat"])}')
+        chips = []
+        for a, lab in (("DK1", "Vestdanmark DK1"), ("DK2", "Østdanmark DK2")):
+            chips.append(f'<button type="button" class="chip" data-set="elpris" data-v="{pack["areas"][a]["day"]:.2f}" data-area="{a}">Dag {a}: {kr2(pack["areas"][a]["day"])} kr.</button>')
+            if pack["areas"][a]["night"] is not None:
+                chips.append(f'<button type="button" class="chip" data-set="elpris" data-v="{pack["areas"][a]["night"]:.2f}" data-area="{a}">Nat 00–06 {a}: {kr2(pack["areas"][a]["night"])} kr.</button>')
+        chip_row = (f'<div class="cf cf-x"><span class="cf-l">Brug pris fra {esc(day_lbl)}</span>'
+                    f'<span class="cf-btns">{"".join(chips)}</span>'
+                    f'<span class="cf-h">Dag = gennemsnit hele døgnet. Nat 00–06 = gennemsnit af timerne kl. 0–6 samme dag, begge som anslået samlet pris. {src_links(["eds_dap", "eds_tarif"])}</span></div>')
+        attrs = (f'value="{d1:.2f}" data-day-DK1="{d1:.2f}" data-day-DK2="{d2:.2f}" '
+                 f'data-night-DK1="{"" if n1 is None else f"{n1:.2f}"}" data-night-DK2="{"" if n2 is None else f"{n2:.2f}"}"')
+        area_field = f"""<label class="cf"><span class="cf-l">Prisområde</span><span class="cf-in"><select name="omraade" required>
+<option value="DK1" selected>Vestdanmark (DK1)</option>
+<option value="DK2">Østdanmark (DK2)</option>
+</select></span><span class="cf-h">Skifter standarden for elpris hjemme til områdets dagsgennemsnit. Du kan stadig rette prisen manuelt.</span></label>"""
+        el_field = f"""<label class="cf"><span class="cf-l">Elpris hjemme</span><span class="cf-in"><input type="number" name="elpris" min="0.5" max="8" step="0.01" {attrs} required inputmode="decimal"><span class="cf-u">kr./kWh</span></span><span class="cf-h">{el_help}</span></label>"""
+        lead = (f'Sammenlign energiudgift pr. kørt kilometer. Elpris-standarden er dagsgennemsnittet af den anslåede samlede pris {esc(when)} '
+                f'(DK1 {kr2(d1)} kr./kWh) fra <a href="/elpris/">elprissiden</a>. Benzin- og dieselpriser udfylder du selv. Kun energi – ikke forsikring, værditab eller service.')
+    else:
+        stale_note = '<p class="note">Vi kunne ikke læse dagsaktuelle elpriser ind i beregneren. Udfyld selv elpris hjemme – se <a href="/elpris/">elprisen i dag</a>, når den er tilgængelig.</p>'
+        chip_row = ""
+        area_field = ""
+        el_field = f"""<label class="cf"><span class="cf-l">Elpris hjemme</span><span class="cf-in"><input type="number" name="elpris" min="0.5" max="8" step="0.01" required inputmode="decimal" placeholder="fx 2,08"><span class="cf-u">kr./kWh</span></span><span class="cf-h">Ingen build-time elprisdata. Brug din egen pris eller tal fra <a href="/elpris/">elprissiden</a>. {src_links(["eds_dap", "eds_tarif"])}</span></label>"""
+        lead = 'Sammenlign energiudgift pr. kørt kilometer. Udfyld elpris hjemme selv. Benzin- og dieselpriser udfylder du også. Kun energi – ikke forsikring, værditab eller service.'
     return f"""<section id="beregner-km" class="sec">
 <h2>Beregner: pris pr. km – elbil vs. diesel og benzin</h2>
-<p class="lead-p">Sammenlign energiudgift pr. kørt kilometer. El bruger din hjemmeelpris. Benzin- og dieselpriser udfylder du selv. Kun energi – ikke forsikring, værditab eller service.</p>
+<p class="lead-p">{lead}</p>
+{stale_note}
 <form class="calc" id="elbil-km" data-k="elbil-km" novalidate aria-labelledby="beregner-km">
 <div class="cgrid">
 <label class="cf"><span class="cf-l">Km pr. år</span><span class="cf-in"><input type="number" name="km" min="1000" max="80000" step="500" value="15000" required inputmode="numeric"><span class="cf-u">km</span></span><span class="cf-h">{src_links(["es_lb"])}</span></label>
 <label class="cf"><span class="cf-l">Elbil forbrug</span><span class="cf-in"><input type="number" name="el_forbrug" min="10" max="40" step="0.1" value="20" required inputmode="decimal"><span class="cf-u">kWh/100 km</span></span><span class="cf-h">FDM-tommelfingerregel ca. 20 kWh/100 km. {src_links(["fdm_hjem", "ok_lbpris"])}</span></label>
-<label class="cf"><span class="cf-l">Elpris hjemme</span><span class="cf-in"><input type="number" name="elpris" min="0.5" max="8" step="0.01" value="1.25" required inputmode="decimal"><span class="cf-u">kr./kWh</span></span><span class="cf-h">Eksempel: Energisparer.dk natpris i DK1-eksempel. Se også <a href="/elpris/">elprisen i dag</a>. {src_links(["es_lb"])}</span></label>
+{area_field}
+{el_field}
+{chip_row}
 <label class="cf"><span class="cf-l">Dieselpris</span><span class="cf-in"><input type="number" name="dieselpris" min="5" max="30" step="0.1" value="13.5" required inputmode="decimal"><span class="cf-u">kr./l</span></span><span class="cf-h">Ret til din tankstationspris. {src_links(["fdm_100kr"])}</span></label>
 <label class="cf"><span class="cf-l">Diesel forbrug</span><span class="cf-in"><input type="number" name="diesel_forbrug" min="2" max="15" step="0.1" value="5.5" required inputmode="decimal"><span class="cf-u">l/100 km</span></span></label>
 <label class="cf"><span class="cf-l">Benzinpris</span><span class="cf-in"><input type="number" name="benzinpris" min="5" max="30" step="0.1" value="14" required inputmode="decimal"><span class="cf-u">kr./l</span></span></label>
