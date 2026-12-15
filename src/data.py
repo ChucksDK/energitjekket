@@ -3725,3 +3725,93 @@ CONTACTS["grindsted"] = {
   "sol": [("Billund Kommune", "79 72 72 00 · billund.dk", "gri_sol")],
   "vp": [("GEV Varme A/S", "75 32 11 66 · kundeservice@gev.dk", "gri_gev")],
 }
+
+# ---------- daglig by-rutine 15. dec. 2026: Beder-Malling (Aarhus Kommune, kommunekode 751 delt med Aarhus og Lystrup, vp_page False: 92,9 % fjernvarme) og Galten (Skanderborg Kommune, kommunekode 746 delt med Skanderborg, vp_page True: 67,9 % fjernvarme) ----------
+S.update({
+ "bm_sol": ("Aarhus Kommune: Skal du have solceller? (Grunde med énfamiliehus, rækkehuse mv.) (opdateret 28/8 2024, læst 15/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv"),
+ "bm_geb": ("Aarhus Kommune: Skal du betale byggesagsgebyr? (opdateret 20/4 2026, læst 15/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/gebyr/"),
+ "bm_fv": ("Aarhus Kommune: Fjernvarme (opdateret 4/6 2026, læst 15/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/for-grundejere/fjernvarme"),
+ "bm_ep": ("Aarhus Kommune: Energiplan – Fremtidens Fjernvarme, Energiplan 2026-2046 (opdateret 21/10 2026, læst 15/12 2026)", "https://aarhus.dk/demokrati/politikker-og-planer/klima-energi-og-forsyning/energiplan-fremtidens-fjernvarme"),
+ "bm_lok": ("Kredsløb: Lokale varmeværker i Aarhus – se hvor din varme kommer fra (læst 15/12 2026)", "https://www.kredslob.dk/kundeservice-og-drift/driftsstatus/se-hvor-du-faar-varme-fra"),
+ "bm_mal_pris": ("Malling Varmeværk: Priser gældende fra 1. januar 2026 (PDF, læst 15/12 2026)", "https://www.malling-varmevaerk.dk/p/Malling%20Varmev%C3%A6rk/Priser/Priser-g%C3%A6ldende-fra-1.-Januar-2026.pdf"),
+ "bm_mal_tek": ("Malling Varmeværk: Teknik på Malling Varmeværk (læst 15/12 2026)", "https://malling-varmevaerk.dk/selvbetjening/teknik-og-info/teknik-paa-malling-varmevaerk"),
+ "bm_mal_2027": ("Malling Varmeværk: Prisen på fjernvarme stiger (læst 15/12 2026)", "https://malling-varmevaerk.dk/nyheder/prisen-paa-fjernvarme-stiger"),
+ "bm_mal_kont": ("Malling Varmeværk: forside og kontakt (læst 15/12 2026)", "https://www.malling-varmevaerk.dk/"),
+ "bm_kred_pris": ("Kredsløb: Fjernvarmepriser (priser gældende fra 1. januar til 31. december 2027, læst 15/12 2026)", "https://www.kredslob.dk/privat/fjernvarme/fjernvarmepriser"),
+ "bm_kred_miljo": ("Kredsløb: Miljødata og fjernvarmedeklaration for 2025 (læst 15/12 2026)", "https://www.kredslob.dk/erhverv/fjernvarme/miljoedata-fjernvarmedeklaration-rangeringsmodel-emissionsdata-og-groenne-omstillingsplaner"),
+ "bm_kred_kont": ("Kredsløb: kundeservice fjernvarme (læst 15/12 2026)", "https://www.kredslob.dk/kundeservice-og-drift/kundeservice-fjernvarme"),
+ "gal_sol": ("Skanderborg Kommune: solcelleanlæg (læst 15/12 2026)", "https://www.skanderborg.dk/borger/flytte-bo-og-bygge/byggeri/solcelleanlaeg"),
+ "gal_geb": ("Skanderborg Kommune: Byggesagsgebyr (takst godkendt 17/12 2025, læst 15/12 2026)", "https://www.skanderborg.dk/borger/flytte-bo-og-bygge/byggeri/byggesagsgebyr"),
+ "gal_varme": ("Skanderborg Kommune: Varme i din bolig og strategisk varmeplan (læst 15/12 2026)", "https://www.skanderborg.dk/borger/flytte-bo-og-bygge/varme-i-din-bolig"),
+ "gal_om": ("Galten Varmeværk: Om os (læst 15/12 2026)", "https://www.galten-varmevaerk.dk/profil/om-os/"),
+ "gal_gron": ("Galten Varmeværk: Grøn omstillingsplan (læst 15/12 2026)", "https://www.galten-varmevaerk.dk/profil/groen-omstillingsplan/"),
+ "gal_dek": ("Galten Varmeværk: Fjernvarmedeklaration 2025 (PDF, læst 15/12 2026)", "https://www.galten-varmevaerk.dk/media/etzdhnav/fjernvarmedeklaration-2025-galten-varmevaerk.pdf"),
+ "gal_rev26": ("Galten Varmeværk: Revideret takstblad 2026, 1. juli-31. december 2026 (PDF, læst 15/12 2026)", "https://www.galten-varmevaerk.dk/media/l15jnaac/takster-juli-2026.pdf"),
+ "gal_2027a": ("Galten Varmeværk: Takstblad 2027, 1. januar-28. februar 2027 (PDF, læst 15/12 2026)", "https://www.galten-varmevaerk.dk/media/uqpk0jrc/takstblad-2027-11-282.pdf"),
+ "gal_2027b": ("Galten Varmeværk: Takstblad 2027, 1. marts-31. december 2027 (PDF, læst 15/12 2026)", "https://www.galten-varmevaerk.dk/media/bw0busef/takstblad-2027-13-112.pdf"),
+ "ft_aug26_1512": ("Forsyningstilsynet: Statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 15/12 2026)", "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"),
+})
+CITIES["beder-malling"] = {
+  "name": "Beder-Malling", "kommune": "Aarhus Kommune", "updated": ("15. december 2026", "2026-12-15"),
+  "vp_page": False, "price_area": "DK1", "cross_name": "Aarhus",
+  "reg_title": "Solceller Beder-Malling: regler og byggetilladelse | Energitjekket",  # unik titel: Beder-Malling deler kommune med Aarhus og Lystrup
+  "fv_title": "Fjernvarme eller varmepumpe i Beder-Malling? 2026 | Energitjekket",  # standardtitlen er 72 tegn
+  "sol_intro": "Solceller i Beder-Malling syd for Aarhus: reglerne er Aarhus Kommunes, og de handler især om afstand til skel, højde på flade tage og hvad lokalplanen siger. En byggesag afregnes efter tid. Byområdet Beder-Malling deler kommune med Aarhus og Lystrup, så tallene om boliger, opvarmning og tage er kommunetal for hele Aarhus Kommune, mens indbyggertallet og solindstrålingen gælder selve byområdet. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Hvor tæt på naboen?</strong> Står bygningen under 2,5 meter fra skel, skal du søge byggetilladelse til solcellerne. I sommerhusområder er grænsen 5,0 meter ved nabo- og stiskel (BR18 § 179).", ["bm_sol"]),
+    ("<strong>Højde og placering:</strong> på et fladt tag må anlægget højst nå 1 meter op over tagfladen uden byggetilladelse. Stiller du solcellerne på jorden, skal du som udgangspunkt søge, medmindre de er højst 1,8 meter høje og står i byzone eller sommerhuszone.", ["bm_sol"]),
+    ("<strong>Bevaring og lokalplan:</strong> for huse med bevaringsværdi 1-4 i kommuneplanen kan du ikke regne med tilladelse. Kræver lokalplanen, at solenergianlæg er en del af tagfladen, skal paneler på eksisterende huse ligge parallelt med taget og højst 15 cm over det.", ["bm_sol"]),
+    ("<strong>Hvad koster en sag?</strong> Aarhus Kommune tager 1.065 kr. i timen pr. 1. januar 2026 og opkræver et selvstændigt gebyr for solceller på et eksisterende hus. Husk, at bolig- og tagtallene på siden gælder hele Aarhus Kommune, mens indbyggertallet og solindstrålingen er for Beder-Malling.", ["bm_geb", "bm_sol", "dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Beder-Malling?", "Det afhænger af huset. Byggetilladelse er nødvendig, når bygningen står under 2,5 meter fra skel, og når solceller på et fladt tag rager mere end 1 meter op. Derudover kan lokalplan, servitutter og bevaringsværdi stille krav. Uanset hvad skal anlægget anmeldes til BBR med areal og effekt i kW.", ["bm_sol"]),
+    ("Hvem kontakter jeg om solceller i Beder-Malling?", "Aarhus Kommune, Byggeri, Karen Blixens Boulevard 7 i 8220 Brabrand, telefon 89 40 22 13 på hverdage kl. 9.30-11.30 eller byggesag@mtm.aarhus.dk.", ["bm_sol"]),
+  ],
+  "vp_intro": "Varmepumpe i Beder-Malling: byområdet har fjernvarme fra to selskaber, Kredsløb i Beder og Malling Varmeværk i Malling. I hele Aarhus Kommune har 93 % af de beboede parcel- og rækkehuse fjernvarme; det er kommunetal. Her er priserne, varmen bag og hvornår en varmepumpe er relevant.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 65.868 af de 70.889 beboede parcel- og rækkehuse i Aarhus Kommune fjernvarme (93 %), mens 2.598 har varmepumpe og 1.036 oliefyr. Tallene gælder hele kommunen, og Danmarks Statistik opgør ikke Beder-Malling for sig.", ["dst_bol102"]),
+    ("<strong>To forsyninger:</strong> Kredsløb nævner Malling Varmeværk blandt de lokale varmeværker i Aarhus-området. Malling Varmeværk får ved normal drift varmen fra Studstrupværket og affaldsforbrændingen via transmissionsnettet og bruger kun sine oliekedler til spids- og reservelast.", ["bm_lok", "bm_mal_tek"]),
+    ("<strong>Priser 2026:</strong> Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 17.297 kr. om året inkl. moms hos Malling Varmeværk og 16.229 kr. hos Kredsløb Fjernvarme. Malling Varmeværk har varslet, at den samlede pris stiger 6,8 % i 2027.", ["ft_aug26", "bm_mal_2027"]),
+    ("<strong>Frit valg:</strong> Aarhus Kommune skriver, at det tidligere var lovpligtigt at være tilsluttet fjernvarmen, når der var udlagt fjernvarme i boligområdet, men at du i dag frit kan vælge andre opvarmningsformer.", ["bm_fv"]),
+  ],
+  "vp_faq": [
+    ("Hvem leverer fjernvarme i Beder-Malling?", "Malling forsynes af Malling Varmeværk a.m.b.a. på Dampmøllevej 1A, telefon 86 93 00 00. Beder ligger i Kredsløbs forsyning; Kredsløbs kundeservice for fjernvarme har telefon 77 88 10 10 på hverdage kl. 9-14. Se på din varmeregning, hvilket selskab du er kunde hos.", ["bm_lok", "bm_mal_kont", "bm_kred_kont"]),
+    ("Kan det betale sig at skifte fjernvarme ud med en varmepumpe i Beder-Malling?", "Sjældent, hvis huset allerede har fjernvarme. Aarhus Kommune skriver, at du frit kan vælge andre opvarmningsformer, men med fjernvarme i 93 % af parcel- og rækkehusene i kommunen er varmepumpen mest relevant for huse uden fjernvarmestik.", ["bm_fv", "dst_bol102"]),
+  ],
+}
+CONTACTS["beder-malling"] = {
+  "sol": [("Aarhus Kommune, Teknik og Miljø, Byggeri", "89 40 22 13 · byggesag@mtm.aarhus.dk", "bm_sol")],
+  "vp": [("Malling Varmeværk a.m.b.a. (Malling)", "86 93 00 00 · malling-varmevaerk.dk", "bm_mal_kont"),
+         ("Kredsløb, kundeservice fjernvarme (Beder)", "77 88 10 10 (hverdage kl. 9-14)", "bm_kred_kont")],
+}
+CITIES["galten"] = {
+  "name": "Galten", "kommune": "Skanderborg Kommune", "updated": ("15. december 2026", "2026-12-15"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Skanderborg",
+  "reg_title": "Solceller Galten: regler og byggetilladelse | Energitjekket",  # unik titel: Galten deler kommune med Skanderborg
+  "sol_intro": "Solceller i Galten: Skanderborg Kommune skriver, at du ofte kan sætte solceller op uden godkendelse, hvis anlægget følger tagets hældning og overholder lokalplaner og deklarationer. Galten deler kommune med Skanderborg, så bolig- og tagtallene på siden er kommunetal, mens indbyggertal og solindstråling er Galtens egne. Her er reglerne, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Uden ansøgning:</strong> på enfamiliehuse, dobbelthuse og sommerhuse kan du sætte solceller op uden at ansøge, når anlægget følger tagets hældning, på flade tage højst hæves 1 m over tagfladen og følger lokalplaner, byplanvedtægter og tinglyste deklarationer.", ["gal_sol"]),
+    ("<strong>Tilladelse eller dispensation:</strong> det kræves, hvis lokalplanen eller en deklaration forbyder blanke og reflekterende overflader, har særlige bevaringsbestemmelser eller kræver, at anlægget indbygges i taget. Anlæg på fredede og bevaringsværdige bygninger kræver byggetilladelse.", ["gal_sol"]),
+    ("<strong>Terræn og natur:</strong> fritstående anlæg på terræn over 1,8 m kræver byggetilladelse, og på terræn skal anlægget som udgangspunkt holde 2,5 m til skel. Nær skov, sø eller å kan der kræves dispensation efter naturbeskyttelsesloven.", ["gal_sol"]),
+    ("<strong>Gebyr og BBR:</strong> byggesagsgebyret er 767 kr. i timen, og kommunen tager også gebyr for telefonsamtaler og mails, mens første forhåndsmøde er gratis. Sætter du anlægget op uden byggetilladelse, skal du selv melde det til BBR.", ["gal_geb", "gal_sol"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge om lov til solceller på mit hus i Galten?", "Som regel ikke, hvis anlægget følger tagets hældning (eller højst hæves 1 m på et fladt tag) og overholder lokalplan, byplanvedtægt og deklarationer. Tjek også, om huset er fredet eller bevaringsværdigt. Husk at melde anlægget til BBR.", ["gal_sol"]),
+    ("Hvem kontakter jeg om solceller i Galten?", "Skanderborg Kommunes Byggesag på byggesag@skanderborg.dk eller telefon 87 94 77 03. Ligger huset nær skov, sø eller å, skal du kontakte Åben Land på aabenland@skanderborg.dk.", ["gal_sol"]),
+  ],
+  "vp_intro": "Varmepumpe i Galten: Galten Varmeværk leverer fjernvarme fra træflis og varmepumper, men Skanderborg Kommune oplyser, at fjernvarmen til Galten syd er stoppet på grund af for få tilmeldinger. I hele Skanderborg Kommune har 68 % af de beboede parcel- og rækkehuse fjernvarme og 13 % varmepumpe; det er kommunetal. Her er status, priser og regler.",
+  "vp_facts": [
+    ("<strong>Galten nord og Galten syd:</strong> kommunens side om varme skriver, at Galten nord har fået fjernvarme, mens projekterne for Galten syd er stoppet på grund af for få tilmeldinger.", ["gal_varme"]),
+    ("<strong>Galten Varmeværk:</strong> værket blev stiftet i 1964 og leverer varme til 2.700 husstande. Varmen kommer fra træflis og varmepumper, og gasfyr tages kun i brug ved fx reparationer.", ["gal_om"]),
+    ("<strong>Pris:</strong> Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Galten Varmeværk til 13.613 kr. om året inkl. moms. Fra 1. marts 2027 stiger forbrugsbidraget til 750,00 kr. pr. MWh inkl. moms.", ["ft_aug26", "gal_2027b"]),
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 14.858 af de 21.893 beboede parcel- og rækkehuse i Skanderborg Kommune fjernvarme (68 %), 2.840 har varmepumpe (13 %), 1.446 naturgas og 798 oliefyr. Tallene gælder hele kommunen, ikke Galten alene.", ["dst_bol102"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Galten?", "Galten nord har fået fjernvarme, mens fjernvarmeprojekterne for Galten syd er stoppet på grund af for få tilmeldinger, oplyser Skanderborg Kommune. Spørg Galten Varmeværk, om din adresse kan tilsluttes.", ["gal_varme"]),
+    ("Hvad koster fjernvarme i Galten?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Galten Varmeværk til 13.613 kr. om året inkl. moms og 450 kr. pr. MWh. Fra 1. juli 2026 er forbrugsbidraget 468,75 kr. pr. MWh inkl. moms, og fra 1. marts 2027 er det 750,00 kr.", ["ft_aug26", "gal_rev26", "gal_2027b"]),
+  ],
+}
+CONTACTS["galten"] = {
+  "sol": [("Skanderborg Kommune, Byggesag", "87 94 77 03 · byggesag@skanderborg.dk", "gal_sol")],
+  "vp": [("Galten Varmeværk", "86 94 34 66 · galten-varmevaerk.dk", "gal_om")],
+}

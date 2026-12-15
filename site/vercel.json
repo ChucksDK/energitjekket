@@ -72,6 +72,16 @@
       "source": "/varmepumpe/lystrup/",
       "destination": "/varmepumpe/lystrup/fjernvarme-eller-varmepumpe/",
       "permanent": false
+    },
+    {
+      "source": "/varmepumpe/beder-malling",
+      "destination": "/varmepumpe/beder-malling/fjernvarme-eller-varmepumpe/",
+      "permanent": false
+    },
+    {
+      "source": "/varmepumpe/beder-malling/",
+      "destination": "/varmepumpe/beder-malling/fjernvarme-eller-varmepumpe/",
+      "permanent": false
     }
   ],
   "headers": [

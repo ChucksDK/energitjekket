@@ -4738,3 +4738,112 @@ FV_PAGE["grindsted"] = {
     ("Hvor kommer varmen i Grindsted fra?", "Primært fra IFF, hvoraf en stor andel er overskudsvarme fra produktionen, suppleret af et flisværk, elpatron og kedler til spidslast. GEV oplyser, at 81 % af fjernvarmen i 2025 blev leveret fra vedvarende energi.", ["gri_gev"]),
   ],
 }
+
+# ---------- 15. dec. 2026: Beder-Malling og Galten ----------
+# Forsyningstilsynets CSV (pr. 31. aug. 2026, hentet 15/12 2026): Malling Varmeværk (8340) forsyner Malling; Beder ligger i Kredsløbs forsyning. Galten Varmeværk (8464) forsyner Galten; Skanderborg-Hørning og Rye er andre værker i Skanderborg Kommune.
+FV_PRICES["beder-malling"] = [("Malling Varmeværk (aug. 2026)", "8340", "17.297", "745"),
+                              ("Kredsløb Fjernvarme (aug. 2026)", "8220", "16.229", "667"),
+                              ("Tranbjerg Varmeværk (aug. 2026)", "8310", "19.549", "921"),
+                              ("Lystrup Fjernvarme (aug. 2026)", "8520", "18.751", "825")]
+FV_PRICES["galten"] = [("Galten Varmeværk (aug. 2026)", "8464", "13.613", "450"),
+                       ("Skanderborg-Hørning Fjernvarme (aug. 2026)", "8660", "13.493", "582"),
+                       ("Rye Varmeværk (aug. 2026)", "8680", "13.404", "455")]
+SOL_REG["beder-malling"] = {
+  "kw": "solceller beder-malling / byggetilladelse solceller beder / solceller malling aarhus kommune",
+  "evidence": "Aarhus Kommunes vejledning om solceller på grunde med énfamiliehus og rækkehuse og kommunens side om byggesagsgebyr (tjekket 15/12 2026).",
+  "intro": "Skal der solceller på et hus i Beder eller Malling, er det Aarhus Kommune, der er myndighed. Kommunens vejledning lægger ansvaret hos ejeren og minder om, at lokalplaner, tinglyste servitutter, naturbeskyttelse og fredninger kan gælde, også når selve anlægget ikke kræver byggetilladelse. Nedenfor gennemgår vi reglerne emne for emne og slutter med gebyr og BBR.",
+  "sections": [
+    ("Planer og servitutter først", [
+      ("p", "Kommunen anbefaler, at du starter med at finde ud af, om ejendommen er omfattet af en lokalplan, en byplanvedtægt eller tinglyste servitutter. Sådanne bestemmelser kan regulere, hvor solcellerne må sidde, hvilke materialer der må bruges, og hvordan anlægget skal se ud. Vil du fravige dem, skal du have en tilladelse. Planerne kan ses på kommunens planportal, og servitutter på tinglysning.dk.", ["bm_sol"]),
+    ]),
+    ("Afstand, højde og tagets bæreevne", [
+      ("p", "To mål går igen i vejledningen. Det første er afstanden til skel: står bygningen tættere end 2,5 meter på skel, kræver solcellerne byggetilladelse; i sommerhusområder gælder 5,0 meter ved nabo- og stiskel. Det andet er højden: bygningsreglementets højdebestemmelser skal overholdes, og på flade tage bliver et anlæg, der rager mere end 1 meter op over taget, betragtet som en bygningslignende konstruktion med krav om byggetilladelse. Endelig skal taget kunne bære den ekstra vægt, og solcellerne skal fastgøres forsvarligt; er du i tvivl, foreslår kommunen en professionel rådgiver. De samme regler gælder for garager, carporte og udhuse i områder med enfamiliehuse, rækkehuse eller sommerhuse.", ["bm_sol"]),
+    ]),
+    ("Anlæg på jorden", [
+      ("ul", [
+        ("<strong>Byzone og sommerhuszone:</strong> solceller på terræn er som udgangspunkt omfattet af krav om byggetilladelse, men anlæg på højst 1,8 meter er undtaget, fordi de ikke vurderes at være bygningslignende.", ["bm_sol"]),
+        ("<strong>Afstand:</strong> også anlæg på terræn skal holde 2,5 meter til skel, ellers skal der søges.", ["bm_sol"]),
+        ("<strong>Landzone:</strong> her kræves både byggetilladelse og landzonetilladelse. Kommunen giver ofte lov, når anlægget står tæt ved ejendommens bygninger, som tommelfingerregel inden for ca. 20 meter fra stuehuset, men sjældent ude i det åbne land.", ["bm_sol"]),
+      ]),
+    ]),
+    ("Når huset eller området er beskyttet", [
+      ("p", "Solceller regnes ikke som reflekterende materialer i Aarhus Kommune. Til gengæld kan en lokalplan kræve, at solenergianlæg indgår som en del af tagfladen; så skal de ved eftermontering ligge parallelt med taget og højst 15 cm over det. Ligger ejendommen i et fredet område, kan fredningsnævnet skulle give dispensation, og beskyttelseslinjer efter naturbeskyttelsesloven ved fx sø, å, skov eller strand kan også udløse et krav om dispensation. For huse, der i kommuneplanen har bevaringsværdi 1-4, kan du ikke forvente tilladelse, og fredede bygninger må som udgangspunkt ikke få solceller; ændringer af dem skal godkendes af Slots- og Kulturstyrelsen.", ["bm_sol"]),
+    ]),
+    ("Hvad koster det, og hvad skal meldes?", [
+      ("p", "Ansøgninger sendes gennem Byg og Miljø. Gebyret afhænger af, hvor sagen hører til: kommer solcellerne på et nyt hus sammen med byggetilladelsen til huset, tager kommunen ikke et selvstændigt gebyr, men ved eksisterende byggeri og ved anlæg på terræn opkræves der et selvstændigt gebyr. Afregningen sker efter tidsforbrug med en timepris på 1.065 kr. pr. 1. januar 2026, og spørger du om en konkret ejendom, opretter kommunen en sag, som også koster gebyr. Til sidst skal solcelleanlæg altid anmeldes til BBR med adresse, areal og samlet effekt i kW.", ["bm_sol", "bm_geb"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster en byggesag i Aarhus Kommune?", "Du betaler for den tid, kommunen bruger, til 1.065 kr. i timen pr. 1. januar 2026. For solceller på eksisterende byggeri eller på terræn opkræves et selvstændigt gebyr, men ikke når du søger sammen med byggetilladelsen til et nyt hus.", ["bm_geb", "bm_sol"]),
+    ("Må jeg stille solceller op på grunden i Beder-Malling?", "Ja, men i byzone kun uden byggetilladelse, hvis anlægget er højst 1,8 meter højt og står mindst 2,5 meter fra skel. Ligger grunden i landzone, skal du have både byggetilladelse og landzonetilladelse.", ["bm_sol"]),
+    ("Hvem behandler byggesager for Beder-Malling?", "Det gør Aarhus Kommune, Byggeri, på Karen Blixens Boulevard 7, 8220 Brabrand. Telefonen 89 40 22 13 er åben hverdage kl. 9.30-11.30, og du kan skrive til byggesag@mtm.aarhus.dk.", ["bm_sol"]),
+  ],
+}
+FV_PAGE["beder-malling"] = {
+  "kw": "fjernvarme beder malling / malling varmeværk pris / fjernvarme eller varmepumpe beder-malling",
+  "evidence": "Malling Varmeværks prisblad for 2026, tekniske oplysninger og nyhed om prisstigning i 2027, Kredsløbs priser, miljødata for 2025 og oversigt over lokale varmeværker, Forsyningstilsynets prisstatistik pr. 31. august 2026 og Aarhus Kommunes sider om fjernvarme og Energiplan 2026-2046 (tjekket 15/12 2026).",
+  "intro": "Beder-Malling har fjernvarme fra to selskaber: Malling Varmeværk i Malling og Kredsløb i Beder. Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 17.297 kr. om året inkl. moms hos Malling Varmeværk og 16.229 kr. hos Kredsløb. I hele Aarhus Kommune har 93 % af de beboede parcel- og rækkehuse fjernvarme; det er kommunetal. Her er priserne, varmen bag og hvornår en varmepumpe giver mening.",
+  "status": [
+    ("<strong>To selskaber:</strong> Kredsløb nævner Malling Varmeværk a.m.b.a. på Dampmøllevej 1A i 8340 Malling blandt de lokale varmeværker i Aarhus-området. Bor du i Beder, er du kunde hos Kredsløb; bor du i Malling, er du kunde hos Malling Varmeværk.", ["bm_lok"]),
+    ("<strong>Malling Varmeværk (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset til 17.297 kr. om året og 745 kr. pr. MWh inkl. moms, og en standardlejlighed til 13.612 kr. Standardhuset er 678 kr. (3,8 %) billigere end i august 2025.", ["ft_aug26"]),
+    ("<strong>Prisblad 2026 for Malling (inkl. moms):</strong> varmen koster 745,00 kr. pr. MWh, målerabonnementet 562,50 kr. om året og effektbidraget 25,00 kr. pr. m² efter BBR. Tilslutningsbidraget er 15.000,00 kr. for et fritliggende enfamiliehus og 12.500,00 kr. for kæde- og rækkehuse plus 2.500,00 kr. i grundbidrag pr. måler.", ["bm_mal_pris"]),
+    ("<strong>Prisstigning i 2027:</strong> Malling Varmeværk skriver, at den samlede pris stiger 6,8 % i 2027 fra 1.1.2027, fordi en reparation på Studstrupværket har fået prisen på køb af fjernvarme til at stige. For et enfamiliehus svarer det til 929 kr. om året.", ["bm_mal_2027"]),
+    ("<strong>Kredsløb (Beder):</strong> Kredsløbs prisside angiver priser gældende fra 1. januar til 31. december 2027: forbrugsbidrag 717,50 kr. pr. MWh inkl. moms, effektbidrag 26,00 kr. pr. m² og abonnement 1.150 kr. for den mindste måler. Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Kredsløb til 16.229 kr. om året.", ["bm_kred_pris", "ft_aug26"]),
+    ("<strong>Frit valg og planlægning:</strong> Aarhus Kommune skriver, at du i dag frit kan vælge andre opvarmningsformer end fjernvarme. Energiplan 2026-2046 beskriver, hvor og hvordan fjernvarmen skal udbygges i kommunen.", ["bm_fv", "bm_ep"]),
+  ],
+  "local_take": "Første række i tabellen er Malling Varmeværk, som forsyner Malling. Anden række er Kredsløb, som forsyner Beder, og de øvrige rækker er andre værker i Aarhus Kommune. Kredsløb er 1.068 kr. billigere end Malling Varmeværk for et standardhus, og begge ligger under medianen på 17.758 kr. Malling Varmeværk har dog varslet en stigning på 6,8 % i 2027. Med fjernvarme i langt de fleste huse i kommunen er en varmepumpe mest relevant, hvis dit hus ikke har fjernvarmestik. Opvarmningstallene er kommunetal for Aarhus Kommune.",
+  "contact": ("Malling Varmeværk a.m.b.a.", "86 93 00 00 · malling-varmevaerk.dk", "bm_mal_kont"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Malling Varmeværk?", "Prisbladet for 2026 har 745,00 kr. pr. MWh, 562,50 kr. i målerabonnement om året og 25,00 kr. pr. m² i effektbidrag, alle inkl. moms. Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 17.297 kr. om året. I 2027 stiger den samlede pris 6,8 %.", ["bm_mal_pris", "ft_aug26", "bm_mal_2027"]),
+    ("Hvad koster det at blive tilsluttet Malling Varmeværk?", "Tilslutningsbidraget er 15.000,00 kr. inkl. moms for et fritliggende enfamiliehus og 12.500,00 kr. for kæde- og rækkehuse, plus 2.500,00 kr. i grundbidrag pr. måler. Stikledningen koster 875,00 kr. pr. løbende meter inkl. moms.", ["bm_mal_pris"]),
+    ("Hvor kommer varmen i Malling fra?", "Ved normal drift leveres varmen fra Studstrupværket og affaldsforbrændingen via transmissionsnettet til værkets to vekslerstationer. Værkets tre oliefyrede kedler er kun i drift ved spids- eller reservelast.", ["bm_mal_tek"]),
+  ],
+}
+SOL_REG["galten"] = {
+  "kw": "solceller galten / byggetilladelse solceller galten / solceller skanderborg kommune",
+  "evidence": "Skanderborg Kommunes side om solcelleanlæg og kommunens side om byggesagsgebyr (tjekket 15/12 2026).",
+  "intro": "Galten ligger i Skanderborg Kommune, og kommunens regler for solceller gælder derfor også her. Kommunen skriver, at du ofte kan etablere solceller uden godkendelse, men at du først bør undersøge lokalplaner, fredning og tagets bæreevne. Her er, hvornår anlægget kræver tilladelse, hvad en sag koster, og hvordan du søger.",
+  "sections": [
+    ("Før du går i gang", [
+      ("ul", [
+        ("<strong>Planer og deklarationer:</strong> tjek, om ejendommen er omfattet af en lokalplan, byplanvedtægt eller deklaration med bestemmelser, der strider mod solceller eller solfangere.", ["gal_sol"]),
+        ("<strong>Fredning og bevaring:</strong> undersøg, om huset er fredet eller bevaringsværdigt, eller om der gælder særlige fredningsbestemmelser i området.", ["gal_sol"]),
+        ("<strong>Refleksioner og bæreevne:</strong> overvej, om refleksioner kan genere naboerne, og om tagkonstruktionen kan klare den øgede belastning og eventuel øget snelast.", ["gal_sol"]),
+      ]),
+    ]),
+    ("Hvornår kræver anlægget ikke byggetilladelse?", [
+      ("p", "På enfamiliehuse, dobbelthuse og sommerhuse kan du sætte solcelle- og solfangeranlæg op uden at ansøge, når anlægget følger tagets hældning på tage med hældning, på flade tage højst hæves 1 m over tagfladen, følger lokalplaner, byplanvedtægter og tinglyste deklarationer og overholder bygningsreglementets afstands- og højdebestemmelser samt regler om konstruktion. Kommunen gør opmærksom på, at lokalplaner kan have bestemmelser om forbud mod eller regulering af anlæggets størrelse, udseende eller farve.", ["gal_sol"]),
+    ]),
+    ("Hvornår kræves tilladelse eller dispensation?", [
+      ("p", "Tilladelse eller dispensation kræves, når lokalplan, byplanvedtægt eller deklaration forbyder blanke og reflekterende overflader, har særlige bevaringsbestemmelser eller kræver, at anlægget indbygges i taget. Byggetilladelse kræves også, hvis anlægget er fritstående på terræn og over 1,8 m højt, ikke følger taghældningen, hæves mere end 1 m over flade tage, opsættes på fredede eller bevaringsværdige bygninger eller på en ejendom omfattet af naturbeskyttelseslovens beskyttelseslinjer. På terræn skal solceller som udgangspunkt holdes 2,5 m fra skel.", ["gal_sol"]),
+    ]),
+    ("Gebyr, ansøgning og BBR", [
+      ("p", "Byggesagsgebyret er 767 kr. pr. time, kommunen bruger på sagsbehandling; taksten er godkendt af byrådet 17. december 2025. Kommunen tager også gebyr for telefonsamtaler og mails, men første forhåndsmøde er uden gebyr. Ansøgningen sendes via Byg og Miljø med beskrivelse af anlægget, situationsplan med afstand til skel, facadetegning og produktblad. Kan du sætte anlægget op uden byggetilladelse, skal du selv melde det til BBR med adresse, bygning, størrelse i m² og effekt i kW, fx på ejendom@skanderborg.dk.", ["gal_geb", "gal_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvad koster en byggesag i Skanderborg Kommune?", "Gebyret er 767 kr. pr. time sagsbehandling. Gebyret bliver mindre, hvis du sender korrekt materiale, og første forhåndsmøde er gratis. Der er også gebyr på annullerede sager.", ["gal_geb"]),
+    ("Skal solceller meldes til BBR i Galten?", "Ja. Sætter du anlægget op uden byggetilladelse, skal du selv meddele det til BBR med adressen, hvilken bygning anlægget sidder på, størrelsen i m² og effekten i kW. Kræver anlægget byggetilladelse, registrerer kommunen det ved færdigmeldingen.", ["gal_sol"]),
+    ("Hvem behandler byggesager for Galten?", "Skanderborg Kommunes Byggesag på byggesag@skanderborg.dk eller telefon 87 94 77 03. Kommunen ligger på Skanderborg Fælled 1, 8660 Skanderborg.", ["gal_sol", "gal_geb"]),
+  ],
+}
+FV_PAGE["galten"] = {
+  "kw": "fjernvarme galten / galten varmeværk pris / fjernvarme eller varmepumpe galten",
+  "evidence": "Skanderborg Kommunes side om varme i boligen og strategisk varmeplan, Galten Varmeværks takstblade for 2026 og 2027, fjernvarmedeklaration 2025, grønne omstillingsplan og side om værket samt Forsyningstilsynets prisstatistik pr. 31. august 2026 (tjekket 15/12 2026).",
+  "intro": "Galten Varmeværk leverer fjernvarme i Galten, og Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 13.613 kr. om året inkl. moms, hvilket er blandt de billigste i landet. Kommunen oplyser dog, at fjernvarmen til Galten syd er stoppet på grund af for få tilmeldinger. I hele Skanderborg Kommune har 68 % af de beboede parcel- og rækkehuse fjernvarme; det er kommunetal. Her er status, priser og regnestykket mod en varmepumpe.",
+  "status": [
+    ("<strong>Galten nord og syd:</strong> Skanderborg Kommune skriver, at Galten nord har fået fjernvarme, mens projekterne for Låsby og Galten syd og for Skovby syd og Galten syd er stoppet på grund af for få tilmeldinger.", ["gal_varme"]),
+    ("<strong>Pris (aug. 2026):</strong> Forsyningstilsynet opgjorde standardhuset hos Galten Varmeværk til 13.613 kr. om året og 450 kr. pr. MWh inkl. moms, og en standardlejlighed til 11.645 kr. Regnet fra de billigste er værket nr. 45 af 375, og standardhuset er 296 kr. (2,2 %) dyrere end i august 2025.", ["ft_aug26"]),
+    ("<strong>Takster 2026 (inkl. moms):</strong> fra 1. juli 2026 er forbrugsbidraget 468,75 kr. pr. MWh, bidraget til produktionsomkostninger 3.900,00 kr. pr. enhed, effektbidraget 4,44 kr. pr. m³ opvarmet rum og målerbidraget 351,25 kr.", ["gal_rev26"]),
+    ("<strong>Takster 2027 (inkl. moms):</strong> fra 1. januar til 28. februar 2027 er forbrugsbidraget 515,00 kr. pr. MWh, og fra 1. marts til 31. december 2027 er det 750,00 kr. pr. MWh. De faste bidrag er uændrede.", ["gal_2027a", "gal_2027b"]),
+    ("<strong>Tilslutning:</strong> grundtaksten er 41.810,00 kr. inkl. moms pr. måler inkl. 15 m stikledning og indtil 300 m³ opvarmet rum, og investeringsbidraget er 13.340,00 kr.", ["gal_rev26"]),
+    ("<strong>Jordvarme:</strong> vil du have jordvarme, skal du søge om tilladelse først, fordi der kan være hensyn til grundvandet. Kommunen opfordrer til at vælge en støjsvag varmepumpe.", ["gal_varme"]),
+  ],
+  "local_take": "Første række i tabellen er Galten Varmeværk, som forsyner Galten. De andre rækker er andre værker i Skanderborg Kommune. Galten Varmeværk er blandt de billigste værker i landet, så har dit hus fjernvarme, er den svær at slå på pris. Fra 1. marts 2027 stiger forbrugsbidraget dog til 750,00 kr. pr. MWh. Bor du i Galten syd, hvor fjernvarmeprojektet er stoppet, er en luft til vand-varmepumpe det oplagte alternativ. Opvarmningstallene er kommunetal for Skanderborg Kommune.",
+  "contact": ("Galten Varmeværk", "86 94 34 66 · galten-varmevaerk.dk", "gal_om"),
+  "faq": [
+    ("Hvad koster fjernvarme fra Galten Varmeværk?", "Fra 1. juli 2026 er forbrugsbidraget 468,75 kr. pr. MWh inkl. moms, og dertil kommer 3.900,00 kr. pr. enhed til produktionsomkostninger, 4,44 kr. pr. m³ opvarmet rum og 351,25 kr. i målerbidrag. Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 13.613 kr. om året.", ["gal_rev26", "ft_aug26"]),
+    ("Stiger fjernvarmeprisen i Galten i 2027?", "Ja, forbrugsbidraget stiger. Det er 515,00 kr. pr. MWh inkl. moms fra 1. januar til 28. februar 2027 og 750,00 kr. pr. MWh fra 1. marts 2027, mens de faste bidrag er uændrede.", ["gal_2027a", "gal_2027b"]),
+    ("Hvor kommer varmen i Galten fra?", "Fra træflis og varmepumper; gasfyr tages kun i brug ved fx reparationer. Fjernvarmedeklarationen for 2025 opgør brændselsinputtet til 65 % træflis, 23 % brændselsfrit (omgivelsesenergi) og 12 % el, og andelen af vedvarende energi var 97,2 %.", ["gal_om", "gal_dek"]),
+  ],
+}

@@ -8,7 +8,7 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 
 ## Vælg din by
 
-Lokale sider for 93 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 95 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Varmepumpe i Kolding**](https://energitjekket.dk/varmepumpe/kolding/) Kolding Kommune har et kort, hvor du kan se, om din ejendom ligger i et område med fjernvarme eller naturgas, har tilslutningspligt eller er… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Vejle**](https://energitjekket.dk/varmepumpe/vejle/) Vejle Kommunes fjernvarmekort viser tre farver. Gul betyder fjernvarme i dag. Blå betyder, at selskaberne er i gang med at udrulle eller for… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/)
@@ -103,6 +103,8 @@ Lokale sider for 93 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Varmepumpe i Støvring**](https://energitjekket.dk/varmepumpe/stoevring/) Opvarmning i kommunen: ifølge Danmarks Statistik har 7.344 af de 11.890 beboede parcel- og rækkehuse i Rebild Kommune fjernvarme (62 %), men… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/stoevring/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Humlebæk**](https://energitjekket.dk/varmepumpe/humlebaek/) Fem nye områder: Fredensborg Kommune godkendte et projektforslag fra Norfors om at konvertere fem nye områder i Humlebæk fra naturgas til fj… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/humlebaek/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Grindsted**](https://energitjekket.dk/varmepumpe/grindsted/) Fjernvarme i Grindsted: kommunens Varmeplan 2022 skriver, at fjernvarmen i Grindsted leveres af GEV Varme, og at alle ejendomme med olie- el… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/grindsted/fjernvarme-eller-varmepumpe/)
+- [**Fjernvarme eller varmepumpe i Beder-Malling**](https://energitjekket.dk/varmepumpe/beder-malling/fjernvarme-eller-varmepumpe/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 65.868 af de 70.889 beboede parcel- og rækkehuse i Aarhus Kommune fjernvarme (93 %)…
+- [**Varmepumpe i Galten**](https://energitjekket.dk/varmepumpe/galten/) Galten nord og Galten syd: kommunens side om varme skriver, at Galten nord har fået fjernvarme, mens projekterne for Galten syd er stoppet p… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/galten/fjernvarme-eller-varmepumpe/)
 
 ## Sådan virker det
 

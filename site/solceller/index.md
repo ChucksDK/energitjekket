@@ -8,7 +8,7 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 
 ## Vælg din by
 
-Lokale sider for 93 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 95 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Solceller i Kolding**](https://energitjekket.dk/solceller/kolding/) På enfamiliehuse, sommerhuse og rækkehuse kan solceller på den eksisterende tagflade ofte sættes op uden tilladelse fra Kolding Kommune.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/)
 - [**Solceller i Vejle**](https://energitjekket.dk/solceller/vejle/) Vejle Kommunes egne retningslinjer for solenergi handler mest om store anlæg. De er som udgangspunkt lokalplanpligtige, hvis de producerer m… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/)
@@ -103,6 +103,8 @@ Lokale sider for 93 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Solceller i Støvring**](https://energitjekket.dk/solceller/stoevring/) Ansøgning: Rebild Kommune bruger selvbetjeningen Byg og Miljø til byggesager, og en eventuel landzonetilladelse søges via kommunens hjemmesi… [Regler og byggetilladelse](https://energitjekket.dk/solceller/stoevring/regler-og-byggetilladelse/)
 - [**Solceller i Humlebæk**](https://energitjekket.dk/solceller/humlebaek/) Udgangspunktet: kommunen skriver, at det på mange ejendomme er relativt enkelt at etablere solceller, og at et anlæg på dit private tag som … [Regler og byggetilladelse](https://energitjekket.dk/solceller/humlebaek/regler-og-byggetilladelse/)
 - [**Solceller i Grindsted**](https://energitjekket.dk/solceller/grindsted/) Udgangspunktet: når du vil sætte solceller, solfangere eller vindmøller op, kræver det ifølge kommunen som udgangspunkt en tilladelse.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/grindsted/regler-og-byggetilladelse/)
+- [**Solceller i Beder-Malling**](https://energitjekket.dk/solceller/beder-malling/) Hvor tæt på naboen? Står bygningen under 2,5 meter fra skel, skal du søge byggetilladelse til solcellerne. I sommerhusområder er grænsen 5,0… [Regler og byggetilladelse](https://energitjekket.dk/solceller/beder-malling/regler-og-byggetilladelse/)
+- [**Solceller i Galten**](https://energitjekket.dk/solceller/galten/) Uden ansøgning: på enfamiliehuse, dobbelthuse og sommerhuse kan du sætte solceller op uden at ansøge, når anlægget følger tagets hældning, p… [Regler og byggetilladelse](https://energitjekket.dk/solceller/galten/regler-og-byggetilladelse/)
 
 ## Sådan virker det
 

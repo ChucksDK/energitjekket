@@ -41,7 +41,8 @@ FP_ANALYTICS_SITE = "energitjekket.dk"
 # Krydslinks til administratortjekket.dk (samme ejer). Kun bysider, der svarede 200 live uden noindex (curl), tjekket 27/10 2026.
 # Bruges som én inline-tekstlink i "boliger"-afsnittet på solcelle-bysiden. Tilføj en by først, når siden er live.
 CROSS_SITE_URL = "https://administratortjekket.dk"
-CROSS_CITY_LINKS = {"humlebaek": "/ejendomsadministration/fredensborg/", "grindsted": "/ejendomsadministration/billund/",  # 14/12 2026 (AT-siderne live 200 uden noindex, curl; Humlebæk peger på Fredensborg-siden og Grindsted på Billund-siden, samme kommune)
+CROSS_CITY_LINKS = {"beder-malling": "/ejendomsadministration/aarhus/", "galten": "/ejendomsadministration/skanderborg/",  # 15/12 2026 (AT-siderne live 200 uden noindex, curl; Beder-Malling peger på Aarhus-siden og Galten på Skanderborg-siden, samme kommune)
+                   "humlebaek": "/ejendomsadministration/fredensborg/", "grindsted": "/ejendomsadministration/billund/",  # 14/12 2026 (AT-siderne live 200 uden noindex, curl; Humlebæk peger på Fredensborg-siden og Grindsted på Billund-siden, samme kommune)
                    "struer": "/ejendomsadministration/struer/",  # 13/12 2026 (AT Struer live 200 uden noindex, curl)
                    "stoevring": "/ejendomsadministration/rebild/",  # 13/12 2026 (AT Rebild live 200 uden noindex, curl; Støvring ligger i Rebild Kommune).
     "jyllinge": "/ejendomsadministration/roskilde/", "lystrup": "/ejendomsadministration/aarhus/",  # 12/12 2026 (live 200 uden noindex, curl; Jyllinge peger på Roskilde-siden og Lystrup på Aarhus-siden, samme kommune)
