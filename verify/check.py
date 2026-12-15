@@ -199,6 +199,26 @@ for c in cities:
         h=open(ROOT+rel+'index.html',encoding='utf-8').read()
         if 'class="elbox' not in h or '/elpris/#dk' not in h: elm.append(rel+' mangler elpris-boks')
 print('Elpris: side, links og bokse på alle bysider:', 'ok' if not elm else elm)
+# ---- elbil / ladeboks (15/12 2026) ----
+from data_elbil import NAV_ELBIL as _ELB
+elb=[]
+ELB_PATHS=[u for u,_,_,_ in _ELB]
+for u in ELB_PATHS:
+    if u not in pages: elb.append(u+' mangler')
+if '/opladning-af-elbil/' in pages:
+    Lh=set(pages['/opladning-af-elbil/'].links)
+    for need in ('/ladeboks/','/ladeboks/pris/','/ladeboks/leje-eller-koeb/','/ladeboks/installation/','/opladning-af-elbil/beregner/','/opladning-af-elbil/elbil-vs-benzin/','/ladeboks/tilbud/'):
+        if need not in Lh: elb.append('hub mangler link '+need)
+if '/ladeboks/pris/' in pages and '/ladeboks/tilbud/' not in set(pages['/ladeboks/pris/'].links):
+    elb.append('/ladeboks/pris/ mangler tilbudslink')
+for u in ('/opladning-af-elbil/beregner/','/opladning-af-elbil/elbil-vs-benzin/'):
+    if u in pages:
+        h=open(ROOT+u+'index.html',encoding='utf-8').read()
+        if 'form class="calc"' not in h: elb.append(u+' mangler beregner')
+        if '/assets/calc.js' not in h: elb.append(u+' mangler calc.js')
+if not os.path.exists(ROOT+'/assets/calc.js') or 'elbil-behov' not in open(ROOT+'/assets/calc.js',encoding='utf-8').read():
+    elb.append('calc.js mangler elbil-beregnere')
+print('Elbil-sektion:', 'ok' if not elb else elb)
 # ---- samlet gate (bruges af src/refresh_elpris.py) ----
 gate=[]
 if broken: gate.append(f'{len(broken)} brudte links')
@@ -209,6 +229,7 @@ if sorted(set(idx)-locs): gate.append('sitemap')
 if orph: gate.append('sider uden indgående links')
 if ch: gate.append('diagrammer')
 if elm: gate.append('elpris')
+if elb: gate.append('elbil')
 if [i for i in issues if i[0] not in ('/404.html','/tak/')]: gate.append('on-page')
 _gv=os.path.join(ROOT,'googleef0dc5cbecefbd94.html')
 if not os.path.exists(_gv) or open(_gv,encoding='utf-8').read()!='google-site-verification: googleef0dc5cbecefbd94.html' or 'googleef0dc5cbecefbd94' in sm: gate.append('google-verifikation')

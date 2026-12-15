@@ -5,7 +5,7 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 397,
+ "antal_sider": 404,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
@@ -18072,73 +18072,6 @@
    ]
   },
   {
-   "url": "https://energitjekket.dk/ladeboks/",
-   "md_url": "https://energitjekket.dk/ladeboks/index.md",
-   "titel": "Ladeboks til elbil: pris, installation og uden abonnement",
-   "beskrivelse": "Hvad koster en ladeboks inkl. installation? Se priser, med eller uden abonnement, hvad refusionen af elafgift er værd i 2026, smart opladning og solceller.",
-   "type": "guide",
-   "ydelse": "Solceller",
-   "opdateret": "2026-10-31",
-   "kilder": [
-    {
-     "titel": "FDM: hvilke ladeløsninger findes der? (15/6 2025)",
-     "url": "https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger"
-    },
-    {
-     "titel": "Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)",
-     "url": "https://energisparer.dk/ladeboks/pris/"
-    },
-    {
-     "titel": "FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)",
-     "url": "https://fdm.dk/ladeloesning"
-    },
-    {
-     "titel": "Skattestyrelsen: håndværkerfradrag 2026",
-     "url": "https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag"
-    },
-    {
-     "titel": "Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere",
-     "url": "https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere"
-    },
-    {
-     "titel": "Skattestyrelsen: betingelser for håndværkerfradrag",
-     "url": "https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser"
-    },
-    {
-     "titel": "Skatteministeriet: satser i elafgiftsloven 2026-2027",
-     "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven"
-    },
-    {
-     "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
-     "url": "https://energisparer.dk/ladeboks/"
-    },
-    {
-     "titel": "Retsinformation: lov nr. 1775 af 29/12 2025",
-     "url": "https://www.retsinformation.dk/eli/lta/2025/1775/pdf"
-    },
-    {
-     "titel": "Elsikkerhed.dk: installation af ladestander til elbil i boliger",
-     "url": "https://elsikkerhed.dk/ladestandere-i-boliger/"
-    },
-    {
-     "titel": "Sikkerhedsstyrelsen: opladning af elbiler",
-     "url": "https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler"
-    },
-    {
-     "titel": "Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret",
-     "url": "https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret"
-    },
-    {
-     "titel": "SparEnergi: få gratis strøm fra solceller",
-     "url": "https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller"
-    },
-    {
-     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
-     "url": "https://energisparer.dk/solceller/pris/"
-    }
-   ]
-  },
-  {
    "url": "https://energitjekket.dk/varmepumpe/traepiller-til-kwh/",
    "md_url": "https://energitjekket.dk/varmepumpe/traepiller-til-kwh/index.md",
    "titel": "Træpiller til kWh: omregning af kg og ton træpiller | Energitjekket",
@@ -18170,6 +18103,390 @@
     {
      "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
      "url": "https://www.statistikbanken.dk/BOL102"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/opladning-af-elbil/",
+   "md_url": "https://energitjekket.dk/opladning-af-elbil/index.md",
+   "titel": "Opladning af elbil: ladeboks, priser og beregnere | Energitjekket",
+   "beskrivelse": "Find en ladeløsning til elbilen: sammenlign ladebokse, leje eller køb, installation, elafgift og beregn pris pr. km mod benzin og diesel.",
+   "type": "guide",
+   "ydelse": "Ladeboks",
+   "opdateret": "2026-12-15",
+   "kilder": [
+    {
+     "titel": "FDM: hvilke ladeløsninger findes der? (15/6 2025)",
+     "url": "https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger"
+    },
+    {
+     "titel": "FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)",
+     "url": "https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander"
+    },
+    {
+     "titel": "FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)",
+     "url": "https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme"
+    },
+    {
+     "titel": "OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)",
+     "url": "https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)",
+     "url": "https://energisparer.dk/ladeboks/pris/"
+    },
+    {
+     "titel": "Skatteministeriet: satser i elafgiftsloven 2026-2027",
+     "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven"
+    },
+    {
+     "titel": "Retsinformation: lov nr. 1775 af 29/12 2025",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1775/pdf"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
+     "url": "https://energisparer.dk/ladeboks/"
+    },
+    {
+     "titel": "Sikkerhedsstyrelsen: opladning af elbiler",
+     "url": "https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/ladeboks/",
+   "md_url": "https://energitjekket.dk/ladeboks/index.md",
+   "titel": "Ladeboks til elbil: pris, installation og uden abonnement",
+   "beskrivelse": "Hvad koster en ladeboks inkl. installation? Se priser, leje eller køb, uden abonnement, elafgift i 2026 og smart opladning. Få tilbud via Energitjekket.",
+   "type": "hub",
+   "ydelse": "Ladeboks",
+   "opdateret": "2026-12-15",
+   "kilder": [
+    {
+     "titel": "FDM: hvilke ladeløsninger findes der? (15/6 2025)",
+     "url": "https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)",
+     "url": "https://energisparer.dk/ladeboks/pris/"
+    },
+    {
+     "titel": "OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)",
+     "url": "https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser"
+    },
+    {
+     "titel": "FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)",
+     "url": "https://fdm.dk/ladeloesning"
+    },
+    {
+     "titel": "Skatteministeriet: satser i elafgiftsloven 2026-2027",
+     "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
+     "url": "https://energisparer.dk/ladeboks/"
+    },
+    {
+     "titel": "NRGi: ladeboks til din elbil (læst 15/12 2026)",
+     "url": "https://nrgi.dk/privat/ladeboks/"
+    },
+    {
+     "titel": "Elsikkerhed.dk: installation af ladestander til elbil i boliger",
+     "url": "https://elsikkerhed.dk/ladestandere-i-boliger/"
+    },
+    {
+     "titel": "Sikkerhedsstyrelsen: opladning af elbiler",
+     "url": "https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler"
+    },
+    {
+     "titel": "Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret",
+     "url": "https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret"
+    },
+    {
+     "titel": "SparEnergi: få gratis strøm fra solceller",
+     "url": "https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Skattestyrelsen: håndværkerfradrag 2026",
+     "url": "https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag"
+    },
+    {
+     "titel": "Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere",
+     "url": "https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/ladeboks/pris/",
+   "md_url": "https://energitjekket.dk/ladeboks/pris/index.md",
+   "titel": "Ladeboks pris 2026: sammenlign OK, Clever, FDM og NRGi",
+   "beskrivelse": "Sammenlign pris på ladeboks med installation: OK, Clever, FDM/Spirii og NRGi. Se opstart, månedlig service og offentlig ladepris med kilder.",
+   "type": "guide",
+   "ydelse": "Ladeboks",
+   "opdateret": "2026-12-15",
+   "kilder": [
+    {
+     "titel": "OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)",
+     "url": "https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser"
+    },
+    {
+     "titel": "FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)",
+     "url": "https://fdm.dk/ladeloesning"
+    },
+    {
+     "titel": "NRGi: ladeboks til din elbil (læst 15/12 2026)",
+     "url": "https://nrgi.dk/privat/ladeboks/"
+    },
+    {
+     "titel": "Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)",
+     "url": "https://selectra.dk/ladeboks/pris"
+    },
+    {
+     "titel": "FDM: hvilke ladeløsninger findes der? (15/6 2025)",
+     "url": "https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)",
+     "url": "https://energisparer.dk/ladeboks/pris/"
+    },
+    {
+     "titel": "Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)",
+     "url": "https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/"
+    },
+    {
+     "titel": "FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)",
+     "url": "https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
+     "url": "https://energisparer.dk/ladeboks/"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/ladeboks/leje-eller-koeb/",
+   "md_url": "https://energitjekket.dk/ladeboks/leje-eller-koeb/index.md",
+   "titel": "Ladeboks: leje eller køb? Se hvornår hvad kan betale sig",
+   "beskrivelse": "Skal du leje eller købe ladeboks? Se OK-, Clever- og FDM-tal, bindingsperiode, nedtagning og hvornår køb indhenter leje.",
+   "type": "guide",
+   "ydelse": "Ladeboks",
+   "opdateret": "2026-12-15",
+   "kilder": [
+    {
+     "titel": "FDM: hvilke ladeløsninger findes der? (15/6 2025)",
+     "url": "https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger"
+    },
+    {
+     "titel": "OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)",
+     "url": "https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser"
+    },
+    {
+     "titel": "Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)",
+     "url": "https://selectra.dk/ladeboks/pris"
+    },
+    {
+     "titel": "Skatteministeriet: satser i elafgiftsloven 2026-2027",
+     "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven"
+    },
+    {
+     "titel": "Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)",
+     "url": "https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/ladeboks/installation/",
+   "md_url": "https://energitjekket.dk/ladeboks/installation/index.md",
+   "titel": "Installation af ladeboks: krav, elafgift og det du skal tjekke",
+   "beskrivelse": "Det skal du være opmærksom på ved installation af ladeboks: autoriseret elinstallatør, lastbalancering, elafgift/refusion, fradrag og boligformer.",
+   "type": "guide",
+   "ydelse": "Ladeboks",
+   "opdateret": "2026-12-15",
+   "kilder": [
+    {
+     "titel": "Sikkerhedsstyrelsen: opladning af elbiler",
+     "url": "https://www.sik.dk/erhverv/elinstallationer-og-elanlaeg/vejledninger/elinstallationer/elbiler/opladning-el-biler"
+    },
+    {
+     "titel": "Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret",
+     "url": "https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret"
+    },
+    {
+     "titel": "Elsikkerhed.dk: installation af ladestander til elbil i boliger",
+     "url": "https://elsikkerhed.dk/ladestandere-i-boliger/"
+    },
+    {
+     "titel": "FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)",
+     "url": "https://fdm.dk/ladeloesning"
+    },
+    {
+     "titel": "OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)",
+     "url": "https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)",
+     "url": "https://energisparer.dk/ladeboks/pris/"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
+     "url": "https://energisparer.dk/ladeboks/"
+    },
+    {
+     "titel": "Skatteministeriet: satser i elafgiftsloven 2026-2027",
+     "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven"
+    },
+    {
+     "titel": "Retsinformation: lov nr. 1775 af 29/12 2025",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1775/pdf"
+    },
+    {
+     "titel": "FDM: hvilke ladeløsninger findes der? (15/6 2025)",
+     "url": "https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger"
+    },
+    {
+     "titel": "Skattestyrelsen: håndværkerfradrag 2026",
+     "url": "https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag"
+    },
+    {
+     "titel": "Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere",
+     "url": "https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere"
+    },
+    {
+     "titel": "Skattestyrelsen: betingelser for håndværkerfradrag",
+     "url": "https://skat.dk/borger/fradrag/servicefradrag/generelle-betingelser"
+    },
+    {
+     "titel": "FDM: sådan får du installeret en ladeboks hjemme",
+     "url": "https://fdm.dk/guides/elbil/saadan-faar-du-installeret-ladeboks-til-elbil-hjemme"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/opladning-af-elbil/beregner/",
+   "md_url": "https://energitjekket.dk/opladning-af-elbil/beregner/index.md",
+   "titel": "Beregner: find ladeløsning til din elbil | Energitjekket",
+   "beskrivelse": "Afdæk dit ladebehov og få en pejling mod køb, leje eller abonnement. Ret tallene selv. Alle antagelser har en kilde. Intet gemmes.",
+   "type": "guide",
+   "ydelse": "Ladeboks",
+   "opdateret": "2026-12-15",
+   "kilder": [
+    {
+     "titel": "FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)",
+     "url": "https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme"
+    },
+    {
+     "titel": "OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)",
+     "url": "https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser"
+    },
+    {
+     "titel": "FDM: hvilke ladeløsninger findes der? (15/6 2025)",
+     "url": "https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger"
+    },
+    {
+     "titel": "FDM: se prisen for at lade på en offentlig ladestander (7/12 2026, opdateret 9/12 2026)",
+     "url": "https://fdm.dk/guides/elbil/se-prisen-lade-din-elbil-paa-en-offentlig-ladestander"
+    },
+    {
+     "titel": "Skatteministeriet: satser i elafgiftsloven 2026-2027",
+     "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
+     "url": "https://energisparer.dk/ladeboks/"
+    },
+    {
+     "titel": "Selectra.dk: ladeboks pris 2026 (kommerciel kilde, 27/11 2026)",
+     "url": "https://selectra.dk/ladeboks/pris"
+    },
+    {
+     "titel": "Retsinformation: lov nr. 1775 af 29/12 2025",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1775/pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/",
+   "md_url": "https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/index.md",
+   "titel": "Elbil vs. benzin og diesel: beregn pris pr. km | Energitjekket",
+   "beskrivelse": "Beregn pris pr. kørt km for elbil med hjemmeopladning kontra benzin og diesel. Ret forbrug og priser selv. Kilder ved standardværdierne.",
+   "type": "guide",
+   "ydelse": "Ladeboks",
+   "opdateret": "2026-12-15",
+   "kilder": [
+    {
+     "titel": "FDM: hvad koster det at lade en elbil op hjemme? (12/11 2025)",
+     "url": "https://fdm.dk/vaerd-at-vide/ladeloesninger/hvad-koster-det-at-lade-en-elbil-op-hjemme"
+    },
+    {
+     "titel": "OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)",
+     "url": "https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser"
+    },
+    {
+     "titel": "FDM: el, benzin eller diesel – så langt kan du køre for 100 kr. (7/12 2026)",
+     "url": "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/braendstofbilerne-indhenter-elbilen-saa-langt-kan-du-koere-for-100-kr"
+    },
+    {
+     "titel": "FDM: hvad koster det at holde bil i 2026 (27/1 2026)",
+     "url": "https://fdm.dk/nyheder/nyt-om-trafik-og-biler/hvad-koster-det-at-holde-bil-i-2026-faa-svaret-her"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
+     "url": "https://energisparer.dk/ladeboks/"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/ladeboks/tilbud/",
+   "md_url": "https://energitjekket.dk/ladeboks/tilbud/index.md",
+   "titel": "Tilbud på ladeboks: uforpligtende forespørgsel | Energitjekket",
+   "beskrivelse": "Få et uforpligtende tilbud på ladeboks med installation. Vi sender din forespørgsel til én installatør i dit område. Gratis at spørge.",
+   "type": "guide",
+   "ydelse": "Ladeboks",
+   "opdateret": "2026-12-15",
+   "kilder": [
+    {
+     "titel": "Energisparer.dk: ladeboks og ladestander 2026 (kommerciel kilde, opdateret 9/10 2026)",
+     "url": "https://energisparer.dk/ladeboks/"
+    },
+    {
+     "titel": "FDM: sammenlign ladeløsninger (FDM Ladeløsning, priser set 31/10 2026)",
+     "url": "https://fdm.dk/ladeloesning"
+    },
+    {
+     "titel": "OK: hvad koster en ladeboks? Priser t.o.m. 2/2 2027 (læst 15/12 2026)",
+     "url": "https://www.ok.dk/privat/produkter/opladning/hjemme/ladeboks-priser"
+    },
+    {
+     "titel": "Energisparer.dk: ladeboks pris 2026 (kommerciel kilde)",
+     "url": "https://energisparer.dk/ladeboks/pris/"
+    },
+    {
+     "titel": "FDM: hvilke ladeløsninger findes der? (15/6 2025)",
+     "url": "https://fdm.dk/guides/elbil/mere-info-om-ladeloesninger"
+    },
+    {
+     "titel": "Sikkerhedsstyrelsen: tjek din håndværker i autorisationsregisteret",
+     "url": "https://www.sik.dk/privat/gor-det-sikkert/el/hvad-autoriseret-virksomhed-og-hvornar-skal-du-bruge-dem/tjek-din-handvaerker-autorisationsregisteret"
+    },
+    {
+     "titel": "Skattestyrelsen: håndværkerfradrag 2026",
+     "url": "https://skat.dk/borger/fradrag/servicefradrag/haandvaerkerfradrag"
+    },
+    {
+     "titel": "Motormagasinet: grønt håndværkerfradrag genindføres, men omfatter ikke ladestandere",
+     "url": "https://www.motormagasinet.dk/article/view/1131725/gront_handvaerkerfradrag_genindfores_men_omfatter_ikke_installation_af_ladestandere"
+    },
+    {
+     "titel": "Forbrugerfavorit.dk: ladeboks købe eller leje? (kommerciel kilde, 2/11 2026)",
+     "url": "https://forbrugerfavorit.dk/ladeboks-koeb-eller-leje/"
+    },
+    {
+     "titel": "Skatteministeriet: satser i elafgiftsloven 2026-2027",
+     "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/elafgiftsloven"
     }
    ]
   },

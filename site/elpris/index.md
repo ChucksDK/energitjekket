@@ -253,6 +253,10 @@ Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en en
 
 Se [skift fra gasfyr](https://energitjekket.dk/varmepumpe/skift-gasfyr/), [skift fra oliefyr](https://energitjekket.dk/varmepumpe/skift-oliefyr/), regn på driften i [beregneren](https://energitjekket.dk/beregner/#varmepumpe), eller [få tilbud på en varmepumpe](https://energitjekket.dk/varmepumpe/tilbud/).
 
+## Elbil og hjemmeopladning
+
+En ladeboks med app kan lægge opladningen i døgnets billigste timer, hvis du har timepris. Se [opladning af elbil](https://energitjekket.dk/opladning-af-elbil/), sammenlign [ladeboks priser](https://energitjekket.dk/ladeboks/pris/), eller regn [pris pr. km for elbil vs. benzin og diesel](https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/).
+
 ## Sådan regner vi
 
 Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % moms, uden elselskabets tillæg og faste abonnementer.
