@@ -3820,3 +3820,96 @@ CONTACTS["galten"] = {
   "sol": [("Skanderborg Kommune, Byggesag", "87 94 77 03 · byggesag@skanderborg.dk", "gal_sol")],
   "vp": [("Galten Varmeværk", "86 94 34 66 · galten-varmevaerk.dk", "gal_om")],
 }
+
+# ---------- daglig by-rutine 16. dec. 2026: Sæby (Frederikshavn Kommune, kommunekode 813 delt med Frederikshavn, vp_page True: 64,0 % fjernvarme, kommunetal) og Nykøbing Mors (Morsø Kommune, kommunekode 773, vp_page True: 24,3 % fjernvarme) ----------
+S.update({
+ "sae_sol": ("Frederikshavn Kommune: Grøn energi – solcelleanlæg og solfangere (læst 16/12 2026)", "https://frederikshavn.dk/borger/bolig-og-byggeri/skal-du-bygge/groen-energi"),
+ "sae_geb": ("Frederikshavn Kommune: Sagsbehandlingstider og byggesagsgebyr (læst 16/12 2026)", "https://frederikshavn.dk/borger/bolig-og-byggeri/skal-du-bygge/sagsbehandlingstider-og-byggesagsgebyr"),
+ "sae_tarif": ("Sæby Varmeværk: Tariffer og særlige bestemmelser gældende fra 1/1-2026 (PDF, læst 16/12 2026)", "https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/Filer/Tariffer-For-SV-Pr-1.-Januar-2026-Side-1-Hjemmesiden-Pdf-Version-2.pdf"),
+ "sae_tilslut": ("Sæby Varmeværk: Tilslutning – tariffer for Sæby Varmeværk pr. 1. januar 2026 (PDF, læst 16/12 2026)", "https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/Filer/Tariffer-For-SV-Pr-1.-Januar-2026-Side-2-Hjemmesiden-Pdf-Version-2.pdf"),
+ "sae_2027": ("Sæby Varmeværk: Varsling omkring prisstigninger på fjernvarme, gældende fra 1. januar 2027 (læst 16/12 2026)", "https://saebyvarmevaerk.dk/nyheder/varsling-omkring-prisstigninger-paa-fjernvarme-gaeldende-fra-1-januar-2027"),
+ "sae_om": ("Sæby Varmeværk: Om os – Sæby Varmeværks historie (læst 16/12 2026)", "https://saebyvarmevaerk.dk/profil/om-os"),
+ "sae_dek": ("Sæby Varmeværk: Fjernvarmedeklaration 2025 (læst 16/12 2026)", "https://saebyvarmevaerk.dk/profil/fjernvarmedeklaration"),
+ "sae_groen": ("Sæby Varmeværk: Planlagt grøn omstilling – produktion (PDF, 20/9 2024, læst 16/12 2026)", "https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/20240920-Planlagt-Gr%C3%B8n-Omstilling-Produktion.pdf"),
+ "sae_kont": ("Sæby Varmeværk: kontakt og åbningstider (læst 16/12 2026)", "https://www.saebyvarmevaerk.dk/"),
+ "nkm_p26": ("Nykøbing Mors Fjernvarmeværk: Prisblad 2026, 1. januar-31. december 2026 (PDF, læst 16/12 2026)", "https://nykoebingmfjernvarme.dk/p/Nyk%C3%B8bing%20Mors%20Fjernvarmev%C3%A6rk/Filer/Priser/Prisblad-2026-best-moedet-8-dec-2025.pdf"),
+ "nkm_p27": ("Nykøbing Mors Fjernvarmeværk: Prisblad 2027, 1. januar-31. december 2027 (PDF, læst 16/12 2026)", "https://nykoebingmfjernvarme.dk/p/Nyk%C3%B8bing%20Mors%20Fjernvarmev%C3%A6rk/Filer/ny%20folder%20sept/Prisblad--2027-.pdf"),
+ "nkm_2027": ("Nykøbing Mors Fjernvarmeværk: Varmepris 2027 (læst 16/12 2026)", "https://nykoebingmfjernvarme.dk/nyheder/varmepris-2027"),
+ "nkm_orient": ("Nykøbing Mors Fjernvarmeværk: Orientering om overtagelsen af Morsø Varme (læst 16/12 2026)", "https://nykoebingmfjernvarme.dk/nyheder/orientering"),
+ "nkm_om": ("Nykøbing Mors Fjernvarmeværk: Om os (læst 16/12 2026)", "https://nykoebingmfjernvarme.dk/profil/om-os"),
+ "nkm_kont": ("Nykøbing Mors Fjernvarmeværk: kontakt og telefontid (læst 16/12 2026)", "https://nykoebingmfjernvarme.dk/"),
+ "nkm_mv_pris": ("Morsø Varme A/S: Orientering til varmeforbrugerne – overskridelse af prisloft og planlagte tiltag (PDF, 2/12 2026, læst 16/12 2026)", "https://morsoeforsyning.dk/wp-content/uploads/2026/12/Overskridelse-af-prisloft-planlagte-tiltag-for-at-nedbringe-varmepris-1.0.pdf"),
+ "nkm_varme": ("Morsø Kommune: Varmeforsyning (læst 16/12 2026)", "https://mors.dk/politik/politikker-strategier-og-planer/varmeforsyning"),
+ "nkm_sv": ("Morsø Kommune, Økonomiudvalget 9. december 2026, punkt 16: Planlægning – Revision af Strategisk Varmeplan – Etape 1 (referat gengivet af Sagsvagt, læst 16/12 2026)", "https://sagsvagt.dk/sag/morsoe-2026-12-09-oekonomiudvalget-16.html"),
+ "nkm_bolig": ("Morsø Kommune: Bolig, tilbygning, sommerhus, udestue, tagetage (læst 16/12 2026)", "https://mors.dk/borger/by-og-bolig/byggeri/hvad-skal-du-bygge/bolig-tilbygning-sommerhus-udestue-tagetage"),
+ "nkm_gebyr": ("Morsø Kommune: Gebyr og servicemål for byggesager (læst 16/12 2026)", "https://mors.dk/borger/by-og-bolig/byggeri/gebyr-og-servicemaal-for-byggesager"),
+ "nkm_takst": ("Morsø Kommune: Takstblad for byggesager i Morsø Kommune vedtaget i 2026 (PDF, læst 16/12 2026)", "https://mors.dk/media/ydpjoqmr/takstblad-for-byggesager-i-morsoe-kommune-2026.pdf"),
+ "nkm_disp": ("Morsø Kommune: Dispensation fra byggebestemmelser (læst 16/12 2026)", "https://mors.dk/borger/by-og-bolig/byggeri/dispensation-fra-byggebestemmelser"),
+ "nkm_bbr": ("Morsø Kommune: BBR – Bygnings- og Boligregistrering (læst 16/12 2026)", "https://mors.dk/borger/by-og-bolig/byggeri/bygnings-og-boligregistret-bbr"),
+ "nkm_jord": ("Morsø Kommune: Jordvarmeanlæg (læst 16/12 2026)", "https://mors.dk/borger/by-og-bolig/byggeri/jordvarmeanlaeg"),
+ "nkm_vpstoej": ("Morsø Kommune: Varmepumpe – støj (læst 16/12 2026)", "https://mors.dk/borger/by-og-bolig/byggeri/varmepumpe"),
+ "ft_aug26_1612": ("Forsyningstilsynet: Statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 16/12 2026)", "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"),
+})
+CITIES["saeby"] = {
+  "name": "Sæby", "kommune": "Frederikshavn Kommune", "updated": ("16. december 2026", "2026-12-16"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Frederikshavn",
+  "reg_title": "Solceller Sæby: regler og byggetilladelse | Energitjekket",  # unik titel: Sæby deler kommune med Frederikshavn
+  "sol_intro": "Vil du have solceller på taget i Sæby, skal du kende Frederikshavn Kommunes regler: et anlæg på taget af et hus kræver som udgangspunkt ikke byggetilladelse, hvis bygningsreglementets højde- og afstandskrav er overholdt, men stativer på jorden og bevaringsværdige huse kræver tilladelse. Da Sæby og Frederikshavn by ligger i samme kommune, er tallene om boliger og tagmaterialer kommunetal, hvorimod indbyggertal og solindstråling gælder Sæby. Læs reglerne, hvad en byggesag koster, og hvordan du får et tilbud.",
+  "sol_facts": [
+    ("<strong>Taget først:</strong> på taget af dit hus kræver solceller som udgangspunkt ikke byggetilladelse, når anlægget overholder bygningsreglementets højde- og afstandskrav. Stativer eller bærebeslag, der vinkler panelerne op fra taget, kan ændre det.", ["sae_sol"]),
+    ("<strong>Tilladelse kræves</strong> som udgangspunkt for anlæg på stativer på jorden, på bevaringsværdige eller fredede ejendomme og på ejendomme inden for bygge- og naturbeskyttelseslinjer. Du søger i Byg og Miljø.", ["sae_sol"]),
+    ("<strong>Lokalplaner:</strong> har lokalplanen, byplanvedtægten eller en tinglyst deklaration regler om solceller, tagmaterialer eller refleksioner, kan der kræves dispensation, og nogle bestemmelser udelukker solceller helt. Det afklares med en 'Planmæssig forespørgsel'.", ["sae_sol"]),
+    ("<strong>Gebyr og sagsbehandling:</strong> byggesager afregnes med 750 kr. pr. time i 2026, og sagsbehandlingstiden er aktuelt 12 uger fra en fyldestgørende ansøgning. Anlæg uden tilladelse skal meldes til BBR med areal og ydelse.", ["sae_geb", "sae_sol"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Sæby?", "Som udgangspunkt ikke, hvis panelerne ligger på taget og overholder bygningsreglementets højde- og afstandskrav. Stativer på jorden, bevaringsværdige eller fredede ejendomme og ejendomme inden for bygge- og naturbeskyttelseslinjer kræver tilladelse, og lokalplanen kan kræve dispensation. Uden tilladelse skal anlægget meldes til BBR.", ["sae_sol"]),
+    ("Hvem kontakter jeg om solceller i Sæby?", "Frederikshavn Kommune, Center for Teknik og Miljø, Byg, på telefon 98 45 63 98. Bolig- og tagtallene på denne side er kommunetal for hele Frederikshavn Kommune.", ["sae_sol", "dst_bol101"]),
+  ],
+  "vp_intro": "Varmepumpe i Sæby: Sæby Varmeværk leverer fjernvarme i byen, og Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 14.032 kr. om året inkl. moms, nr. 54 af 375 værker regnet fra det billigste. Fra 1. januar 2027 har værket varslet en prisstigning på op mod 18 %. I hele Frederikshavn Kommune har 64 % af de beboede parcel- og rækkehuse fjernvarme; det er kommunetal. Her er priserne, varmen bag og hvornår en varmepumpe er relevant.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 14.392 af de 22.478 beboede parcel- og rækkehuse i Frederikshavn Kommune fjernvarme (64 %), 2.695 har varmepumpe (12 %), 1.928 naturgas og 1.174 oliefyr. Tallene gælder hele kommunen, ikke Sæby alene.", ["dst_bol102"]),
+    ("<strong>Pris 2026:</strong> Sæby Varmeværks tarif for 2026 er 520,00 kr. pr. MWh, 24,00 kr. pr. m² i fast afgift og 1.500,00 kr. i abonnement, alt inkl. moms. Værket opgør selv et standardhus på 125 m² med 13,4 MWh til 11.468 kr.", ["sae_tarif"]),
+    ("<strong>Varslet for 2027:</strong> fra 1. januar 2027 stiger den variable varmepris til 667,00 kr. pr. MWh, arealbidraget til 24,50 kr. pr. m² og abonnementet til 1.530,00 kr. inkl. moms. For et standardhus på 125 m² svarer det til 2.062,00 kr. eller 18,0 %.", ["sae_2027"]),
+    ("<strong>Varmekilder:</strong> fjernvarmedeklarationen for 2025 opgør 29,3 % elektricitet, 22,5 % brændselsfrit, 17,7 % solenergi, 16,5 % naturgas og 14 % biogas, og andelen af vedvarende energi var 79,1 %.", ["sae_dek"]),
+  ],
+  "vp_faq": [
+    ("Hvad koster fjernvarme i Sæby?", "I 2026 er varmeprisen 520,00 kr. pr. MWh inkl. moms, den faste afgift 24,00 kr. pr. m² og abonnementet 1.500,00 kr. om året. Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 14.032 kr. om året. Fra 2027 er der varslet en stigning til 667,00 kr. pr. MWh.", ["sae_tarif", "ft_aug26", "sae_2027"]),
+    ("Hvem leverer fjernvarme i Sæby?", "Sæby Varmeværk A.m.b.a. på Energivej 1 i 9300 Sæby, telefon 98 46 13 13 eller saebyvarmevaerk@saebyvarmevaerk.dk.", ["sae_kont"]),
+  ],
+}
+CONTACTS["saeby"] = {
+  "sol": [("Frederikshavn Kommune, Center for Teknik og Miljø, Byg", "98 45 63 98", "sae_sol")],
+  "vp": [("Sæby Varmeværk A.m.b.a.", "98 46 13 13 · saebyvarmevaerk.dk", "sae_kont")],
+}
+CITIES["nykoebing-mors"] = {
+  "name": "Nykøbing Mors", "kommune": "Morsø Kommune", "updated": ("16. december 2026", "2026-12-16"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Morsø",
+  "vp_title": "Varmepumpe Nykøbing Mors: luft til vand og tilskud | Energitjekket",  # standardtitlen er 72 tegn
+  "fv_title": "Fjernvarme eller varmepumpe i Nykøbing Mors? 2026 | Energitjekket",  # standardtitlen er 72 tegn
+  "sol_intro": "Solceller i Nykøbing Mors: Morsø Kommune har ingen særskilt side om solceller på boliger, så det er bygningsreglementet, din lokalplan og eventuelle deklarationer, der afgør, om du skal søge. Kommunen skriver, at tekniske anlæg som solcelleanlæg skal registreres i BBR. Byen er hovedby på Mors og den klart største by i kommunen. Her er reglerne, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Lokalplan og deklaration:</strong> Morsø Kommune skriver, at der ud over bygningsreglementet kan være en lokalplan, byplanvedtægt eller tinglyst deklaration med bestemmelser om bebyggelsens ydre fremtræden og materialevalg. Dispensationer søges via Byg og Miljø.", ["nkm_bolig"]),
+    ("<strong>Dispensation:</strong> en dispensation er altid en individuel vurdering, og der skal ofte foretages naboorientering, hvor naboerne har 14 dage til at komme med bemærkninger.", ["nkm_disp"]),
+    ("<strong>BBR:</strong> tekniske anlæg som solcelleanlæg er væsentlige oplysninger i BBR, og det er ejerens ansvar, at BBR viser de faktiske forhold.", ["nkm_bbr"]),
+    ("<strong>Gebyr og sagsbehandling:</strong> byggesager afregnes med 650 kr. pr. time i 2026, og kommunen har som mål at behandle sager inden for 14 dage, når materialet er fyldestgørende og sagen ikke kræver dispensation.", ["nkm_takst", "nkm_gebyr"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Nykøbing Mors?", "Morsø Kommune har ingen særskilt vejledning om solceller på boliger. Tjek bygningsreglementet og om din lokalplan eller en tinglyst deklaration har bestemmelser om tagets udseende eller materialer; er du i tvivl, så spørg Plan og Byg, før du bestiller. Solcelleanlægget skal registreres i BBR.", ["nkm_bolig", "nkm_bbr"]),
+    ("Hvem kontakter jeg om solceller i Nykøbing Mors?", "Morsø Kommune, Plan og Byg, Jernbanevej 7 i 7900 Nykøbing Mors, telefon 99 70 70 00 eller byggesag@morsoe.dk.", ["nkm_gebyr"]),
+  ],
+  "vp_intro": "Varmepumpe i Nykøbing Mors: kun 24 % af de beboede parcel- og rækkehuse i Morsø Kommune har fjernvarme, mens 28 % har naturgas og 15 % varmepumpe. Nykøbing Mors Fjernvarmeværk forsyner midtbyen og den nordlige del af byen og sænker varmeprisen fra 650,00 til 522,50 kr. pr. MWh inkl. moms i 2027. Her er status for fjernvarmen, priserne og hvornår en varmepumpe er relevant.",
+  "vp_facts": [
+    ("<strong>Naturgas før fjernvarme:</strong> ifølge Danmarks Statistik har 2.227 af de 8.058 beboede parcel- og rækkehuse i Morsø Kommune naturgas (28 %), 1.960 fjernvarme (24 %), 1.240 varmepumpe (15 %) og 907 oliefyr (11 %).", ["dst_bol102"]),
+    ("<strong>Hvem har fjernvarme i byen:</strong> Nykøbing Mors Fjernvarmeværk leverer varme til 1.992 forbrugere i midtbyen og den nordlige del af Nykøbing. Værket er i gang med at overtage Morsø Varme, som har stået for udrulningen i de dele af byen, der har individuel opvarmning.", ["nkm_om", "nkm_orient"]),
+    ("<strong>Varmeplan:</strong> Økonomiudvalget tiltrådte 9. december 2026 en revision af den strategiske varmeplan, hvor flere landsbyer på Mors udgår som fjernvarmeområder. For Nykøbing stiller kommunen krav om projektforslag i 2027 for de områder, der i dag har naturgas.", ["nkm_sv"]),
+    ("<strong>Pris:</strong> Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Nykøbing M Fjernvarmeværk til 16.815 kr. om året inkl. moms. I 2027 falder varmeprisen til 522,50 kr. pr. MWh og det faste bidrag til 33,75 kr. pr. m².", ["ft_aug26", "nkm_p27"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Nykøbing Mors?", "Det afhænger af adressen. Nykøbing Mors Fjernvarmeværk forsyner midtbyen og den nordlige del af byen. Værket kortlægger, hvilke områder det er realistisk at tilbyde fjernvarme, og forventer at melde noget ud i foråret 2027 i forbindelse med den endelige overtagelse af Morsø Varme.", ["nkm_om", "nkm_orient"]),
+    ("Hvad koster fjernvarme i Nykøbing Mors?", "I 2026 er varmeprisen 650,00 kr. pr. MWh, det faste bidrag 35,00 kr. pr. m² og abonnementet 500,00 kr. om året, alt inkl. moms. I 2027 er varmeprisen 522,50 kr. pr. MWh og det faste bidrag 33,75 kr. pr. m².", ["nkm_p26", "nkm_p27"]),
+  ],
+}
+CONTACTS["nykoebing-mors"] = {
+  "sol": [("Morsø Kommune, Plan og Byg", "99 70 70 00 · byggesag@morsoe.dk", "nkm_gebyr")],
+  "vp": [("Nykøbing Mors Fjernvarmeværk A.m.b.a.", "97 72 13 44 · nykoebingmfjernvarme.dk", "nkm_kont")],
+}

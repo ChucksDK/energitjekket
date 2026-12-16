@@ -1,14 +1,14 @@
 # Energitjekket
 
-> Uafhængig formidling af tilbud på solceller og varmepumper. Lokale guides til solceller og luft til vand-varmepumper i 95 danske byer: byggetilladelse, fjernvarme, tilskud, priser og elpris. Alle tal har et kildelink. Siden er på dansk.
+> Uafhængig formidling af tilbud på solceller og varmepumper. Lokale guides til solceller og luft til vand-varmepumper i 97 danske byer: byggetilladelse, fjernvarme, tilskud, priser og elpris. Alle tal har et kildelink. Siden er på dansk.
 
 Energitjekket er en formidlingstjeneste drevet af ANGU ApS (CVR 40086560), ikke en installatør. Hver side findes også som ren markdown: læg index.md efter sidens adresse. Tal og regler er senest faktatjekket 23. oktober 2026; den enkelte side viser sin egen opdateringsdato. Alle sider og kilder som JSON: https://energitjekket.dk/api/sider.json
 
 ## Hovedsider
 
-- [Lokale regler og tilbud på solceller og varmepumpe](https://energitjekket.dk/index.md): Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 95 byer, fra Kolding til Galten.
-- [Solceller i din by: lokale regler, priser og tilbud](https://energitjekket.dk/solceller/index.md): Solceller i 95 byer fra Kolding til Galten: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.
-- [Luft til vand-varmepumpe: fjernvarme, tilskud og tilbud i din by](https://energitjekket.dk/varmepumpe/index.md): Luft til vand-varmepumpe i 95 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.
+- [Lokale regler og tilbud på solceller og varmepumpe](https://energitjekket.dk/index.md): Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 97 byer, fra Kolding til Nykøbing Mors.
+- [Solceller i din by: lokale regler, priser og tilbud](https://energitjekket.dk/solceller/index.md): Solceller i 97 byer fra Kolding til Nykøbing Mors: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.
+- [Luft til vand-varmepumpe: fjernvarme, tilskud og tilbud i din by](https://energitjekket.dk/varmepumpe/index.md): Luft til vand-varmepumpe i 97 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.
 - [Opladning af elbil: find den rigtige ladeløsning](https://energitjekket.dk/opladning-af-elbil/index.md): Find en ladeløsning til elbilen: sammenlign ladebokse, leje eller køb, installation, elafgift og beregn pris pr. km mod benzin og diesel.
 - [Beregner: kan solceller eller en varmepumpe betale sig?](https://energitjekket.dk/beregner/index.md): Regn selv på tilbagebetalingstiden for solceller og luft til vand-varmepumpe. Ret alle tal, og se kilden bag hver standardværdi. Intet gemmes.
 - [Elprisen i dag og i morgen](https://energitjekket.dk/elpris/index.md): Elprisen 15. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.
@@ -37,6 +37,7 @@ Energitjekket er en formidlingstjeneste drevet af ANGU ApS (CVR 40086560), ikke 
 
 ## Guides: Ladeboks
 
+- [Ladeboks – sammenlign priser og få den installeret](https://energitjekket.dk/ladeboks/index.md): Hvad koster en ladeboks inkl. installation? Se priser, leje eller køb, uden abonnement, elafgift i 2026 og smart opladning. Få tilbud via Energitjekket.
 - [Opladning af elbil: find den rigtige ladeløsning](https://energitjekket.dk/opladning-af-elbil/index.md): Find en ladeløsning til elbilen: sammenlign ladebokse, leje eller køb, installation, elafgift og beregn pris pr. km mod benzin og diesel.
 - [Ladeboks pris 2026: sammenlign spillere på markedet](https://energitjekket.dk/ladeboks/pris/index.md): Sammenlign pris på ladeboks med installation: OK, Clever, FDM/Spirii og NRGi. Se opstart, månedlig service og offentlig ladepris med kilder.
 - [Ladeboks: leje eller køb?](https://energitjekket.dk/ladeboks/leje-eller-koeb/index.md): Skal du leje eller købe ladeboks? Se OK-, Clever- og FDM-tal, bindingsperiode, nedtagning og hvornår køb indhenter leje.
@@ -45,7 +46,7 @@ Energitjekket er en formidlingstjeneste drevet af ANGU ApS (CVR 40086560), ikke 
 - [Elbil vs. benzin og diesel: pris pr. km](https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/index.md): Beregn pris pr. kørt km for elbil med hjemmeopladning kontra benzin og diesel. Ret forbrug og priser selv. Kilder ved standardværdierne.
 - [Få tilbud på ladeboks til elbilen](https://energitjekket.dk/ladeboks/tilbud/index.md): Få et uforpligtende tilbud på ladeboks med installation. Vi sender din forespørgsel til én installatør i dit område. Gratis at spørge.
 
-## Byer (95)
+## Byer (97)
 
 Pr. by: solceller, regler og byggetilladelse, varmepumpe og fjernvarme-eller-varmepumpe (byer med over 90 % fjernvarme har kun fjernvarmesiden).
 
@@ -144,14 +145,16 @@ Pr. by: solceller, regler og byggetilladelse, varmepumpe og fjernvarme-eller-var
 - Grindsted (Billund Kommune): [Solceller](https://energitjekket.dk/solceller/grindsted/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/grindsted/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/grindsted/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/grindsted/fjernvarme-eller-varmepumpe/index.md)
 - Beder-Malling (Aarhus Kommune): [Solceller](https://energitjekket.dk/solceller/beder-malling/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/beder-malling/regler-og-byggetilladelse/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/beder-malling/fjernvarme-eller-varmepumpe/index.md)
 - Galten (Skanderborg Kommune): [Solceller](https://energitjekket.dk/solceller/galten/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/galten/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/galten/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/galten/fjernvarme-eller-varmepumpe/index.md)
+- Sæby (Frederikshavn Kommune): [Solceller](https://energitjekket.dk/solceller/saeby/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/saeby/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/saeby/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/saeby/fjernvarme-eller-varmepumpe/index.md)
+- Nykøbing Mors (Morsø Kommune): [Solceller](https://energitjekket.dk/solceller/nykoebing-mors/index.md) · [Regler og byggetilladelse](https://energitjekket.dk/solceller/nykoebing-mors/regler-og-byggetilladelse/index.md) · [Varmepumpe](https://energitjekket.dk/varmepumpe/nykoebing-mors/index.md) · [Fjernvarme eller varmepumpe](https://energitjekket.dk/varmepumpe/nykoebing-mors/fjernvarme-eller-varmepumpe/index.md)
 
 ## Hvor tallene kommer fra
 
 Hver påstand på siderne har et kildelink og en læst-dato. Kilder brugt på sitet (værter, antal sider hvor de bruges):
 
-- Danmarks Statistik (Statistikbanken): boliger, bygninger, opvarmning og indbyggertal (statistikbanken.dk, 376 sider)
-- Forsyningstilsynet: fjernvarmepriser (forsyningstilsynet.dk, 186 sider)
-- PVGIS (EU-Kommissionen): sol- og produktionsberegninger (re.jrc.ec.europa.eu, 96 sider)
+- Danmarks Statistik (Statistikbanken): boliger, bygninger, opvarmning og indbyggertal (statistikbanken.dk, 384 sider)
+- Forsyningstilsynet: fjernvarmepriser (forsyningstilsynet.dk, 190 sider)
+- PVGIS (EU-Kommissionen): sol- og produktionsberegninger (re.jrc.ec.europa.eu, 98 sider)
 - Dansk Fjernvarme: oplysninger om fjernvarme (danskfjernvarme.dk, 21 sider)
 - Plandata.dk: lokalplaner og kommuneplaner (kort.plandata.dk, 16 sider)
 - Skatteforvaltningen: skat og håndværkerfradrag (skat.dk, 12 sider)

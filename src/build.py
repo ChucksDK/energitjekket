@@ -1653,7 +1653,8 @@ def agent_llms(A):
         return f"- [{label or r['h1']}]({r['md_url']}){d}"
     L += ["## Hovedsider", ""] + [line(R[p]) for p in ("/", "/solceller/", "/varmepumpe/", "/opladning-af-elbil/", "/beregner/", "/elpris/", "/om-os/") if p in R] + [""]
     for svc in ("solceller", "varmepumpe", "ladeboks"):
-        L += [f"## Guides: {SERVICES[svc]['name']}", ""] + [line(r) for r in R.values() if r["type"] == "guide" and r.get("ydelse") == SERVICES[svc]["name"]] + [""]
+        lb = [line(R["/ladeboks/"])] if svc == "ladeboks" and "/ladeboks/" in R else []  # 16/12 2026: /ladeboks/ er hub for ladeboks-sektionen, men skal stadig stå i llms.txt (check_agent); stod før elbil-sektionen under Guides: Solceller
+        L += [f"## Guides: {SERVICES[svc]['name']}", ""] + lb + [line(r) for r in R.values() if r["type"] == "guide" and r.get("ydelse") == SERVICES[svc]["name"]] + [""]
     L += [f"## Byer ({len(CITIES)})", "", "Pr. by: solceller, regler og byggetilladelse, varmepumpe og fjernvarme-eller-varmepumpe (byer med over 90 % fjernvarme har kun fjernvarmesiden).", ""]
     for c, d in CITIES.items():
         cr = {r["path"]: r for r in R.values() if r.get("by_slug") == c}

@@ -273,7 +273,7 @@ Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % mo
 
 Vores bysider viser dagens elpris for byens prisområde.
 
-### Vis alle 95 byer
+### Vis alle 97 byer
 
 - Kolding (DK1)[Solceller i Kolding](https://energitjekket.dk/solceller/kolding/)[Varmepumpe i Kolding](https://energitjekket.dk/varmepumpe/kolding/)
 - Vejle (DK1)[Solceller i Vejle](https://energitjekket.dk/solceller/vejle/)[Varmepumpe i Vejle](https://energitjekket.dk/varmepumpe/vejle/)
@@ -370,6 +370,8 @@ Vores bysider viser dagens elpris for byens prisområde.
 - Grindsted (DK1)[Solceller i Grindsted](https://energitjekket.dk/solceller/grindsted/)[Varmepumpe i Grindsted](https://energitjekket.dk/varmepumpe/grindsted/)
 - Beder-Malling (DK1)[Solceller i Beder-Malling](https://energitjekket.dk/solceller/beder-malling/)[Fjernvarme eller varmepumpe i Beder-Malling](https://energitjekket.dk/varmepumpe/beder-malling/fjernvarme-eller-varmepumpe/)
 - Galten (DK1)[Solceller i Galten](https://energitjekket.dk/solceller/galten/)[Varmepumpe i Galten](https://energitjekket.dk/varmepumpe/galten/)
+- Sæby (DK1)[Solceller i Sæby](https://energitjekket.dk/solceller/saeby/)[Varmepumpe i Sæby](https://energitjekket.dk/varmepumpe/saeby/)
+- Nykøbing Mors (DK1)[Solceller i Nykøbing Mors](https://energitjekket.dk/solceller/nykoebing-mors/)[Varmepumpe i Nykøbing Mors](https://energitjekket.dk/varmepumpe/nykoebing-mors/)
 
 ## Ofte stillede spørgsmål om elprisen
 

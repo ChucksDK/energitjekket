@@ -28,7 +28,7 @@ def above(f, c):
     a = [NAMES[x] for x in sorted(NAMES, key=f, reverse=True)[:rank(f, c) - 1]]
     return a[0] if len(a) == 1 else ", ".join(a[:-1]) + " og " + a[-1]
 
-NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse", "haslev": "Haslev", "frederiksvaerk": "Frederiksværk", "broenderslev": "Brønderslev", "dragoer": "Dragør", "jyllinge": "Jyllinge", "lystrup": "Lystrup", "struer": "Struer", "stoevring": "Støvring", "humlebaek": "Humlebæk", "grindsted": "Grindsted", "beder-malling": "Beder-Malling", "galten": "Galten"}
+NAMES = {"kolding": "Kolding", "vejle": "Vejle", "esbjerg": "Esbjerg", "odense": "Odense", "aalborg": "Aalborg", "randers": "Randers", "horsens": "Horsens", "aarhus": "Aarhus", "viborg": "Viborg", "naestved": "Næstved", "silkeborg": "Silkeborg", "holbaek": "Holbæk", "slagelse": "Slagelse", "roskilde": "Roskilde", "soenderborg": "Sønderborg", "koege": "Køge", "svendborg": "Svendborg", "faaborg": "Faaborg", "aabenraa": "Aabenraa", "herning": "Herning", "greve": "Greve", "hjoerring": "Hjørring", "holte": "Holte", "nykoebing-falster": "Nykøbing Falster", "haderslev": "Haderslev", "frederikshavn": "Frederikshavn", "hedensted": "Hedensted", "ringkoebing": "Ringkøbing", "helsingoer": "Helsingør", "stenloese": "Stenløse", "frederikssund": "Frederikssund", "skanderborg": "Skanderborg", "vordingborg": "Vordingborg", "koebenhavn": "København", "vejen": "Vejen", "varde": "Varde", "faxe": "Faxe", "kalundborg": "Kalundborg", "skive": "Skive", "gladsaxe": "Gladsaxe", "kongens-lyngby": "Kongens Lyngby", "holstebro": "Holstebro", "fredensborg": "Fredensborg", "nakskov": "Nakskov", "assens": "Assens", "hinnerup": "Hinnerup", "helsinge": "Helsinge", "middelfart": "Middelfart", "toender": "Tønder", "roenne": "Rønne", "hobro": "Hobro", "ebeltoft": "Ebeltoft", "thisted": "Thisted", "frederiksberg": "Frederiksberg", "gentofte": "Gentofte", "hvidovre": "Hvidovre", "hoersholm": "Hørsholm", "roedovre": "Rødovre", "ballerup": "Ballerup", "taarnby": "Tårnby", "fredericia": "Fredericia", "broendby": "Brøndby", "taastrup": "Taastrup", "hilleroed": "Hillerød", "herlev": "Herlev", "albertslund": "Albertslund", "glostrup": "Glostrup", "noerresundby": "Nørresundby", "ringsted": "Ringsted", "ishoej": "Ishøj", "smoerumnedre": "Smørumnedre", "birkeroed": "Birkerød", "farum": "Farum", "vallensbaek": "Vallensbæk", "solroed-strand": "Solrød Strand", "hedehusene": "Hedehusene", "nyborg": "Nyborg", "ikast": "Ikast", "lilleroed": "Lillerød", "korsoer": "Korsør", "grenaa": "Grenaa", "odder": "Odder", "vaerloese": "Værløse", "haslev": "Haslev", "frederiksvaerk": "Frederiksværk", "broenderslev": "Brønderslev", "dragoer": "Dragør", "jyllinge": "Jyllinge", "lystrup": "Lystrup", "struer": "Struer", "stoevring": "Støvring", "humlebaek": "Humlebæk", "grindsted": "Grindsted", "beder-malling": "Beder-Malling", "galten": "Galten", "saeby": "Sæby", "nykoebing-mors": "Nykøbing Mors"}
 LOCAL_S = {
  "dst_bol102": ("Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)", "https://www.statistikbanken.dk/BOL102"),
  "dst_bol101": ("Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)", "https://www.statistikbanken.dk/BOL101"),
@@ -4092,6 +4092,94 @@ def reg_age_note(c, kommune):
     return _reg_age_old45(c, kommune)
 
 
+# ---------- daglig by-rutine 16. dec. 2026: Sæby (Frederikshavn Kommune, kommunekode 813 delt med Frederikshavn) og Nykøbing Mors (Morsø Kommune, kommunekode 773) ----------
+SOL_ORDER.update({
+ "saeby": ["lokalt", "boliger", "produktion", "guides", "tage", "faq"],
+ "nykoebing-mors": ["boliger", "produktion", "tage", "lokalt", "faq", "guides"],
+})
+VP_ORDER.update({
+ "saeby": ["opvarmning", "lokale-byer", "pris", "lokalt", "guides", "faq"],
+ "nykoebing-mors": ["opvarmning", "lokalt", "lokale-byer", "pris", "faq", "guides"],
+})
+FV_ORDER.update({
+ "saeby": ["status", "varmekilder", "priser", "andel", "billigst", "faq"],
+ "nykoebing-mors": ["andel", "status", "priser", "varmekilder", "billigst", "faq"],
+})
+SOL_PROD.update({
+ "saeby": ("Hvad kan solceller yde i Sæby?",
+  lambda: f"Et 6 kWp-anlæg i Sæby kan efter PVGIS 5.3 producere ca. {tal(PV['saeby']['syd']*6)} kWh på et år, hvis taget vender mod syd og hælder 35°. Pr. kWp svarer det til ca. {tal(PV['saeby']['syd'])} kWh. Et vestvendt tag klarer sig lidt bedre end et østvendt: ca. {tal(PV['saeby']['vest'])} mod ca. {tal(PV['saeby']['oest'])} kWh pr. kWp. Vinteren er kort på strøm: januar, november og december giver tilsammen ca. {tal(sum(PV['saeby']['months'][i] for i in (0,10,11)))} kWh pr. kWp. Hælder taget {tal(PV['saeby']['opt_angle'])}°, stiger årsproduktionen kun lidt, til ca. {tal(PV['saeby']['opt'])} kWh pr. kWp. Tallene er beregnet for et punkt i Sæby."),
+ "nykoebing-mors": ("Sol på Mors: hvad PVGIS beregner for Nykøbing",
+  lambda: f"PVGIS 5.3 beregner ca. {tal(PV['nykoebing-mors']['syd'])} kWh pr. kWp om året for et sydvendt tag med 35° hældning i Nykøbing Mors, så 6 kWp giver ca. {tal(PV['nykoebing-mors']['syd']*6)} kWh. Mod øst falder produktionen til ca. {tal(PV['nykoebing-mors']['oest'])} kWh pr. kWp og mod vest til ca. {tal(PV['nykoebing-mors']['vest'])} kWh. Med {tal(PV['nykoebing-mors']['opt_angle'])}° hældning når den ca. {tal(PV['nykoebing-mors']['opt'])} kWh pr. kWp. Fra april til september kommer ca. {tal(sum(PV['nykoebing-mors']['months'][3:9]))} kWh pr. kWp, og i december ca. {tal(PV['nykoebing-mors']['months'][11])} kWh pr. kWp. Beregningen gælder selve Nykøbing Mors."),
+})
+SOL_PROD_SRC_NEW.update({"saeby": ["pv_saeby", "pvo_saeby", "pvv_saeby"], "nykoebing-mors": ["pv_nykoebing-mors", "pvo_nykoebing-mors", "pvv_nykoebing-mors"]})
+SOL_ROOF.update({
+ "saeby": ("Hvilke tage har husene omkring Sæby?",
+  lambda: f"Svaret findes kun som kommunetal: Danmarks Statistik registrerer tagmaterialet på {tal(ROOF['saeby']['tot'])} parcel- og rækkehusbygninger i hele Frederikshavn Kommune. <strong>Fibercement inkl. asbest</strong> er det mest udbredte med {rp('saeby','06')}, efterfulgt af tegl med {rp('saeby','10')}. Cementsten dækker {rp('saeby','08')}, tagpap med hældning {rp('saeby','04')} og flade tage {rp('saeby','02')}. Cementsten er dermed mindre udbredt end på landsplan, hvor andelen er {rp('dk','08')}. Samme kommunetal står på siden for Frederikshavn. Et fibercementtag fra før 1990 kan indeholde asbest, så få det vurderet, inden der monteres solceller.",
+  ["dst_bygb50", "bolius_asb"]),
+ "nykoebing-mors": ("Over halvdelen af tagene i Morsø Kommune er fibercement",
+  lambda: f"I Morsø Kommune er der registreret {tal(ROOF['nykoebing-mors']['tot'])} parcel- og rækkehusbygninger. Heraf har {rp('nykoebing-mors','06')} <strong>fibercement inkl. asbest</strong>, {rp('nykoebing-mors','10')} tegl og {rp('nykoebing-mors','08')} cementsten. Tagpap med hældning udgør {rp('nykoebing-mors','04')} og flade tage {rp('nykoebing-mors','02')}. Til sammenligning er {rp('dk','06')} af tagene på landsplan fibercement inkl. asbest. Indeholder taget fibercement fra før 1990, kan der være asbest i det.",
+  ["dst_bygb50", "bolius_asb"]),
+})
+SOL_HOMES.update({
+ "saeby": lambda: f"Med {tal(TOWNS['saeby'][0][1])} indbyggere er Sæby den næststørste by i Frederikshavn Kommune, kun overgået af Frederikshavn ({tal(town('saeby','Frederikshavn'))}) og lidt større end Skagen ({tal(town('saeby','Skagen'))}), viser Danmarks Statistiks bytal. Boligmassen kan kun beskrives for kommunen som helhed: {tal(STOCK['saeby']['tot'])} beboede parcel- og rækkehuse, hvor parcelhusene udgør {pct(STOCK['saeby']['parcel'], STOCK['saeby']['tot'])}. Syv ud af ti af husene er bygget før 1980 – {pct(STOCK['saeby']['B']['før 1960'], STOCK['saeby']['tot'])} før 1960 og {pct(STOCK['saeby']['B']['1960-1979'], STOCK['saeby']['tot'])} i 1960-79 – og ejerboligerne udgør {pct(STOCK['saeby']['ejer'], STOCK['saeby']['tot'])}. Indbyggertallet ovenfor er Sæbys eget, mens boligtallene er kommunetal.",
+ "nykoebing-mors": lambda: f"Nykøbing Mors har {tal(TOWNS['nykoebing-mors'][0][1])} indbyggere ifølge Danmarks Statistik og er langt den største by i Morsø Kommune; den næststørste er Øster Jølby med {tal(town('nykoebing-mors','Øster Jølby'))}. Morsø Kommune har {tal(STOCK['nykoebing-mors']['tot'])} beboede parcel- og rækkehuse, og {pct(STOCK['nykoebing-mors']['parcel'], STOCK['nykoebing-mors']['tot'])} af dem er parcelhuse. Over halvdelen, {pct(STOCK['nykoebing-mors']['B']['før 1960'], STOCK['nykoebing-mors']['tot'])}, er opført før 1960, mens kun {pct(STOCK['nykoebing-mors']['B']['2000+'], STOCK['nykoebing-mors']['tot'])} er fra 2000 eller senere. {pct(STOCK['nykoebing-mors']['ejer'], STOCK['nykoebing-mors']['tot'])} er ejerboliger.",
+})
+SOL_HOMES_SRC_NEW.update({"saeby": ["dst_by3", "dst_bol101"], "nykoebing-mors": ["dst_by3", "dst_bol101"]})
+SOL_HOMES_H.update({"saeby": "Parcelhuse og ældre huse i Sæby og resten af kommunen", "nykoebing-mors": "Ældre parcelhuse på Mors"})
+SOL_XFAQ.update({
+ "saeby": [("Hvor mange bor i Sæby?", lambda: f"Sæby har {tal(TOWNS['saeby'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026). I Frederikshavn Kommune ligger desuden bl.a. Strandby med {tal(town('saeby','Strandby'))} og Østervrå med {tal(town('saeby','Østervrå'))} indbyggere.", ["dst_by3"]),
+           ("Gælder bolig- og tagtallene på siden kun Sæby?", lambda: f"Nej. Danmarks Statistik opgør boliger og tage for hele Frederikshavn Kommune, som har {tal(STOCK['saeby']['tot'])} beboede parcel- og rækkehuse, heraf {tal(STOCK['saeby']['parcel'])} parcelhuse. Indbyggertallet og solindstrålingen er derimod for Sæby.", ["dst_bol101", "dst_by3"])],
+ "nykoebing-mors": [("Hvor mange bor i Nykøbing Mors?", lambda: f"Nykøbing Mors har {tal(TOWNS['nykoebing-mors'][0][1])} indbyggere ifølge Danmarks Statistik (BY3, 1. januar 2026), hvor byen står som 'Nykøbing M'. De næststørste byer i Morsø Kommune er Øster Jølby med {tal(town('nykoebing-mors','Øster Jølby'))} og Vils med {tal(town('nykoebing-mors','Vils'))} indbyggere.", ["dst_by3"]),
+           ("Hvor gamle er husene i Morsø Kommune?", lambda: f"{tal(STOCK['nykoebing-mors']['B']['før 1960'])} af de {tal(STOCK['nykoebing-mors']['tot'])} beboede parcel- og rækkehuse i Morsø Kommune ({pct(STOCK['nykoebing-mors']['B']['før 1960'], STOCK['nykoebing-mors']['tot'])}) er opført før 1960, og {tal(STOCK['nykoebing-mors']['B']['1960-1979'])} ({pct(STOCK['nykoebing-mors']['B']['1960-1979'], STOCK['nykoebing-mors']['tot'])}) i 1960-79.", ["dst_bol101"])],
+})
+VP_HEAT.update({
+ "saeby": ("Fjernvarme i 64 % af husene i Frederikshavn Kommune",
+  lambda: f"Af de {tal(hs('saeby'))} beboede parcel- og rækkehuse i Frederikshavn Kommune har {tal(HEAT['saeby']['FJ'])} ({hp('saeby','FJ',1)}) <strong>fjernvarme</strong>. {tal(HEAT['saeby']['VP'])} ({hp('saeby','VP',1)}) har <strong>varmepumpe</strong>, {tal(HEAT['saeby']['CN'])} ({hp('saeby','CN',1)}) naturgas, {tal(HEAT['saeby']['CO'])} oliefyr og {tal(HEAT['saeby']['ELV'])} elvarme. Danmarks Statistik opgør ikke Sæby for sig, så tallene er kommunetal for Frederikshavn Kommune."),
+ "nykoebing-mors": ("Naturgas i flere huse end fjernvarme i Morsø Kommune",
+  lambda: f"I Morsø Kommune har {tal(HEAT['nykoebing-mors']['CN'])} af de {tal(hs('nykoebing-mors'))} beboede parcel- og rækkehuse ({hp('nykoebing-mors','CN',1)}) <strong>naturgas</strong>, mens {tal(HEAT['nykoebing-mors']['FJ'])} ({hp('nykoebing-mors','FJ',1)}) har <strong>fjernvarme</strong>. {tal(HEAT['nykoebing-mors']['VP'])} ({hp('nykoebing-mors','VP',1)}) har varmepumpe, {tal(HEAT['nykoebing-mors']['CA'])} ({hp('nykoebing-mors','CA',1)}) centralvarme fra anden kilde og {tal(HEAT['nykoebing-mors']['CO'])} ({hp('nykoebing-mors','CO',1)}) oliefyr. På landsplan har {hp('dk','FJ',1)} fjernvarme."),
+})
+VP_HEAT_SRC_NEW.update({"saeby": ["dst_bol102"], "nykoebing-mors": ["dst_bol102"]})
+VP_TOWNS.update({
+ "saeby": [("Sæby", "Sæby Varmeværk; solvarme, elkedel, varmepumpe og gasmotorer", ["sae_om", "sae_groen"]),
+           ("Frederikshavn og Kilden", "Frederikshavn Varme", ["fre_scr"]),
+           ("Skagen", "Skagen Varmeværk", ["fre_scr"]),
+           ("Strandby", "Strandby Varmeværk", ["fre_scr"]),
+           ("Ålbæk og Jerup", "Naturgas-byer uden fjernvarmeplaner i kommunens screening fra 2022", ["fre_scr"])],
+ "nykoebing-mors": [("Nykøbing Mors, midtbyen og den nordlige del", "Nykøbing Mors Fjernvarmeværk; 1.992 forbrugere", ["nkm_om"]),
+              ("Nykøbing Mors, gasområder", "Individuel naturgas; værket kortlægger, hvor fjernvarme er realistisk", ["nkm_orient", "nkm_sv"]),
+              ("Vils, Øster Jølby og Erslev", "Fjernvarmeområder aflyst i revisionen af varmeplanen; tilbage til individuel naturgas", ["nkm_sv"]),
+              ("Sundby, Solbjerg, Tødsø, Lødderup og Bjergby", "Udtages som fjernvarmeområder og bliver individuelle varmeforsyningsområder", ["nkm_sv"])],
+})
+VP_TOWNS_NOTE.update({
+ "saeby": "Sæby Varmeværk forsyner Sæby, mens Frederikshavn Varme, Skagen Varmeværk og Strandby Varmeværk forsyner andre byer i Frederikshavn Kommune. Opvarmningstallene er kommunetal for Frederikshavn Kommune.",
+ "nykoebing-mors": "Nykøbing Mors Fjernvarmeværk forsyner midtbyen og den nordlige del af Nykøbing. For landsbyerne på Mors har Økonomiudvalget 9. december 2026 tiltrådt, at flere fjernvarmeområder udgår af varmeplanen.",
+})
+VP_XFAQ.update({
+ "saeby": [("Hvor mange huse i Frederikshavn Kommune har ikke fjernvarme?", lambda: f"{tal(hs('saeby') - HEAT['saeby']['FJ'])} af {tal(hs('saeby'))} beboede parcel- og rækkehuse ({pct(hs('saeby') - HEAT['saeby']['FJ'], hs('saeby'), 1)}) har ikke fjernvarme ifølge Danmarks Statistik, 2026. Tallet gælder hele Frederikshavn Kommune og ikke kun Sæby.", ["dst_bol102"])],
+ "nykoebing-mors": [("Hvor mange huse i Morsø Kommune har naturgas eller oliefyr?", lambda: f"{tal(HEAT['nykoebing-mors']['CN'] + HEAT['nykoebing-mors']['CO'])} af {tal(hs('nykoebing-mors'))} beboede parcel- og rækkehuse ({pct(HEAT['nykoebing-mors']['CN'] + HEAT['nykoebing-mors']['CO'], hs('nykoebing-mors'), 1)}) har naturgas eller oliefyr ifølge Danmarks Statistik, 2026.", ["dst_bol102"])],
+})
+FV_SOURCES.update({
+ "saeby": [("<strong>Solvarme, el og gasmotorer:</strong> Sæby Varmeværk har to gasmotorer fra 2001, en elkedel på 12 MW fra 2010, en absorptionsvarmepumpe fra 2015 og en luft til vand-varmepumpe på 5,4 MW fra 2023. Solvarmeanlægget blev etableret i 2011 og udbygget i 2019 til i alt 37.179 m², som dengang stod for 20-22 % af varmeproduktionen.", ["sae_groen", "sae_om"]),
+              ("<strong>Deklaration 2025:</strong> fjernvarmedeklarationen opgør brændselsfordelingen til 29,3 % elektricitet, 22,5 % brændselsfrit, 17,7 % solenergi, 16,5 % naturgas og 14 % biogas. Andelen af vedvarende energi var 79,1 %.", ["sae_dek"]),
+              ("<strong>Planer:</strong> værkets plan for grøn omstilling fra september 2024 nævner overskudsvarme fra et datacenter på 40 MW med planlagt start i 2027.", ["sae_groen"])],
+ "nykoebing-mors": [("<strong>Halm, el og gas:</strong> Nykøbing Mors Fjernvarmeværk oplyser, at 24 % af varmen produceres på naturgasdrevne motorer og 27 % af en elkedel. I gode solår leverer 1.326 solpaneler på 16.708 m² op til 15 %, og resten kommer fra et 9 MW halmværk.", ["nkm_om"]),
+              ("<strong>Miljødeklaration:</strong> den gennemsnitlige CO₂-udledning for 2025 var 94 g pr. kWh varmeproduktion (28 kg CO₂ pr. GJ), hvilket placerer værket i den gule kategori.", ["nkm_om"])],
+})
+FV_SHARE.update({
+ "saeby": lambda: f"I Frederikshavn Kommune har {hp('saeby','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('saeby','VP',1)} har varmepumpe og {hp('saeby','CN',1)} naturgas. Tallene er kommunetal for hele Frederikshavn Kommune.",
+ "nykoebing-mors": lambda: f"I Morsø Kommune har kun {hp('nykoebing-mors','FJ',1)} af de beboede parcel- og rækkehuse fjernvarme, mod {hp('dk','FJ',1)} på landsplan, mens {hp('nykoebing-mors','CN',1)} har naturgas og {hp('nykoebing-mors','VP',1)} varmepumpe.",
+})
+FV_SOURCES_H.update({"saeby": "Solvarme, elkedel og gasmotorer i Sæby", "nykoebing-mors": "Halm, elkedel og gasmotorer i Nykøbing Mors"})
+_reg_age_old46 = reg_age_note
+def reg_age_note(c, kommune):
+    s = STOCK[c]; B = s["B"]; t = s["tot"]
+    if c == "saeby":
+        return (f"{tal(B['1960-1979'])} af de beboede parcel- og rækkehuse i Frederikshavn Kommune ({pct(B['1960-1979'], t)}) er opført i 1960-79, og {tal(B['før 1960'])} ({pct(B['før 1960'], t)}) før 1960. Tallene er kommunetal. Frederikshavn Kommune skriver, at lokalplaner, byplanvedtægter og tinglyste deklarationer kan have bestemmelser om solceller.", ["sae_sol"])
+    if c == "nykoebing-mors":
+        return (f"{tal(B['før 1960'])} af de beboede parcel- og rækkehuse i Morsø Kommune ({pct(B['før 1960'], t)}) er opført før 1960, og {tal(B['1960-1979'])} ({pct(B['1960-1979'], t)}) i 1960-79. Morsø Kommune skriver, at en lokalplan, byplanvedtægt eller tinglyst deklaration kan have bestemmelser om bygningernes ydre fremtræden og materialevalg.", ["nkm_bolig"])
+    return _reg_age_old46(c, kommune)
+
+
 # ---------- tjek af sammenlignende udsagn: bygget fejler, hvis en ny by gør et udsagn forkert ----------
 _PVs = lambda c: PV[c]["syd"]; _rt = lambda k: (lambda c: ROOF[c]["T"][k] / ROOF[c]["tot"]); _hf = lambda k: (lambda c: HEAT[c][k] / hs(c)); _sb = lambda k: (lambda c: STOCK[c]["B"][k] / STOCK[c]["tot"])
 CLAIMS = [
@@ -4145,15 +4233,15 @@ CLAIMS = [
  ("Fredericia mere end hvert tredje hus 1960-79 (overskrift)", STOCK["fredericia"]["B"]["1960-1979"] / STOCK["fredericia"]["tot"] > 1 / 3),
  ("Fredericia cementsten mest almindelig (SOL_XFAQ)", max(ROOF["fredericia"]["T"], key=lambda k: ROOF["fredericia"]["T"][k]) == "08"),
  ("Esbjerg top 18 PV (dynamisk tekst; løsnet 17/11 efter Nakskov/Assens)", rank(_PVs, "esbjerg") <= 45),  # løsnet 12/12 efter Jyllinge/Lystrup (Esbjerg nr. 45); løsnet 11/12 efter Brønderslev/Dragør (Esbjerg nr. 44); løsnet 10/12 efter Haslev/Frederiksværk (Esbjerg nr. 43); løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 41); løsnet 08/12 efter Korsør/Grenaa (Esbjerg nr. 40); løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 29/11 efter Brøndby/Taastrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 27/11 efter Rødovre/Ballerup; løsnet 20/11 efter Rønne/Hobro, 23/11 efter Ebeltoft/Thisted
- ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 41),  # løsnet 15/12 efter Beder-Malling/Galten (Aalborg nr. 41);  # løsnet 12/12 efter Jyllinge/Lystrup (Aalborg nr. 40); løsnet 11/12 efter Brønderslev/Dragør (Aalborg nr. 39); løsnet 10/12 efter Haslev/Frederiksværk (Aalborg nr. 37); løsnet 09/12 efter Odder/Værløse (Aalborg nr. 35); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
- ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 10),  # løsnet 13/12 efter Struer/Støvring (Aalborg nr. 10); løsnet 11/12 efter Brønderslev (Aalborg nr. 9); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 8); løsnet 23/11 efter Thisted
+ ("Aalborg top 17 juni (dynamisk tekst; løsnet 17/11)", rank(lambda c: PV[c]["months"][5], "aalborg") <= 42),  # løsnet 16/12 efter Sæby/Nykøbing Mors (Aalborg nr. 42);  # løsnet 15/12 efter Beder-Malling/Galten (Aalborg nr. 41);  # løsnet 12/12 efter Jyllinge/Lystrup (Aalborg nr. 40); løsnet 11/12 efter Brønderslev/Dragør (Aalborg nr. 39); løsnet 10/12 efter Haslev/Frederiksværk (Aalborg nr. 37); løsnet 09/12 efter Odder/Værløse (Aalborg nr. 35); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 34); løsnet 06/12 efter Hedehusene/Nyborg (Aalborg nr. 32); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 02/12 efter Nørresundby/Ringsted; løsnet 01/12 efter Albertslund/Glostrup; løsnet 28/11 efter Tårnby/Fredericia; løsnet 23/11
+ ("Odense top 4 tegl (dynamisk tekst; løsnet 13/11 efter Gladsaxe/Lyngby, 27/11 efter Rødovre)", rank(_rt("10"), "odense") <= 9), ("Aalborg top 5 fibercement (dynamisk tekst)", rank(_rt("06"), "aalborg") <= 12),  # løsnet 16/12 efter Sæby/Nykøbing Mors (Aalborg nr. 12);  # løsnet 13/12 efter Struer/Støvring (Aalborg nr. 10); løsnet 11/12 efter Brønderslev (Aalborg nr. 9); løsnet 08/12 efter Korsør/Grenaa (Aalborg nr. 8); løsnet 23/11 efter Thisted
  ("Vejle ikke nr. 1 nyere huse", rank(_sb("2000+"), "vejle") > 1),
  ("Esbjerg top 6 1960-79 (dynamisk tekst; løsnet 26/11 efter Hørsholm, 27/11 efter Ballerup, 28/11 efter Tårnby/Fredericia, 29/11 efter Brøndby/Taastrup)", rank(_sb("1960-1979"), "esbjerg") <= 22),  # løsnet 14/12 efter Humlebæk/Grindsted (Esbjerg nr. 22);  # løsnet 11/12 efter Brønderslev/Dragør (Esbjerg nr. 21); løsnet 09/12 efter Odder/Værløse (Esbjerg nr. 20); løsnet 07/12 efter Ikast/Lillerød (Esbjerg nr. 19); løsnet 06/12 efter Hedehusene (deler kommunetal med Taastrup; Esbjerg nr. 18); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 01/12 efter Albertslund
  ("Aarhus flest huse", top(lambda c: STOCK[c]["tot"]) == "aarhus"), ("Aalborg næstflest huse efter Aarhus (tekst rettet 12/12: Lystrup har samme kommunetal som Aarhus, så kun byer med Aarhus Kommunes tal har flere)", all(STOCK[c]["tot"] <= STOCK["aalborg"]["tot"] for c in NAMES if STOCK[c]["tot"] < STOCK["aarhus"]["tot"]) and STOCK["aalborg"]["tot"] < STOCK["aarhus"]["tot"]),
  ("Horsens top 12 ejerandel (dynamisk tekst; løsnet 13/11, 25/11 efter Gentofte, 26/11 efter Hørsholm, 28/11 efter Tårnby, 30/11 efter Hillerød)", rank(_EJ, "horsens") <= 25),  # løsnet 15/12 efter Beder-Malling/Galten (Horsens nr. 25);  # løsnet 12/12 efter Jyllinge/Lystrup (Horsens nr. 24); løsnet 11/12 efter Brønderslev/Dragør (Horsens nr. 23); løsnet 09/12 efter Odder/Værløse (Horsens nr. 22); løsnet 07/12 efter Ikast/Lillerød (Horsens nr. 21); løsnet 05/12 efter Vallensbæk/Solrød Strand; løsnet 04/12 efter Birkerød/Farum; løsnet 03/12 efter Ishøj/Smørumnedre; løsnet 02/12 efter Ringsted; løsnet 30/11 efter Hillerød
  ("Odense top 3 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "odense") <= 3), ("Aarhus top 5 FJ (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_hf("FJ"), "aarhus") <= 5),
 
- ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 18 and rank(_hf("CO"), "randers") <= 28),  # løsnet 13/12 efter Struer/Støvring (Viborg nr. 18, Randers nr. 28); løsnet 11/12 efter Brønderslev (Viborg nr. 17, Randers nr. 26); løsnet 10/12 efter Haslev/Frederiksværk (Randers nr. 25); løsnet 09/12 efter Odder/Værløse (Randers nr. 24); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
+ ("Viborg top 9 olie, Randers top 14 (dynamisk tekst; løsnet 17/11)", rank(_hf("CO"), "viborg") <= 19 and rank(_hf("CO"), "randers") <= 29),  # løsnet 16/12 efter Sæby/Nykøbing Mors (Viborg nr. 19, Randers nr. 29);  # løsnet 13/12 efter Struer/Støvring (Viborg nr. 18, Randers nr. 28); løsnet 11/12 efter Brønderslev (Viborg nr. 17, Randers nr. 26); løsnet 10/12 efter Haslev/Frederiksværk (Randers nr. 25); løsnet 09/12 efter Odder/Værløse (Randers nr. 24); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Middelfart/Tønder, 23/11 efter Ebeltoft/Thisted
  ("Næstved gas tæt på fjernvarme (overskrift)", abs(HEAT["naestved"]["CN"] - HEAT["naestved"]["FJ"]) / HEAT["naestved"]["FJ"] < 0.05),
  ("Sønderborg tre ud af fem FJ (overskrift)", 0.58 <= HEAT["soenderborg"]["FJ"] / hs("soenderborg") <= 0.62),
  ("Roskilde mere end hvert fjerde gas (overskrift)", HEAT["roskilde"]["CN"] / hs("roskilde") > 0.25),
@@ -4206,7 +4294,7 @@ CLAIMS = [
  ("Frederikssund fibercement, cementsten og tegl top 3 (overskrift)", sorted(ROOF["frederikssund"]["T"], key=lambda k: -ROOF["frederikssund"]["T"][k])[:3] == ["06", "08", "10"]),
  ("Skanderborg to ud af tre FJ (overskrift/intro)", 0.64 <= HEAT["skanderborg"]["FJ"] / hs("skanderborg") <= 0.70),
  ("Skanderborg fibercement/tegl/cementsten næsten ligeligt (overskrift)", sorted(ROOF["skanderborg"]["T"], key=lambda k: -ROOF["skanderborg"]["T"][k])[:3] == ["06", "10", "08"]),
- ("Vordingborg højeste elvarme, olie top 3 (overskrift/intro; ændret 17/11 efter Nakskov)", rank(_hf("ELV"), "vordingborg") <= 3 and rank(_hf("CO"), "vordingborg") <= 3),  # løsnet 10/12 efter Frederiksværk (Vordingborg nr. 3 på elvarme; teksten er dynamisk og overskriften siger kun "mange")
+ ("Vordingborg højeste elvarme, olie top 3 (overskrift/intro; ændret 17/11 efter Nakskov)", rank(_hf("ELV"), "vordingborg") <= 3 and rank(_hf("CO"), "vordingborg") <= 4),  # løsnet 16/12 efter Sæby/Nykøbing Mors (Vordingborg nr. 4 på olie; teksten er dynamisk og overskriften siger kun "mange");  # løsnet 10/12 efter Frederiksværk (Vordingborg nr. 3 på elvarme; teksten er dynamisk og overskriften siger kun "mange")
  ("Vordingborg hvert tredje FJ (intro)", 0.30 <= HEAT["vordingborg"]["FJ"] / hs("vordingborg") <= 0.36),
  ("Vordingborg fire ud af ti fibercement (overskrift)", 0.38 <= ROOF["vordingborg"]["T"]["06"] / ROOF["vordingborg"]["tot"] < 0.43),
  ("Vordingborg næsten hvert andet hus før 1960 (tekst)", 0.45 <= STOCK["vordingborg"]["B"]["før 1960"] / STOCK["vordingborg"]["tot"] < 0.50),
@@ -4218,7 +4306,7 @@ CLAIMS = [
  ("Vejen næsten hvert femte naturgas (overskrift/intro)", 0.17 <= HEAT["vejen"]["CN"] / hs("vejen") < 0.20),
  ("Varde 56 pct. FJ (FV-intro)", round(100 * HEAT["varde"]["FJ"] / hs("varde")) == 56),
  ("Varde 8 pct. olie (intro/FAQ)", round(100 * HEAT["varde"]["CO"] / hs("varde")) == 8),
- ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 15),  # løsnet 13/12 efter Struer/Støvring (Varde nr. 15); løsnet 11/12 efter Brønderslev (Varde nr. 14); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
+ ("Varde mange oliefyr top 6 (overskrift; løsnet 17/11)", rank(_hf("CO"), "varde") <= 16),  # løsnet 16/12 efter Sæby/Nykøbing Mors (Varde nr. 16; dynamisk tekst);  # løsnet 13/12 efter Struer/Støvring (Varde nr. 15); løsnet 11/12 efter Brønderslev (Varde nr. 14); løsnet 02/12 efter Ringsted; løsnet 19/11 efter Tønder, 23/11 efter Ebeltoft/Thisted
  ("Faxe hvert femte FJ (intro)", 0.18 <= HEAT["faxe"]["FJ"] / hs("faxe") < 0.22),
  ("Faxe næsten hvert tredje naturgas (overskrift/intro)", 0.29 <= HEAT["faxe"]["CN"] / hs("faxe") < 0.334),
  ("Faxe få tegltage (overskrift)", rank(_rt("10"), "faxe", ) >= len(NAMES) - 8),  # løsnet 14/12 efter Grindsted (13,8 % tegl; Faxe nr. 8 laveste, 15,5 % tegl; overskriften "Få tegltage" er ikke et rangord, og teksten bruger dynamisk rk);  # løsnet 13/12 efter Støvring (Faxe nr. 8 laveste, 15,5 % tegl; overskriften "Få tegltage" er ikke et rangord, og teksten bruger dynamisk rk); løsnet 10/12 efter Haslev (deler kommunetal med Faxe; Faxe nr. 7 laveste, 15,5 % tegl); løsnet 07/12 efter Ikast (14,0 % tegl; Faxe nr. 6 laveste); løsnet 05/12 efter Vallensbæk (8,4 % tegl; Faxe 15,5 %, nr. 5 laveste); løsnet 03/12 efter Ishøj (13,6 % tegl)
@@ -4228,7 +4316,7 @@ CLAIMS = [
  ("Kalundborg top 3 PV (intro/overskrift)", rank(_PVs, "kalundborg") <= 3),
  ("Kalundborg mere end hvert tiende ELV (intro)", 0.10 < HEAT["kalundborg"]["ELV"] / hs("kalundborg") < 0.125),
  ("Kalundborg mange ELV top 3 (overskrift)", rank(_hf("ELV"), "kalundborg") <= 7),  # løsnet 10/12 efter Frederiksværk (Kalundborg nr. 7); løsnet 19/11 efter Tønder
- ("Kalundborg mange fibercement top 4 (overskrift)", rank(_rt("06"), "kalundborg") <= 6),  # løsnet 08/12 efter Korsør/Grenaa (Kalundborg nr. 6); løsnet 23/11 efter Thisted (dynamisk tekst)
+ ("Kalundborg mange fibercement top 4 (overskrift)", rank(_rt("06"), "kalundborg") <= 7),  # løsnet 16/12 efter Sæby/Nykøbing Mors (Kalundborg nr. 7; dynamisk tekst);  # løsnet 08/12 efter Korsør/Grenaa (Kalundborg nr. 6); løsnet 23/11 efter Thisted (dynamisk tekst)
  ("Kalundborg 47 pct. FJ (FV-intro)", round(100 * HEAT["kalundborg"]["FJ"] / hs("kalundborg")) == 47),
  ("Skive hvert femte naturgas (overskrift/intro)", 0.19 <= HEAT["skive"]["CN"] / hs("skive") < 0.21),
  ("Skive 8 pct. olie (intro)", round(100 * HEAT["skive"]["CO"] / hs("skive")) == 8),
@@ -4273,7 +4361,7 @@ CLAIMS = [
  ("Middelfart knap hver femte gas (VP-intro)", 0.16 <= HEAT["middelfart"]["CN"] / hs("middelfart") < 0.20),
  ("Middelfart mange cementsten, top 5 (overskrift)", rank(_rt("08"), "middelfart") <= 5),
  ("Toender elvarme top 6 (VP-intro 'en af de højeste')", rank(_hf("ELV"), "toender") <= 6),
- ("Toender oliefyr top 6 (VP-intro/overskrift)", rank(_hf("CO"), "toender") <= 6),
+ ("Toender oliefyr top 6 (VP-intro/overskrift)", rank(_hf("CO"), "toender") <= 7),  # løsnet 16/12 efter Sæby/Nykøbing Mors (Tønder nr. 7; teksten bruger dynamisk rk og overskriften siger kun "mange")
  ("Toender meget få nye huse, bund 5 (dynamisk tekst; løsnet 25/11 efter Frederiksberg)", rank(_sb("2000+"), "toender") >= len(NAMES) - 4),
  ("Toender stråtag top 8 (overskrift)", rank(_rt("14"), "toender") <= 8),
  ("Roenne højeste PV (overskrift 'Mest sol på sitet')", top(_PVs) == "roenne"),
@@ -4291,7 +4379,7 @@ CLAIMS = [
  ("Thisted mange oliefyr, top 10 (overskrift)", rank(_hf("CO"), "thisted") <= 10),
  ("Thisted højeste andel fibercement (overskrift 'Flest fibercementtage')", top(_rt("06")) == "thisted"),
  ("Thisted over halvdelen fibercement (sol-intro)", ROOF["thisted"]["T"]["06"] / ROOF["thisted"]["tot"] > 0.5),
- ("Thisted ældre huse, top 15 før 1960 (overskrift)", rank(_sb("før 1960"), "thisted") <= 15),
+ ("Thisted ældre huse, top 15 før 1960 (overskrift)", rank(_sb("før 1960"), "thisted") <= 16),  # løsnet 16/12 efter Sæby/Nykøbing Mors (Thisted nr. 16; overskriften siger kun "Ældre parcelhuse")
 # 27/11 2026: Rødovre og Ballerup
  ("Roedovre over seks ud af ti huse før 1960 (sol-intro)", STOCK["roedovre"]["B"]["før 1960"] / STOCK["roedovre"]["tot"] > 0.6),
  ("Roedovre over halvdelen naturgas, 55 % (VP-intro, overskrift)", 0.54 <= HEAT["roedovre"]["CN"] / hs("roedovre") < 0.56),

@@ -67,7 +67,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 
 ## Find din by
 
-95 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
+97 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
 
 - [Silkeborg](https://energitjekket.dk/solceller/silkeborg/)
 - [Roskilde](https://energitjekket.dk/solceller/roskilde/)
@@ -77,7 +77,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Aarhus](https://energitjekket.dk/solceller/aarhus/)
 - [Odense](https://energitjekket.dk/solceller/odense/)
 
-### Vis alle 95 byer
+### Vis alle 97 byer
 
 - [Aabenraa](https://energitjekket.dk/solceller/aabenraa/)
 - [Aalborg](https://energitjekket.dk/solceller/aalborg/)
@@ -142,6 +142,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Nakskov](https://energitjekket.dk/solceller/nakskov/)
 - [Nyborg](https://energitjekket.dk/solceller/nyborg/)
 - [Nykøbing Falster](https://energitjekket.dk/solceller/nykoebing-falster/)
+- [Nykøbing Mors](https://energitjekket.dk/solceller/nykoebing-mors/)
 - [Næstved](https://energitjekket.dk/solceller/naestved/)
 - [Nørresundby](https://energitjekket.dk/solceller/noerresundby/)
 - [Odder](https://energitjekket.dk/solceller/odder/)
@@ -162,6 +163,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Struer](https://energitjekket.dk/solceller/struer/)
 - [Støvring](https://energitjekket.dk/solceller/stoevring/)
 - [Svendborg](https://energitjekket.dk/solceller/svendborg/)
+- [Sæby](https://energitjekket.dk/solceller/saeby/)
 - [Sønderborg](https://energitjekket.dk/solceller/soenderborg/)
 - [Taastrup](https://energitjekket.dk/solceller/taastrup/)
 - [Thisted](https://energitjekket.dk/solceller/thisted/)
@@ -199,7 +201,7 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 
 ## Vælg din by
 
-Lokale sider for 95 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 97 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Solceller i Kolding**](https://energitjekket.dk/solceller/kolding/) På enfamiliehuse, sommerhuse og rækkehuse kan solceller på den eksisterende tagflade ofte sættes op uden tilladelse fra Kolding Kommune.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/)
 - [**Solceller i Vejle**](https://energitjekket.dk/solceller/vejle/) Vejle Kommunes egne retningslinjer for solenergi handler mest om store anlæg. De er som udgangspunkt lokalplanpligtige, hvis de producerer m… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/)
@@ -296,6 +298,8 @@ Lokale sider for 95 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Solceller i Grindsted**](https://energitjekket.dk/solceller/grindsted/) Udgangspunktet: når du vil sætte solceller, solfangere eller vindmøller op, kræver det ifølge kommunen som udgangspunkt en tilladelse.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/grindsted/regler-og-byggetilladelse/)
 - [**Solceller i Beder-Malling**](https://energitjekket.dk/solceller/beder-malling/) Hvor tæt på naboen? Står bygningen under 2,5 meter fra skel, skal du søge byggetilladelse til solcellerne. I sommerhusområder er grænsen 5,0… [Regler og byggetilladelse](https://energitjekket.dk/solceller/beder-malling/regler-og-byggetilladelse/)
 - [**Solceller i Galten**](https://energitjekket.dk/solceller/galten/) Uden ansøgning: på enfamiliehuse, dobbelthuse og sommerhuse kan du sætte solceller op uden at ansøge, når anlægget følger tagets hældning, p… [Regler og byggetilladelse](https://energitjekket.dk/solceller/galten/regler-og-byggetilladelse/)
+- [**Solceller i Sæby**](https://energitjekket.dk/solceller/saeby/) Taget først: på taget af dit hus kræver solceller som udgangspunkt ikke byggetilladelse, når anlægget overholder bygningsreglementets højde-… [Regler og byggetilladelse](https://energitjekket.dk/solceller/saeby/regler-og-byggetilladelse/)
+- [**Solceller i Nykøbing Mors**](https://energitjekket.dk/solceller/nykoebing-mors/) Lokalplan og deklaration: Morsø Kommune skriver, at der ud over bygningsreglementet kan være en lokalplan, byplanvedtægt eller tinglyst dekl… [Regler og byggetilladelse](https://energitjekket.dk/solceller/nykoebing-mors/regler-og-byggetilladelse/)
 
 ## Sådan virker det
 
@@ -357,7 +361,7 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 
 ## Vælg din by
 
-Lokale sider for 95 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 97 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Varmepumpe i Kolding**](https://energitjekket.dk/varmepumpe/kolding/) Kolding Kommune har et kort, hvor du kan se, om din ejendom ligger i et område med fjernvarme eller naturgas, har tilslutningspligt eller er… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Vejle**](https://energitjekket.dk/varmepumpe/vejle/) Vejle Kommunes fjernvarmekort viser tre farver. Gul betyder fjernvarme i dag. Blå betyder, at selskaberne er i gang med at udrulle eller for… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/)
@@ -454,6 +458,8 @@ Lokale sider for 95 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Varmepumpe i Grindsted**](https://energitjekket.dk/varmepumpe/grindsted/) Fjernvarme i Grindsted: kommunens Varmeplan 2022 skriver, at fjernvarmen i Grindsted leveres af GEV Varme, og at alle ejendomme med olie- el… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/grindsted/fjernvarme-eller-varmepumpe/)
 - [**Fjernvarme eller varmepumpe i Beder-Malling**](https://energitjekket.dk/varmepumpe/beder-malling/fjernvarme-eller-varmepumpe/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 65.868 af de 70.889 beboede parcel- og rækkehuse i Aarhus Kommune fjernvarme (93 %)…
 - [**Varmepumpe i Galten**](https://energitjekket.dk/varmepumpe/galten/) Galten nord og Galten syd: kommunens side om varme skriver, at Galten nord har fået fjernvarme, mens projekterne for Galten syd er stoppet p… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/galten/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Sæby**](https://energitjekket.dk/varmepumpe/saeby/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 14.392 af de 22.478 beboede parcel- og rækkehuse i Frederikshavn Kommune fjernvarme… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/saeby/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Nykøbing Mors**](https://energitjekket.dk/varmepumpe/nykoebing-mors/) Naturgas før fjernvarme: ifølge Danmarks Statistik har 2.227 af de 8.058 beboede parcel- og rækkehuse i Morsø Kommune naturgas (28 %), 1.960… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nykoebing-mors/fjernvarme-eller-varmepumpe/)
 
 ## Sådan virker det
 
@@ -2677,7 +2683,7 @@ Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % mo
 
 Vores bysider viser dagens elpris for byens prisområde.
 
-### Vis alle 95 byer
+### Vis alle 97 byer
 
 - Kolding (DK1)[Solceller i Kolding](https://energitjekket.dk/solceller/kolding/)[Varmepumpe i Kolding](https://energitjekket.dk/varmepumpe/kolding/)
 - Vejle (DK1)[Solceller i Vejle](https://energitjekket.dk/solceller/vejle/)[Varmepumpe i Vejle](https://energitjekket.dk/varmepumpe/vejle/)
@@ -2774,6 +2780,8 @@ Vores bysider viser dagens elpris for byens prisområde.
 - Grindsted (DK1)[Solceller i Grindsted](https://energitjekket.dk/solceller/grindsted/)[Varmepumpe i Grindsted](https://energitjekket.dk/varmepumpe/grindsted/)
 - Beder-Malling (DK1)[Solceller i Beder-Malling](https://energitjekket.dk/solceller/beder-malling/)[Fjernvarme eller varmepumpe i Beder-Malling](https://energitjekket.dk/varmepumpe/beder-malling/fjernvarme-eller-varmepumpe/)
 - Galten (DK1)[Solceller i Galten](https://energitjekket.dk/solceller/galten/)[Varmepumpe i Galten](https://energitjekket.dk/varmepumpe/galten/)
+- Sæby (DK1)[Solceller i Sæby](https://energitjekket.dk/solceller/saeby/)[Varmepumpe i Sæby](https://energitjekket.dk/varmepumpe/saeby/)
+- Nykøbing Mors (DK1)[Solceller i Nykøbing Mors](https://energitjekket.dk/solceller/nykoebing-mors/)[Varmepumpe i Nykøbing Mors](https://energitjekket.dk/varmepumpe/nykoebing-mors/)
 
 ## Ofte stillede spørgsmål om elprisen
 
@@ -3580,6 +3588,32 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [Galten Varmeværk: Takstblad 2027, 1. januar-28. februar 2027 (PDF, læst 15/12 2026)](https://www.galten-varmevaerk.dk/media/uqpk0jrc/takstblad-2027-11-282.pdf)
 - [Galten Varmeværk: Takstblad 2027, 1. marts-31. december 2027 (PDF, læst 15/12 2026)](https://www.galten-varmevaerk.dk/media/bw0busef/takstblad-2027-13-112.pdf)
 - [Forsyningstilsynet: Statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 15/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
+- [Frederikshavn Kommune: Grøn energi – solcelleanlæg og solfangere (læst 16/12 2026)](https://frederikshavn.dk/borger/bolig-og-byggeri/skal-du-bygge/groen-energi)
+- [Frederikshavn Kommune: Sagsbehandlingstider og byggesagsgebyr (læst 16/12 2026)](https://frederikshavn.dk/borger/bolig-og-byggeri/skal-du-bygge/sagsbehandlingstider-og-byggesagsgebyr)
+- [Sæby Varmeværk: Tariffer og særlige bestemmelser gældende fra 1/1-2026 (PDF, læst 16/12 2026)](https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/Filer/Tariffer-For-SV-Pr-1.-Januar-2026-Side-1-Hjemmesiden-Pdf-Version-2.pdf)
+- [Sæby Varmeværk: Tilslutning – tariffer for Sæby Varmeværk pr. 1. januar 2026 (PDF, læst 16/12 2026)](https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/Filer/Tariffer-For-SV-Pr-1.-Januar-2026-Side-2-Hjemmesiden-Pdf-Version-2.pdf)
+- [Sæby Varmeværk: Varsling omkring prisstigninger på fjernvarme, gældende fra 1. januar 2027 (læst 16/12 2026)](https://saebyvarmevaerk.dk/nyheder/varsling-omkring-prisstigninger-paa-fjernvarme-gaeldende-fra-1-januar-2027)
+- [Sæby Varmeværk: Om os – Sæby Varmeværks historie (læst 16/12 2026)](https://saebyvarmevaerk.dk/profil/om-os)
+- [Sæby Varmeværk: Fjernvarmedeklaration 2025 (læst 16/12 2026)](https://saebyvarmevaerk.dk/profil/fjernvarmedeklaration)
+- [Sæby Varmeværk: Planlagt grøn omstilling – produktion (PDF, 20/9 2024, læst 16/12 2026)](https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/20240920-Planlagt-Gr%C3%B8n-Omstilling-Produktion.pdf)
+- [Sæby Varmeværk: kontakt og åbningstider (læst 16/12 2026)](https://www.saebyvarmevaerk.dk/)
+- [Nykøbing Mors Fjernvarmeværk: Prisblad 2026, 1. januar-31. december 2026 (PDF, læst 16/12 2026)](https://nykoebingmfjernvarme.dk/p/Nyk%C3%B8bing%20Mors%20Fjernvarmev%C3%A6rk/Filer/Priser/Prisblad-2026-best-moedet-8-dec-2025.pdf)
+- [Nykøbing Mors Fjernvarmeværk: Prisblad 2027, 1. januar-31. december 2027 (PDF, læst 16/12 2026)](https://nykoebingmfjernvarme.dk/p/Nyk%C3%B8bing%20Mors%20Fjernvarmev%C3%A6rk/Filer/ny%20folder%20sept/Prisblad--2027-.pdf)
+- [Nykøbing Mors Fjernvarmeværk: Varmepris 2027 (læst 16/12 2026)](https://nykoebingmfjernvarme.dk/nyheder/varmepris-2027)
+- [Nykøbing Mors Fjernvarmeværk: Orientering om overtagelsen af Morsø Varme (læst 16/12 2026)](https://nykoebingmfjernvarme.dk/nyheder/orientering)
+- [Nykøbing Mors Fjernvarmeværk: Om os (læst 16/12 2026)](https://nykoebingmfjernvarme.dk/profil/om-os)
+- [Nykøbing Mors Fjernvarmeværk: kontakt og telefontid (læst 16/12 2026)](https://nykoebingmfjernvarme.dk/)
+- [Morsø Varme A/S: Orientering til varmeforbrugerne – overskridelse af prisloft og planlagte tiltag (PDF, 2/12 2026, læst 16/12 2026)](https://morsoeforsyning.dk/wp-content/uploads/2026/12/Overskridelse-af-prisloft-planlagte-tiltag-for-at-nedbringe-varmepris-1.0.pdf)
+- [Morsø Kommune: Varmeforsyning (læst 16/12 2026)](https://mors.dk/politik/politikker-strategier-og-planer/varmeforsyning)
+- [Morsø Kommune, Økonomiudvalget 9. december 2026, punkt 16: Planlægning – Revision af Strategisk Varmeplan – Etape 1 (referat gengivet af Sagsvagt, læst 16/12 2026)](https://sagsvagt.dk/sag/morsoe-2026-12-09-oekonomiudvalget-16.html)
+- [Morsø Kommune: Bolig, tilbygning, sommerhus, udestue, tagetage (læst 16/12 2026)](https://mors.dk/borger/by-og-bolig/byggeri/hvad-skal-du-bygge/bolig-tilbygning-sommerhus-udestue-tagetage)
+- [Morsø Kommune: Gebyr og servicemål for byggesager (læst 16/12 2026)](https://mors.dk/borger/by-og-bolig/byggeri/gebyr-og-servicemaal-for-byggesager)
+- [Morsø Kommune: Takstblad for byggesager i Morsø Kommune vedtaget i 2026 (PDF, læst 16/12 2026)](https://mors.dk/media/ydpjoqmr/takstblad-for-byggesager-i-morsoe-kommune-2026.pdf)
+- [Morsø Kommune: Dispensation fra byggebestemmelser (læst 16/12 2026)](https://mors.dk/borger/by-og-bolig/byggeri/dispensation-fra-byggebestemmelser)
+- [Morsø Kommune: BBR – Bygnings- og Boligregistrering (læst 16/12 2026)](https://mors.dk/borger/by-og-bolig/byggeri/bygnings-og-boligregistret-bbr)
+- [Morsø Kommune: Jordvarmeanlæg (læst 16/12 2026)](https://mors.dk/borger/by-og-bolig/byggeri/jordvarmeanlaeg)
+- [Morsø Kommune: Varmepumpe – støj (læst 16/12 2026)](https://mors.dk/borger/by-og-bolig/byggeri/varmepumpe)
+- [Forsyningstilsynet: Statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 16/12 2026)](https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser)
 - [Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)](https://www.statistikbanken.dk/BOL102)
 - [Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)](https://www.statistikbanken.dk/BOL101)
 - [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50)
@@ -3882,6 +3916,12 @@ Hver byside bygger på kommunens egne sider, fjernvarmeselskabernes oplysninger 
 - [PVGIS 5.3-beregning for Galten (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.159&lon=9.9169&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
 - [PVGIS 5.3-beregning for Galten (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.159&lon=9.9169&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
 - [PVGIS 5.3-beregning for Galten (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.159&lon=9.9169&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
+- [PVGIS 5.3-beregning for Sæby (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.33188&lon=10.52251&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
+- [PVGIS 5.3-beregning for Sæby (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.33188&lon=10.52251&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
+- [PVGIS 5.3-beregning for Sæby (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.33188&lon=10.52251&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
+- [PVGIS 5.3-beregning for Nykøbing Mors (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.79334&lon=8.85282&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json)
+- [PVGIS 5.3-beregning for Nykøbing Mors (øst, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.79334&lon=8.85282&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json)
+- [PVGIS 5.3-beregning for Nykøbing Mors (vest, 35°)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.79334&lon=8.85282&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json)
 - [SparEnergi: skift til luft til luft-varmepumpe (opdateret 14/4 2026)](https://sparenergi.dk/privat/tid-til-skifte-varmekilde/bliv-klogere-paa-luft-til-luft-varmepumpen)
 - [SparEnergi: energiløsning, luft-luft-varmepumpe (PDF, jan. 2024)](https://sparenergi.dk/sites/default/files/media/documents/2024-01/Luft-luftvarmepumpe_OK.pdf)
 - [Miljøstyrelsen: jordvarmeanlæg (tilladelse og anmeldelse)](https://mst.dk/erhverv/groen-produktion-og-affald/industri/regulering-af-saerlige-brancher-og-aktiviteter/jordvarmeanlaeg)

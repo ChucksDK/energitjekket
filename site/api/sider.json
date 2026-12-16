@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 404,
+ "antal_sider": 412,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 95 byer, fra Kolding til Galten.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 97 byer, fra Kolding til Nykøbing Mors.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": [
@@ -32,8 +32,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 95 byer | Energitjekket",
-   "beskrivelse": "Solceller i 95 byer fra Kolding til Galten: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 97 byer | Energitjekket",
+   "beskrivelse": "Solceller i 97 byer fra Kolding til Nykøbing Mors: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -67,8 +67,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 95 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 95 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 97 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 97 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -5511,6 +5511,132 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/saeby/",
+   "md_url": "https://energitjekket.dk/solceller/saeby/index.md",
+   "titel": "Solceller Sæby 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Sæby: hvad Frederikshavn Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Sæby",
+   "kommune": "Frederikshavn Kommune",
+   "opdateret": "2026-12-16",
+   "kilder": [
+    {
+     "titel": "Frederikshavn Kommune: Grøn energi – solcelleanlæg og solfangere (læst 16/12 2026)",
+     "url": "https://frederikshavn.dk/borger/bolig-og-byggeri/skal-du-bygge/groen-energi"
+    },
+    {
+     "titel": "Frederikshavn Kommune: Sagsbehandlingstider og byggesagsgebyr (læst 16/12 2026)",
+     "url": "https://frederikshavn.dk/borger/bolig-og-byggeri/skal-du-bygge/sagsbehandlingstider-og-byggesagsgebyr"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Sæby (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.33188&lon=10.52251&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Sæby (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.33188&lon=10.52251&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Sæby (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.33188&lon=10.52251&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/nykoebing-mors/",
+   "md_url": "https://energitjekket.dk/solceller/nykoebing-mors/index.md",
+   "titel": "Solceller Nykøbing Mors 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Nykøbing Mors: hvad Morsø Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Nykøbing Mors",
+   "kommune": "Morsø Kommune",
+   "opdateret": "2026-12-16",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Nykøbing Mors (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.79334&lon=8.85282&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Nykøbing Mors (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.79334&lon=8.85282&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Nykøbing Mors (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=56.79334&lon=8.85282&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "Morsø Kommune: Bolig, tilbygning, sommerhus, udestue, tagetage (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/hvad-skal-du-bygge/bolig-tilbygning-sommerhus-udestue-tagetage"
+    },
+    {
+     "titel": "Morsø Kommune: Dispensation fra byggebestemmelser (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/dispensation-fra-byggebestemmelser"
+    },
+    {
+     "titel": "Morsø Kommune: BBR – Bygnings- og Boligregistrering (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/bygnings-og-boligregistret-bbr"
+    },
+    {
+     "titel": "Morsø Kommune: Takstblad for byggesager i Morsø Kommune vedtaget i 2026 (PDF, læst 16/12 2026)",
+     "url": "https://mors.dk/media/ydpjoqmr/takstblad-for-byggesager-i-morsoe-kommune-2026.pdf"
+    },
+    {
+     "titel": "Morsø Kommune: Gebyr og servicemål for byggesager (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/gebyr-og-servicemaal-for-byggesager"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -9820,6 +9946,104 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/saeby/",
+   "md_url": "https://energitjekket.dk/varmepumpe/saeby/index.md",
+   "titel": "Varmepumpe Sæby: luft til vand, tilskud og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Sæby: fjernvarmestatus i Frederikshavn Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Sæby",
+   "kommune": "Frederikshavn Kommune",
+   "opdateret": "2026-12-16",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Sæby Varmeværk: Tariffer og særlige bestemmelser gældende fra 1/1-2026 (PDF, læst 16/12 2026)",
+     "url": "https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/Filer/Tariffer-For-SV-Pr-1.-Januar-2026-Side-1-Hjemmesiden-Pdf-Version-2.pdf"
+    },
+    {
+     "titel": "Sæby Varmeværk: Varsling omkring prisstigninger på fjernvarme, gældende fra 1. januar 2027 (læst 16/12 2026)",
+     "url": "https://saebyvarmevaerk.dk/nyheder/varsling-omkring-prisstigninger-paa-fjernvarme-gaeldende-fra-1-januar-2027"
+    },
+    {
+     "titel": "Sæby Varmeværk: Fjernvarmedeklaration 2025 (læst 16/12 2026)",
+     "url": "https://saebyvarmevaerk.dk/profil/fjernvarmedeklaration"
+    },
+    {
+     "titel": "Sæby Varmeværk: kontakt og åbningstider (læst 16/12 2026)",
+     "url": "https://www.saebyvarmevaerk.dk/"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/nykoebing-mors/",
+   "md_url": "https://energitjekket.dk/varmepumpe/nykoebing-mors/index.md",
+   "titel": "Varmepumpe Nykøbing Mors: luft til vand og tilskud | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Nykøbing Mors: fjernvarmestatus i Morsø Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Nykøbing Mors",
+   "kommune": "Morsø Kommune",
+   "opdateret": "2026-12-16",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Om os (læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/profil/om-os"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Orientering om overtagelsen af Morsø Varme (læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/nyheder/orientering"
+    },
+    {
+     "titel": "Morsø Kommune, Økonomiudvalget 9. december 2026, punkt 16: Planlægning – Revision af Strategisk Varmeplan – Etape 1 (referat gengivet af Sagsvagt, læst 16/12 2026)",
+     "url": "https://sagsvagt.dk/sag/morsoe-2026-12-09-oekonomiudvalget-16.html"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Prisblad 2027, 1. januar-31. december 2027 (PDF, læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/p/Nyk%C3%B8bing%20Mors%20Fjernvarmev%C3%A6rk/Filer/ny%20folder%20sept/Prisblad--2027-.pdf"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: kontakt og telefontid (læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Prisblad 2026, 1. januar-31. december 2026 (PDF, læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/p/Nyk%C3%B8bing%20Mors%20Fjernvarmev%C3%A6rk/Filer/Priser/Prisblad-2026-best-moedet-8-dec-2025.pdf"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -12483,6 +12707,68 @@
     {
      "titel": "Skanderborg Kommune: Byggesagsgebyr (takst godkendt 17/12 2025, læst 15/12 2026)",
      "url": "https://www.skanderborg.dk/borger/flytte-bo-og-bygge/byggeri/byggesagsgebyr"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/saeby/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/saeby/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Sæby: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Frederikshavn Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 16. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Sæby",
+   "kommune": "Frederikshavn Kommune",
+   "opdateret": "2026-12-16",
+   "kilder": [
+    {
+     "titel": "Frederikshavn Kommune: Grøn energi – solcelleanlæg og solfangere (læst 16/12 2026)",
+     "url": "https://frederikshavn.dk/borger/bolig-og-byggeri/skal-du-bygge/groen-energi"
+    },
+    {
+     "titel": "Frederikshavn Kommune: Sagsbehandlingstider og byggesagsgebyr (læst 16/12 2026)",
+     "url": "https://frederikshavn.dk/borger/bolig-og-byggeri/skal-du-bygge/sagsbehandlingstider-og-byggesagsgebyr"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/nykoebing-mors/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/nykoebing-mors/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Morsø Kommune: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Morsø Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 16. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Nykøbing Mors",
+   "kommune": "Morsø Kommune",
+   "opdateret": "2026-12-16",
+   "kilder": [
+    {
+     "titel": "Morsø Kommune: Bolig, tilbygning, sommerhus, udestue, tagetage (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/hvad-skal-du-bygge/bolig-tilbygning-sommerhus-udestue-tagetage"
+    },
+    {
+     "titel": "Morsø Kommune: BBR – Bygnings- og Boligregistrering (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/bygnings-og-boligregistret-bbr"
+    },
+    {
+     "titel": "Morsø Kommune: Dispensation fra byggebestemmelser (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/dispensation-fra-byggebestemmelser"
+    },
+    {
+     "titel": "Morsø Kommune: Takstblad for byggesager i Morsø Kommune vedtaget i 2026 (PDF, læst 16/12 2026)",
+     "url": "https://mors.dk/media/ydpjoqmr/takstblad-for-byggesager-i-morsoe-kommune-2026.pdf"
+    },
+    {
+     "titel": "Morsø Kommune: Gebyr og servicemål for byggesager (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/gebyr-og-servicemaal-for-byggesager"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -17486,6 +17772,136 @@
     {
      "titel": "Galten Varmeværk: Fjernvarmedeklaration 2025 (PDF, læst 15/12 2026)",
      "url": "https://www.galten-varmevaerk.dk/media/etzdhnav/fjernvarmedeklaration-2025-galten-varmevaerk.pdf"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/saeby/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/saeby/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Sæby? Priser 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Sæby? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Sæby",
+   "kommune": "Frederikshavn Kommune",
+   "opdateret": "2026-12-16",
+   "kilder": [
+    {
+     "titel": "Sæby Varmeværk: Tariffer og særlige bestemmelser gældende fra 1/1-2026 (PDF, læst 16/12 2026)",
+     "url": "https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/Filer/Tariffer-For-SV-Pr-1.-Januar-2026-Side-1-Hjemmesiden-Pdf-Version-2.pdf"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Sæby Varmeværk: Varsling omkring prisstigninger på fjernvarme, gældende fra 1. januar 2027 (læst 16/12 2026)",
+     "url": "https://saebyvarmevaerk.dk/nyheder/varsling-omkring-prisstigninger-paa-fjernvarme-gaeldende-fra-1-januar-2027"
+    },
+    {
+     "titel": "Sæby Varmeværk: Tilslutning – tariffer for Sæby Varmeværk pr. 1. januar 2026 (PDF, læst 16/12 2026)",
+     "url": "https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/Filer/Tariffer-For-SV-Pr-1.-Januar-2026-Side-2-Hjemmesiden-Pdf-Version-2.pdf"
+    },
+    {
+     "titel": "Sæby Varmeværk: kontakt og åbningstider (læst 16/12 2026)",
+     "url": "https://www.saebyvarmevaerk.dk/"
+    },
+    {
+     "titel": "Sæby Varmeværk: Planlagt grøn omstilling – produktion (PDF, 20/9 2024, læst 16/12 2026)",
+     "url": "https://www.saebyvarmevaerk.dk/p/S%C3%A6by%20Varmev%C3%A6rk/20240920-Planlagt-Gr%C3%B8n-Omstilling-Produktion.pdf"
+    },
+    {
+     "titel": "Sæby Varmeværk: Om os – Sæby Varmeværks historie (læst 16/12 2026)",
+     "url": "https://saebyvarmevaerk.dk/profil/om-os"
+    },
+    {
+     "titel": "Sæby Varmeværk: Fjernvarmedeklaration 2025 (læst 16/12 2026)",
+     "url": "https://saebyvarmevaerk.dk/profil/fjernvarmedeklaration"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/nykoebing-mors/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/nykoebing-mors/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Nykøbing Mors? 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Nykøbing Mors? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Nykøbing Mors",
+   "kommune": "Morsø Kommune",
+   "opdateret": "2026-12-16",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Prisblad 2026, 1. januar-31. december 2026 (PDF, læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/p/Nyk%C3%B8bing%20Mors%20Fjernvarmev%C3%A6rk/Filer/Priser/Prisblad-2026-best-moedet-8-dec-2025.pdf"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Prisblad 2027, 1. januar-31. december 2027 (PDF, læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/p/Nyk%C3%B8bing%20Mors%20Fjernvarmev%C3%A6rk/Filer/ny%20folder%20sept/Prisblad--2027-.pdf"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Varmepris 2027 (læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/nyheder/varmepris-2027"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Orientering om overtagelsen af Morsø Varme (læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/nyheder/orientering"
+    },
+    {
+     "titel": "Morsø Varme A/S: Orientering til varmeforbrugerne – overskridelse af prisloft og planlagte tiltag (PDF, 2/12 2026, læst 16/12 2026)",
+     "url": "https://morsoeforsyning.dk/wp-content/uploads/2026/12/Overskridelse-af-prisloft-planlagte-tiltag-for-at-nedbringe-varmepris-1.0.pdf"
+    },
+    {
+     "titel": "Morsø Kommune, Økonomiudvalget 9. december 2026, punkt 16: Planlægning – Revision af Strategisk Varmeplan – Etape 1 (referat gengivet af Sagsvagt, læst 16/12 2026)",
+     "url": "https://sagsvagt.dk/sag/morsoe-2026-12-09-oekonomiudvalget-16.html"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: kontakt og telefontid (læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Nykøbing Mors Fjernvarmeværk: Om os (læst 16/12 2026)",
+     "url": "https://nykoebingmfjernvarme.dk/profil/om-os"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Morsø Kommune: Jordvarmeanlæg (læst 16/12 2026)",
+     "url": "https://mors.dk/borger/by-og-bolig/byggeri/jordvarmeanlaeg"
     }
    ]
   },
