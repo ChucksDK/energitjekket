@@ -3913,3 +3913,96 @@ CONTACTS["nykoebing-mors"] = {
   "sol": [("Morsø Kommune, Plan og Byg", "99 70 70 00 · byggesag@morsoe.dk", "nkm_gebyr")],
   "vp": [("Nykøbing Mors Fjernvarmeværk A.m.b.a.", "97 72 13 44 · nykoebingmfjernvarme.dk", "nkm_kont")],
 }
+
+# ---------- daglig by-rutine 17. dec. 2026: Nivå (Fredensborg Kommune, kommunekode 210 delt med Fredensborg og Humlebæk, vp_page True: 35,7 % fjernvarme, kommunetal) og Aars (Vesthimmerlands Kommune, kommunekode 820, vp_page True: 61,4 % fjernvarme) ----------
+S.update({
+ "niv_sol": ("Fredensborg Kommune: solceller (læst 17/12 2026)", "https://fredensborg.dk/borger/klima-og-energi/elektricitet/solceller"),
+ "niv_geb": ("Fredensborg Kommune: Gebyrinstruks for byggesager (byrådets beslutning 22/6 2026, læst 17/12 2026)", "https://fredensborg.dk/borger/bolig-og-byggeri/gebyrinstruks-for-byggesager"),
+ "niv_fv": ("Fredensborg Kommune: fjernvarme (læst 17/12 2026)", "https://fredensborg.dk/borger/klima-og-energi/varme/fjernvarme"),
+ "niv_vp": ("Fredensborg Kommune: varmepumpe – regler, støj og placering (læst 17/12 2026)", "https://fredensborg.dk/borger/klima-og-energi/varme/varmepumpe"),
+ "niv_nf": ("Norfors: fjernvarme i Fredensborg Kommune (læst 17/12 2026)", "https://norfors.dk/borger/fjernvarme/fredensborg-kommune"),
+ "niv_nfby": ("Norfors 2/2 2026: Fremtidens fjernvarme rykker ind i Nivå Bymidte (læst 17/12 2026)", "https://norfors.dk/fremtidens-fjernvarme-rykker-ind-i-nivaa-bymidte"),
+ "niv_bymidte": ("Fredensborg Kommune: Nivå bymidte (læst 17/12 2026)", "https://fredensborg.dk/kommunen/kommunen-i-udvikling/nivaa-bymidte/nivaa-bymidte"),
+ "niv_tjek": ("TjekFredensborg 1/6 2026: Status på fjernvarme: 1380 boliger venter uden tidsplan (læst 17/12 2026)", "https://tjekfredensborg.dk/2026/06/status-paa-fjernvarme-1380-boliger-venter-uden-tidsplan/"),
+ "niv_fd": ("Fredensborg Dagblad 10/12 2026: Analyse skal finde ny fjernvarme til 60.000 borgere i stedet for affald (læst 17/12 2026)", "https://fredensborgdagblad.dk/article/analyse-skal-finde-ny-fjernvarme-til-60000-borgere-i-stedet-for-affald-73392"),
+ "niv_takst26": ("Norfors: Takstblad 1. januar 2026 (PDF, læst 17/12 2026)", "https://backend.norfors.dk/sites/default/files/2025-12/Norfors%20Takstblad%202026_0.pdf"),
+ "niv_takst27": ("Norfors: Takstblad 1. januar 2027 (PDF, læst 17/12 2026)", "https://backend.norfors.dk/sites/default/files/2026-10/norfors-fjernvarme-takstblad-2027.pdf"),
+ "niv_tils27": ("Norfors: Tilslutningstakstblad 1. januar 2027 (PDF, læst 17/12 2026)", "https://backend.norfors.dk/sites/default/files/2026-10/norfors-fjernvarme-tilslutningsblad-2027.pdf"),
+ "aars_byg": ("Vesthimmerlands Kommune: Søg om byggetilladelse – for private (læst 17/12 2026)", "https://vesthimmerland.dk/borger/bolig-byggeri-og-flytning/skal-du-bygge-/soeg-om-byggetilladelse-for-private"),
+ "aars_lp": ("Vesthimmerlands Kommune: Lokalplaner (læst 17/12 2026)", "https://vesthimmerland.dk/politik-og-faellesskab/hoeringer-og-afgoerelser/lokalplaner"),
+ "aars_bbr": ("Vesthimmerlands Kommune: Boligstatus og boligændringer (BBR) (læst 17/12 2026)", "https://vesthimmerland.dk/borger/bolig-byggeri-og-flytning/din-bolig/boligstatus-og-boligaendringer"),
+ "aars_jord": ("Vesthimmerlands Kommune: Grøn varme og energi – jordvarmeanlæg og varmepumper (læst 17/12 2026)", "https://vesthimmerland.dk/borger/natur-og-miljoe/varme-og-energi/groen-varme-og-energi"),
+ "aars_tarif": ("Aars Fjernvarme a.m.b.a.: Tarifblad 2026, gældende 1. januar-31. december 2026 (PDF, læst 17/12 2026)", "https://aarsfjv.dk/p/Aars%20Fjernvarme/%C3%98konomi/Tarifblad/Tarifblad-2026.pdf"),
+ "aars_2027": ("Aars Fjernvarme: Uændret pris i 2027 for fjernvarme fra Aars (læst 17/12 2026)", "https://aarsfjv.dk/nyheder/uaendret-pris-i-2027-for-fjernvarme-fra-aars"),
+ "aars_dek": ("Aars Fjernvarme amba: Fjernvarmedeklaration 2026, data fra 2025 (læst 17/12 2026)", "https://portal.dfhservice.dk/app/mainpublic?command=dk.tempusserva.solution.dfhservice.Deklaration&DataID=12582"),
+ "aars_gop": ("Aars Fjernvarme a.m.b.a.: Grøn omstillings- og investeringsplan, 21/1 2026 (PDF, læst 17/12 2026)", "https://www.aarsfjv.dk/p/Aars%20Fjernvarme/Gr%C3%B8n%20omstillingsplan/Groen-Omstillings-Plan-2026.pdf"),
+ "aars_kont": ("Aars Fjernvarme a.m.b.a.: kontakt og åbningstider (læst 17/12 2026)", "https://www.aarsfjv.dk/kontakt"),
+ "aars_vp38": ("Vesthimmerlands Dagblad 20/11 2026: Varmepumpe til 38 millioner kr på Industrivej i Aars – økonomiudvalget anbefaler, byrådet har sidste ord 26. november (læst 17/12 2026)", "https://vesthimmerlandsdagblad.dk/article/varmepumpe-til-38-millioner-kr-paa-industrivej-i-aars---okonomiudvalget-anbefaler-byraadet-har-sidste-ord-26-november-63018"),
+ "aars_vp_tmk": ("Vesthimmerlands Dagblad 7/11 2026: Aars Fjernvarme kan bygge varmepumpe til 38 millioner kr på Industrivej – 20 meter høj varmetank følger (læst 17/12 2026)", "https://vesthimmerlandsdagblad.dk/article/aars-fjernvarme-kan-bygge-varmepumpe-til-38-millioner-kr-paa-industrivej---20-meter-hoj-varmetank-folger-57085"),
+ "aars_df": ("Dansk Fjernvarme 24/1 2025: Varmepumpe erstatter 39 år gammel affaldsovn i Aars (læst 17/12 2026)", "https://danskfjernvarme.dk/aktuelt/nyheder/2025/varmepumpe-erstatter-39-aar-gammel-affaldsovn-i-aars"),
+ "aars_vp22": ("Vesthimmerlands Kommune: Varmeplan 2022 (PDF, november 2022, læst 17/12 2026)", "https://cdn.vesthimmerland.dk/vesthimmerlandkommune/Media/638217335889024039/Varmeplan%202022.pdf"),
+ "ft_aug26_1712": ("Forsyningstilsynet: Statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 17/12 2026)", "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"),
+})
+CITIES["nivaa"] = {
+  "name": "Nivå", "kommune": "Fredensborg Kommune", "updated": ("17. december 2026", "2026-12-17"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Fredensborg",
+  "reg_title": "Solceller Nivå: regler og byggetilladelse | Energitjekket",  # unik titel: Nivå deler kommune med Fredensborg og Humlebæk
+  "sol_intro": "Solceller på et hus i Nivå: Fredensborg Kommune oplyser, at et solcelleanlæg på dit private tag som udgangspunkt ikke kræver byggetilladelse, men at lokalplaner, beskyttelseslinjer og bevaringsværdi kan kræve dispensation. Nivå ligger i samme kommune som Fredensborg og Humlebæk, så tallene om boliger og tagmaterialer er kommunetal for hele Fredensborg Kommune, mens indbyggertallet og solindstrålingen er Nivås egne. Her er reglerne, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Taget på dit private hus:</strong> kommunen skriver, at etablering af et solcelleanlæg på dit private tag som udgangspunkt ikke kræver byggetilladelse. Uanset lokalplan skal anlægget overholde bygningsreglementets krav om afstande til skel (BR18 § 179).", ["niv_sol"]),
+    ("<strong>Hvornår dispensation kan være nødvendig:</strong> hvis ejendommen er omfattet af en bevarende lokalplan, af bestemmelser om tagmaterialer eller anlæg til vedvarende energi eller af naturbeskyttelseslovens beskyttelseslinjer ved sø, å, skov og strand. Kommunen skriver, at den som udgangspunkt er positivt indstillet over for solceller.", ["niv_sol"]),
+    ("<strong>Bevaringsværdige huse:</strong> på bevaringsværdige bygninger (SAVE 1-4) gives der som udgangspunkt ikke tilladelse til solceller på taget. Er ejendommen fredet, kræver det tilladelse fra Slots- og Kulturstyrelsen.", ["niv_sol"]),
+    ("<strong>Gebyr og kommunetal:</strong> for ansøgninger indsendt fra 23. juni 2026 opkræves byggesagsgebyr efter faktisk tid, 768,00 kr. i timen i 2026 og 791,00 kr. i 2027. Bolig- og tagtallene på siden gælder hele Fredensborg Kommune, mens indbyggertallet og solindstrålingen er for selve Nivå.", ["niv_geb", "dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Nivå?", "Som udgangspunkt ikke, hvis anlægget sidder på dit private tag og overholder afstandskravene til skel. Lokalplaner, byplanvedtægter og tinglyste deklarationer kan dog kræve dispensation, og på bevaringsværdige bygninger (SAVE 1-4) giver kommunen som udgangspunkt ikke tilladelse.", ["niv_sol"]),
+    ("Hvem kontakter jeg om solceller i Nivå?", "Fredensborg Kommunes afdeling Byg om byggesagen. Har du spørgsmål om solceller, kan du også skrive til Team Klima og Varme på klima@fredensborg.dk.", ["niv_sol"]),
+  ],
+  "vp_intro": "Overvejer du en varmepumpe i Nivå? Byens fjernvarme fra Norfors bliver lige nu kun udvidet i den nye bymidte ved stationen, hvor første etape af rørene blev taget i brug 26. januar 2026. Kigger man på hele Fredensborg Kommune, varmes lidt flere parcel- og rækkehuse op med naturgas (38,6 %) end med fjernvarme (35,7 %) – tallene dækker hele kommunen. Nedenfor finder du status for fjernvarmen, priserne og de kommunale regler for varmepumper.",
+  "vp_facts": [
+    ("<strong>Nivå Bymidte:</strong> i forbindelse med fornyelsen af området ved Nivå Station lægger Norfors nye fjernvarmerør til Nivå Bymidte. Systemet er udlagt til at kunne driftes med en fremløbstemperatur på 60 grader, og den første sektion blev taget i brug mandag den 26. januar 2026.", ["niv_nfby"]),
+    ("<strong>Resten af ledningerne:</strong> Fredensborg Kommune skriver, at sidste etape af arbejdet med vand-, kloak- og fjernvarmeledninger i Nivå Bymidte forventes afsluttet i april 2027.", ["niv_bymidte"]),
+    ("<strong>Kun bymidten udvides:</strong> TjekFredensborg skrev 1. juni 2026, at Nivå i den nye bymidte var det eneste bysamfund, der fik udvidet kapaciteten på fjernvarme, og at det er uvist, hvornår Norfors kan udbygge fjernvarmenettet yderligere.", ["niv_tjek"]),
+    ("<strong>Støj og afstand:</strong> en varmepumpe i et enfamiliehus, dobbelthus, rækkehus eller sommerhus kræver som udgangspunkt ingen byggetilladelse, men udedelen skal placeres mindst 2,5 meter fra skel. I villa- og rækkehusområder må den højst give 35 dB i nattetimerne målt i skel til naboen, og kommunen anbefaler 5 til 10 meter til naboskel.", ["niv_vp"]),
+    ("<strong>Jordvarme:</strong> kommunen nævner jordvarme som et muligt alternativ, hvis afstandskravet til skel ikke kan overholdes, men et jordvarmeanlæg kræver, at du først søger kommunen om tilladelse.", ["niv_vp"]),
+  ],
+  "vp_faq": [
+    ("Kan jeg få fjernvarme i Nivå?", "Det afhænger af adressen. Norfors lægger fjernvarme til den nye bymidte ved Nivå Station, men i juni 2026 var bymidten det eneste sted i kommunen, hvor fjernvarmen blev udvidet. Spørg Norfors om din adresse på 45 16 05 00 eller norfors@norfors.dk.", ["niv_nfby", "niv_tjek", "niv_fv"]),
+    ("Er fjernvarme i Nivå dyr?", "Norfors hører til blandt de dyreste: Forsyningstilsynets statistik pr. 31. august 2026 sætter et standardhus til 25.084 kr. om året inkl. moms, svarende til 937 kr. pr. MWh. Pr. 1. januar 2027 koster en MWh 993,84 kr. inkl. moms ifølge Norfors' takstblad.", ["ft_aug26", "niv_takst27"]),
+  ],
+}
+CONTACTS["nivaa"] = {
+  "sol": [("Fredensborg Kommune, Byg", "72 56 50 00 · byggesager@fredensborg.dk", "niv_sol")],
+  "vp": [("Norfors", "45 16 05 00 · norfors@norfors.dk", "niv_nf")],
+}
+CITIES["aars"] = {
+  "name": "Aars", "kommune": "Vesthimmerlands Kommune", "updated": ("17. december 2026", "2026-12-17"),
+  "vp_page": True, "price_area": "DK1",
+  "reg_title": "Solceller Aars: regler og byggetilladelse | Energitjekket",  # standardtitlen med kommunenavnet er over 68 tegn
+  "sol_intro": "Solceller i Aars: Vesthimmerlands Kommune, der har hovedsæde i Aars, har ingen særskilt vejledning om solceller på private boligtage. Kommunens byggeside beskriver, hvornår der skal søges byggetilladelse, at ændringer skal meldes til BBR, og hvad en byggesag koster. Aars er den største by i kommunen. Her er det, kommunen skriver, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Byggetilladelse:</strong> kommunen skriver, at du skal søge byggetilladelse, inden du opfører en ny bygning, bygger til eller om, helt eller delvist nedriver en bygning eller ændrer en bygnings anvendelse. Du søger via Byg og Miljø.", ["aars_byg"]),
+    ("<strong>Lokalplaner:</strong> kommunen skriver, at lokalplanerne giver information om, hvad der gælder for det område, hvor du bor, og at en lokalplan bl.a. kan indeholde bestemmelser om bebyggelse, omfang, placering og arkitektur.", ["aars_lp"]),
+    ("<strong>BBR:</strong> ændringer af boligen skal meldes til BBR, også når byggeriet ikke kræver tilladelse. BBR-oplysninger kan rettes på kommunens selvbetjening eller ved mail til bbrpost@vesthimmerland.dk.", ["aars_byg", "aars_bbr"]),
+    ("<strong>Gebyr:</strong> timeprisen for byggesager er 708,50 kr. i 2026 uanset sagstype. Forhåndsdialog på op til 1 time er gratis, og dispensationer fra lokalplaner og generel vejledning er ikke gebyrpålagt.", ["aars_byg"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Aars?", "Vesthimmerlands Kommune har ingen særskilt vejledning om solceller på boliger. Tjek bygningsreglementet og om din lokalplan har bestemmelser om bebyggelsens udseende eller placering, og spørg Team Byg, hvis du er i tvivl, før du bestiller.", ["aars_byg", "aars_lp"]),
+    ("Hvem kontakter jeg om solceller i Aars?", "Vesthimmerlands Kommune, Team Byg, på telefonvagten 99 66 82 27 tirsdage kl. 12.30-15.00 og torsdage kl. 12.30-17.00 eller på byggesag@vesthimmerland.dk.", ["aars_byg"]),
+  ],
+  "vp_intro": "Varmepumpe i Aars: Aars Fjernvarme forsyner Aars, Hornum, Suldrup og Haverslev og holder ifølge værket samme varmepris i 2027 som i 2026. Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 14.686 kr. om året inkl. moms, nr. 71 af 375 værker regnet fra det billigste. I Vesthimmerlands Kommune har 61,4 % af de beboede parcel- og rækkehuse fjernvarme. Her er priserne, varmen bag og hvornår en varmepumpe er relevant.",
+  "vp_facts": [
+    ("<strong>Opvarmning i kommunen:</strong> ifølge Danmarks Statistik har 8.725 af de 14.218 beboede parcel- og rækkehuse i Vesthimmerlands Kommune fjernvarme (61,4 %), 1.852 centralvarme fra anden kilde (13,0 %), 1.784 varmepumpe (12,5 %), 947 oliefyr og 642 naturgas.", ["dst_bol102"]),
+    ("<strong>Pris 2026 og 2027:</strong> tarifbladet for 2026 har et forbrugsbidrag på 612,50 kr. pr. MWh, et effektbidrag på 20,00 kr. pr. m² og et abonnement på 1.000,00 kr. om året for hovedmålere op til 1,5 m³, alt inkl. moms. Værket har meddelt, at prisen også holder i 2027.", ["aars_tarif", "aars_2027"]),
+    ("<strong>Forsyningsområde:</strong> Aars Fjernvarme forsyner Aars, Hornum, Suldrup og Haverslev, og værket oplyser, at det har 6.100 forbrugere. Kommunens Varmeplan 2022 skrev, at værket ikke havde planer om at udvide forsyningsområdet til nye områder.", ["aars_2027", "aars_vp22"]),
+    ("<strong>Ny kapacitet:</strong> Aars Fjernvarme vil bygge en varmepumpe på 3 MW og en varmetank på 3 millioner liter på Industrivej for 38 mio. kr. for at sikre varmen i den vestlige del af Aars. Økonomiudvalget anbefalede 20. november 2026 byrådet at godkende projektet; byrådet skulle træffe den endelige beslutning 26. november.", ["aars_vp38", "aars_vp_tmk"]),
+  ],
+  "vp_faq": [
+    ("Hvad koster fjernvarme i Aars?", "I 2026 er forbrugsbidraget 612,50 kr. pr. MWh, effektbidraget 20,00 kr. pr. m² og abonnementet 1.000,00 kr. om året, alt inkl. moms. Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset til 14.686 kr. om året. Værket har meddelt, at prisen er uændret i 2027.", ["aars_tarif", "ft_aug26", "aars_2027"]),
+    ("Hvem leverer fjernvarme i Aars?", "Aars Fjernvarme a.m.b.a., Dybvad Møllevej 1, 9600 Aars, telefon 99 98 80 70 eller info@aarsfjv.dk.", ["aars_kont"]),
+  ],
+}
+CONTACTS["aars"] = {
+  "sol": [("Vesthimmerlands Kommune, Team Byg", "99 66 82 27 · byggesag@vesthimmerland.dk", "aars_byg")],
+  "vp": [("Aars Fjernvarme a.m.b.a.", "99 98 80 70 · aarsfjv.dk", "aars_kont")],
+}
