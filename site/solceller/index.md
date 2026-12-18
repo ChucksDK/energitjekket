@@ -8,7 +8,7 @@ Reglerne for solceller er nogenlunde ens i hele landet, men kommunerne formulere
 
 ## Vælg din by
 
-Lokale sider for 99 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 101 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Solceller i Kolding**](https://energitjekket.dk/solceller/kolding/) På enfamiliehuse, sommerhuse og rækkehuse kan solceller på den eksisterende tagflade ofte sættes op uden tilladelse fra Kolding Kommune.… [Regler og byggetilladelse](https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/)
 - [**Solceller i Vejle**](https://energitjekket.dk/solceller/vejle/) Vejle Kommunes egne retningslinjer for solenergi handler mest om store anlæg. De er som udgangspunkt lokalplanpligtige, hvis de producerer m… [Regler og byggetilladelse](https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/)
@@ -109,6 +109,8 @@ Lokale sider for 99 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Solceller i Nykøbing Mors**](https://energitjekket.dk/solceller/nykoebing-mors/) Lokalplan og deklaration: Morsø Kommune skriver, at der ud over bygningsreglementet kan være en lokalplan, byplanvedtægt eller tinglyst dekl… [Regler og byggetilladelse](https://energitjekket.dk/solceller/nykoebing-mors/regler-og-byggetilladelse/)
 - [**Solceller i Nivå**](https://energitjekket.dk/solceller/nivaa/) Taget på dit private hus: kommunen skriver, at etablering af et solcelleanlæg på dit private tag som udgangspunkt ikke kræver byggetilladels… [Regler og byggetilladelse](https://energitjekket.dk/solceller/nivaa/regler-og-byggetilladelse/)
 - [**Solceller i Aars**](https://energitjekket.dk/solceller/aars/) Byggetilladelse: kommunen skriver, at du skal søge byggetilladelse, inden du opfører en ny bygning, bygger til eller om, helt eller delvist … [Regler og byggetilladelse](https://energitjekket.dk/solceller/aars/regler-og-byggetilladelse/)
+- [**Solceller i Løgten**](https://energitjekket.dk/solceller/loegten/) Afstand til skel: solceller må ikke placeres på bygninger, der står tættere end 2,5 meter på skel; i sommerhusområder er grænsen 5,0 meter v… [Regler og byggetilladelse](https://energitjekket.dk/solceller/loegten/regler-og-byggetilladelse/)
+- [**Solceller i Hundested**](https://energitjekket.dk/solceller/hundested/) Uden byggetilladelse: det gælder anlæg på ikke-fredede eller bevaringsværdige enfamiliehuse, stuehuse, dobbelthuse, rækkehuse eller sommerhu… [Regler og byggetilladelse](https://energitjekket.dk/solceller/hundested/regler-og-byggetilladelse/)
 
 ## Sådan virker det
 

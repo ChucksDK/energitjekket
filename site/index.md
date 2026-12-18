@@ -8,22 +8,22 @@ Se kommunens regler, fjernvarmestatus og typiske priser i din by, alt med kilder
 
 Elprisen i dag
 
-2,17kr. pr. kWh, gennemsnit
+2,04kr. pr. kWh, gennemsnit
 
-Samlet pris time for time 17. december 2026, Vestdanmark (DK1): billigst kl. 00-01 (1,36 kr.), dyrest kl. 17-18 (3,22 kr.).
-
-0006121824
-Billigst i dag**kl. 00-01, 1,36 kr.**
-Dyrest i dag**kl. 17-18, 3,22 kr.**
-2,22kr. pr. kWh, gennemsnit
-
-Samlet pris time for time 17. december 2026, Østdanmark (DK2): billigst kl. 03-04 (1,29 kr.), dyrest kl. 17-18 (3,45 kr.).
+Samlet pris time for time 18. december 2026, Vestdanmark (DK1): billigst kl. 03-04 (1,49 kr.), dyrest kl. 18-19 (2,85 kr.).
 
 0006121824
-Billigst i dag**kl. 03-04, 1,29 kr.**
-Dyrest i dag**kl. 17-18, 3,45 kr.**
+Billigst i dag**kl. 03-04, 1,49 kr.**
+Dyrest i dag**kl. 18-19, 2,85 kr.**
+2,14kr. pr. kWh, gennemsnit
 
-Torsdag 17. december 2026. Samlet pris med nettarif og moms. Kilde: Energinet.[Se hele dagen](https://energitjekket.dk/elpris/)
+Samlet pris time for time 18. december 2026, Østdanmark (DK2): billigst kl. 03-04 (1,53 kr.), dyrest kl. 17-18 (3,06 kr.).
+
+0006121824
+Billigst i dag**kl. 03-04, 1,53 kr.**
+Dyrest i dag**kl. 17-18, 3,06 kr.**
+
+Fredag 18. december 2026. Samlet pris med nettarif og moms. Kilde: Energinet.[Se hele dagen](https://energitjekket.dk/elpris/)
 
 ## Solceller
 
@@ -61,7 +61,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 
 ## Find din by
 
-99 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
+101 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
 
 - [Silkeborg](https://energitjekket.dk/solceller/silkeborg/)
 - [Roskilde](https://energitjekket.dk/solceller/roskilde/)
@@ -71,7 +71,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Aarhus](https://energitjekket.dk/solceller/aarhus/)
 - [Odense](https://energitjekket.dk/solceller/odense/)
 
-### Vis alle 99 byer
+### Vis alle 101 byer
 
 - [Aabenraa](https://energitjekket.dk/solceller/aabenraa/)
 - [Aalborg](https://energitjekket.dk/solceller/aalborg/)
@@ -120,6 +120,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Holte](https://energitjekket.dk/solceller/holte/)
 - [Horsens](https://energitjekket.dk/solceller/horsens/)
 - [Humlebæk](https://energitjekket.dk/solceller/humlebaek/)
+- [Hundested](https://energitjekket.dk/solceller/hundested/)
 - [Hvidovre](https://energitjekket.dk/solceller/hvidovre/)
 - [Hørsholm](https://energitjekket.dk/solceller/hoersholm/)
 - [Ikast](https://energitjekket.dk/solceller/ikast/)
@@ -133,6 +134,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Køge](https://energitjekket.dk/solceller/koege/)
 - [Lillerød](https://energitjekket.dk/solceller/lilleroed/)
 - [Lystrup](https://energitjekket.dk/solceller/lystrup/)
+- [Løgten](https://energitjekket.dk/solceller/loegten/)
 - [Middelfart](https://energitjekket.dk/solceller/middelfart/)
 - [Nakskov](https://energitjekket.dk/solceller/nakskov/)
 - [Nivå](https://energitjekket.dk/solceller/nivaa/)

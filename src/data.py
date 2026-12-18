@@ -1749,7 +1749,7 @@ CITIES["helsinge"] = {
     ("Skal jeg søge byggetilladelse til solceller i Helsinge?", "Det afhænger af, om anlægget holder sig inden for byggeretten i bygningsreglementets kapitel 8 og din lokalplan. Kan det ikke det, skal Gribskov Kommune foretage en helhedsvurdering, og du skal søge via Byg og Miljø.", ["hel_byg", "hel_trin"]),
     ("Hvor længe gælder en byggetilladelse i Gribskov Kommune?", "I 1 år. Du skal påbegynde arbejdet, inden tilladelsen udløber, og anmelde til kommunen, at du går i gang.", ["hel_trin"]),
   ],
-  "vp_intro": "Varmepumpe i Helsinge: kun hvert tredje hus i Gribskov Kommune har fjernvarme, og andelen med varmepumpe er den højeste af alle byerne på dette site, mens kun én by har en højere andel med elvarme. I gasområderne Helsinge Øst og Helsinge Vest planlægges fjernvarme, mens resten af kommunen uden for nettene er udlagt til individuel varme. Her er tallene, planerne og priserne.",
+  "vp_intro": "Varmepumpe i Helsinge: kun hvert tredje hus i Gribskov Kommune har fjernvarme, og andelen med varmepumpe er den højeste af alle byerne på dette site, og andelen med elvarme er blandt de højeste på dette site. I gasområderne Helsinge Øst og Helsinge Vest planlægges fjernvarme, mens resten af kommunen uden for nettene er udlagt til individuel varme. Her er tallene, planerne og priserne.",
   "vp_facts": [
     ("Varmeplan 2022, godkendt af byrådet <strong>13. december 2022</strong>, viser hvilke dele af kommunen der har kollektiv varme; resten er udlagt til individuel forsyning som fx varmepumpe.", ["hel_vplan"]),
     ("I <strong>Helsinge Øst</strong> (Fuglekvarteret og Nejlinge) og <strong>Helsinge Vest</strong> (Tofte og Skærød) er der planer om at konvertere gasområderne til fjernvarme.", ["hel_fj"]),
@@ -4005,4 +4005,91 @@ CITIES["aars"] = {
 CONTACTS["aars"] = {
   "sol": [("Vesthimmerlands Kommune, Team Byg", "99 66 82 27 · byggesag@vesthimmerland.dk", "aars_byg")],
   "vp": [("Aars Fjernvarme a.m.b.a.", "99 98 80 70 · aarsfjv.dk", "aars_kont")],
+}
+
+# ---------- daglig by-rutine 18. dec. 2026: Løgten (Aarhus Kommune, kommunekode 751 delt med Aarhus, Lystrup og Beder-Malling, vp_page False: 92,9 % fjernvarme, kommunetal) og Hundested (Halsnæs Kommune, kommunekode 260 delt med Frederiksværk, vp_page True: 47,5 % fjernvarme, kommunetal) ----------
+S.update({
+ "lg_sol": ("Aarhus Kommune: Skal du have solceller? (Grunde med énfamiliehus, rækkehuse mv.) (opdateret 28/8 2024, læst 18/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/solceller-grunde-med-enfamiliehus-raekkehuse-mv"),
+ "lg_geb": ("Aarhus Kommune: Skal du betale byggesagsgebyr? (opdateret 20/4 2026, læst 18/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/byggeri/gebyr/"),
+ "lg_fv": ("Aarhus Kommune: Fjernvarme (opdateret 4/6 2026, læst 18/12 2026)", "https://aarhus.dk/borger/bolig-byggeri-og-miljoe/for-grundejere/fjernvarme"),
+ "lg_ep": ("Aarhus Kommune: Energiplan – Fremtidens Fjernvarme, Energiplan 2026-2046 (opdateret 21/10 2026, læst 18/12 2026)", "https://aarhus.dk/demokrati/politikker-og-planer/klima-energi-og-forsyning/energiplan-fremtidens-fjernvarme"),
+ "lg_kred_lok": ("Kredsløb: Lokale varmeværker i Aarhus – se hvor din varme kommer fra (læst 18/12 2026)", "https://www.kredslob.dk/kundeservice-og-drift/driftsstatus/se-hvor-du-faar-varme-fra"),
+ "lg_kred_miljo": ("Kredsløb: Miljødata og fjernvarmedeklaration for 2025 (læst 18/12 2026)", "https://www.kredslob.dk/erhverv/fjernvarme/miljoedata-fjernvarmedeklaration-rangeringsmodel-emissionsdata-og-groenne-omstillingsplaner"),
+ "lg_vp25": ("8541.dk 21/11 2025: Varmepumpe-anlæg på vej (læst 18/12 2026)", "https://8541.dk/varmepumpe-anlaeg-paa-vej/"),
+ "lg_stort": ("8541.dk 4/6 2026: Det bliver et stort energianlæg (læst 18/12 2026)", "https://8541.dk/det-bliver-et-stort-energianlaeg/"),
+ "lg_nok": ("8541.dk 4/10 2026: Nok se, men ikke høre? (læst 18/12 2026)", "https://8541.dk/nok-se-men-ikke-hoere/"),
+ "hn_sol": ("Halsnæs Kommune: Skal du bygge – solceller og bygningsreglementet (læst 18/12 2026)", "https://halsnaes.dk/borger/by-og-bolig/byggeri/skal-du-bygge"),
+ "hn_klima": ("Halsnæs Kommune: Klima- og energivalg – solceller og tilladelser (læst 18/12 2026)", "https://halsnaes.dk/borger/by-og-bolig/byggeri/klima-og-energivalg"),
+ "hn_gebyr": ("Halsnæs Kommune: Vejledende sagsbehandlingstider og gebyrer (læst 18/12 2026)", "https://halsnaes.dk/borger/by-og-bolig/byggeri/vejledende-sagsbehandlingstider-og-gebyrer"),
+ "hn_vp": ("Halsnæs Kommune: Støjsvag varmepumpeløsning (læst 18/12 2026)", "https://halsnaes.dk/borger/miljoe-og-affald/stoejgener-kommunens-rolle/stoejsvag-varmepumpeloesning"),
+ "hn_udv": ("Halsnæs Kommune: Udviklingsplan for Hundested (læst 18/12 2026)", "https://halsnaes.dk/borger/by-og-bolig/udviklingsplan-for-hundested"),
+ "hnd_pris26": ("Hundested Varme ApS (Halsnæs Forsyning): Priser for varme 2026 (PDF, læst 18/12 2026)", "https://hnf.dk/files/media/document/VARME_Hundested_2026.pdf"),
+ "hnd_pris27": ("Hundested Varme ApS (Halsnæs Forsyning): Priser for varme 2027 (PDF, læst 18/12 2026)", "https://hnf.dk/files/media/document/VARME_Hundested_2027_0.pdf"),
+ "hnd_aars25": ("Hundested Varme ApS: Årsrapport 2025, godkendt 29/4 2026 (PDF, læst 18/12 2026)", "https://hnf.dk/files/media/document/%C3%85rsrapport_2025_Hundested_Varme.pdf%201.0.pdf"),
+ "hnf_kan": ("Halsnæs Forsyning: Kan jeg få fjernvarme? (læst 18/12 2026)", "https://hnf.dk/fjernvarme/kan-jeg-faa-fjernvarme"),
+ "hnf_lynaes": ("Halsnæs Forsyning: Nu er det besluttet: Fjernvarmen kommer til Lynæs (læst 18/12 2026)", "https://hnf.dk/projekter/fjernvarmen-er-paa-vej-til-lynaes"),
+ "hnf_priser": ("Halsnæs Forsyning: Priser og regulativer (læst 18/12 2026)", "https://hnf.dk/priser"),
+ "ft_aug26_1812": ("Forsyningstilsynet: Statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 18/12 2026)", "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"),
+})
+CITIES["loegten"] = {
+  "name": "Løgten", "kommune": "Aarhus Kommune", "updated": ("18. december 2026", "2026-12-18"),
+  "vp_page": False, "price_area": "DK1", "cross_name": "Aarhus",
+  "reg_title": "Solceller Løgten: regler og byggetilladelse | Energitjekket",  # unik titel: Løgten deler kommune med Aarhus, Lystrup og Beder-Malling
+  "sol_intro": "Solceller i Løgten nord for Aarhus: Aarhus Kommune lægger ansvaret for at overholde reglerne hos ejeren, og afstand til skel, højde på flade tage og lokalplanen afgør, om du skal søge. Løgten ligger i samme kommune som Aarhus, Lystrup og Beder-Malling, så bolig- og tagtallene på siden er kommunetal for hele Aarhus Kommune, mens indbyggertallet og solindstrålingen er Løgtens egne. Her er reglerne, gebyret og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Afstand til skel:</strong> solceller må ikke placeres på bygninger, der står tættere end 2,5 meter på skel; i sommerhusområder er grænsen 5,0 meter ved nabo- og stiskel (BR18 § 179). Skal anlægget tættere på, skal du søge byggetilladelse.", ["lg_sol"]),
+    ("<strong>Flade tage og bæreevne:</strong> et anlæg på et fladt tag, der er højere end 1 meter over tagfladen, regnes som en bygningslignende konstruktion og kræver byggetilladelse. Taget skal kunne bære vægten, og er du i tvivl, foreslår kommunen en professionel rådgiver.", ["lg_sol"]),
+    ("<strong>Lokalplan og bevaring:</strong> står der i lokalplanen, at anlæg til solenergi skal indgå som en del af tagfladen, skal solceller på eksisterende huse eftermonteres parallelt med taget og højst 15 cm over det. Har huset bevaringsværdi 1-4 i kommuneplanen, kan du ikke forvente tilladelse.", ["lg_sol"]),
+    ("<strong>Gebyr og kommunetal:</strong> timeprisen for byggesager er 1.065 kr. pr. 1. januar 2026. Bolig- og tagtallene på siden gælder hele Aarhus Kommune, mens indbyggertallet og solindstrålingen er for selve Løgten.", ["lg_geb", "dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Løgten?", "Ikke altid. Byggetilladelse kræves, hvis bygningen står under 2,5 meter fra skel, eller hvis solceller på et fladt tag er højere end 1 meter over tagfladen. Lokalplaner, servitutter, fredninger og bevaringsværdi kan også kræve tilladelse, og anlægget skal altid anmeldes til BBR med areal og effekt i kW.", ["lg_sol"]),
+    ("Hvem kontakter jeg om solceller i Løgten?", "Aarhus Kommune, Teknik og Miljø, Byggeri, Karen Blixens Boulevard 7, 8220 Brabrand, telefon 89 40 22 13 mandag-fredag kl. 9.30-11.30 eller byggesag@mtm.aarhus.dk.", ["lg_sol"]),
+  ],
+  "vp_intro": "Varmepumpe i Løgten: Kredsløb nævner Løgten Skødstrup Varmeværk blandt de lokale varmeværker i Aarhus-området. I hele Aarhus Kommune har 92,9 % af de beboede parcel- og rækkehuse fjernvarme; det er kommunetal. Her er prisen og hvornår en varmepumpe er relevant.",
+  "vp_facts": [
+    ("<strong>Kommunetal for opvarmning:</strong> ifølge Danmarks Statistik har 65.868 af de 70.889 beboede parcel- og rækkehuse i Aarhus Kommune fjernvarme (92,9 %), mens 2.598 har varmepumpe (3,7 %) og 1.036 oliefyr. Tallene gælder hele kommunen, og Danmarks Statistik opgør ikke Løgten for sig.", ["dst_bol102"]),
+    ("<strong>Lokalt værk:</strong> Kredsløb opfører Løgten Skødstrup Varmeværk a.m.b.a. på Bakketoften 7 i 8541 Skødstrup blandt de lokale varmeværker, som Kredsløb samarbejder med om fjernvarme i og omkring Aarhus.", ["lg_kred_lok"]),
+    ("<strong>Pris:</strong> Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Løgten-Skødstrup Fjernvarmeværk til 17.097 kr. om året inkl. moms og 787 kr. pr. MWh, 407 kr. (2,3 %) mindre end i august 2025.", ["ft_aug26"]),
+    ("<strong>Frit valg:</strong> Aarhus Kommune skriver, at det tidligere var lovpligtigt at være tilsluttet fjernvarmen, når der var udlagt fjernvarme i boligområdet, men at du i dag frit kan vælge andre opvarmningsformer.", ["lg_fv"]),
+  ],
+  "vp_faq": [
+    ("Hvem leverer fjernvarme i Løgten?", "Løgten-Skødstrup Fjernvarme, Bakketoften 7, 8541 Skødstrup, telefon 70 10 85 41 eller info@ls-forsyning.dk.", ["lg_kred_lok"]),
+    ("Kan det betale sig at skifte fjernvarme ud med en varmepumpe i Løgten?", "Sjældent, hvis huset allerede har fjernvarme. Aarhus Kommune skriver, at du frit kan vælge andre opvarmningsformer, men med fjernvarme i 92,9 % af parcel- og rækkehusene i kommunen er varmepumpen mest relevant for huse uden fjernvarmestik.", ["lg_fv", "dst_bol102"]),
+  ],
+}
+CONTACTS["loegten"] = {
+  "sol": [("Aarhus Kommune, Teknik og Miljø, Byggeri", "89 40 22 13 · byggesag@mtm.aarhus.dk", "lg_sol")],
+  "vp": [("Løgten-Skødstrup Fjernvarme", "70 10 85 41 · loegtenvarme.dk", "lg_kred_lok")],
+}
+CITIES["hundested"] = {
+  "name": "Hundested", "kommune": "Halsnæs Kommune", "updated": ("18. december 2026", "2026-12-18"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Halsnæs",
+  "reg_title": "Solceller Hundested: regler og byggetilladelse | Energitjekket",  # unik titel: Hundested deler kommune med Frederiksværk
+  "sol_intro": "Solceller i Hundested ved Isefjordens munding: Halsnæs Kommune kræver ikke byggetilladelse til solceller, der følger tagets hældning på et ikke-fredet hus og holder afstand til skel, og byggesagsbehandling af anlæg til vedvarende energi er gebyrfri. Hundested ligger i samme kommune som Frederiksværk, så bolig- og tagtallene på siden er kommunetal for hele Halsnæs Kommune, mens indbyggertallet og solindstrålingen er Hundesteds egne. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Uden byggetilladelse:</strong> det gælder anlæg på ikke-fredede eller bevaringsværdige enfamiliehuse, stuehuse, dobbelthuse, rækkehuse eller sommerhuse, der følger tagets hældning og overholder afstandskravet til skel: 2,5 meter i byzone og 5,0 meter i sommerhusområder.", ["hn_sol"]),
+    ("<strong>Kræver byggetilladelse:</strong> anlæg på terræn, anlæg der står oprejst på taget, og anlæg på fredede eller bevaringsværdige bygninger. Ansøgningen sendes via bygogmiljoe.dk, og i landzone kræves også en landzonetilladelse.", ["hn_klima", "hn_sol"]),
+    ("<strong>Lokalplan:</strong> har ejendommen en lokalplan eller byplanvedtægt med bestemmelser om tagmaterialer eller forbud mod blanke og reflekterende tagoverflader, skal du søge dispensation uanset anlæggets størrelse og type.", ["hn_sol"]),
+    ("<strong>Gebyr og kommunetal:</strong> kommunen skriver, at byggesagsbehandling i forbindelse med godkendelse af anlæg til vedvarende energi er gebyrfri. Bolig- og tagtallene på siden gælder hele Halsnæs Kommune, mens indbyggertallet og solindstrålingen er for selve Hundested.", ["hn_gebyr", "dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Hundested?", "Ikke hvis anlægget sidder på et ikke-fredet og ikke-bevaringsværdigt hus, følger tagets hældning og holder 2,5 meter til skel i byzone eller 5,0 meter i sommerhusområder. Alle andre anlæg kræver byggetilladelse, og lokalplaner kan kræve dispensation.", ["hn_sol", "hn_klima"]),
+    ("Hvem kontakter jeg om solceller i Hundested?", "Plan og Byg i Halsnæs Kommune, Rådhuspladsen 1, 3300 Frederiksværk, telefon 47 78 40 00 eller mail@halsnaes.dk.", ["hn_sol"]),
+  ],
+  "vp_intro": "Varmepumpe i Hundested: Hundested Varme ApS, en del af Halsnæs Forsyning, står for fjernvarmen i Hundested by og nærmeste omegn, og i Lynæs syd for byen er det besluttet, at fjernvarmen kommer. I hele Halsnæs Kommune har 47,5 % af de beboede parcel- og rækkehuse fjernvarme, 17,4 % varmepumpe og 17,3 % elvarme; det er kommunetal. Her er status, priser og kommunens støjgrænse.",
+  "vp_facts": [
+    ("<strong>Kommunetal, ikke bytal:</strong> ifølge Danmarks Statistik har 4.968 af de 10.452 beboede parcel- og rækkehuse i Halsnæs Kommune fjernvarme (47,5 %), 1.821 varmepumpe (17,4 %), 1.810 elvarme (17,3 %), 999 naturgas og 557 oliefyr. Danmarks Statistik opgør ikke Hundested for sig, så tallene gælder hele kommunen.", ["dst_bol102"]),
+    ("<strong>Pris 2026 og 2027:</strong> Hundested Varme ApS tager i 2026 1.000,00 kr. pr. MWh, 37,30 kr. pr. m² i fast bidrag og 771,68 kr. i aflæsningsbidrag pr. måler, alt inkl. moms. I 2027 er det variable bidrag 1.025,00 kr. pr. MWh og det faste bidrag 41,14 kr. pr. m².", ["hnd_pris26", "hnd_pris27"]),
+    ("<strong>Lynæs:</strong> den 25. november 2026 godkendte Udvalget for Klima, Natur og Demokrati i Halsnæs Kommune det endelige projektforslag for fjernvarme i Lynæs, og de første husstande forventes tilsluttet i slutningen af 2027.", ["hnf_lynaes"]),
+    ("<strong>Støj fra varmepumper:</strong> Halsnæs Kommune oplyser, at en udedel højst må støje 35 dB(A) målt om natten i skel, og at den aldrig er lydløs.", ["hn_vp"]),
+  ],
+  "vp_faq": [
+    ("Hvad koster fjernvarme i Hundested?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Hundested Varmeværk til 22.986 kr. om året inkl. moms og 1.000 kr. pr. MWh. I 2027 stiger det variable bidrag til 1.025,00 kr. pr. MWh inkl. moms.", ["ft_aug26", "hnd_pris27"]),
+    ("Hvem leverer fjernvarme i Hundested?", "Hundested Varme ApS under Halsnæs Forsyning, Havnevej 8, 3300 Frederiksværk, telefon 47 76 07 00 eller forsyning@hnf.dk.", ["hnd_pris26", "hnd_aars25"]),
+  ],
+}
+CONTACTS["hundested"] = {
+  "sol": [("Halsnæs Kommune, Plan og Byg", "47 78 40 00 · mail@halsnaes.dk", "hn_sol")],
+  "vp": [("Halsnæs Forsyning (Hundested Varme ApS)", "47 76 07 00 · hnf.dk", "hnf_kan")],
 }

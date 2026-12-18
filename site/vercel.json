@@ -82,6 +82,16 @@
       "source": "/varmepumpe/beder-malling/",
       "destination": "/varmepumpe/beder-malling/fjernvarme-eller-varmepumpe/",
       "permanent": false
+    },
+    {
+      "source": "/varmepumpe/loegten",
+      "destination": "/varmepumpe/loegten/fjernvarme-eller-varmepumpe/",
+      "permanent": false
+    },
+    {
+      "source": "/varmepumpe/loegten/",
+      "destination": "/varmepumpe/loegten/fjernvarme-eller-varmepumpe/",
+      "permanent": false
     }
   ],
   "headers": [

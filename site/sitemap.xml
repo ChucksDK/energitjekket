@@ -102,6 +102,8 @@
   <url><loc>https://energitjekket.dk/solceller/nykoebing-mors/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/nivaa/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/aars/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://energitjekket.dk/solceller/loegten/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://energitjekket.dk/solceller/hundested/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/kolding/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/vejle/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/esbjerg/</loc><lastmod>2026-10-25</lastmod></url>
@@ -195,6 +197,7 @@
   <url><loc>https://energitjekket.dk/varmepumpe/nykoebing-mors/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/nivaa/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/aars/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://energitjekket.dk/varmepumpe/hundested/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/vejle/regler-og-byggetilladelse/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/esbjerg/regler-og-byggetilladelse/</loc><lastmod>2026-10-25</lastmod></url>
@@ -294,6 +297,8 @@
   <url><loc>https://energitjekket.dk/solceller/nykoebing-mors/regler-og-byggetilladelse/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/nivaa/regler-og-byggetilladelse/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/aars/regler-og-byggetilladelse/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://energitjekket.dk/solceller/loegten/regler-og-byggetilladelse/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://energitjekket.dk/solceller/hundested/regler-og-byggetilladelse/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/esbjerg/fjernvarme-eller-varmepumpe/</loc><lastmod>2026-10-25</lastmod></url>
@@ -393,6 +398,8 @@
   <url><loc>https://energitjekket.dk/varmepumpe/nykoebing-mors/fjernvarme-eller-varmepumpe/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/nivaa/fjernvarme-eller-varmepumpe/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/aars/fjernvarme-eller-varmepumpe/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://energitjekket.dk/varmepumpe/loegten/fjernvarme-eller-varmepumpe/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://energitjekket.dk/varmepumpe/hundested/fjernvarme-eller-varmepumpe/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/pris/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://energitjekket.dk/solceller/med-batteri/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://energitjekket.dk/varmepumpe/pris/</loc><lastmod>2026-11-19</lastmod></url>
@@ -417,7 +424,7 @@
   <url><loc>https://energitjekket.dk/opladning-af-elbil/elbil-vs-benzin/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://energitjekket.dk/ladeboks/tilbud/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://energitjekket.dk/beregner/</loc><lastmod>2026-10-25</lastmod></url>
-  <url><loc>https://energitjekket.dk/elpris/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://energitjekket.dk/elpris/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://energitjekket.dk/om-os/</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://energitjekket.dk/privatlivspolitik/</loc><lastmod>2026-10-25</lastmod></url>
 </urlset>

@@ -8,7 +8,7 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 
 ## Vælg din by
 
-Lokale sider for 99 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 101 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Varmepumpe i Kolding**](https://energitjekket.dk/varmepumpe/kolding/) Kolding Kommune har et kort, hvor du kan se, om din ejendom ligger i et område med fjernvarme eller naturgas, har tilslutningspligt eller er… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Vejle**](https://energitjekket.dk/varmepumpe/vejle/) Vejle Kommunes fjernvarmekort viser tre farver. Gul betyder fjernvarme i dag. Blå betyder, at selskaberne er i gang med at udrulle eller for… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/)
@@ -109,6 +109,8 @@ Lokale sider for 99 byer. Hver side har kommunens egne regler og kontakter, med 
 - [**Varmepumpe i Nykøbing Mors**](https://energitjekket.dk/varmepumpe/nykoebing-mors/) Naturgas før fjernvarme: ifølge Danmarks Statistik har 2.227 af de 8.058 beboede parcel- og rækkehuse i Morsø Kommune naturgas (28 %), 1.960… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nykoebing-mors/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Nivå**](https://energitjekket.dk/varmepumpe/nivaa/) Nivå Bymidte: i forbindelse med fornyelsen af området ved Nivå Station lægger Norfors nye fjernvarmerør til Nivå Bymidte. Systemet er udlagt… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/nivaa/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Aars**](https://energitjekket.dk/varmepumpe/aars/) Opvarmning i kommunen: ifølge Danmarks Statistik har 8.725 af de 14.218 beboede parcel- og rækkehuse i Vesthimmerlands Kommune fjernvarme (6… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/aars/fjernvarme-eller-varmepumpe/)
+- [**Fjernvarme eller varmepumpe i Løgten**](https://energitjekket.dk/varmepumpe/loegten/fjernvarme-eller-varmepumpe/) Kommunetal for opvarmning: ifølge Danmarks Statistik har 65.868 af de 70.889 beboede parcel- og rækkehuse i Aarhus Kommune fjernvarme (92,9 …
+- [**Varmepumpe i Hundested**](https://energitjekket.dk/varmepumpe/hundested/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 4.968 af de 10.452 beboede parcel- og rækkehuse i Halsnæs Kommune fjernvarme (47,5 %),… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hundested/fjernvarme-eller-varmepumpe/)
 
 ## Sådan virker det
 
