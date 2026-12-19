@@ -8,7 +8,7 @@ Solceller i Aalborg: her er de regler, du skal tjekke for dit hus, hvad et anlæ
 
 ## Eternittage i Aalborg: det skal du vide før solceller
 
-Aalborg Kommune har den trettendestørste andel af fibercementtage blandt de ethundredeogen byer: 43 % af parcel- og rækkehusene har et tag, som Danmarks Statistik registrerer som fibercement inkl. asbest. Dansk Eternit havde fabrik i Aalborg, og ifølge Bolius indeholder bølge- og kunstskiferplader fra før 1984 næsten altid asbest. Det er tilladt at montere solceller på et asbesttag, hvis monteringen kun kræver, at der bores huller i pladerne. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
+Aalborg Kommune har den trettendestørste andel af fibercementtage blandt de ethundredeogtre byer: 43 % af parcel- og rækkehusene har et tag, som Danmarks Statistik registrerer som fibercement inkl. asbest. Dansk Eternit havde fabrik i Aalborg, og ifølge Bolius indeholder bølge- og kunstskiferplader fra før 1984 næsten altid asbest. Det er tilladt at montere solceller på et asbesttag, hvis monteringen kun kræver, at der bores huller i pladerne. (Kilde: [Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)](https://www.statistikbanken.dk/BYGB50); [Bolius: pas på asbest i taget (ajourført 10/2 2025)](https://www.bolius.dk/pas-paa-asbest-i-taget-3412))
 
 | Tagtype | Aalborg Kommune | Hele landet |
 |---|---|---|
@@ -32,7 +32,7 @@ Faktatjekket 23. oktober 2026. Regler og puljer kan ændre sig, så tjek altid A
 
 ## Giver solceller mindre strøm i Aalborg end sydpå?
 
-Nej, ikke målbart. PVGIS giver Aalborg ca. 998 kWh pr. kWp om året for et sydvendt anlæg på 35°. Det er mere end i Kolding (986 kWh) og Vejle (974 kWh). Nordjylland har lange sommerdage, og juni giver her den treogfyrretyvendehøjeste månedsproduktion af de ethundredeogen byer: ca. 828 kWh fra 6 kWp. (Kilde: [PVGIS 5.3-beregning for Aalborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.0488&lon=9.9217&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
+Nej, ikke målbart. PVGIS giver Aalborg ca. 998 kWh pr. kWp om året for et sydvendt anlæg på 35°. Det er mere end i Kolding (986 kWh) og Vejle (974 kWh). Nordjylland har lange sommerdage, og juni giver her den fireogfyrretyvendehøjeste månedsproduktion af de ethundredeogtre byer: ca. 828 kWh fra 6 kWp. (Kilde: [PVGIS 5.3-beregning for Aalborg (syd, 35°, 14 % tab)](https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=57.0488&lon=9.9217&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json))
 
 | Tagets retning | kWh pr. kWp om året | 6 kWp-anlæg, kWh om året |
 |---|---|---|

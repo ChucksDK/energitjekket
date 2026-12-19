@@ -4093,3 +4093,88 @@ CONTACTS["hundested"] = {
   "sol": [("Halsnæs Kommune, Plan og Byg", "47 78 40 00 · mail@halsnaes.dk", "hn_sol")],
   "vp": [("Halsnæs Forsyning (Hundested Varme ApS)", "47 76 07 00 · hnf.dk", "hnf_kan")],
 }
+
+
+# ---------- daglig by-rutine 19. dec. 2026: Hørning (Skanderborg Kommune, deler kommunekode 746 med Skanderborg og Galten) og Hadsten (Favrskov Kommune, deler kommunekode 710 med Hinnerup) ----------
+S.update({
+ "hoer_sol": ("Skanderborg Kommune: Solcelleanlæg (læst 19/12 2026)", "https://www.skanderborg.dk/borger/flytte-bo-og-bygge/byggeri/solcelleanlaeg"),
+ "hoer_geb": ("Skanderborg Kommune: Byggesagsgebyr (takst godkendt 17/12 2025, læst 19/12 2026)", "https://www.skanderborg.dk/borger/flytte-bo-og-bygge/byggeri/byggesagsgebyr"),
+ "hoer_varme": ("Skanderborg Kommune: Varme i din bolig (læst 19/12 2026)", "https://www.skanderborg.dk/borger/flytte-bo-og-bygge/varme-i-din-bolig"),
+ "hoer_skfj": ("Skanderborg-Hørning Fjernvarme: Forside og Fjernvarme Plus (læst 19/12 2026)", "https://www.skfj.dk/"),
+ "hoer_fakta": ("Skanderborg-Hørning Fjernvarme: Fakta om fjernvarme (læst 19/12 2026)", "https://skfj.dk/om-os/fakta-om-fjernvarme"),
+ "hoer_vc": ("Skanderborg-Hørning Fjernvarme: Ny varmecentral styrker varmeforsyningen i Hørning og Stilling (læst 19/12 2026)", "https://skfj.dk/nyheder/ny-varmecentral-styrker-varmeforsyningen-i-hoerning-og-stilling"),
+ "hoer_p27": ("Skanderborg-Hørning Fjernvarme: Nye fjernvarmepriser fra 1. januar 2027 (læst 19/12 2026)", "https://skfj.dk/nyheder/nye-fjernvarmepriser-fra-1-januar-2027"),
+ "hoer_takst27": ("Skanderborg-Hørning Fjernvarme: Takstblad nr. 160 gældende pr. 1. januar 2027 (PDF, læst 19/12 2026)", "https://skfj.dk/p/Skanderborg%20H%C3%B8rning%20Fjernvarme/Filer/Priser/Fjernvarmepriser-dbl.-160-g%C3%A6ldende-pr.-2027.01.01.pdf"),
+ "hoer_dek25": ("Skanderborg-Hørning Fjernvarme: Fjernvarmedeklaration 2025 (PDF, læst 19/12 2026)", "https://skfj.dk/p/Skanderborg%20H%C3%B8rning%20Fjernvarme/Filer/Fjernvarmedeklaration/Fjernvarmedeklaration-2025.pdf"),
+ "had_byg": ("Favrskov Kommune: Byggeri (læst 19/12 2026)", "https://favrskov.dk/borger/flyt-byg-og-bolig/byggeri"),
+ "had_skift": ("Favrskov Kommune: Skift varmekilde (læst 19/12 2026)", "https://favrskov.dk/borger/flyt-byg-og-bolig/skift-varmekilde"),
+ "had_jord": ("Favrskov Kommune: Jordvarme (læst 19/12 2026)", "https://favrskov.dk/borger/flyt-byg-og-bolig/jordvarme"),
+ "had_land": ("Favrskov Kommune: Landzonetilladelser (læst 19/12 2026)", "https://favrskov.dk/borger/flyt-byg-og-bolig/landzonetilladelser"),
+ "had_p26": ("Hadsten Varmeværk: Varmeprisen 2026 (læst 19/12 2026)", "https://hadstenvarme.dk/nyheder/varmeprisen-2026"),
+ "had_p27": ("Hadsten Varmeværk: Varsling af prisstigning i 2027 (læst 19/12 2026)", "https://hadstenvarme.dk/nyheder/varsling-af-prisstigning-i-2027"),
+ "had_vp": ("Hadsten Varmeværk: Byggegodkendelse til ny 8 MW varmepumpe (læst 19/12 2026)", "https://hadstenvarme.dk/nyheder/byggegodkendelse-til-ny-varmepumpe"),
+ "ft_aug26_1912": ("Forsyningstilsynet: Statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 19/12 2026)", "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"),
+})
+CITIES["hoerning"] = {
+  "name": "Hørning", "kommune": "Skanderborg Kommune", "updated": ("19. december 2026", "2026-12-19"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Skanderborg",
+  "reg_title": "Solceller Hørning: regler og byggetilladelse | Energitjekket",  # unik titel: Hørning deler kommune med Skanderborg og Galten
+  "sol_intro": "Solceller i Hørning mellem Aarhus og Skanderborg: I Skanderborg Kommune kan mange husejere montere solceller på enfamilie- og dobbelthuse uden byggetilladelse, så længe anlægget følger tagets hældning og overholder lokalplan og skelafstand. Hørning deler kommunekode med Skanderborg og Galten, så bolig- og tagtallene på siden er kommunetal for hele Skanderborg Kommune, mens indbyggertallet og solindstrålingen er beregnet for selve Hørning. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Uden byggetilladelse på skrå og flade tage:</strong> på enfamiliehuse, dobbelthuse og sommerhuse kan du opsætte solceller uden ansøgning, når panelerne følger tagets hældning på skrå tage eller højst rager 1 meter op på flade tage, og bygningsreglementets regler om afstand, højde og konstruktion overholdes.", ["hoer_sol"]),
+    ("<strong>Afstand til skel på terræn:</strong> opstilles solceller på jorden, skal de som udgangspunkt stå mindst 2,5 meter fra skel i byzone og 5,0 meter i sommerhusområder. Vil du placere dem tættere på skel, kræver det en byggetilladelse.", ["hoer_sol"]),
+    ("<strong>Lokalplan, refleksion og taglast:</strong> tjek kommunens netkort for lokalplaner, byplanvedtægter, deklarationer og fredede eller bevaringsværdige bygninger, og vurder både blændingsrisiko over for naboer og om tagkonstruktionen kan bære den ekstra vægt og snelast.", ["hoer_sol"]),
+    ("<strong>Gebyr og kommunetal:</strong> kræver projektet sagsbehandling, er byggesagsgebyret 767 kr. pr. time (takst godkendt 17. december 2025). Bolig- og tagtallene på siden dækker hele Skanderborg Kommune, mens folketallet og solindstrålingen gælder selve Hørning.", ["hoer_geb", "dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller i Hørning?", "Ofte nej, hvis dit hus er et enfamilie- eller dobbelthus uden fredning eller lokalplanforbud, panelerne følger tagets hældning (eller maks. 1 m højde på fladt tag), og afstandskravene overholdes. Terrænanlæg tættere end 2,5 m på skel kræver ansøgning.", ["hoer_sol"]),
+    ("Hvad koster en byggesag om solceller i Skanderborg Kommune?", "Skanderborg Kommune opkræver et timegebyr på 767 kr. for byggesagsbehandling, godkendt i byrådet 17. december 2025.", ["hoer_geb"]),
+  ],
+  "vp_intro": "Varmepumpe i Hørning: Selve Hørning by forsynes med fjernvarme fra Skanderborg-Hørning Fjernvarme, som i august 2026 lå blandt de billigste værker i landet og nu bygger ny varmecentral på Hvidkildevej 3 til Hørning og Stilling. I hele Skanderborg Kommune har 67,9 % af de beboede parcel- og rækkehuse fjernvarme, mens 13,0 % har varmepumpe; det er kommunetal for hele kommunen. Her er varmepriser, udbygning og regler.",
+  "vp_facts": [
+    ("<strong>Kommunetal for Skanderborg Kommune:</strong> Danmarks Statistik opgør ikke Hørning særskilt for opvarmning. I hele kommunen har 14.858 af 21.893 beboede parcel- og rækkehuse fjernvarme (67,9 %), 2.840 varmepumpe (13,0 %), 1.446 naturgas (6,6 %), 1.069 andet centralvarme, 798 olie og 768 elvarme.", ["dst_bol102"]),
+    ("<strong>Fjernvarmepris 2026 og 2027:</strong> Forsyningstilsynet opgjorde pr. 31. august 2026 et standardhus hos Skanderborg-Hørning Fjernvarme til 13.493 kr. om året inkl. moms og 582 kr. pr. MWh. Fra 1. januar 2027 stiger priserne 2,5 %, så forbrugsbidraget bliver 597,00 kr. pr. MWh og effektbidraget 15,63 kr. pr. m² inkl. moms.", ["ft_aug26", "hoer_p27", "hoer_takst27"]),
+    ("<strong>Ny varmecentral til Hørning og Stilling:</strong> Skanderborg-Hørning Fjernvarme bygger ny varmecentral på Hvidkildevej 3 med en 30 MW elkedel, en 6 MW varmepumpe og en 10.000 m³ akkumuleringstank, hvor omkring halvdelen af elforbruget bliver afbrydeligt.", ["hoer_vc"]),
+    ("<strong>Individuel varme uden for fjernvarmen:</strong> i de dele af Skanderborg Kommune, hvor der ikke ligger fjernvarmerør, peger kommunen på varmepumper eller jordvarme som alternativer til gas- og oliefyr.", ["hoer_varme"]),
+  ],
+  "vp_faq": [
+    ("Hvad koster fjernvarme i Hørning i 2026 og 2027?", "I Forsyningstilsynets statistik for august 2026 koster et standardhus hos Skanderborg-Hørning Fjernvarme 13.493 kr. om året inkl. moms (582 kr. pr. MWh). Fra 1. januar 2027 stiger prisen 2,5 % til 597,00 kr. pr. MWh og 15,63 kr. pr. m² i effektbidrag inkl. moms.", ["ft_aug26", "hoer_p27", "hoer_takst27"]),
+    ("Hvem kontakter jeg om fjernvarme i Hørning?", "Skanderborg-Hørning Fjernvarme, Danmarksvej 18B, 8660 Skanderborg, telefon 87 93 29 29 eller info@skfj.dk.", ["hoer_skfj"]),
+  ],
+}
+CONTACTS["hoerning"] = {
+  "sol": [("Skanderborg Kommune, Byggesag", "87 94 77 03 · byggesag@skanderborg.dk", "hoer_sol")],
+  "vp": [("Skanderborg-Hørning Fjernvarme", "87 93 29 29 · info@skfj.dk", "hoer_skfj")],
+}
+
+CITIES["hadsten"] = {
+  "name": "Hadsten", "kommune": "Favrskov Kommune", "updated": ("19. december 2026", "2026-12-19"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Favrskov",
+  "reg_title": "Solceller Hadsten: regler og byggetilladelse | Energitjekket",  # unik titel: Hadsten deler kommune med Hinnerup
+  "sol_intro": "Solceller i Hadsten i Favrskov Kommune: Sætter du solceller eller solvarme op på din bolig, skal Favrskov Kommune have besked via Byg og Miljø eller Digital Post, så BBR-meddelelsen bliver rettet, og lokalplaner eller landzone kan kræve tilladelse. Hadsten deler kommunekode med Hinnerup, så bolig- og tagtallene på siden er kommunetal for hele Favrskov Kommune, mens indbyggertallet og solindstrålingen er Hadstens egne. Her er reglerne og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>BBR-indberetning er ejerens ansvar:</strong> Favrskov Kommune skriver, at når du etablerer solceller eller solvarme, skal du give kommunen besked via Byg og Miljø eller Digital Post, så oplysningerne bliver opdateret i BBR.", ["had_skift"]),
+    ("<strong>Byggetilladelse via Byg og Miljø:</strong> kræver dit solcelleprojekt byggetilladelse, skal ansøgningen sendes digitalt gennem portalen Byg og Miljø, og arbejdet må først begynde, når tilladelsen er meddelt.", ["had_byg"]),
+    ("<strong>Landzone uden for bygrænsen:</strong> ligger ejendommen i landzone i oplandet omkring Hadsten, kræves der ofte landzonetilladelse fra kommunalbestyrelsen; hører det sammen med byggeri, søges begge dele i Byg og Miljø.", ["had_land"]),
+    ("<strong>Kommunetal for boliger og tage:</strong> Danmarks Statistik opgør boligmasse og tagmaterialer samlet for Favrskov Kommune, ikke for Hadsten alene. Indbyggertallet (8.551) og PVGIS-tallene på siden gælder derimod selve Hadsten.", ["dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg indberette solceller i Hadsten til BBR?", "Ja. Favrskov Kommune oplyser, at det er ejerens ansvar at holde BBR opdateret, og at opsætning af solceller eller solvarme skal meldes til kommunen via Byg og Miljø eller Digital Post.", ["had_skift"]),
+    ("Skal jeg søge landzonetilladelse til solceller uden for Hadsten?", "Ligger din ejendom i landzone, kan projektet kræve landzonetilladelse. Hvis det samtidig kræver byggetilladelse, søges begge dele gennem Byg og Miljø.", ["had_land", "had_byg"]),
+  ],
+  "vp_intro": "Varmepumpe i Hadsten: Hadsten Varmeværk leverer fjernvarme i byen og har varslet ny prisstigning pr. 1. januar 2027 på grund af høje gaspriser i spidsbelastning, mens en ny 8 MW varmepumpe skal i drift i april 2027. I hele Favrskov Kommune har 67,5 % af de beboede parcel- og rækkehuse fjernvarme og 11,2 % varmepumpe; det er kommunetal for hele kommunen. Her er varmepriser, varmekilder og regler for jordvarme.",
+  "vp_facts": [
+    ("<strong>Kommunetal for Favrskov Kommune:</strong> Danmarks Statistik opgør opvarmning på kommuneniveau. I Favrskov Kommune har 12.348 af 18.299 beboede parcel- og rækkehuse fjernvarme (67,5 %), 2.056 varmepumpe (11,2 %), 1.120 andet centralvarme, 1.082 naturgas (5,9 %), 939 olie (5,1 %) og 701 elvarme.", ["dst_bol102"]),
+    ("<strong>Fjernvarmepris 2026 og 2027:</strong> Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Hadsten Varmeværk til 17.848 kr. om året inkl. moms (737 kr. pr. MWh). Fra 1. januar 2027 stiger forbrugsprisen fra 737,50 til 826,25 kr. pr. MWh inkl. moms.", ["ft_aug26", "had_p27"]),
+    ("<strong>Ny 8 MW varmepumpe på vej:</strong> Hadsten Varmeværk fik 28. august 2026 byggegodkendelse til en 8 MW varmepumpe på Toftegårdsvej 30b, planlagt til drift i april 2027, og i 2028 forventes et nyt halmkedelanlæg og en ny elkedel.", ["had_vp", "had_p27"]),
+    ("<strong>Skift af varmekilde og jordvarme:</strong> i Favrskov Kommune skal skift af varmekilde meldes til BBR. Jordvarme skal anmeldes eller søges via Byg og Miljø, må ikke ligge nærmere end 300 m fra almene vandværksboringer eller 50 m fra private boringer, og eftersyn efter første driftsår skal opbevares i 10 år.", ["had_skift", "had_jord"]),
+  ],
+  "vp_faq": [
+    ("Hvorfor stiger fjernvarmen i Hadsten i 2027?", "Hadsten Varmeværk oplyser, at forbrugsprisen stiger fra 737,50 til 826,25 kr. pr. MWh inkl. moms pr. 1. januar 2027 på grund af markant højere gaspriser i spidsbelastning. En ny 8 MW varmepumpe skal fra april 2027 fortrænge en stor del af gasforbruget.", ["had_p27", "had_vp"]),
+    ("Hvornår skal jeg søge tilladelse til jordvarme i Hadsten?", "Du skal søge tilladelse via Byg og Miljø, hvis anlægget er dybt (over 5 m under terræn) eller ligger i områder med særlige drikkevandsinteresser eller vandværksoplande. Uden for disse områder kan terrænnære anlæg med IPA-sprit eller ethanol anmeldes med 4 ugers frist.", ["had_jord"]),
+  ],
+}
+CONTACTS["hadsten"] = {
+  "sol": [("Favrskov Kommune, Byggeri", "89 64 10 10 · favrskov.dk", "had_byg")],
+  "vp": [("Hadsten Varmeværk a.m.b.a.", "86 98 11 55 · info@hadstenvarme.dk", "had_p27")],
+}

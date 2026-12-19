@@ -5179,3 +5179,95 @@ FV_PAGE["hundested"] = {
     ("Kommer der fjernvarme til Lynæs?", "Ja. Det endelige projektforslag blev godkendt 25. november 2026, og de første husstande forventes tilsluttet i slutningen af 2027.", ["hnf_lynaes"]),
   ],
 }
+
+
+# ---------- daglig by-rutine 19. dec. 2026: Hørning og Hadsten ----------
+FV_PRICES["hoerning"] = [("Skanderborg-Hørning Fjernvarme (aug. 2026)", "8660", "13.493", "582"),
+                         ("Galten Varmeværk (aug. 2026)", "8464", "13.613", "450"),
+                         ("Rye Varmeværk (aug. 2026)", "8680", "13.404", "455")]
+FV_PRICES["hadsten"] = [("Hadsten Varmeværk (aug. 2026)", "8370", "17.848", "737"),
+                        ("Hinnerup Fjernvarme (aug. 2026)", "8382", "13.326", "528"),
+                        ("Hammel Fjernvarme (aug. 2026)", "8450", "15.859", "593")]
+SOL_REG["hoerning"] = {
+  "kw": "solceller hørning / byggetilladelse solceller hørning / solceller skanderborg kommune hørning",
+  "evidence": "Skanderborg Kommunes sider om solcelleanlæg og byggesagsgebyr (læst 19/12 2026).",
+  "intro": "I Hørning er det Skanderborg Kommune, der er byggemyndighed. Mange parcel- og rækkehusejere kan opsætte solceller uden at søge byggetilladelse først, men der er klare grænser for taghældning, højde på flade tage, afstand til skel og lokalplaner. Her er hvad du bør undersøge, før panelerne bestilles.",
+  "sections": [
+    ("Hvornår slipper du for byggetilladelse på huset?", [
+      ("p", "På enfamiliehuse, dobbelthuse og sommerhuse kræver solceller og solfangere ikke byggetilladelse, når fem vilkår er opfyldt: på skrå tage skal panelerne følge tagets hældning; på flade tage må de højst hæves 1 meter over tagfladen; lokalplaner, byplanvedtægter og tinglyste deklarationer skal overholdes; bygningsreglementets afstand- og højdekrav skal holdes; og tagkonstruktionen skal kunne bære den ekstra last og snelast.", ["hoer_sol"]),
+      ("p", "Kommunen minder desuden om at vurdere, om refleksioner fra anlægget kan genere naboer, og om bygningen er fredet, bevaringsværdig eller ligger i et fredet område.", ["hoer_sol"]),
+    ]),
+    ("Terrænanlæg og afstand til skel", [
+      ("p", "Skal solcellerne placeres på stativ på jorden i stedet for på taget, er udgangspunktet mindst 2,5 meter til skel i byzone og 5,0 meter i sommerhusområder. Ønsker du at placere et terrænanlæg nærmere skel, skal der søges byggetilladelse, så kommunen kan vurdere placeringen konkret.", ["hoer_sol"]),
+    ]),
+    ("Lokalplaner, netkort og byggesagsgebyr", [
+      ("p", "På Skanderborg Kommunes netkort kan du slå din adresse op og se, om ejendommen er omfattet af lokalplan, byplanvedtægt, deklaration eller fredning. Regulerer en lokalplan tagmaterialer, farver eller anlægsstørrelse, kan opsætningen kræve dispensation.", ["hoer_sol"]),
+      ("p", "Skal kommunen behandle en byggesag, er timeprisen 767 kr. pr. forbrugt time, godkendt i byrådet 17. december 2025. Kontakt Byggesag på byggesag@skanderborg.dk eller 87 94 77 03 ved tvivl.", ["hoer_geb", "hoer_sol"]),
+    ]),
+  ],
+  "faq": [
+    ("Hvor højt må solceller rage op på et fladt tag i Hørning?", "Op til 1 meter over tagfladen på enfamilie-, dobbelt- og sommerhuse uden byggetilladelse, forudsat at lokalplaner, deklarationer, konstruktionskrav og bygningsreglementets højde- og afstandskrav overholdes.", ["hoer_sol"]),
+    ("Hvor tæt på skel må solceller på jorden stå i Hørning?", "Som udgangspunkt mindst 2,5 meter fra skel i byzone og 5,0 meter i sommerhusområder. Tættere placering kræver en ansøgning om byggetilladelse.", ["hoer_sol"]),
+    ("Hvad er timeprisen for en byggesag i Skanderborg Kommune?", "767 kr. pr. time efter den takst, byrådet godkendte 17. december 2025.", ["hoer_geb"]),
+  ],
+}
+FV_PAGE["hoerning"] = {
+  "kw": "fjernvarme hørning / skanderborg-hørning fjernvarme pris / fjernvarme eller varmepumpe hørning",
+  "evidence": "Forsyningstilsynets statistik for august 2026 samt Skanderborg-Hørning Fjernvarmes takstblad nr. 160 (2027), fjernvarmedeklaration 2025 og nyheder om ny varmecentral på Hvidkildevej 3 (læst 19/12 2026).",
+  "intro": "Hørning hører under Skanderborg-Hørning Fjernvarme Amba, som i Forsyningstilsynets statistik pr. 31. august 2026 ligger markant under landsgennemsnittet med 13.493 kr. om året for et standardhus. Fra 1. januar 2027 stiger priserne beskedne 2,5 %, samtidig med at værket opfører en ny varmecentral på Hvidkildevej 3 til Hørning og Stilling.",
+  "status": [
+    ("<strong>Pris 2026:</strong> i Forsyningstilsynets statistik pr. 31. august 2026 koster et standardhus (130 m², 18,1 MWh) 13.493 kr. om året inkl. moms hos Skanderborg-Hørning Fjernvarme – uændret siden august 2025 og blandt de 45 billigste værker i Danmark. Enhedsprisen er 582 kr. pr. MWh.", ["ft_aug26"]),
+    ("<strong>Pris 2027:</strong> pr. 1. januar 2027 stiger priserne med 2,5 % på grund af kapacitetsomkostninger og energipriser. Takstblad nr. 160 fastsætter forbrugsbidraget til 597,00 kr. pr. MWh inkl. moms og effektbidraget til 15,63 kr. pr. m² inkl. moms.", ["hoer_p27", "hoer_takst27"]),
+    ("<strong>Motivationstarif:</strong> ved fremløbstemperatur over 65 °C gives 1 % fradrag i forbrugsregningen pr. °C returløbstemperaturen ligger under 30 °C, og 1 % tillæg pr. °C over 36 °C. Værket tilbyder også Fjernvarme Plus som unitordning til 178 kr. om måneden uden engangsbetaling.", ["hoer_takst27", "hoer_skfj"]),
+    ("<strong>Ny varmecentral til Hørning og Stilling:</strong> på Hvidkildevej 3 bygges en varmecentral med 30 MW elkedel, 6 MW varmepumpe og 10.000 m³ akkumuleringstank, hvor ca. halvdelen af elforbruget er afbrydeligt.", ["hoer_vc"]),
+  ],
+  "local_take": "Første række i tabellen er Skanderborg-Hørning Fjernvarme, som forsyner Hørning; Galten og Rye er taget med som sammenligning i Skanderborg Kommune. Med 13.493 kr. om året i august 2026 og blot 2,5 % stigning i 2027 er fjernvarmen i Hørning svær at slå på driftsøkonomi, hvis der allerede er adgang til nettet på din vej. Bor du uden for fjernvarmeområdet, er luft til vand-varmepumpe eller jordvarme det oplagte alternativ. Opvarmningstallene på siden er kommunetal for Skanderborg Kommune.",
+  "contact": ("Skanderborg-Hørning Fjernvarme", "87 93 29 29 · info@skfj.dk", "hoer_skfj"),
+  "faq": [
+    ("Hvad koster fjernvarme i Hørning i 2026?", "13.493 kr. om året inkl. moms for et standardhus (130 m², 18,1 MWh) ifølge Forsyningstilsynet pr. 31. august 2026, med en enhedspris på 582 kr. pr. MWh.", ["ft_aug26"]),
+    ("Stiger fjernvarmeprisen i Hørning i 2027?", "Ja, med 2,5 % fra 1. januar 2027. Ifølge takstblad nr. 160 bliver forbrugsbidraget 597,00 kr. pr. MWh inkl. moms og effektbidraget 15,63 kr. pr. m² inkl. moms.", ["hoer_p27", "hoer_takst27"]),
+    ("Hvad betyder den nye varmecentral på Hvidkildevej 3 for Hørning?", "Den styrker forsyningen til Hørning og Stilling med en 30 MW elkedel, en 6 MW varmepumpe og en 10.000 m³ akkumuleringstank, så værket kan udnytte billig strøm og lagre varmen til spidsbelastning.", ["hoer_vc"]),
+    ("Hvor grøn er fjernvarmen i Hørning?", "Ifølge Skanderborg-Hørning Fjernvarmes deklaration for 2025 kom 86,20 % af varmen fra vedvarende energi, primært lokalt produceret flis og en stor eldrevet varmepumpe, med grøn CO2-rangering.", ["hoer_dek25", "hoer_fakta"]),
+  ],
+}
+
+SOL_REG["hadsten"] = {
+  "kw": "solceller hadsten / byggetilladelse solceller hadsten / solceller favrskov kommune hadsten",
+  "evidence": "Favrskov Kommunes sider om byggeri, skift af varmekilde og landzonetilladelser (læst 19/12 2026).",
+  "intro": "Planlægger du solceller på huset i Hadsten, er Favrskov Kommune myndighed. Ud over selve spørgsmålet om byggetilladelse og eventuelle lokalplaner skal du huske at melde anlægget til BBR, og bor du uden for byzonen, kan landzonereglerne spille ind. Her er de konkrete krav.",
+  "sections": [
+    ("Meld solceller til BBR i Favrskov Kommune", [
+      ("p", "Favrskov Kommune gør det klart, at det er ejerens eget ansvar at holde BBR-meddelelsen ajour. Når du etablerer solceller eller solvarme på ejendommen, skal du give kommunen besked via portalen Byg og Miljø eller ved at sende en besked med Digital Post, så anlægget bliver registreret korrekt.", ["had_skift"]),
+    ]),
+    ("Byggetilladelse via Byg og Miljø", [
+      ("p", "Kræver opsætningen byggetilladelse – for eksempel ved særlige konstruktioner, fredede bygninger eller afvigelser fra lokalplanen – søges tilladelsen digitalt i Byg og Miljø. Portalen guider dig gennem den nødvendige dokumentation, og projektet må ikke sættes i gang, før tilladelsen ligger klar.", ["had_byg"]),
+    ]),
+    ("Landzone i oplandet omkring Hadsten", [
+      ("p", "Ejendomme i landzone kan kræve landzonetilladelse fra kommunalbestyrelsen ved nyt byggeri eller ændret anvendelse. Er landzonetilladelsen en del af et byggeprojekt med byggetilladelse, søges begge dele samlet gennem Byg og Miljø.", ["had_land"]),
+    ]),
+  ],
+  "faq": [
+    ("Skal solceller i Hadsten registreres i BBR?", "Ja. Favrskov Kommune oplyser, at etablering af solceller eller solvarme skal meldes til kommunen via Byg og Miljø eller Digital Post, så BBR bliver rettet.", ["had_skift"]),
+    ("Hvor søger jeg, hvis mit solcelleanlæg kræver tilladelse i Hadsten?", "Ansøgning om byggetilladelse og eventuel tilhørende landzonetilladelse indsendes digitalt gennem Byg og Miljø.", ["had_byg", "had_land"]),
+    ("Hvem kontakter jeg i Favrskov Kommune om byggeri?", "Favrskov Kommune kan kontaktes på telefon 89 64 10 10 eller via favrskov.dk.", ["had_byg"]),
+  ],
+}
+FV_PAGE["hadsten"] = {
+  "kw": "fjernvarme hadsten / hadsten varmeværk pris / fjernvarme eller varmepumpe hadsten",
+  "evidence": "Forsyningstilsynets statistik for august 2026 samt Hadsten Varmeværks nyheder om varmeprisen 2026, prisstigning i 2027 og byggegodkendelse til 8 MW varmepumpe (læst 19/12 2026).",
+  "intro": "Hadsten forsynes af Hadsten Varmeværk a.m.b.a., hvor prisen steg kraftigt i 2026 og er varslet til at stige igen pr. 1. januar 2027 på grund af høje gaspriser i spidsbelastning. Samtidig er værket i gang med første etape af sin masterplan med en ny 8 MW varmepumpe, som skal i drift i april 2027.",
+  "status": [
+    ("<strong>Pris 2026:</strong> i Forsyningstilsynets statistik pr. 31. august 2026 koster et standardhus (130 m², 18,1 MWh) 17.848 kr. om året inkl. moms hos Hadsten Varmeværk – en stigning på 3.200 kr. (+21,9 %) siden august 2025 og 48,8 % siden august 2023. Forbrugsbidraget er 737,50 kr. pr. MWh inkl. moms og afkølingskravet er 26 °C.", ["ft_aug26", "had_p26"]),
+    ("<strong>Varslet prisstigning pr. 1. januar 2027:</strong> forbrugsprisen stiger fra 737,50 til 826,25 kr. pr. MWh inkl. moms. For et hus på 125 m² (13,4 MWh) svarer det til +1.189,25 kr. om året inkl. moms, og for en 80 m² lejlighed (7,8 MWh) +692,25 kr. om året.", ["had_p27"]),
+    ("<strong>Årsagen til gasforbruget:</strong> halm er værkets primære brændsel, men en nedslidt halmkedel og kapacitetsbegrænsning på ledningen under jernbanen mod Hadbjerg og Selling har krævet mere gas i de kolde måneder, hvor spotprisen på gas er steget markant.", ["had_p26", "had_p27"]),
+    ("<strong>8 MW varmepumpe og ny halmkedel:</strong> den 28. august 2026 fik værket byggegodkendelse til en 8 MW varmepumpe på Toftegårdsvej 30b, som planlægges sat i drift i april 2027. I 2028 forventes desuden et nyt halmkedelanlæg og en ny elkedel.", ["had_vp", "had_p27"]),
+  ],
+  "local_take": "Første række i tabellen er Hadsten Varmeværk, der forsyner Hadsten, mens Hinnerup og Hammel viser prisniveauet hos naboværkerne i Favrskov Kommune. Med 17.848 kr. om året i august 2026 og yderligere stigning til 826,25 kr. pr. MWh fra januar 2027 ligger Hadsten væsentligt over Hinnerup, så husejere uden tilslutningspligt har god grund til at sammenligne totaløkonomien med en luft til vand-varmepumpe – men også følge effekten af den nye 8 MW varmepumpe fra april 2027. Opvarmningstallene er kommunetal for Favrskov Kommune.",
+  "contact": ("Hadsten Varmeværk a.m.b.a.", "86 98 11 55 · info@hadstenvarme.dk", "had_p27"),
+  "faq": [
+    ("Hvad koster fjernvarme i Hadsten i 2026?", "Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset (130 m², 18,1 MWh) hos Hadsten Varmeværk til 17.848 kr. om året inkl. moms, med en forbrugspris på 737,50 kr. pr. MWh inkl. moms.", ["ft_aug26", "had_p26"]),
+    ("Hvor meget stiger fjernvarmen i Hadsten i 2027?", "Fra 1. januar 2027 stiger forbrugsprisen fra 737,50 til 826,25 kr. pr. MWh inkl. moms, svarende til 1.189,25 kr. ekstra om året for et standardhus på 125 m² (13,4 MWh).", ["had_p27"]),
+    ("Hvornår kommer den nye varmepumpe i Hadsten i drift?", "Hadsten Varmeværk fik byggegodkendelse 28. august 2026 til en 8 MW varmepumpe på Toftegårdsvej 30b, som planlægges at levere el-baseret varme fra april 2027.", ["had_vp"]),
+    ("Kan jeg skifte fra fjernvarme til varmepumpe i Favrskov Kommune?", "Favrskov Kommune oplyser, at du kan skifte til individuel varme, hvis ejendommen ikke har tilslutningspligt, hvis du får dispensation, eller hvis du bygger et nyt lavenergihus. En jordvarmetilladelse fritager ikke i sig selv for tilslutningspligt.", ["had_skift", "had_jord"]),
+  ],
+}
