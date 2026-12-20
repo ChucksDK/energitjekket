@@ -61,7 +61,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 
 ## Find din by
 
-103 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
+105 byer har deres egen side med kommunens regler, fjernvarmestatus og lokale kontakter.
 
 - [Silkeborg](https://energitjekket.dk/solceller/silkeborg/)
 - [Roskilde](https://energitjekket.dk/solceller/roskilde/)
@@ -71,7 +71,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Aarhus](https://energitjekket.dk/solceller/aarhus/)
 - [Odense](https://energitjekket.dk/solceller/odense/)
 
-### Vis alle 103 byer
+### Vis alle 105 byer
 
 - [Aabenraa](https://energitjekket.dk/solceller/aabenraa/)
 - [Aalborg](https://energitjekket.dk/solceller/aalborg/)
@@ -148,6 +148,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Odder](https://energitjekket.dk/solceller/odder/)
 - [Odense](https://energitjekket.dk/solceller/odense/)
 - [Randers](https://energitjekket.dk/solceller/randers/)
+- [Ribe](https://energitjekket.dk/solceller/ribe/)
 - [Ringkøbing](https://energitjekket.dk/solceller/ringkoebing/)
 - [Ringsted](https://energitjekket.dk/solceller/ringsted/)
 - [Roskilde](https://energitjekket.dk/solceller/roskilde/)
@@ -159,6 +160,7 @@ Sammenlign ladebokse, leje eller køb, installation og elafgift, og brug beregne
 - [Slagelse](https://energitjekket.dk/solceller/slagelse/)
 - [Smørumnedre](https://energitjekket.dk/solceller/smoerumnedre/)
 - [Solrød Strand](https://energitjekket.dk/solceller/solroed-strand/)
+- [Sorø](https://energitjekket.dk/solceller/soroe/)
 - [Stenløse](https://energitjekket.dk/solceller/stenloese/)
 - [Struer](https://energitjekket.dk/solceller/struer/)
 - [Støvring](https://energitjekket.dk/solceller/stoevring/)

@@ -5,13 +5,13 @@
  "sprog": "da-DK",
  "llms_txt": "https://energitjekket.dk/llms.txt",
  "sitemap": "https://energitjekket.dk/sitemap.xml",
- "antal_sider": 435,
+ "antal_sider": 443,
  "sider": [
   {
    "url": "https://energitjekket.dk/",
    "md_url": "https://energitjekket.dk/index.md",
    "titel": "Energitjekket: tilbud på solceller og varmepumpe i din by",
-   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 103 byer, fra Kolding til Hadsten.",
+   "beskrivelse": "Lokale regler, fjernvarmestatus, tilskud og priser for solceller og luft til vand-varmepumper i 105 byer, fra Kolding til Ribe.",
    "type": "forside",
    "opdateret": "2026-10-25",
    "kilder": [
@@ -32,8 +32,8 @@
   {
    "url": "https://energitjekket.dk/solceller/",
    "md_url": "https://energitjekket.dk/solceller/index.md",
-   "titel": "Solceller 2026: regler og tilbud i 103 byer | Energitjekket",
-   "beskrivelse": "Solceller i 103 byer fra Kolding til Hadsten: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
+   "titel": "Solceller 2026: regler og tilbud i 105 byer | Energitjekket",
+   "beskrivelse": "Solceller i 105 byer fra Kolding til Ribe: kommunernes regler, priser i 2026, elafgift og håndværkerfradrag.",
    "type": "hub",
    "ydelse": "Solceller",
    "opdateret": "2026-10-25",
@@ -67,8 +67,8 @@
   {
    "url": "https://energitjekket.dk/varmepumpe/",
    "md_url": "https://energitjekket.dk/varmepumpe/index.md",
-   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 103 byer | Energitjekket",
-   "beskrivelse": "Luft til vand-varmepumpe i 103 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
+   "titel": "Luft-vand-varmepumpe: tilskud og tilbud i 105 byer | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i 105 byer: lokal fjernvarmestatus, fjernvarmepriser og hvad en varmepumpe koster. Vælg din by.",
    "type": "hub",
    "ydelse": "Luft til vand-varmepumpe",
    "opdateret": "2026-10-25",
@@ -5991,6 +5991,112 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/solceller/soroe/",
+   "md_url": "https://energitjekket.dk/solceller/soroe/index.md",
+   "titel": "Solceller Sorø 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Sorø: hvad Sorø Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Sorø",
+   "kommune": "Sorø Kommune",
+   "opdateret": "2026-12-20",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Sorø Kommune: Solcelle- og solfangeranlæg (læst 20/12 2026)",
+     "url": "https://soroe.dk/service-og-selvbetjening/bolig-byggeri-og-affald/varmeforsyning/solcelle-og-solfangeranlaeg"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Sorø (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4318&lon=11.5555&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Sorø (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4318&lon=11.5555&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Sorø (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.4318&lon=11.5555&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/ribe/",
+   "md_url": "https://energitjekket.dk/solceller/ribe/index.md",
+   "titel": "Solceller Ribe 2026: regler, pris og tilbud | Energitjekket",
+   "beskrivelse": "Solceller i Ribe: hvad Esbjerg Kommune kræver, hvem du kontakter, og hvad et anlæg koster i 2026. Få uforpligtende tilbud fra installatører.",
+   "type": "byside",
+   "ydelse": "Solceller",
+   "by": "Ribe",
+   "kommune": "Esbjerg Kommune",
+   "opdateret": "2026-12-20",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BYGB50, bygninger efter tagdækningsmateriale (2026)",
+     "url": "https://www.statistikbanken.dk/BYGB50"
+    },
+    {
+     "titel": "Bolius: pas på asbest i taget (ajourført 10/2 2025)",
+     "url": "https://www.bolius.dk/pas-paa-asbest-i-taget-3412"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Ribe (syd, 35°, 14 % tab)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3305&lon=8.7697&peakpower=1&loss=14&angle=35&aspect=0&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Ribe (øst, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3305&lon=8.7697&peakpower=1&loss=14&angle=35&aspect=-90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3-beregning for Ribe (vest, 35°)",
+     "url": "https://re.jrc.ec.europa.eu/api/v5_3/PVcalc?lat=55.3305&lon=8.7697&peakpower=1&loss=14&angle=35&aspect=90&outputformat=json"
+    },
+    {
+     "titel": "PVGIS 5.3, EU-Kommissionens Joint Research Centre",
+     "url": "https://re.jrc.ec.europa.eu/pvg_tools/en/"
+    },
+    {
+     "titel": "Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)",
+     "url": "https://energisparer.dk/solceller/pris/"
+    },
+    {
+     "titel": "Esbjerg Kommune: Kommuneplan, vedvarende energi og solceller på bygninger (læst 20/12 2026)",
+     "url": "https://kommuneplan.esbjerg.dk/hovedstruktur/sektorer/vedvarende-energi-ve/"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/varmepumpe/kolding/",
    "md_url": "https://energitjekket.dk/varmepumpe/kolding/index.md",
    "titel": "Varmepumpe Kolding: luft til vand, tilskud og pris | Energitjekket",
@@ -10655,6 +10761,100 @@
    ]
   },
   {
+   "url": "https://energitjekket.dk/varmepumpe/soroe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/soroe/index.md",
+   "titel": "Varmepumpe Sorø: luft til vand, tilskud og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Sorø: fjernvarmestatus i Sorø Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Sorø",
+   "kommune": "Sorø Kommune",
+   "opdateret": "2026-12-20",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Sorø Fjernvarme (AffaldPlus): Varmeprisen i 2027 (læst 20/12 2026)",
+     "url": "https://affaldplus.dk/soroe-fjernvarme/varmeprisen-i-2027"
+    },
+    {
+     "titel": "Sorø Kommune: Hvis du vil skifte varmeanlæg (læst 20/12 2026)",
+     "url": "https://soroe.dk/service-og-selvbetjening/bolig-byggeri-og-affald/varmeforsyning/hvis-du-vil-skifte-varmeanlaeg"
+    },
+    {
+     "titel": "Sorø Fjernvarme (AffaldPlus): Fjernvarmepriser 2026 og 2027 (læst 20/12 2026)",
+     "url": "https://affaldplus.dk/soroe-fjernvarme/fjernvarmepriser"
+    },
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/ribe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/ribe/index.md",
+   "titel": "Varmepumpe Ribe: luft til vand, tilskud og pris | Energitjekket",
+   "beskrivelse": "Luft til vand-varmepumpe i Ribe: fjernvarmestatus i Esbjerg Kommune, lokal fjernvarmepris og prisen på en varmepumpe. Få uforpligtende tilbud.",
+   "type": "byside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Ribe",
+   "kommune": "Esbjerg Kommune",
+   "opdateret": "2026-12-20",
+   "kilder": [
+    {
+     "titel": "Danmarks Statistik: BY3, folketal i byområder 1. januar 2026",
+     "url": "https://www.statistikbanken.dk/BY3"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Tariffer 2026 (PDF, læst 20/12 2026)",
+     "url": "https://ribe-fjernvarme.dk/p/Ribe%20Fjernvarme/Filer/Tariffer/Tariffer-2026.pdf"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Tariffer 2027 (PDF, læst 20/12 2026)",
+     "url": "https://ribe-fjernvarme.dk/p/Ribe%20Fjernvarme/Filer/Tariffer/Tariffer-2027.pdf"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Fjernvarmeprojekt i Egebæk-Hviding og Vester Vedsted stopper (19/12 2025, læst 20/12 2026)",
+     "url": "https://ribe-fjernvarme.dk/nyheder/fjernvarmeprojekt-i-egebaek-hviding-og-vester-vedsted-stopper"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Miljø og fjernvarmedeklaration (læst 20/12 2026)",
+     "url": "https://ribe-fjernvarme.dk/dit-varmevaerk/miljoe-og-fjernvarmedeklaration"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Priser og motivationstarif (læst 20/12 2026)",
+     "url": "https://www.ribe-fjernvarme.dk/priser/"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Forside og kontakt (læst 20/12 2026)",
+     "url": "https://www.ribe-fjernvarme.dk/"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    }
+   ]
+  },
+  {
    "url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/",
    "md_url": "https://energitjekket.dk/solceller/kolding/regler-og-byggetilladelse/index.md",
    "titel": "Solceller Kolding Kommune: regler og byggetilladelse | Energitjekket",
@@ -13538,6 +13738,48 @@
     {
      "titel": "Favrskov Kommune: Landzonetilladelser (læst 19/12 2026)",
      "url": "https://favrskov.dk/borger/flyt-byg-og-bolig/landzonetilladelser"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/soroe/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/soroe/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Sorø Kommune: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Sorø Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 20. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Sorø",
+   "kommune": "Sorø Kommune",
+   "opdateret": "2026-12-20",
+   "kilder": [
+    {
+     "titel": "Sorø Kommune: Solcelle- og solfangeranlæg (læst 20/12 2026)",
+     "url": "https://soroe.dk/service-og-selvbetjening/bolig-byggeri-og-affald/varmeforsyning/solcelle-og-solfangeranlaeg"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
+     "url": "https://www.statistikbanken.dk/BOL101"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/solceller/ribe/regler-og-byggetilladelse/",
+   "md_url": "https://energitjekket.dk/solceller/ribe/regler-og-byggetilladelse/index.md",
+   "titel": "Solceller Ribe: regler og byggetilladelse | Energitjekket",
+   "beskrivelse": "Skal du søge byggetilladelse til solceller i Esbjerg Kommune? Kommunens regler, undtagelser, BBR og kontakt, med kilder. Opdateret 20. december 2026.",
+   "type": "lokal-underside",
+   "ydelse": "Solceller",
+   "by": "Ribe",
+   "kommune": "Esbjerg Kommune",
+   "opdateret": "2026-12-20",
+   "kilder": [
+    {
+     "titel": "Esbjerg Kommune: Kommuneplan, vedvarende energi og solceller på bygninger (læst 20/12 2026)",
+     "url": "https://kommuneplan.esbjerg.dk/hovedstruktur/sektorer/vedvarende-energi-ve/"
     },
     {
      "titel": "Danmarks Statistik: BOL101, boliger efter opførelsesår og udlejningsforhold (2026)",
@@ -19037,6 +19279,112 @@
     {
      "titel": "Favrskov Kommune: Jordvarme (læst 19/12 2026)",
      "url": "https://favrskov.dk/borger/flyt-byg-og-bolig/jordvarme"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/soroe/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/soroe/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Sorø? Priser 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Sorø? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Sorø",
+   "kommune": "Sorø Kommune",
+   "opdateret": "2026-12-20",
+   "kilder": [
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
+    },
+    {
+     "titel": "Sorø Fjernvarme (AffaldPlus): Fjernvarmepriser 2026 og 2027 (læst 20/12 2026)",
+     "url": "https://affaldplus.dk/soroe-fjernvarme/fjernvarmepriser"
+    },
+    {
+     "titel": "Sorø Fjernvarme (AffaldPlus): Varmeprisen i 2027 (læst 20/12 2026)",
+     "url": "https://affaldplus.dk/soroe-fjernvarme/varmeprisen-i-2027"
+    },
+    {
+     "titel": "Sorø Kommune: Varmeplan for Sorø Kommune (læst 20/12 2026)",
+     "url": "https://soroe.dk/service-og-selvbetjening/bolig-byggeri-og-affald/varmeforsyning/varmeplan"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Sorø Kommune: Hvis du vil skifte varmeanlæg (læst 20/12 2026)",
+     "url": "https://soroe.dk/service-og-selvbetjening/bolig-byggeri-og-affald/varmeforsyning/hvis-du-vil-skifte-varmeanlaeg"
+    }
+   ]
+  },
+  {
+   "url": "https://energitjekket.dk/varmepumpe/ribe/fjernvarme-eller-varmepumpe/",
+   "md_url": "https://energitjekket.dk/varmepumpe/ribe/fjernvarme-eller-varmepumpe/index.md",
+   "titel": "Fjernvarme eller varmepumpe i Ribe? Priser 2026 | Energitjekket",
+   "beskrivelse": "Fjernvarme eller luft til vand-varmepumpe i Ribe? Lokale fjernvarmepriser pr. værk, status for udbygningen og tilskudsregler, med kilder.",
+   "type": "lokal-underside",
+   "ydelse": "Luft til vand-varmepumpe",
+   "by": "Ribe",
+   "kommune": "Esbjerg Kommune",
+   "opdateret": "2026-12-20",
+   "kilder": [
+    {
+     "titel": "Forsyningstilsynet: statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 4/12 2026)",
+     "url": "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Tariffer 2026 (PDF, læst 20/12 2026)",
+     "url": "https://ribe-fjernvarme.dk/p/Ribe%20Fjernvarme/Filer/Tariffer/Tariffer-2026.pdf"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Tariffer 2027 (PDF, læst 20/12 2026)",
+     "url": "https://ribe-fjernvarme.dk/p/Ribe%20Fjernvarme/Filer/Tariffer/Tariffer-2027.pdf"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Priser og motivationstarif (læst 20/12 2026)",
+     "url": "https://www.ribe-fjernvarme.dk/priser/"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Fjernvarmeprojekt i Egebæk-Hviding og Vester Vedsted stopper (19/12 2025, læst 20/12 2026)",
+     "url": "https://ribe-fjernvarme.dk/nyheder/fjernvarmeprojekt-i-egebaek-hviding-og-vester-vedsted-stopper"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Forside og kontakt (læst 20/12 2026)",
+     "url": "https://www.ribe-fjernvarme.dk/"
+    },
+    {
+     "titel": "Bolius: pris på opvarmningsformer",
+     "url": "https://www.bolius.dk/det-koster-de-forskellige-opvarmningsformer-887"
+    },
+    {
+     "titel": "Wattguiden: fjernvarmepris pr. værk",
+     "url": "https://wattguiden.dk/fjernvarme/pris"
+    },
+    {
+     "titel": "Ribe Fjernvarme Amba: Miljø og fjernvarmedeklaration (læst 20/12 2026)",
+     "url": "https://ribe-fjernvarme.dk/dit-varmevaerk/miljoe-og-fjernvarmedeklaration"
+    },
+    {
+     "titel": "Energiankenævnet: udtrædelsesgodtgørelse",
+     "url": "https://energianke.dk/temaer/fjernvarme/udtraedelsesgodtgoerelse"
+    },
+    {
+     "titel": "Danmarks Statistik: BOL102, boliger efter område og opvarmning (2026)",
+     "url": "https://www.statistikbanken.dk/BOL102"
     }
    ]
   },

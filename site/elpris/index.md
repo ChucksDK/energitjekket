@@ -273,7 +273,7 @@ Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % mo
 
 Vores bysider viser dagens elpris for byens prisområde.
 
-### Vis alle 103 byer
+### Vis alle 105 byer
 
 - Kolding (DK1)[Solceller i Kolding](https://energitjekket.dk/solceller/kolding/)[Varmepumpe i Kolding](https://energitjekket.dk/varmepumpe/kolding/)
 - Vejle (DK1)[Solceller i Vejle](https://energitjekket.dk/solceller/vejle/)[Varmepumpe i Vejle](https://energitjekket.dk/varmepumpe/vejle/)
@@ -378,6 +378,8 @@ Vores bysider viser dagens elpris for byens prisområde.
 - Hundested (DK2)[Solceller i Hundested](https://energitjekket.dk/solceller/hundested/)[Varmepumpe i Hundested](https://energitjekket.dk/varmepumpe/hundested/)
 - Hørning (DK1)[Solceller i Hørning](https://energitjekket.dk/solceller/hoerning/)[Varmepumpe i Hørning](https://energitjekket.dk/varmepumpe/hoerning/)
 - Hadsten (DK1)[Solceller i Hadsten](https://energitjekket.dk/solceller/hadsten/)[Varmepumpe i Hadsten](https://energitjekket.dk/varmepumpe/hadsten/)
+- Sorø (DK2)[Solceller i Sorø](https://energitjekket.dk/solceller/soroe/)[Varmepumpe i Sorø](https://energitjekket.dk/varmepumpe/soroe/)
+- Ribe (DK1)[Solceller i Ribe](https://energitjekket.dk/solceller/ribe/)[Varmepumpe i Ribe](https://energitjekket.dk/varmepumpe/ribe/)
 
 ## Ofte stillede spørgsmål om elprisen
 

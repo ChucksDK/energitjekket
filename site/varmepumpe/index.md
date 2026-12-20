@@ -8,7 +8,7 @@ Det vigtigste spørgsmål før en luft til vand-varmepumpe er, om der kommer fje
 
 ## Vælg din by
 
-Lokale sider for 103 byer. Hver side har kommunens egne regler og kontakter, med kilder.
+Lokale sider for 105 byer. Hver side har kommunens egne regler og kontakter, med kilder.
 
 - [**Varmepumpe i Kolding**](https://energitjekket.dk/varmepumpe/kolding/) Kolding Kommune har et kort, hvor du kan se, om din ejendom ligger i et område med fjernvarme eller naturgas, har tilslutningspligt eller er… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/kolding/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Vejle**](https://energitjekket.dk/varmepumpe/vejle/) Vejle Kommunes fjernvarmekort viser tre farver. Gul betyder fjernvarme i dag. Blå betyder, at selskaberne er i gang med at udrulle eller for… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/vejle/fjernvarme-eller-varmepumpe/)
@@ -113,6 +113,8 @@ Lokale sider for 103 byer. Hver side har kommunens egne regler og kontakter, med
 - [**Varmepumpe i Hundested**](https://energitjekket.dk/varmepumpe/hundested/) Kommunetal, ikke bytal: ifølge Danmarks Statistik har 4.968 af de 10.452 beboede parcel- og rækkehuse i Halsnæs Kommune fjernvarme (47,5 %),… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hundested/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Hørning**](https://energitjekket.dk/varmepumpe/hoerning/) Kommunetal for Skanderborg Kommune: Danmarks Statistik opgør ikke Hørning særskilt for opvarmning. I hele kommunen har 14.858 af 21.893 bebo… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hoerning/fjernvarme-eller-varmepumpe/)
 - [**Varmepumpe i Hadsten**](https://energitjekket.dk/varmepumpe/hadsten/) Kommunetal for Favrskov Kommune: Danmarks Statistik opgør opvarmning på kommuneniveau. I Favrskov Kommune har 12.348 af 18.299 beboede parce… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/hadsten/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Sorø**](https://energitjekket.dk/varmepumpe/soroe/) Naturgas og varmepumper dominerer: af de 11.559 beboede parcel- og rækkehuse i Sorø Kommune har 3.739 naturgas (32,3 %), 2.579 varmepumpe (2… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/soroe/fjernvarme-eller-varmepumpe/)
+- [**Varmepumpe i Ribe**](https://energitjekket.dk/varmepumpe/ribe/) Kommunetal for Esbjerg Kommune: Danmarks Statistik opgør ikke Ribe særskilt for opvarmning. I hele Esbjerg Kommune har 29.052 af 36.263 bebo… [Fjernvarme eller varmepumpe?](https://energitjekket.dk/varmepumpe/ribe/fjernvarme-eller-varmepumpe/)
 
 ## Sådan virker det
 

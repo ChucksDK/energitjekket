@@ -4178,3 +4178,84 @@ CONTACTS["hadsten"] = {
   "sol": [("Favrskov Kommune, Byggeri", "89 64 10 10 · favrskov.dk", "had_byg")],
   "vp": [("Hadsten Varmeværk a.m.b.a.", "86 98 11 55 · info@hadstenvarme.dk", "had_p27")],
 }
+
+
+# ---------- daglig by-rutine 20. dec. 2026: Sorø (Sorø Kommune, kommunekode 340) og Ribe (Esbjerg Kommune, deler kommunekode 561 med Esbjerg) ----------
+S.update({
+ "sor_sol": ("Sorø Kommune: Solcelle- og solfangeranlæg (læst 20/12 2026)", "https://soroe.dk/service-og-selvbetjening/bolig-byggeri-og-affald/varmeforsyning/solcelle-og-solfangeranlaeg"),
+ "sor_skift": ("Sorø Kommune: Hvis du vil skifte varmeanlæg (læst 20/12 2026)", "https://soroe.dk/service-og-selvbetjening/bolig-byggeri-og-affald/varmeforsyning/hvis-du-vil-skifte-varmeanlaeg"),
+ "sor_vplan": ("Sorø Kommune: Varmeplan for Sorø Kommune (læst 20/12 2026)", "https://soroe.dk/service-og-selvbetjening/bolig-byggeri-og-affald/varmeforsyning/varmeplan"),
+ "sfv_priser": ("Sorø Fjernvarme (AffaldPlus): Fjernvarmepriser 2026 og 2027 (læst 20/12 2026)", "https://affaldplus.dk/soroe-fjernvarme/fjernvarmepriser"),
+ "sfv_p27": ("Sorø Fjernvarme (AffaldPlus): Varmeprisen i 2027 (læst 20/12 2026)", "https://affaldplus.dk/soroe-fjernvarme/varmeprisen-i-2027"),
+ "rib_ve": ("Esbjerg Kommune: Kommuneplan, vedvarende energi og solceller på bygninger (læst 20/12 2026)", "https://kommuneplan.esbjerg.dk/hovedstruktur/sektorer/vedvarende-energi-ve/"),
+ "rib_home": ("Ribe Fjernvarme Amba: Forside og kontakt (læst 20/12 2026)", "https://www.ribe-fjernvarme.dk/"),
+ "rib_priser": ("Ribe Fjernvarme Amba: Priser og motivationstarif (læst 20/12 2026)", "https://www.ribe-fjernvarme.dk/priser/"),
+ "rib_t26": ("Ribe Fjernvarme Amba: Tariffer 2026 (PDF, læst 20/12 2026)", "https://ribe-fjernvarme.dk/p/Ribe%20Fjernvarme/Filer/Tariffer/Tariffer-2026.pdf"),
+ "rib_t27": ("Ribe Fjernvarme Amba: Tariffer 2027 (PDF, læst 20/12 2026)", "https://ribe-fjernvarme.dk/p/Ribe%20Fjernvarme/Filer/Tariffer/Tariffer-2027.pdf"),
+ "rib_dek": ("Ribe Fjernvarme Amba: Miljø og fjernvarmedeklaration (læst 20/12 2026)", "https://ribe-fjernvarme.dk/dit-varmevaerk/miljoe-og-fjernvarmedeklaration"),
+ "rib_ehv": ("Ribe Fjernvarme Amba: Fjernvarmeprojekt i Egebæk-Hviding og Vester Vedsted stopper (19/12 2025, læst 20/12 2026)", "https://ribe-fjernvarme.dk/nyheder/fjernvarmeprojekt-i-egebaek-hviding-og-vester-vedsted-stopper"),
+ "ft_aug26_2012": ("Forsyningstilsynet: Statistik om fjernvarmepriser pr. 31. august 2026 (CSV, læst 20/12 2026)", "https://forsyningstilsynet.dk/analyser-og-tal/forbrugerpriser/fjernvarmepriser"),
+})
+
+CITIES["soroe"] = {
+  "name": "Sorø", "kommune": "Sorø Kommune", "updated": ("20. december 2026", "2026-12-20"),
+  "vp_page": True, "price_area": "DK2", "cross_name": "Sorø",
+  "sol_intro": "Solceller i Sorø på Midtsjælland: Monterer du panelerne direkte på taget uden stativ, kræver det som udgangspunkt ikke byggetilladelse i Sorø Kommune, men anlægget skal meldes til BBR på byg@soroe.dk. Stativ på fladt tag eller på terræn, fredninger, lokalplaner og kulturmiljøer kan derimod udløse krav om tilladelse. Her er de lokale regler og vejen til et tilbud.",
+  "sol_facts": [
+    ("<strong>Direkte på taget uden stativ:</strong> Sorø Kommune oplyser, at direkte montering på taget uden stativ som udgangspunkt ikke kræver byggetilladelse, mens opstilling på stativ på fladt tag eller på jorden kan kræve tilladelse.", ["sor_sol"]),
+    ("<strong>Registrering i BBR via mail:</strong> når anlægget er sat op, skal du give kommunen besked på byg@soroe.dk og oplyse anlæggets størrelse i m², antallet af paneler og ydelsen i kW.", ["sor_sol"]),
+    ("<strong>Landzone og terrænanlæg:</strong> et terrænanlæg i landzone kræver både byggetilladelse og landzonetilladelse, men du behøver kun søge i Byg og Miljø; opstilles det uden tilknytning til boligen (fx på et markareal), kontaktes landzone@soroe.dk.", ["sor_sol"]),
+    ("<strong>Kulturmiljøer, lokalplaner og byggelinjer:</strong> tjek Sorøkortet for kommuneplanrammer, lokalplaner, kulturmiljøer og sø-, fortidsminde- eller skovbyggelinjen efter naturbeskyttelseslovens §§ 15-19 samt tinglyste servitutter.", ["sor_sol"]),
+  ],
+  "sol_faq": [
+    ("Skal jeg søge byggetilladelse til solceller på taget i Sorø?", "Som udgangspunkt nej, hvis anlægget monteres direkte på taget uden stativ og ikke støder på fredninger, bevaringsværdier, kulturmiljøer, lokalplaner eller servitutter. Stativer på flade tage eller på jorden kan kræve byggetilladelse.", ["sor_sol"]),
+    ("Hvordan melder jeg mine solceller til BBR i Sorø Kommune?", "Send en mail til byg@soroe.dk med anlæggets størrelse i m², antallet af paneler og anlæggets ydelse i kW.", ["sor_sol"]),
+  ],
+  "vp_intro": "Varmepumpe i Sorø: I Sorø Kommune opvarmes 32,3 % af parcel- og rækkehusene stadig med naturgas, 22,3 % har allerede varmepumpe, og kun 18,8 % har fjernvarme. Samtidig stiger prisen hos Sorø Fjernvarme (AffaldPlus) med ca. 5 % fra 1. januar 2027. Her er varmeplan, støjgrænse og kommunens særlige regel om vertikale jordvarmeboringer.",
+  "vp_facts": [
+    ("<strong>Naturgas og varmepumper dominerer:</strong> af de 11.559 beboede parcel- og rækkehuse i Sorø Kommune har 3.739 naturgas (32,3 %), 2.579 varmepumpe (22,3 %), 2.176 fjernvarme (18,8 %), 1.092 andet centralvarme, 959 elvarme og 866 oliefyr.", ["dst_bol102"]),
+    ("<strong>Sorø Fjernvarme i 2026 og 2027:</strong> Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Sorø Fjernvarme A/S til 22.448 kr. om året inkl. moms (980 kr. pr. MWh). Pr. 1. januar 2027 falder det variable bidrag til 948,75 kr. pr. MWh, mens det faste bidrag (0-300 m²) stiger fra 35,96 til 46,82 kr. pr. m² – samlet ca. +5 %.", ["ft_aug26", "sfv_p27"]),
+    ("<strong>Støjgrænse og skift af anlæg:</strong> en varmepumpe må højst støje 35 dB i naboskel. Skifter du varmeanlæg i en eksisterende bolig, skal du give besked til byg@soroe.dk, så kommunen kan tjekke tilslutningspligt og opdatere BBR.", ["sor_skift"]),
+    ("<strong>Jordvarme i Sorø Kommune:</strong> jordvarmeanlæg kræver kommunens tilladelse (behandlingstid normalt op til 4 uger), og der gives som udgangspunkt ikke tilladelse til vertikale boringer af hensyn til drikkevandet. Eftersyn efter 1. driftsår skal opbevares i mindst 10 år.", ["sor_skift"]),
+  ],
+  "vp_faq": [
+    ("Må man etablere vertikal jordvarme i Sorø Kommune?", "Som udgangspunkt nej. Sorø Kommune oplyser, at der ikke gives tilladelse til vertikale jordvarmeanlæg af hensyn til drikkevandet. Vandrette jordvarmeanlæg kræver kommunal tilladelse med en normal sagsbehandlingstid på op til 4 uger.", ["sor_skift"]),
+    ("Hvad må en varmepumpe støje i Sorø?", "Sorø Kommune skriver, at støjen fra en varmepumpe ikke må overstige 35 dB i naboskel.", ["sor_skift"]),
+  ],
+}
+CONTACTS["soroe"] = {
+  "sol": [("Sorø Kommune, Byggeri", "byg@soroe.dk · soroe.dk", "sor_sol")],
+  "vp": [("Sorø Fjernvarme (AffaldPlus)", "affaldplus.dk/soroe-fjernvarme", "sfv_priser")],
+}
+
+CITIES["ribe"] = {
+  "name": "Ribe", "kommune": "Esbjerg Kommune", "updated": ("20. december 2026", "2026-12-20"),
+  "vp_page": True, "price_area": "DK1", "cross_name": "Esbjerg",
+  "reg_title": "Solceller Ribe: regler og byggetilladelse | Energitjekket",  # unik titel: Ribe deler kommune med Esbjerg
+  "sol_intro": "Solceller i Ribe ved Vadehavet: Ribe hører under Esbjerg Kommune, hvor kommuneplanen stiller tydelige krav til samlet rektangulær placering på taget og som udgangspunkt siger nej i bevarende lokalplaner og ved høj bevaringsværdi (SAVE 1-3) i kulturmiljøer – et punkt, der især vejer tungt i Ribes historiske bykerne. Ribe deler kommunekode med Esbjerg, så bolig- og tagtallene på siden er kommunetal for hele Esbjerg Kommune, mens indbyggertallet og solindstrålingen er Ribes egne.",
+  "sol_facts": [
+    ("<strong>Én samlet rektangulær flade:</strong> Esbjerg Kommunes kommuneplan fastslår, at solenergianlæg på bygninger skal samles i én rektangulær eller kvadratisk form – helst på én tagflade – og følge tagets hældning.", ["rib_ve"]),
+    ("<strong>Afstand til tagkanter:</strong> på tegl- og skifertage bør to rækker tagsten ved top og bund og tre rækker langs siderne holdes fri; på andre tagmaterialer mindst 50 cm til kanterne. Stråtage, kviste og valme friholdes.", ["rib_ve"]),
+    ("<strong>Bevaring og kulturmiljø i Ribe:</strong> ejendomme under en bevarende lokalplan eller deklaration samt bygninger med SAVE 1-3 i udpegede kulturmiljøer kan som udgangspunkt ikke få solceller på taget. Antirefleksbehandling kræves ved risiko for genskin.", ["rib_ve"]),
+    ("<strong>Kommunetal, ikke bytal:</strong> Danmarks Statistik opgør boligmasse og tagmaterialer samlet for hele Esbjerg Kommune, som også omfatter Esbjerg og Bramming. Indbyggertallet (8.403) og PVGIS-tallene gælder derimod selve Ribe.", ["dst_bol101", "dst_by3"]),
+  ],
+  "sol_faq": [
+    ("Kan jeg sætte solceller op på et bevaringsværdigt hus i Ribe?", "Ligger huset i en bevarende lokalplan, under en deklaration eller har bevaringsværdi SAVE 1-3 i et udpeget kulturmiljø, kan der som udgangspunkt ikke opsættes solenergianlæg efter Esbjerg Kommunes kommuneplan. Tjek derfor ejendommens status før bestilling.", ["rib_ve"]),
+    ("Hvordan skal solceller placeres på et tegltag i Ribe?", "Som én samlet rektangulær eller kvadratisk flade, der følger tagets hældning, med to frie rækker tagsten i top og bund og tre rækker langs siderne. Kviste, valme og stråtage skal holdes fri.", ["rib_ve"]),
+  ],
+  "vp_intro": "Varmepumpe i Ribe: Selve Ribe by forsynes af det lokale andelsselskab Ribe Fjernvarme Amba, som holder uændret MWh-pris i 2027 og ligger næsten 3.000 kr. under DIN Forsyning i Esbjerg. Samtidig blev fjernvarmeprojektet for Egebæk-Hviding og Vester Vedsted syd for byen stoppet i december 2025, så husstande uden for fjernvarmenettet må kigge mod varmepumper. Opvarmningstallene på siden er kommunetal for hele Esbjerg Kommune.",
+  "vp_facts": [
+    ("<strong>Kommunetal for Esbjerg Kommune:</strong> Danmarks Statistik opgør ikke Ribe særskilt for opvarmning. I hele Esbjerg Kommune har 29.052 af 36.263 beboede parcel- og rækkehuse fjernvarme (80,1 %), 2.547 varmepumpe (7,0 %), 1.782 naturgas (4,9 %), 1.040 olie, 935 andet centralvarme og 871 elvarme.", ["dst_bol102"]),
+    ("<strong>Ribe Fjernvarme i 2026 og 2027:</strong> Forsyningstilsynet opgjorde pr. 31. august 2026 standardhuset hos Ribe Fjernvarme Amba til 15.327 kr. om året inkl. moms (627 kr. pr. MWh). I 2027 er forbrugsbidraget uændret 627,50 kr. pr. MWh inkl. moms, mens abonnementet stiger fra 1.843,75 til 1.906,25 kr. og effektbidraget (0-30 kW spidsbelastning) fra 590,63 til 649,69 kr. pr. kW.", ["ft_aug26", "rib_t26", "rib_t27"]),
+    ("<strong>Stoppet udbygning mod syd:</strong> bestyrelsen i Ribe Fjernvarme besluttede 9. december 2025 at stoppe fjernvarmeprojektet for Egebæk-Hviding og Vester Vedsted efter et EU-udbud, fordi økonomien ikke hang sammen trods 6 mio. kr. i tilskud.", ["rib_ehv"]),
+    ("<strong>Varmekilder hos Ribe Fjernvarme:</strong> produktionen kombinerer biomasse, vindstrøm, overskudsvarme fra lokal træemballageproduktion og naturgas, og værket afregner med motivationstarif på ±1 % pr. grad returtemperatur.", ["rib_dek", "rib_priser"]),
+  ],
+  "vp_faq": [
+    ("Hvad koster fjernvarme i Ribe i 2026 og 2027?", "Forsyningstilsynet opgjorde pr. 31. august 2026 et standardhus hos Ribe Fjernvarme Amba til 15.327 kr. om året inkl. moms (627 kr. pr. MWh). I 2027 er forbrugsbidraget uændret 627,50 kr. pr. MWh inkl. moms, mens fast abonnement stiger til 1.906,25 kr. og effektbidraget til 649,69 kr. pr. kW.", ["ft_aug26", "rib_t26", "rib_t27"]),
+    ("Kommer der fjernvarme til Egebæk-Hviding og Vester Vedsted?", "Nej. Ribe Fjernvarmes bestyrelse besluttede 9. december 2025 at stoppe projektet efter EU-udbuddet og orientere Esbjerg Kommune om at ophæve området som udpeget fjernvarmeområde.", ["rib_ehv"]),
+  ],
+}
+CONTACTS["ribe"] = {
+  "sol": [("Esbjerg Kommune, Teknik & Miljø", "76 16 16 16 · esbjerg.dk", "rib_ve")],
+  "vp": [("Ribe Fjernvarme Amba", "75 42 58 88 · info@ribe-fjernvarme.dk", "rib_home")],
+}

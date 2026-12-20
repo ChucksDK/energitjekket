@@ -94,4 +94,6 @@ CROSS_CITY_LINKS = {"loegten": "/ejendomsadministration/aarhus/", "hundested": "
                     "farum": "/ejendomsadministration/furesoe/",  # 4/12 2026 (AT-siden live, 200 uden noindex)
     "hoerning": "/ejendomsadministration/skanderborg/",  # 19/12 2026 (samme kommune som Skanderborg/Galten; AT-siden 200 uden noindex)
     "hadsten": "/ejendomsadministration/favrskov/",  # 19/12 2026 (samme kommune som Hinnerup/Favrskov; AT-siden 200 uden noindex)
+    "soroe": "/ejendomsadministration/soroe/",  # 20/12 2026 (AT-siden 200 uden noindex)
+    "ribe": "/ejendomsadministration/esbjerg/",  # 20/12 2026 (samme kommune som Esbjerg; AT-siden 200 uden noindex)
 }
