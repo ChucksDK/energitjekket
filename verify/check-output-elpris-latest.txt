@@ -1,12 +1,12 @@
-Sider: 437 | interne links tjekket: 484781 (645 unikke URL) | brudte: 0
-JSON-LD blokke OK: 437 | fejl: 0 []
-Schema-typer: {'Organization': 437, 'WebPage': 435, 'WebSite': 437, 'BreadcrumbList': 436, 'FAQPage': 431, 'WebApplication': 1, 'CollectionPage': 2, 'ItemList': 2, 'Service': 405, 'Dataset': 1}
-Eksterne kildelinks (unikke): 1197
+Sider: 445 | interne links tjekket: 502561 (657 unikke URL) | brudte: 0
+JSON-LD blokke OK: 445 | fejl: 0 []
+Schema-typer: {'Organization': 445, 'WebPage': 443, 'WebSite': 445, 'BreadcrumbList': 444, 'FAQPage': 439, 'WebApplication': 1, 'CollectionPage': 2, 'ItemList': 2, 'Service': 413, 'Dataset': 1}
+Eksterne kildelinks (unikke): 1215
 On-page issues: [('/404.html', 'description 18 tegn'), ('/tak/', 'description 32 tegn')]
-Interlink-krav opfyldt (199 bysider, 206 lokale undersider, 15 guides, 2 hubs)
+Interlink-krav opfyldt (203 bysider, 210 lokale undersider, 15 guides, 2 hubs)
 og:image+twitter+dato på alle sider: ja | billedstørrelser: {(1200, 630)} | byer uden diagrammer: ingen
-Sider uden indgående links: ingen | min. indgående for undersider: 436
-Sitemap: 435 URL | mangler: ingen
+Sider uden indgående links: ingen | min. indgående for undersider: 444
+Sitemap: 443 URL | mangler: ingen
 Lighed, GAMMEL metode (hele siden minus header/footer/form/links)
   Bysider solceller: lighed gns 43%, maks 59% | ord 1160-1636
   Undersider regler-og-byggetilladelse: lighed gns 30%, maks 55% | ord 438-1140
@@ -15,15 +15,15 @@ Lighed, GAMMEL metode (hele siden minus header/footer/form/links)
   Guides (4 nationale): lighed gns 18%, maks 26% | ord 677-1139
   Alle guides og tilbudssider (15): lighed gns 17%, maks 48% | ord 655-1445
   Byside vs egen underside: gns 23%, maks 40%
-  Nye sider (hoerning, hadsten) mod de eksisterende sider af samme type:
-    /solceller/hoerning/: gns 42%, maks 50% (/solceller/loegten/) | 1467 ord
-    /solceller/hadsten/: gns 42%, maks 52% (/solceller/noerresundby/) | 1416 ord
-    /solceller/hoerning/regler-og-byggetilladelse/: gns 31%, maks 42% (/solceller/galten/regler-og-byggetilladelse/) | 567 ord
-    /solceller/hadsten/regler-og-byggetilladelse/: gns 32%, maks 42% (/solceller/hinnerup/regler-og-byggetilladelse/) | 471 ord
-    /varmepumpe/hoerning/: gns 40%, maks 50% (/varmepumpe/galten/) | 1310 ord
-    /varmepumpe/hadsten/: gns 37%, maks 45% (/varmepumpe/hinnerup/) | 1343 ord
-    /varmepumpe/hoerning/fjernvarme-eller-varmepumpe/: gns 32%, maks 45% (/varmepumpe/galten/fjernvarme-eller-varmepumpe/) | 1143 ord
-    /varmepumpe/hadsten/fjernvarme-eller-varmepumpe/: gns 30%, maks 40% (/varmepumpe/haslev/fjernvarme-eller-varmepumpe/) | 1142 ord
+  Nye sider (soroe, ribe) mod de eksisterende sider af samme type:
+    /solceller/soroe/: gns 44%, maks 53% (/solceller/glostrup/) | 1325 ord
+    /solceller/ribe/: gns 40%, maks 49% (/solceller/hadsten/) | 1482 ord
+    /solceller/soroe/regler-og-byggetilladelse/: gns 31%, maks 38% (/solceller/faxe/regler-og-byggetilladelse/) | 568 ord
+    /solceller/ribe/regler-og-byggetilladelse/: gns 31%, maks 40% (/solceller/esbjerg/regler-og-byggetilladelse/) | 542 ord
+    /varmepumpe/soroe/: gns 41%, maks 50% (/varmepumpe/haslev/) | 1231 ord
+    /varmepumpe/ribe/: gns 39%, maks 50% (/varmepumpe/hoerning/) | 1330 ord
+    /varmepumpe/soroe/fjernvarme-eller-varmepumpe/: gns 31%, maks 41% (/varmepumpe/hadsten/fjernvarme-eller-varmepumpe/) | 1044 ord
+    /varmepumpe/ribe/fjernvarme-eller-varmepumpe/: gns 32%, maks 40% (/varmepumpe/ikast/fjernvarme-eller-varmepumpe/) | 1043 ord
 Lighed, NY metode (kun hovedindhold; uden nav, TOC, side-CTA, trust-linje, hero-knapper, formular, linkblok, CTA-boks, footer)
   Bysider solceller: lighed gns 28%, maks 50% | ord 861-1337
   Undersider regler-og-byggetilladelse: lighed gns 22%, maks 48% | ord 362-1064
@@ -32,15 +32,15 @@ Lighed, NY metode (kun hovedindhold; uden nav, TOC, side-CTA, trust-linje, hero-
   Guides (4 nationale): lighed gns 12%, maks 18% | ord 599-1054
   Alle guides og tilbudssider (15): lighed gns 12%, maks 45% | ord 599-1357
   Byside vs egen underside: gns 11%, maks 32%
-  Nye sider (hoerning, hadsten) mod de eksisterende sider af samme type:
-    /solceller/hoerning/: gns 28%, maks 39% (/solceller/loegten/) | 1168 ord
-    /solceller/hadsten/: gns 28%, maks 41% (/solceller/noerresundby/) | 1117 ord
-    /solceller/hoerning/regler-og-byggetilladelse/: gns 22%, maks 35% (/solceller/galten/regler-og-byggetilladelse/) | 491 ord
-    /solceller/hadsten/regler-og-byggetilladelse/: gns 23%, maks 34% (/solceller/hinnerup/regler-og-byggetilladelse/) | 395 ord
-    /varmepumpe/hoerning/: gns 24%, maks 36% (/varmepumpe/galten/) | 997 ord
-    /varmepumpe/hadsten/: gns 21%, maks 32% (/varmepumpe/ballerup/) | 1030 ord
-    /varmepumpe/hoerning/fjernvarme-eller-varmepumpe/: gns 23%, maks 38% (/varmepumpe/galten/fjernvarme-eller-varmepumpe/) | 992 ord
-    /varmepumpe/hadsten/fjernvarme-eller-varmepumpe/: gns 22%, maks 33% (/varmepumpe/haslev/fjernvarme-eller-varmepumpe/) | 991 ord
+  Nye sider (soroe, ribe) mod de eksisterende sider af samme type:
+    /solceller/soroe/: gns 29%, maks 41% (/solceller/glostrup/) | 1025 ord
+    /solceller/ribe/: gns 26%, maks 38% (/solceller/hadsten/) | 1183 ord
+    /solceller/soroe/regler-og-byggetilladelse/: gns 22%, maks 29% (/solceller/faxe/regler-og-byggetilladelse/) | 491 ord
+    /solceller/ribe/regler-og-byggetilladelse/: gns 22%, maks 32% (/solceller/esbjerg/regler-og-byggetilladelse/) | 466 ord
+    /varmepumpe/soroe/: gns 24%, maks 35% (/varmepumpe/lilleroed/) | 926 ord
+    /varmepumpe/ribe/: gns 24%, maks 37% (/varmepumpe/hoerning/) | 1014 ord
+    /varmepumpe/soroe/fjernvarme-eller-varmepumpe/: gns 23%, maks 34% (/varmepumpe/hadsten/fjernvarme-eller-varmepumpe/) | 902 ord
+    /varmepumpe/ribe/fjernvarme-eller-varmepumpe/: gns 24%, maks 32% (/varmepumpe/ikast/fjernvarme-eller-varmepumpe/) | 889 ord
 Elpris: side, links og bokse på alle bysider: ok
 Elbil-sektion: ok
 Google-verifikationsfil: OK
