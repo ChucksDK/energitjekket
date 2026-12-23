@@ -8,7 +8,7 @@ Driftsprisen pr. kilometer afhænger af bilens forbrug og energiprisen. Elpris-s
 
 ## Beregner: pris pr. km – elbil vs. diesel og benzin
 
-Sammenlign energiudgift pr. kørt kilometer. Elpris-standarden er dagsgennemsnittet af den anslåede samlede pris i dag (DK1 2,23 kr./kWh) fra [elprissiden](https://energitjekket.dk/elpris/). Benzin- og dieselpriser udfylder du selv. Kun energi – ikke forsikring, værditab eller service.
+Sammenlign energiudgift pr. kørt kilometer. Elpris-standarden er dagsgennemsnittet af den anslåede samlede pris i dag (DK1 1,90 kr./kWh) fra [elprissiden](https://energitjekket.dk/elpris/). Benzin- og dieselpriser udfylder du selv. Kun energi – ikke forsikring, værditab eller service.
 
 ## Sådan regner beregneren
 

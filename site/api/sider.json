@@ -20414,10 +20414,14 @@
    "url": "https://energitjekket.dk/elpris/",
    "md_url": "https://energitjekket.dk/elpris/index.md",
    "titel": "Elpris i dag og i morgen: timepriser DK1 og DK2 | Energitjekket",
-   "beskrivelse": "Elprisen 22. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
+   "beskrivelse": "Elprisen 23. december 2026: spotpris og anslået samlet pris pr. kWh i Vest- og Østdanmark, billigste og dyreste timer. Data fra Energinet.",
    "type": "vaerktoej",
-   "opdateret": "2026-12-22",
+   "opdateret": "2026-12-23",
    "kilder": [
+    {
+     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
+     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
+    },
     {
      "titel": "Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift",
      "url": "https://www.energidataservice.dk/tso-electricity/DatahubPricelist"
@@ -20429,10 +20433,6 @@
     {
      "titel": "SparEnergi: få gratis strøm fra solceller",
      "url": "https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller"
-    },
-    {
-     "titel": "Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2",
-     "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
     },
     {
      "titel": "Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027",
