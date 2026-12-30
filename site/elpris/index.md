@@ -1,71 +1,18 @@
 # Elprisen i dag og i morgen
 
-URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-29 · Sprog: dansk (da-DK)
+URL: https://energitjekket.dk/elpris/ · Opdateret: 2026-12-30 · Sprog: dansk (da-DK)
 
-> Data fra Energinet (Energi Data Service), hentet 29. december 2026 kl. 13:43. Energitjekket drives af ANGU ApS, CVR 40086560. Opdateret 29. december 2026.
+> Data fra Energinet (Energi Data Service), hentet 30. december 2026 kl. 13:36. Energitjekket drives af ANGU ApS, CVR 40086560. Opdateret 30. december 2026.
 
-Tirsdag 29. december 2026 koster strømmen i gennemsnit 0,91 kr. pr. kWh i Vestdanmark og 0,99 kr. i Østdanmark, med nettarif, afgift og moms. Spotprisen er 0,30 og 0,29 kr.
+Onsdag 30. december 2026 koster strømmen i gennemsnit 1,38 kr. pr. kWh i Vestdanmark og 1,47 kr. i Østdanmark, med nettarif, afgift og moms. Spotprisen er 0,68 og 0,68 kr.
 
-Priserne her er fra tirsdag 29. december 2026. Nyere priser kommer, når siden opdateres.
+Priserne her er fra onsdag 30. december 2026. Nyere priser kommer, når siden opdateres.
 
 ## Elpriser pr. prisområde
 
 ## Vestdanmark (DK1): Jylland og Fyn
 
-I dag, tirsdag 29. december 2026
-
-0,91kr. pr. kWh, samlet pris, gennemsnit
-
-Heraf spotpris 0,30 kr. Resten er nettarif hos N1, Energinets tariffer, elafgift og moms.
-
-Samlet pris time for time**Billigste 3 timer**Nu
-
-Samlet pris time for time 29. december 2026, Vestdanmark (DK1): billigst kl. 03-04 (0,36 kr.), dyrest kl. 18-19 (1,88 kr.).
-
-0006121824
-
-**Gennemsnit i dag**
-0,91 kr.samlet pris pr. kWh
-
-**Spotpris i dag**
-0,30 kr.gennemsnit, uden moms
-
-**Billigste time**
-kl. 03-040,36 kr. samlet
-
-**Dyreste time**
-kl. 18-191,88 kr. samlet
-
-### Se alle timer 29. december 2026
-
-| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (N1) |
-|---|---|---|---|
-| kl. 00-01 | 0,13 | 0,06 til 0,18 | **0,42** |
-| kl. 01-02 | 0,12 | 0,11 til 0,14 | **0,41** |
-| kl. 02-03 | 0,09 | 0,08 til 0,11 | **0,38** |
-| kl. 03-04 | 0,08 | 0,08 til 0,09 | **0,36** |
-| kl. 04-05 | 0,10 | 0,08 til 0,12 | **0,38** |
-| kl. 05-06 | 0,13 | 0,10 til 0,17 | **0,43** |
-| kl. 06-07 | 0,18 | 0,13 til 0,21 | **0,71** |
-| kl. 07-08 | 0,20 | 0,15 til 0,29 | **0,74** |
-| kl. 08-09 | 0,27 | 0,22 til 0,31 | **0,83** |
-| kl. 09-10 | 0,28 | 0,25 til 0,30 | **0,83** |
-| kl. 10-11 | 0,27 | 0,25 til 0,29 | **0,82** |
-| kl. 11-12 | 0,27 | 0,25 til 0,30 | **0,82** |
-| kl. 12-13 | 0,26 | 0,25 til 0,26 | **0,80** |
-| kl. 13-14 | 0,26 | 0,24 til 0,31 | **0,81** |
-| kl. 14-15 | 0,30 | 0,27 til 0,37 | **0,86** |
-| kl. 15-16 | 0,42 | 0,38 til 0,50 | **1,01** |
-| kl. 16-17 | 0,51 | 0,48 til 0,52 | **1,12** |
-| kl. 17-18 | 0,57 | 0,53 til 0,60 | **1,85** |
-| kl. 18-19 | 0,59 | 0,58 til 0,60 | **1,88** |
-| kl. 19-20 | 0,57 | 0,53 til 0,60 | **1,86** |
-| kl. 20-21 | 0,47 | 0,40 til 0,53 | **1,73** |
-| kl. 21-22 | 0,37 | 0,33 til 0,44 | **0,95** |
-| kl. 22-23 | 0,39 | 0,38 til 0,41 | **0,97** |
-| kl. 23-00 | 0,31 | 0,24 til 0,39 | **0,87** |
-
-I morgen, onsdag 30. december 2026
+I dag, onsdag 30. december 2026
 
 1,38kr. pr. kWh, samlet pris, gennemsnit
 
@@ -77,10 +24,10 @@ Samlet pris time for time 30. december 2026, Vestdanmark (DK1): billigst kl. 00-
 
 0006121824
 
-**Gennemsnit i morgen**
+**Gennemsnit i dag**
 1,38 kr.samlet pris pr. kWh
 
-**Spotpris i morgen**
+**Spotpris i dag**
 0,68 kr.gennemsnit, uden moms
 
 **Billigste time**
@@ -118,62 +65,62 @@ kl. 18-192,60 kr. samlet
 | kl. 22-23 | 0,92 | 0,76 til 1,05 | **1,63** |
 | kl. 23-00 | 0,76 | 0,66 til 0,87 | **1,43** |
 
-## Østdanmark (DK2): Sjælland, øerne og Bornholm
+I morgen, torsdag 31. december 2026
 
-I dag, tirsdag 29. december 2026
+1,42kr. pr. kWh, samlet pris, gennemsnit
 
-0,99kr. pr. kWh, samlet pris, gennemsnit
-
-Heraf spotpris 0,29 kr. Resten er nettarif hos Radius, Energinets tariffer, elafgift og moms.
+Heraf spotpris 0,70 kr. Resten er nettarif hos N1, Energinets tariffer, elafgift og moms.
 
 Samlet pris time for time**Billigste 3 timer**Nu
 
-Samlet pris time for time 29. december 2026, Østdanmark (DK2): billigst kl. 03-04 (0,39 kr.), dyrest kl. 18-19 (2,07 kr.).
+Samlet pris time for time 31. december 2026, Vestdanmark (DK1): billigst kl. 04-05 (0,97 kr.), dyrest kl. 17-18 (2,14 kr.).
 
 0006121824
 
-**Gennemsnit i dag**
-0,99 kr.samlet pris pr. kWh
+**Gennemsnit i morgen**
+1,42 kr.samlet pris pr. kWh
 
-**Spotpris i dag**
-0,29 kr.gennemsnit, uden moms
+**Spotpris i morgen**
+0,70 kr.gennemsnit, uden moms
 
 **Billigste time**
-kl. 03-040,39 kr. samlet
+kl. 04-050,97 kr. samlet
 
 **Dyreste time**
-kl. 18-192,07 kr. samlet
+kl. 17-182,14 kr. samlet
 
-### Se alle timer 29. december 2026
+### Se alle timer 31. december 2026
 
-| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (Radius) |
+| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (N1) |
 |---|---|---|---|
-| kl. 00-01 | 0,13 | 0,06 til 0,20 | **0,45** |
-| kl. 01-02 | 0,12 | 0,11 til 0,14 | **0,43** |
-| kl. 02-03 | 0,09 | 0,08 til 0,11 | **0,40** |
-| kl. 03-04 | 0,08 | 0,07 til 0,09 | **0,39** |
-| kl. 04-05 | 0,10 | 0,07 til 0,12 | **0,41** |
-| kl. 05-06 | 0,13 | 0,10 til 0,16 | **0,45** |
-| kl. 06-07 | 0,16 | 0,12 til 0,19 | **0,75** |
-| kl. 07-08 | 0,20 | 0,13 til 0,28 | **0,80** |
-| kl. 08-09 | 0,28 | 0,22 til 0,31 | **0,90** |
-| kl. 09-10 | 0,28 | 0,25 til 0,30 | **0,90** |
-| kl. 10-11 | 0,27 | 0,25 til 0,29 | **0,89** |
-| kl. 11-12 | 0,28 | 0,25 til 0,30 | **0,90** |
-| kl. 12-13 | 0,26 | 0,25 til 0,27 | **0,88** |
-| kl. 13-14 | 0,26 | 0,25 til 0,31 | **0,88** |
-| kl. 14-15 | 0,31 | 0,27 til 0,36 | **0,93** |
-| kl. 15-16 | 0,41 | 0,37 til 0,49 | **1,07** |
-| kl. 16-17 | 0,50 | 0,48 til 0,51 | **1,18** |
-| kl. 17-18 | 0,56 | 0,52 til 0,59 | **2,04** |
-| kl. 18-19 | 0,58 | 0,57 til 0,59 | **2,07** |
-| kl. 19-20 | 0,56 | 0,52 til 0,59 | **2,05** |
-| kl. 20-21 | 0,46 | 0,39 til 0,52 | **1,93** |
-| kl. 21-22 | 0,37 | 0,33 til 0,43 | **1,01** |
-| kl. 22-23 | 0,37 | 0,34 til 0,41 | **1,02** |
-| kl. 23-00 | 0,31 | 0,24 til 0,38 | **0,93** |
+| kl. 00-01 | 0,78 | 0,65 til 0,92 | **1,24** |
+| kl. 01-02 | 0,67 | 0,60 til 0,76 | **1,10** |
+| kl. 02-03 | 0,61 | 0,53 til 0,67 | **1,03** |
+| kl. 03-04 | 0,56 | 0,55 til 0,59 | **0,97** |
+| kl. 04-05 | 0,56 | 0,55 til 0,57 | **0,97** |
+| kl. 05-06 | 0,58 | 0,56 til 0,61 | **0,99** |
+| kl. 06-07 | 0,61 | 0,57 til 0,65 | **1,25** |
+| kl. 07-08 | 0,68 | 0,61 til 0,75 | **1,33** |
+| kl. 08-09 | 0,75 | 0,75 til 0,76 | **1,43** |
+| kl. 09-10 | 0,79 | 0,78 til 0,80 | **1,47** |
+| kl. 10-11 | 0,80 | 0,69 til 0,88 | **1,48** |
+| kl. 11-12 | 0,69 | 0,65 til 0,75 | **1,35** |
+| kl. 12-13 | 0,71 | 0,70 til 0,72 | **1,37** |
+| kl. 13-14 | 0,72 | 0,68 til 0,74 | **1,38** |
+| kl. 14-15 | 0,71 | 0,65 til 0,75 | **1,37** |
+| kl. 15-16 | 0,71 | 0,63 til 0,85 | **1,37** |
+| kl. 16-17 | 0,79 | 0,70 til 0,88 | **1,47** |
+| kl. 17-18 | 0,80 | 0,78 til 0,81 | **2,14** |
+| kl. 18-19 | 0,78 | 0,75 til 0,80 | **2,11** |
+| kl. 19-20 | 0,78 | 0,71 til 0,82 | **2,12** |
+| kl. 20-21 | 0,74 | 0,70 til 0,79 | **2,06** |
+| kl. 21-22 | 0,72 | 0,66 til 0,77 | **1,38** |
+| kl. 22-23 | 0,71 | 0,69 til 0,74 | **1,37** |
+| kl. 23-00 | 0,65 | 0,61 til 0,69 | **1,30** |
 
-I morgen, onsdag 30. december 2026
+## Østdanmark (DK2): Sjælland, øerne og Bornholm
+
+I dag, onsdag 30. december 2026
 
 1,47kr. pr. kWh, samlet pris, gennemsnit
 
@@ -181,21 +128,21 @@ Heraf spotpris 0,68 kr. Resten er nettarif hos Radius, Energinets tariffer, elaf
 
 Samlet pris time for time**Billigste 3 timer**Nu
 
-Samlet pris time for time 30. december 2026, Østdanmark (DK2): billigst kl. 01-02 (0,58 kr.), dyrest kl. 18-19 (2,80 kr.).
+Samlet pris time for time 30. december 2026, Østdanmark (DK2): billigst kl. 01-02 (0,58 kr.), dyrest kl. 18-19 (2,81 kr.).
 
 0006121824
 
-**Gennemsnit i morgen**
+**Gennemsnit i dag**
 1,47 kr.samlet pris pr. kWh
 
-**Spotpris i morgen**
+**Spotpris i dag**
 0,68 kr.gennemsnit, uden moms
 
 **Billigste time**
 kl. 01-020,58 kr. samlet
 
 **Dyreste time**
-kl. 18-192,80 kr. samlet
+kl. 18-192,81 kr. samlet
 
 ### Se alle timer 30. december 2026
 
@@ -219,12 +166,65 @@ kl. 18-192,80 kr. samlet
 | kl. 15-16 | 0,96 | 0,94 til 0,99 | **1,76** |
 | kl. 16-17 | 1,06 | 0,99 til 1,13 | **1,87** |
 | kl. 17-18 | 1,15 | 1,13 til 1,17 | **2,79** |
-| kl. 18-19 | 1,17 | 1,15 til 1,18 | **2,80** |
+| kl. 18-19 | 1,17 | 1,15 til 1,18 | **2,81** |
 | kl. 19-20 | 1,11 | 1,06 til 1,15 | **2,74** |
 | kl. 20-21 | 1,03 | 0,94 til 1,11 | **2,63** |
 | kl. 21-22 | 0,93 | 0,83 til 1,03 | **1,71** |
 | kl. 22-23 | 0,91 | 0,76 til 1,05 | **1,69** |
 | kl. 23-00 | 0,75 | 0,65 til 0,86 | **1,49** |
+
+I morgen, torsdag 31. december 2026
+
+1,41kr. pr. kWh, samlet pris, gennemsnit
+
+Heraf spotpris 0,64 kr. Resten er nettarif hos Radius, Energinets tariffer, elafgift og moms.
+
+Samlet pris time for time**Billigste 3 timer**Nu
+
+Samlet pris time for time 31. december 2026, Østdanmark (DK2): billigst kl. 23-00 (0,95 kr.), dyrest kl. 18-19 (2,29 kr.).
+
+0006121824
+
+**Gennemsnit i morgen**
+1,41 kr.samlet pris pr. kWh
+
+**Spotpris i morgen**
+0,64 kr.gennemsnit, uden moms
+
+**Billigste time**
+kl. 23-000,95 kr. samlet
+
+**Dyreste time**
+kl. 18-192,29 kr. samlet
+
+### Se alle timer 31. december 2026
+
+| Tid | Spotpris, gns. (kr./kWh ekskl. moms) | Laveste og højeste kvarter | Anslået samlet pris inkl. moms (Radius) |
+|---|---|---|---|
+| kl. 00-01 | 0,78 | 0,66 til 0,90 | **1,26** |
+| kl. 01-02 | 0,66 | 0,59 til 0,76 | **1,11** |
+| kl. 02-03 | 0,59 | 0,52 til 0,66 | **1,02** |
+| kl. 03-04 | 0,55 | 0,54 til 0,58 | **0,98** |
+| kl. 04-05 | 0,55 | 0,54 til 0,56 | **0,98** |
+| kl. 05-06 | 0,57 | 0,55 til 0,60 | **1,00** |
+| kl. 06-07 | 0,61 | 0,56 til 0,65 | **1,31** |
+| kl. 07-08 | 0,68 | 0,60 til 0,75 | **1,40** |
+| kl. 08-09 | 0,75 | 0,74 til 0,76 | **1,49** |
+| kl. 09-10 | 0,77 | 0,76 til 0,78 | **1,51** |
+| kl. 10-11 | 0,73 | 0,67 til 0,75 | **1,47** |
+| kl. 11-12 | 0,67 | 0,64 til 0,72 | **1,39** |
+| kl. 12-13 | 0,68 | 0,65 til 0,71 | **1,41** |
+| kl. 13-14 | 0,69 | 0,66 til 0,70 | **1,42** |
+| kl. 14-15 | 0,68 | 0,64 til 0,72 | **1,41** |
+| kl. 15-16 | 0,66 | 0,62 til 0,68 | **1,37** |
+| kl. 16-17 | 0,71 | 0,69 til 0,73 | **1,44** |
+| kl. 17-18 | 0,73 | 0,69 til 0,77 | **2,26** |
+| kl. 18-19 | 0,75 | 0,72 til 0,79 | **2,29** |
+| kl. 19-20 | 0,72 | 0,61 til 0,78 | **2,24** |
+| kl. 20-21 | 0,60 | 0,56 til 0,66 | **2,10** |
+| kl. 21-22 | 0,42 | 0,33 til 0,53 | **1,08** |
+| kl. 22-23 | 0,43 | 0,41 til 0,47 | **1,09** |
+| kl. 23-00 | 0,32 | 0,23 til 0,44 | **0,95** |
 
 ## Prisen hos dit netselskab
 
@@ -232,24 +232,24 @@ Nettariffen afhænger af, hvilket netselskab der ejer elnettet ved din adresse. 
 
 | Netselskab | Område | Samlet pris i dag, gennemsnit | Billigst | Dyrest |
 |---|---|---|---|---|
-| N1 | DK1 | ****0,91** | 0,36 | 1,88 |
-| Konstant | DK1 | ****0,74** | 0,32 | 1,45 |
-| TREFOR El-net | DK1 | ****0,71** | 0,31 | 1,37 |
-| Vores Elnet | DK1 | ****0,86** | 0,35 | 1,76 |
-| Radius | DK2 | ****0,99** | 0,39 | 2,07 |
-| Cerius | DK2 | ****1,03** | 0,40 | 2,18 |
+| N1 | DK1 | ****1,38** | 0,48 | 2,60 |
+| Konstant | DK1 | ****1,22** | 0,43 | 2,17 |
+| TREFOR El-net | DK1 | ****1,19** | 0,42 | 2,09 |
+| Vores Elnet | DK1 | ****1,34** | 0,46 | 2,48 |
+| Radius | DK2 | ****1,47** | 0,58 | 2,81 |
+| Cerius | DK2 | ****1,51** | 0,59 | 2,91 |
 
 Kr. pr. kWh inkl. moms. Nettarif C er tariffen for almindelige husstande på 0,4 kV-nettet. (Kilde: [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 ## Hvad er strømmen fra solceller værd i dag?
 
-Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gennem en produktionselleverandør, afregnes typisk til spotprisen minus et gebyr. (Kilde: [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)) I dag mellem kl. 10 og 16 er den anslåede samlede pris i gennemsnit **0,85 kr.** i DK1 og **0,93 kr.** i DK2, mens spotprisen er 0,30 og 0,30 kr. pr. kWh. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist)) Derfor betyder egetforbruget mest for, om solceller kan betale sig. Læs [kan solceller betale sig](https://energitjekket.dk/solceller/kan-det-betale-sig/).
+Strøm, du selv bruger, sparer dig den samlede købspris. Strøm, du sælger gennem en produktionselleverandør, afregnes typisk til spotprisen minus et gebyr. (Kilde: [Energisparer.dk: solceller pris 2026 (kommerciel kilde, okt. 2026)](https://energisparer.dk/solceller/pris/); [SparEnergi: få gratis strøm fra solceller](https://sparenergi.dk/privat/skal-du-renovere-din-bolig/faa-gratis-stroem-fra-solceller)) I dag mellem kl. 10 og 16 er den anslåede samlede pris i gennemsnit **1,47 kr.** i DK1 og **1,53 kr.** i DK2, mens spotprisen er 0,79 og 0,78 kr. pr. kWh. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist)) Derfor betyder egetforbruget mest for, om solceller kan betale sig. Læs [kan solceller betale sig](https://energitjekket.dk/solceller/kan-det-betale-sig/).
 
 [Få tilbud på solceller](https://energitjekket.dk/solceller/tilbud/)[Regn på dit eget hus](https://energitjekket.dk/beregner/#solceller)
 
 ## Hvornår er strømmen billigst til varmepumpen?
 
-Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag kl. 02-05 (gns. 0,38 kr.) i DK1 og kl. 02-05 (gns. 0,40 kr.) i DK2, målt på samlet pris. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
+Det er elprisen over hele fyringssæsonen, der afgør driftsudgiften, ikke en enkelt time. Har din varmepumpe en styring, der kan flytte noget af forbruget, fx opvarmning af varmt vand, er de billigste 3 sammenhængende timer i dag kl. 00-03 (gns. 0,53 kr.) i DK1 og kl. 01-04 (gns. 0,59 kr.) i DK2, målt på samlet pris. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist))
 
 Se [skift fra gasfyr](https://energitjekket.dk/varmepumpe/skift-gasfyr/), [skift fra oliefyr](https://energitjekket.dk/varmepumpe/skift-oliefyr/), regn på driften i [beregneren](https://energitjekket.dk/beregner/#varmepumpe), eller [få tilbud på en varmepumpe](https://energitjekket.dk/varmepumpe/tilbud/).
 
@@ -267,7 +267,7 @@ Samlet pris = (spotpris + nettarif C + Energinets tariffer + elafgift) + 25 % mo
 - **Elafgift:** 0,8 øre (0,01 kr.) pr. kWh ekskl. moms i 2026 og 2027. (Kilde: [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 - **Moms:** 25 % af det hele.
 - **Ikke med:** elselskabets tillæg og abonnementer samt netselskabets faste abonnement. Din faktiske pris er derfor lidt højere.
-- Data hentet 29. december 2026 kl. 13:43. Vi opdaterer siden hver dag efter kl. 13, når morgendagens priser er offentliggjort.
+- Data hentet 30. december 2026 kl. 13:36. Vi opdaterer siden hver dag efter kl. 13, når morgendagens priser er offentliggjort.
 
 ## Elprisen i din by
 
@@ -397,7 +397,7 @@ Elafgiften er sat ned til 0,8 øre pr. kWh ekskl. moms (0,01 kr. inkl. moms) i 2
 
 ### Hvad koster 1000 kWh strøm?
 
-Med den gennemsnitlige samlede pris den 29. december 2026 koster 1000 kWh ca. 910 kr. i DK1 (Vestdanmark) og ca. 985 kr. i DK2 (Østdanmark), inkl. nettarif C, Energinets tariffer, elafgift og moms. Elselskabets tillæg og faste abonnementer er ikke med. Prisen skifter hver dag og hvert kvarter, så bruger du strømmen i de billige timer, bliver 1000 kWh billigere. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
+Med den gennemsnitlige samlede pris den 30. december 2026 koster 1000 kWh ca. 1.383 kr. i DK1 (Vestdanmark) og ca. 1.472 kr. i DK2 (Østdanmark), inkl. nettarif C, Energinets tariffer, elafgift og moms. Elselskabets tillæg og faste abonnementer er ikke med. Prisen skifter hver dag og hvert kvarter, så bruger du strømmen i de billige timer, bliver 1000 kWh billigere. (Kilde: [Energi Data Service (Energinet): Day-Ahead Prices, DK1 og DK2](https://www.energidataservice.dk/tso-electricity/DayAheadPrices); [Energi Data Service (Energinet): DatahubPricelist, tariffer og elafgift](https://www.energidataservice.dk/tso-electricity/DatahubPricelist); [Skattestyrelsen: midlertidig nedsættelse af elafgiften i 2026 og 2027](https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027))
 
 ### Hvorfor er min elregning højere end spotprisen?
 
