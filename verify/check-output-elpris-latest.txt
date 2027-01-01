@@ -16,11 +16,11 @@ Lighed, GAMMEL metode (hele siden minus header/footer/form/links)
   Alle guides og tilbudssider (15): lighed gns 17%, maks 48% | ord 655-1445
   Byside vs egen underside: gns 23%, maks 40%
   Nye sider (soroe, ribe) mod de eksisterende sider af samme type:
-    /solceller/soroe/: gns 43%, maks 53% (/solceller/glostrup/) | 1325 ord
+    /solceller/soroe/: gns 44%, maks 53% (/solceller/glostrup/) | 1325 ord
     /solceller/ribe/: gns 40%, maks 49% (/solceller/hadsten/) | 1482 ord
     /solceller/soroe/regler-og-byggetilladelse/: gns 31%, maks 38% (/solceller/faxe/regler-og-byggetilladelse/) | 568 ord
     /solceller/ribe/regler-og-byggetilladelse/: gns 31%, maks 40% (/solceller/esbjerg/regler-og-byggetilladelse/) | 542 ord
-    /varmepumpe/soroe/: gns 40%, maks 50% (/varmepumpe/haslev/) | 1231 ord
+    /varmepumpe/soroe/: gns 41%, maks 50% (/varmepumpe/haslev/) | 1231 ord
     /varmepumpe/ribe/: gns 39%, maks 50% (/varmepumpe/hoerning/) | 1330 ord
     /varmepumpe/soroe/fjernvarme-eller-varmepumpe/: gns 31%, maks 41% (/varmepumpe/hadsten/fjernvarme-eller-varmepumpe/) | 1044 ord
     /varmepumpe/ribe/fjernvarme-eller-varmepumpe/: gns 32%, maks 40% (/varmepumpe/ikast/fjernvarme-eller-varmepumpe/) | 1043 ord
