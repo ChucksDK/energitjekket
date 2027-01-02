@@ -8,22 +8,22 @@ Se kommunens regler, fjernvarmestatus og typiske priser i din by, alt med kilder
 
 Elprisen i dag
 
-1,47kr. pr. kWh, gennemsnit
+1,77kr. pr. kWh, gennemsnit
 
-Samlet pris time for time 1. januar 2027, Vestdanmark (DK1): billigst kl. 05-06 (1,08 kr.), dyrest kl. 17-18 (2,39 kr.).
-
-0006121824
-Billigst i dag**kl. 05-06, 1,08 kr.**
-Dyrest i dag**kl. 17-18, 2,39 kr.**
-1,34kr. pr. kWh, gennemsnit
-
-Samlet pris time for time 1. januar 2027, Østdanmark (DK2): billigst kl. 05-06 (0,72 kr.), dyrest kl. 17-18 (2,57 kr.).
+Samlet pris time for time 2. januar 2027, Vestdanmark (DK1): billigst kl. 05-06 (1,03 kr.), dyrest kl. 17-18 (2,83 kr.).
 
 0006121824
-Billigst i dag**kl. 05-06, 0,72 kr.**
-Dyrest i dag**kl. 17-18, 2,57 kr.**
+Billigst i dag**kl. 05-06, 1,03 kr.**
+Dyrest i dag**kl. 17-18, 2,83 kr.**
+1,78kr. pr. kWh, gennemsnit
 
-Fredag 1. januar 2027. Samlet pris med nettarif og moms. Kilde: Energinet.[Se hele dagen](https://energitjekket.dk/elpris/)
+Samlet pris time for time 2. januar 2027, Østdanmark (DK2): billigst kl. 04-05 (0,98 kr.), dyrest kl. 17-18 (3,02 kr.).
+
+0006121824
+Billigst i dag**kl. 04-05, 0,98 kr.**
+Dyrest i dag**kl. 17-18, 3,02 kr.**
+
+Lørdag 2. januar 2027. Samlet pris med nettarif og moms. Kilde: Energinet.[Se hele dagen](https://energitjekket.dk/elpris/)
 
 ## Solceller
 
